@@ -1,0 +1,1055 @@
+{
+ "languages": [
+  "en"
+ ],
+ "countries": [
+  {
+   "path": "africa/ag",
+   "name": "Algeria"
+  },
+  {
+   "path": "africa/ao",
+   "name": "Angola"
+  },
+  {
+   "path": "africa/bc",
+   "name": "Botswana"
+  },
+  {
+   "path": "africa/bn",
+   "name": "Benin"
+  },
+  {
+   "path": "africa/by",
+   "name": "Burundi"
+  },
+  {
+   "path": "africa/cd",
+   "name": "Chad"
+  },
+  {
+   "path": "africa/cf",
+   "name": "Congo (Brazzaville)"
+  },
+  {
+   "path": "africa/cg",
+   "name": "DRC"
+  },
+  {
+   "path": "africa/cm",
+   "name": "Cameroon"
+  },
+  {
+   "path": "africa/cn",
+   "name": "Comoros"
+  },
+  {
+   "path": "africa/ct",
+   "name": "CT"
+  },
+  {
+   "path": "africa/cv",
+   "name": "Cabo Verde"
+  },
+  {
+   "path": "africa/dj",
+   "name": "Djibouti"
+  },
+  {
+   "path": "africa/eg",
+   "name": "Egypt"
+  },
+  {
+   "path": "africa/ek",
+   "name": "Equatorial Guinea"
+  },
+  {
+   "path": "africa/er",
+   "name": "Eritrea"
+  },
+  {
+   "path": "africa/et",
+   "name": "Ethiopia"
+  },
+  {
+   "path": "africa/ga",
+   "name": "The Gambia"
+  },
+  {
+   "path": "africa/gb",
+   "name": "Gabon"
+  },
+  {
+   "path": "africa/gh",
+   "name": "Ghana"
+  },
+  {
+   "path": "africa/gv",
+   "name": "Guinea"
+  },
+  {
+   "path": "africa/iv",
+   "name": "Côte d'Ivoire"
+  },
+  {
+   "path": "africa/ke",
+   "name": "Kenya"
+  },
+  {
+   "path": "africa/li",
+   "name": "Liberia"
+  },
+  {
+   "path": "africa/lt",
+   "name": "Lesotho"
+  },
+  {
+   "path": "africa/ly",
+   "name": "Libya"
+  },
+  {
+   "path": "africa/ma",
+   "name": "Madagascar"
+  },
+  {
+   "path": "africa/mi",
+   "name": "Malawi"
+  },
+  {
+   "path": "africa/ml",
+   "name": "Mali"
+  },
+  {
+   "path": "africa/mo",
+   "name": "Morocco"
+  },
+  {
+   "path": "africa/mp",
+   "name": "Mauritius"
+  },
+  {
+   "path": "africa/mr",
+   "name": "Mauritania"
+  },
+  {
+   "path": "africa/mz",
+   "name": "Mozambique"
+  },
+  {
+   "path": "africa/ng",
+   "name": "Niger"
+  },
+  {
+   "path": "africa/ni",
+   "name": "Nigeria"
+  },
+  {
+   "path": "africa/od",
+   "name": "South Sudan"
+  },
+  {
+   "path": "africa/pu",
+   "name": "Guinea-Bissau"
+  },
+  {
+   "path": "africa/rw",
+   "name": "Rwanda"
+  },
+  {
+   "path": "africa/se",
+   "name": "Seychelles"
+  },
+  {
+   "path": "africa/sf",
+   "name": "South Africa"
+  },
+  {
+   "path": "africa/sg",
+   "name": "Senegal"
+  },
+  {
+   "path": "africa/sh",
+   "name": "SH"
+  },
+  {
+   "path": "africa/sl",
+   "name": "Sierra Leone"
+  },
+  {
+   "path": "africa/so",
+   "name": "Somalia"
+  },
+  {
+   "path": "africa/su",
+   "name": "Sudan"
+  },
+  {
+   "path": "africa/to",
+   "name": "Togo"
+  },
+  {
+   "path": "africa/tp",
+   "name": "Sao Tome and Principe"
+  },
+  {
+   "path": "africa/ts",
+   "name": "Tunisia"
+  },
+  {
+   "path": "africa/tz",
+   "name": "Tanzania"
+  },
+  {
+   "path": "africa/ug",
+   "name": "Uganda"
+  },
+  {
+   "path": "africa/uv",
+   "name": "Burkina Faso"
+  },
+  {
+   "path": "africa/wa",
+   "name": "Namibia"
+  },
+  {
+   "path": "africa/wi",
+   "name": "Western Sahara"
+  },
+  {
+   "path": "africa/wz",
+   "name": "Eswatini"
+  },
+  {
+   "path": "africa/za",
+   "name": "Zambia"
+  },
+  {
+   "path": "africa/zi",
+   "name": "Zimbabwe"
+  },
+  {
+   "path": "antarctica/ay",
+   "name": "Antarctica"
+  },
+  {
+   "path": "antarctica/bv",
+   "name": "Bouvet Island"
+  },
+  {
+   "path": "antarctica/fs",
+   "name": "French Southern and Antarctic Lands"
+  },
+  {
+   "path": "antarctica/hm",
+   "name": "Heard Island and McDonald Islands"
+  },
+  {
+   "path": "australia-oceania/aq",
+   "name": "American Samoa"
+  },
+  {
+   "path": "australia-oceania/as",
+   "name": "Australia"
+  },
+  {
+   "path": "australia-oceania/at",
+   "name": "Ashmore and Cartier Islands"
+  },
+  {
+   "path": "australia-oceania/bp",
+   "name": "Solomon Islands"
+  },
+  {
+   "path": "australia-oceania/ck",
+   "name": "Cocos (Keeling) Islands"
+  },
+  {
+   "path": "australia-oceania/cq",
+   "name": "Northern Mariana Islands"
+  },
+  {
+   "path": "australia-oceania/cr",
+   "name": "Coral Sea Islands"
+  },
+  {
+   "path": "australia-oceania/cw",
+   "name": "Cook Islands"
+  },
+  {
+   "path": "australia-oceania/fj",
+   "name": "Fiji"
+  },
+  {
+   "path": "australia-oceania/fm",
+   "name": "FM"
+  },
+  {
+   "path": "australia-oceania/fp",
+   "name": "French Polynesia"
+  },
+  {
+   "path": "australia-oceania/gq",
+   "name": "Guam"
+  },
+  {
+   "path": "australia-oceania/kr",
+   "name": "Kiribati"
+  },
+  {
+   "path": "australia-oceania/kt",
+   "name": "Christmas Island"
+  },
+  {
+   "path": "australia-oceania/nc",
+   "name": "New Caledonia"
+  },
+  {
+   "path": "australia-oceania/ne",
+   "name": "Niue"
+  },
+  {
+   "path": "australia-oceania/nf",
+   "name": "Norfolk Island"
+  },
+  {
+   "path": "australia-oceania/nh",
+   "name": "Vanuatu"
+  },
+  {
+   "path": "australia-oceania/nr",
+   "name": "Nauru"
+  },
+  {
+   "path": "australia-oceania/nz",
+   "name": "New Zealand"
+  },
+  {
+   "path": "australia-oceania/pc",
+   "name": "Pitcairn Islands"
+  },
+  {
+   "path": "australia-oceania/ps",
+   "name": "Palau"
+  },
+  {
+   "path": "australia-oceania/rm",
+   "name": "Marshall Islands"
+  },
+  {
+   "path": "australia-oceania/tl",
+   "name": "Tokelau"
+  },
+  {
+   "path": "australia-oceania/tn",
+   "name": "Tonga"
+  },
+  {
+   "path": "australia-oceania/tv",
+   "name": "Tuvalu"
+  },
+  {
+   "path": "australia-oceania/um",
+   "name": "Baker Island, Howland Island, Jarvis Island, Johnston Atoll, Kingman Reef, Midway Islands, Palmyra Atoll"
+  },
+  {
+   "path": "australia-oceania/wf",
+   "name": "Wallis and Futuna"
+  },
+  {
+   "path": "australia-oceania/wq",
+   "name": "Wake Island"
+  },
+  {
+   "path": "australia-oceania/ws",
+   "name": "Samoa"
+  },
+  {
+   "path": "central-america-n-caribbean/aa",
+   "name": "Aruba"
+  },
+  {
+   "path": "central-america-n-caribbean/ac",
+   "name": "Antigua and Barbuda"
+  },
+  {
+   "path": "central-america-n-caribbean/av",
+   "name": "Anguilla"
+  },
+  {
+   "path": "central-america-n-caribbean/bb",
+   "name": "Barbados"
+  },
+  {
+   "path": "central-america-n-caribbean/bf",
+   "name": "The Bahamas"
+  },
+  {
+   "path": "central-america-n-caribbean/bh",
+   "name": "Belize"
+  },
+  {
+   "path": "central-america-n-caribbean/bq",
+   "name": "Navassa Island"
+  },
+  {
+   "path": "central-america-n-caribbean/cj",
+   "name": "Cayman Islands"
+  },
+  {
+   "path": "central-america-n-caribbean/cs",
+   "name": "Costa Rica"
+  },
+  {
+   "path": "central-america-n-caribbean/cu",
+   "name": "Cuba"
+  },
+  {
+   "path": "central-america-n-caribbean/do",
+   "name": "Dominica"
+  },
+  {
+   "path": "central-america-n-caribbean/dr",
+   "name": "The Dominican"
+  },
+  {
+   "path": "central-america-n-caribbean/es",
+   "name": "El Salvador"
+  },
+  {
+   "path": "central-america-n-caribbean/gj",
+   "name": "Grenada"
+  },
+  {
+   "path": "central-america-n-caribbean/gt",
+   "name": "Guatemala"
+  },
+  {
+   "path": "central-america-n-caribbean/ha",
+   "name": "Haiti"
+  },
+  {
+   "path": "central-america-n-caribbean/ho",
+   "name": "Honduras"
+  },
+  {
+   "path": "central-america-n-caribbean/jm",
+   "name": "Jamaica"
+  },
+  {
+   "path": "central-america-n-caribbean/mh",
+   "name": "Montserrat"
+  },
+  {
+   "path": "central-america-n-caribbean/nn",
+   "name": "Sint Maarten"
+  },
+  {
+   "path": "central-america-n-caribbean/nu",
+   "name": "Nicaragua"
+  },
+  {
+   "path": "central-america-n-caribbean/pm",
+   "name": "Panama"
+  },
+  {
+   "path": "central-america-n-caribbean/rn",
+   "name": "Saint Martin"
+  },
+  {
+   "path": "central-america-n-caribbean/rq",
+   "name": "Puerto Rico"
+  },
+  {
+   "path": "central-america-n-caribbean/sc",
+   "name": "Saint Kitts and Nevis"
+  },
+  {
+   "path": "central-america-n-caribbean/st",
+   "name": "Saint Lucia"
+  },
+  {
+   "path": "central-america-n-caribbean/tb",
+   "name": "Saint Barthelemy"
+  },
+  {
+   "path": "central-america-n-caribbean/td",
+   "name": "Trinidad and Tobago"
+  },
+  {
+   "path": "central-america-n-caribbean/tk",
+   "name": "Turks and Caicos Islands"
+  },
+  {
+   "path": "central-america-n-caribbean/uc",
+   "name": "Curacao"
+  },
+  {
+   "path": "central-america-n-caribbean/vc",
+   "name": "Saint Vincent and the Grenadines"
+  },
+  {
+   "path": "central-america-n-caribbean/vi",
+   "name": "British Virgin Islands"
+  },
+  {
+   "path": "central-america-n-caribbean/vq",
+   "name": "Virgin Islands"
+  },
+  {
+   "path": "central-asia/aj",
+   "name": "Azerbaijan"
+  },
+  {
+   "path": "central-asia/am",
+   "name": "Armenia"
+  },
+  {
+   "path": "central-asia/gg",
+   "name": "Georgia"
+  },
+  {
+   "path": "central-asia/kg",
+   "name": "Kyrgyzstan"
+  },
+  {
+   "path": "central-asia/kz",
+   "name": "Kazakhstan"
+  },
+  {
+   "path": "central-asia/rs",
+   "name": "Russia"
+  },
+  {
+   "path": "central-asia/ti",
+   "name": "Tajikistan"
+  },
+  {
+   "path": "central-asia/tx",
+   "name": "Turkmenistan"
+  },
+  {
+   "path": "central-asia/uz",
+   "name": "Uzbekistan"
+  },
+  {
+   "path": "east-n-southeast-asia/bm",
+   "name": "Burma"
+  },
+  {
+   "path": "east-n-southeast-asia/bx",
+   "name": "Brunei"
+  },
+  {
+   "path": "east-n-southeast-asia/cb",
+   "name": "Cambodia"
+  },
+  {
+   "path": "east-n-southeast-asia/ch",
+   "name": "China"
+  },
+  {
+   "path": "east-n-southeast-asia/hk",
+   "name": "Hong Kong"
+  },
+  {
+   "path": "east-n-southeast-asia/id",
+   "name": "Indonesia"
+  },
+  {
+   "path": "east-n-southeast-asia/ja",
+   "name": "Japan"
+  },
+  {
+   "path": "east-n-southeast-asia/kn",
+   "name": "North Korea"
+  },
+  {
+   "path": "east-n-southeast-asia/ks",
+   "name": "South Korea"
+  },
+  {
+   "path": "east-n-southeast-asia/la",
+   "name": "Laos"
+  },
+  {
+   "path": "east-n-southeast-asia/mc",
+   "name": "Macau"
+  },
+  {
+   "path": "east-n-southeast-asia/mg",
+   "name": "Mongolia"
+  },
+  {
+   "path": "east-n-southeast-asia/my",
+   "name": "Malaysia"
+  },
+  {
+   "path": "east-n-southeast-asia/pf",
+   "name": "Paracel Islands"
+  },
+  {
+   "path": "east-n-southeast-asia/pg",
+   "name": "Spratly Islands"
+  },
+  {
+   "path": "east-n-southeast-asia/pp",
+   "name": "Papua New Guinea"
+  },
+  {
+   "path": "east-n-southeast-asia/rp",
+   "name": "Philippines"
+  },
+  {
+   "path": "east-n-southeast-asia/sn",
+   "name": "Singapore"
+  },
+  {
+   "path": "east-n-southeast-asia/th",
+   "name": "Thailand"
+  },
+  {
+   "path": "east-n-southeast-asia/tt",
+   "name": "Timor-Leste"
+  },
+  {
+   "path": "east-n-southeast-asia/tw",
+   "name": "Taiwan"
+  },
+  {
+   "path": "east-n-southeast-asia/vm",
+   "name": "Vietnam"
+  },
+  {
+   "path": "europe/al",
+   "name": "Albania"
+  },
+  {
+   "path": "europe/an",
+   "name": "Andorra"
+  },
+  {
+   "path": "europe/au",
+   "name": "Austria"
+  },
+  {
+   "path": "europe/ax",
+   "name": "Akrotiri"
+  },
+  {
+   "path": "europe/be",
+   "name": "Belgium"
+  },
+  {
+   "path": "europe/bk",
+   "name": "Bosnia and Herzegovina"
+  },
+  {
+   "path": "europe/bo",
+   "name": "Belarus"
+  },
+  {
+   "path": "europe/bu",
+   "name": "Bulgaria"
+  },
+  {
+   "path": "europe/cy",
+   "name": "Cyprus"
+  },
+  {
+   "path": "europe/da",
+   "name": "Denmark"
+  },
+  {
+   "path": "europe/dx",
+   "name": "Dhekelia"
+  },
+  {
+   "path": "europe/ee",
+   "name": "EE"
+  },
+  {
+   "path": "europe/ei",
+   "name": "Ireland"
+  },
+  {
+   "path": "europe/en",
+   "name": "Estonia"
+  },
+  {
+   "path": "europe/ez",
+   "name": "Czechia"
+  },
+  {
+   "path": "europe/fi",
+   "name": "Finland"
+  },
+  {
+   "path": "europe/fo",
+   "name": "Faroe Islands"
+  },
+  {
+   "path": "europe/fr",
+   "name": "France"
+  },
+  {
+   "path": "europe/gi",
+   "name": "Gibraltar"
+  },
+  {
+   "path": "europe/gk",
+   "name": "Guernsey"
+  },
+  {
+   "path": "europe/gm",
+   "name": "Germany"
+  },
+  {
+   "path": "europe/gr",
+   "name": "Greece"
+  },
+  {
+   "path": "europe/hr",
+   "name": "Croatia"
+  },
+  {
+   "path": "europe/hu",
+   "name": "Hungary"
+  },
+  {
+   "path": "europe/ic",
+   "name": "Iceland"
+  },
+  {
+   "path": "europe/im",
+   "name": "Isle of Man"
+  },
+  {
+   "path": "europe/it",
+   "name": "Italy"
+  },
+  {
+   "path": "europe/je",
+   "name": "Jersey"
+  },
+  {
+   "path": "europe/jn",
+   "name": "Jan Mayen"
+  },
+  {
+   "path": "europe/kv",
+   "name": "Kosovo"
+  },
+  {
+   "path": "europe/lg",
+   "name": "Latvia"
+  },
+  {
+   "path": "europe/lh",
+   "name": "Lithuania"
+  },
+  {
+   "path": "europe/lo",
+   "name": "Slovakia"
+  },
+  {
+   "path": "europe/ls",
+   "name": "Liechtenstein"
+  },
+  {
+   "path": "europe/lu",
+   "name": "Luxembourg"
+  },
+  {
+   "path": "europe/md",
+   "name": "Moldova"
+  },
+  {
+   "path": "europe/mj",
+   "name": "Montenegro"
+  },
+  {
+   "path": "europe/mk",
+   "name": "North Macedonia"
+  },
+  {
+   "path": "europe/mn",
+   "name": "Monaco"
+  },
+  {
+   "path": "europe/mt",
+   "name": "Malta"
+  },
+  {
+   "path": "europe/nl",
+   "name": "Netherlands"
+  },
+  {
+   "path": "europe/no",
+   "name": "Norway"
+  },
+  {
+   "path": "europe/pl",
+   "name": "Poland"
+  },
+  {
+   "path": "europe/po",
+   "name": "Portugal"
+  },
+  {
+   "path": "europe/ri",
+   "name": "Serbia"
+  },
+  {
+   "path": "europe/ro",
+   "name": "Romania"
+  },
+  {
+   "path": "europe/si",
+   "name": "Slovenia"
+  },
+  {
+   "path": "europe/sm",
+   "name": "San Marino"
+  },
+  {
+   "path": "europe/sp",
+   "name": "Spain"
+  },
+  {
+   "path": "europe/sv",
+   "name": "Svalbard (sometimes referred to as Spitsbergen, the largest island in the archipelago)"
+  },
+  {
+   "path": "europe/sw",
+   "name": "Sweden"
+  },
+  {
+   "path": "europe/sz",
+   "name": "Switzerland"
+  },
+  {
+   "path": "europe/uk",
+   "name": "United Kingdom"
+  },
+  {
+   "path": "europe/up",
+   "name": "Ukraine"
+  },
+  {
+   "path": "europe/vt",
+   "name": "Holy See (Vatican City)"
+  },
+  {
+   "path": "meta/categories",
+   "name": "CATEGORIES"
+  },
+  {
+   "path": "middle-east/ae",
+   "name": "AE"
+  },
+  {
+   "path": "middle-east/ba",
+   "name": "Bahrain"
+  },
+  {
+   "path": "middle-east/gz",
+   "name": "Gaza, Gaza Strip"
+  },
+  {
+   "path": "middle-east/ir",
+   "name": "Iran"
+  },
+  {
+   "path": "middle-east/is",
+   "name": "Israel"
+  },
+  {
+   "path": "middle-east/iz",
+   "name": "Iraq"
+  },
+  {
+   "path": "middle-east/jo",
+   "name": "Jordan"
+  },
+  {
+   "path": "middle-east/ku",
+   "name": "Kuwait"
+  },
+  {
+   "path": "middle-east/le",
+   "name": "Lebanon"
+  },
+  {
+   "path": "middle-east/mu",
+   "name": "Oman"
+  },
+  {
+   "path": "middle-east/qa",
+   "name": "Qatar"
+  },
+  {
+   "path": "middle-east/sa",
+   "name": "Saudi Arabia"
+  },
+  {
+   "path": "middle-east/sy",
+   "name": "Syria"
+  },
+  {
+   "path": "middle-east/tu",
+   "name": "Turkey"
+  },
+  {
+   "path": "middle-east/we",
+   "name": "West Bank"
+  },
+  {
+   "path": "middle-east/ym",
+   "name": "Yemen"
+  },
+  {
+   "path": "north-america/bd",
+   "name": "Bermuda"
+  },
+  {
+   "path": "north-america/ca",
+   "name": "Canada"
+  },
+  {
+   "path": "north-america/gl",
+   "name": "Greenland"
+  },
+  {
+   "path": "north-america/ip",
+   "name": "Clipperton Island"
+  },
+  {
+   "path": "north-america/mx",
+   "name": "Mexico"
+  },
+  {
+   "path": "north-america/sb",
+   "name": "Saint Pierre and Miquelon"
+  },
+  {
+   "path": "north-america/us",
+   "name": "United States"
+  },
+  {
+   "path": "oceans/oo",
+   "name": "OO"
+  },
+  {
+   "path": "oceans/xo",
+   "name": "XO"
+  },
+  {
+   "path": "oceans/xq",
+   "name": "XQ"
+  },
+  {
+   "path": "oceans/zh",
+   "name": "ZH"
+  },
+  {
+   "path": "oceans/zn",
+   "name": "ZN"
+  },
+  {
+   "path": "south-america/ar",
+   "name": "Argentina"
+  },
+  {
+   "path": "south-america/bl",
+   "name": "Bolivia"
+  },
+  {
+   "path": "south-america/br",
+   "name": "Brazil"
+  },
+  {
+   "path": "south-america/ci",
+   "name": "Chile"
+  },
+  {
+   "path": "south-america/co",
+   "name": "Colombia"
+  },
+  {
+   "path": "south-america/ec",
+   "name": "Ecuador"
+  },
+  {
+   "path": "south-america/fk",
+   "name": "Falkland Islands (Islas Malvinas)"
+  },
+  {
+   "path": "south-america/gy",
+   "name": "Guyana"
+  },
+  {
+   "path": "south-america/ns",
+   "name": "Suriname"
+  },
+  {
+   "path": "south-america/pa",
+   "name": "Paraguay"
+  },
+  {
+   "path": "south-america/pe",
+   "name": "Peru"
+  },
+  {
+   "path": "south-america/sx",
+   "name": "South Georgia and South Sandwich Islands"
+  },
+  {
+   "path": "south-america/uy",
+   "name": "Uruguay"
+  },
+  {
+   "path": "south-america/ve",
+   "name": "Venezuela"
+  },
+  {
+   "path": "south-asia/af",
+   "name": "Afghanistan"
+  },
+  {
+   "path": "south-asia/bg",
+   "name": "Bangladesh"
+  },
+  {
+   "path": "south-asia/bt",
+   "name": "Bhutan"
+  },
+  {
+   "path": "south-asia/ce",
+   "name": "Sri Lanka"
+  },
+  {
+   "path": "south-asia/in",
+   "name": "India"
+  },
+  {
+   "path": "south-asia/io",
+   "name": "IO"
+  },
+  {
+   "path": "south-asia/mv",
+   "name": "Maldives"
+  },
+  {
+   "path": "south-asia/np",
+   "name": "Nepal"
+  },
+  {
+   "path": "south-asia/pk",
+   "name": "Pakistan"
+  },
+  {
+   "path": "world/xx",
+   "name": "XX"
+  }
+ ]
+}
