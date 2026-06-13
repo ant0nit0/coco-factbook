@@ -38,32 +38,65 @@ Notes on the format vs upstream factbook.json:
 - In non-English files, **field labels (JSON keys) are translated too**,
   except the structural keys `text` and `parsed`.
 
-## Requirements
+## Requirements (Windows)
 
-- Python 3.9+ (standard library only)
-- git
-- LibreTranslate running locally (only for the `translate` step):
+- **Python 3.10+** — install from [python.org](https://www.python.org/downloads/windows/)
+  and tick *"Add python.exe to PATH"* in the installer. LibreTranslate needs
+  3.10+, so use that for everything.
+- **Git for Windows** — [git-scm.com/download/win](https://git-scm.com/download/win).
 
-```bash
-# option A: pip (needs Python >= 3.10 for recent versions)
+`build.py` itself uses only the Python standard library; LibreTranslate is the
+only thing that needs installing, and it goes inside a virtual environment.
+
+### One-time setup: virtual environment + LibreTranslate
+
+Open **PowerShell** in this folder (`coco-factbook`) and run:
+
+```powershell
+py -3 -m venv .venv               # create the virtual environment
+.\.venv\Scripts\Activate.ps1      # activate it (prompt shows "(.venv)")
+python -m pip install --upgrade pip
 pip install libretranslate
-libretranslate --load-only en,fr,es
-
-# option B: docker
-docker run -ti --rm -p 5000:5000 libretranslate/libretranslate --load-only en,fr,es
 ```
 
-First start downloads the Argos translation models (~100 MB per language pair).
+> If PowerShell blocks the activate script with an execution-policy error, run
+> once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, then activate again.
+> Using **cmd.exe** instead? Activate with `.\.venv\Scripts\activate.bat`.
+
+The `.venv\` folder is git-ignored, so it never gets committed.
+
+Whenever you open a new terminal to work on this project, re-activate first:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### Running LibreTranslate (for the `translate` step only)
+
+In a **separate** PowerShell window (also with the venv activated), start the
+server and leave it running:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+libretranslate --load-only en,fr,es
+```
+
+First start downloads the Argos translation models (~100 MB per language pair);
+the server is ready when it prints `Running on http://127.0.0.1:5000`.
 
 ## Usage
 
-```bash
-python3 build.py fetch        # shallow-clone/update factbook.json source
-python3 build.py transform    # clean + parse -> api/en (fast, ~seconds)
-python3 build.py translate    # api/en -> api/fr + api/es via LibreTranslate
-python3 build.py status       # progress / cache statistics
+With the venv activated (and LibreTranslate running for the `translate` step),
+from the `coco-factbook` folder. On Windows the command is `python`, not
+`python3`:
 
-python3 build.py all          # everything in one go
+```powershell
+python build.py fetch        # shallow-clone/update factbook.json source
+python build.py transform    # clean + parse -> api/en (fast, ~seconds)
+python build.py translate    # api/en -> api/fr + api/es via LibreTranslate
+python build.py status       # progress / cache statistics
+
+python build.py all          # everything in one go
 ```
 
 Useful `translate` flags:
@@ -81,7 +114,7 @@ Translating the full dataset on CPU takes **several hours per language** —
 that's normal for LibreTranslate. The pipeline is built for that:
 
 - every translated string is cached in `cache/translations.sqlite`, so
-  interrupting and re-running (`Ctrl-C`, then `python3 build.py translate`)
+  interrupting and re-running (`Ctrl-C`, then `python build.py translate`)
   resumes where it left off;
 - already-written target files are skipped unless `--force` is passed;
 - identical strings across countries (labels, recurring phrases) are
@@ -89,29 +122,31 @@ that's normal for LibreTranslate. The pipeline is built for that:
 
 Test the setup on one small country first:
 
-```bash
-python3 build.py translate --countries europe/mn   # Monaco, ~1 min
+```powershell
+python build.py translate --countries europe/mn   # Monaco, ~1 min
 ```
 
 ## Deploying to GitHub
 
-One-time setup (from this directory):
+This repo already has its initial commit (the English data). On the Windows
+machine you'll typically just pull, regenerate, and push (see *Refreshing*
+below). For a fresh clone that has no remote yet:
 
-```bash
-git init -b main
-git add .
-git commit -m "Initial multilingual factbook API"
+```powershell
 # create an empty PUBLIC repo named coco-factbook on github.com, then:
 git remote add origin https://github.com/<USER>/coco-factbook.git
 git push -u origin main
 ```
 
 That's it — `raw.githubusercontent.com` serves every file in the repo for
-free, no GitHub Pages needed. Verify with:
+free, no GitHub Pages needed. Verify in PowerShell with:
 
-```bash
-curl https://raw.githubusercontent.com/<USER>/coco-factbook/main/api/fr/europe/fr.json
+```powershell
+curl.exe https://raw.githubusercontent.com/<USER>/coco-factbook/main/api/fr/europe/fr.json
 ```
+
+> Use `curl.exe` (not bare `curl`) in PowerShell — `curl` there is an alias for
+> `Invoke-WebRequest` and takes different flags.
 
 > Mind the size: the full 3-language dataset is roughly 150 MB of JSON.
 > GitHub is fine with this (limit is 100 MB *per file*, ~1 GB per repo soft
@@ -120,11 +155,14 @@ curl https://raw.githubusercontent.com/<USER>/coco-factbook/main/api/fr/europe/f
 
 ### Refreshing the data
 
-Upstream factbook.json refreshes weekly. To update:
+Upstream factbook.json refreshes weekly. To update (venv activated,
+LibreTranslate running):
 
-```bash
-python3 build.py all     # only new/changed strings hit LibreTranslate
-git add api && git commit -m "Refresh factbook data" && git push
+```powershell
+python build.py all      # only new/changed strings hit LibreTranslate
+git add api
+git commit -m "Refresh factbook data"
+git push
 ```
 
 ## Using it from the coco app
