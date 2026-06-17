@@ -7,6 +7,11 @@ multilingual static JSON API served from GitHub:
     api/<lang>/<region>/<gec>.json     e.g. api/fr/europe/gm.json
     api/codes.json                     ISO2 -> region/gec mapping
     api/index.json                     languages + country list
+    api/keys.json                      every unique field key in the data
+
+Keys (the field labels, e.g. "Government", "Area") are kept identical across
+all locales — only the `text` values are translated. Label translations are
+applied client-side using api/keys.json as the reference list.
 
 Steps (run `python3 build.py all` or each step individually):
 
@@ -48,8 +53,9 @@ DEFAULT_CODES_DART = (
 )
 
 # Keys that are part of the API structure, never labels: their string values
-# and everything below them must not be translated, and the keys themselves
-# must never be renamed.
+# and everything below them must not be translated, and they are excluded from
+# the api/keys.json overview. (Field-label keys are never translated either —
+# they stay identical across locales — but they DO appear in keys.json.)
 STRUCTURAL_KEYS = {"text", "parsed"}
 
 SOURCE_LANG = "en"
@@ -226,6 +232,7 @@ def step_transform(args):
             print(f"  {n} files transformed ...")
     print(f"Transformed {n} profiles -> {out_root}")
     write_codes(args.codes_dart)
+    write_keys()
     write_index()
 
 
@@ -243,6 +250,40 @@ def write_codes(dart_path):
     with open(API_DIR / "codes.json", "w", encoding="utf-8") as f:
         json.dump(dict(sorted(pairs)), f, ensure_ascii=False, indent=1)
     print(f"Wrote api/codes.json ({len(pairs)} ISO2 mappings)")
+
+
+def collect_keys(node, inside_structural=False):
+    """Yield every field-label key in a profile (skips structural subtrees)."""
+    if inside_structural:
+        return
+    if isinstance(node, list):
+        for item in node:
+            yield from collect_keys(item)
+    elif isinstance(node, dict):
+        for key, value in node.items():
+            structural = key in STRUCTURAL_KEYS
+            if not structural:
+                yield key
+            yield from collect_keys(value, inside_structural=structural)
+
+
+def write_keys():
+    """Write api/keys.json: the sorted set of every key used across api/en.
+
+    One entry per key — an overview of all available labels, used client-side
+    to translate field labels (which are kept in English in the data itself).
+    """
+    en_root = API_DIR / SOURCE_LANG
+    if not en_root.exists():
+        return
+    keys = set()
+    for f in sorted(en_root.rglob("*.json")):
+        with open(f, encoding="utf-8") as fh:
+            keys.update(collect_keys(json.load(fh)))
+    keys = sorted(keys)
+    with open(API_DIR / "keys.json", "w", encoding="utf-8") as f:
+        json.dump(keys, f, ensure_ascii=False, indent=1)
+    print(f"Wrote api/keys.json ({len(keys)} unique keys)")
 
 
 def write_index():
@@ -357,7 +398,11 @@ def lt_translate_batch(url, api_key, batch, target, retries=3):
 
 
 def collect_strings(node, inside_structural=False):
-    """Yield every translatable string in a profile: labels (keys) and texts."""
+    """Yield every translatable string in a profile.
+
+    Only `text` values and bare string content are translated; field-label
+    keys are deliberately left out so they stay identical across locales.
+    """
     if inside_structural:
         return
     if isinstance(node, list):
@@ -366,8 +411,6 @@ def collect_strings(node, inside_structural=False):
     elif isinstance(node, dict):
         for key, value in node.items():
             structural = key in STRUCTURAL_KEYS
-            if not structural:
-                yield key
             if key == "text" and isinstance(value, str):
                 yield value
             else:
@@ -377,7 +420,10 @@ def collect_strings(node, inside_structural=False):
 
 
 def translate_node(node, mapping, inside_structural=False):
-    """Rebuild a profile with keys and texts replaced via `mapping`."""
+    """Rebuild a profile with text values replaced via `mapping`.
+
+    Keys are preserved verbatim so the structure is identical in every locale.
+    """
     if inside_structural:
         return node
     if isinstance(node, list):
@@ -386,13 +432,10 @@ def translate_node(node, mapping, inside_structural=False):
         out = {}
         for key, value in node.items():
             structural = key in STRUCTURAL_KEYS
-            new_key = key if structural else mapping.get(key, key)
-            if new_key in out:  # translated label collision: keep original
-                new_key = key
             if key == "text" and isinstance(value, str):
-                out[new_key] = mapping.get(value, value)
+                out[key] = mapping.get(value, value)
             else:
-                out[new_key] = translate_node(
+                out[key] = translate_node(
                     value, mapping, inside_structural=structural
                 )
         return out
