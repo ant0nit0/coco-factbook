@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "In the 10th century, Muslim merchants established some of The Gambia’s earliest large settlements as trans-Saharan trade hubs. These settlements eventually grew into major export centers sending slaves, gold, and ivory across the Sahara. Between the 16th and 17th centuries, European colonial powers began establishing trade with The Gambia. In 1664, the United Kingdom established a colony in The Gambia focused on exporting enslaved people across the Atlantic. During the roughly 300 years of the trans-Atlantic slave trade, the UK and other European powers may have exported as many as 3 million people from The Gambia. \n\nThe Gambia gained its independence from the UK in 1965. Geographically surrounded by Senegal, it formed the short-lived confederation of Senegambia between 1982 and 1989. In 1994, Yahya JAMMEH led a military coup overthrowing the president and banning political activity. He subsequently won every presidential election until 2016, when he lost to Adama BARROW, who headed an opposition coalition during free and fair elections. BARROW won reelection in 2021. The Gambia is the only member of the Economic Community of West African States that does not have presidential term limits. Since the 2016 election, The Gambia and the US have enjoyed improved relations. US assistance to the country has supported democracy-strengthening activities, capacity building, economic development, and security sector education and training programs."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Western Africa, bordering the North Atlantic Ocean and Senegal"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "13 28 N, 16 34 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "11,300 sq km",
     "parsed": {
      "value": 11300,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly less than twice the size of Delaware"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "749 km",
     "parsed": {
@@ -48,36 +48,36 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Senegal 749 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "80 km",
    "parsed": {
     "value": 80,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "18 nm",
     "parsed": {
      "value": 18,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "extent not specified"
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -85,20 +85,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot, rainy season (June to November); cooler, dry season (November to May)"
   },
-  "Terrain": {
+  "terrain": {
    "text": "flood plain of the Gambia River flanked by some low hills"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "unnamed elevation 63 m; 3 km southeast of the town of Sabi"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "34 m",
     "parsed": {
      "value": 34,
@@ -106,11 +106,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "fish, clay, silica sand, titanium (rutile and ilmenite), tin, zircon"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "62.6% (2023 est.)",
     "parsed": {
      "value": 62.6,
@@ -118,13 +118,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 43.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.7% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 18.5% (2023 est.)"
    },
    "forest": {
@@ -144,7 +144,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "50 sq km (2012)",
    "parsed": {
     "value": 50,
@@ -152,24 +152,24 @@
     "year": 2012
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Gambia river mouth (shared with Senegal and Guinea [s]) - 1,094 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Senegalo-Mauritanian Basin"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "settlements are found scattered along the Gambia River; the largest communities, including the capital of Banjul and the country's largest city, Serekunda, are found at the mouth of the Gambia River along the Atlantic coast, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "droughts"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "almost an enclave of Senegal; smallest country on the African mainland"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "2,523,327 (2024 est.)",
     "parsed": {
@@ -190,7 +190,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Gambian(s)"
    },
@@ -198,31 +198,31 @@
     "text": "Gambian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Mandinka/Jahanka 33.3%, Fulani/Tukulur/Lorobo 18.2%, Wolof 12.9%, Jola/Karoninka 11%, Serahuleh 7.2%, Serer 3.5%, other 4%, non-Gambian 9.9% (2019-20 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "English (official), Mandinka, Wolof, Fula, other indigenous vernaculars"
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim 96.4%, Christian 3.5%, other or none 0.1% (2019-20 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "38.2% (male 486,472/female 477,309)",
     "parsed": {
      "value": 38.2,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "58.1% (male 723,360/female 743,127)",
     "parsed": {
      "value": 58.1,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "3.7% (2024 est.) (male 40,658/female 52,401)",
     "parsed": {
      "value": 3.7,
@@ -231,29 +231,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "72.1 (2024 est.)",
     "parsed": {
      "value": 72.1,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "65.7 (2024 est.)",
     "parsed": {
      "value": 65.7,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "6.3 (2024 est.)",
     "parsed": {
      "value": 6.3,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "15.8 (2024 est.)",
     "parsed": {
      "value": 15.8,
@@ -261,7 +261,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "20.5 years (2025 est.)",
     "parsed": {
@@ -285,7 +285,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "2.09% (2025 est.)",
    "parsed": {
     "value": 2.09,
@@ -293,7 +293,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "26.49 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 26.49,
@@ -301,7 +301,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "5.53 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 5.53,
@@ -309,7 +309,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.04 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.04,
@@ -317,11 +317,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "settlements are found scattered along the Gambia River; the largest communities, including the capital of Banjul and the country's largest city, Serekunda, are found at the mouth of the Gambia River along the Atlantic coast, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "64.5% of total population (2023)",
     "parsed": {
      "value": 64.5,
@@ -329,7 +329,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.75% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.75,
@@ -337,7 +337,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "481,000 BANJUL (capital) (2023)",
    "note": "note: includes the local government areas of Banjul and Kanifing",
    "parsed": {
@@ -346,36 +346,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.97 male(s)/female",
     "parsed": {
      "value": 0.97,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.78 male(s)/female",
     "parsed": {
      "value": 0.78,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.98 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.98,
@@ -384,7 +384,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "20.7 years (2019/20 est.)",
    "note": "note: data represents median age at first birth among women 25-49",
    "parsed": {
@@ -393,7 +393,7 @@
     "year": 2019
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "354 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 354,
@@ -401,7 +401,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "35 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -425,8 +425,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "68.4 years (2024 est.)",
     "parsed": {
      "value": 68.4,
@@ -449,7 +449,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "3.39 children born/woman (2025 est.)",
    "parsed": {
     "value": 3.39,
@@ -457,35 +457,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.67 (2025 est.)",
    "parsed": {
     "value": 1.67,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 90.9% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 76.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 85.6% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 9.1% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 23.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 14.4% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "3.2% of GDP (2021)",
     "parsed": {
      "value": 3.2,
@@ -493,7 +493,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "7.5% of national budget (2022 est.)",
     "parsed": {
      "value": 7.5,
@@ -502,7 +502,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.09 physicians/1,000 population (2023)",
    "parsed": {
     "value": 0.09,
@@ -510,7 +510,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "1.2 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 1.2,
@@ -518,27 +518,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 74.9% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 32% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 59.4% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 25.1% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 68% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 40.6% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "10.3% (2016)",
    "parsed": {
     "value": 10.3,
@@ -546,7 +546,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "2.67 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -579,7 +579,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "2.44 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 2.44,
@@ -588,7 +588,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "8.6% (2025 est.)",
     "parsed": {
@@ -614,7 +614,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "11.6% (2020 est.)",
    "parsed": {
     "value": 11.6,
@@ -622,7 +622,7 @@
     "year": 2020
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "63% (2020 est.)",
    "parsed": {
     "value": 63,
@@ -630,8 +630,8 @@
     "year": 2020
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "5.6% (2020)",
     "parsed": {
      "value": 5.6,
@@ -639,7 +639,7 @@
      "year": 2020
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "23.1% (2020)",
     "parsed": {
      "value": 23.1,
@@ -647,7 +647,7 @@
      "year": 2020
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "0.2% (2020)",
     "parsed": {
      "value": 0.2,
@@ -656,8 +656,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "2.8% of GDP (2023 est.)",
     "parsed": {
      "value": 2.8,
@@ -665,7 +665,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "14.2% national budget (2025 est.)",
     "parsed": {
      "value": 14.2,
@@ -674,8 +674,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "51.6% (2021 est.)",
     "parsed": {
      "value": 51.6,
@@ -701,23 +701,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "deforestation due to slash-and-burn agriculture; desertification; water pollution; water-borne diseases"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Comprehensive Nuclear Test Ban"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot, rainy season (June to November); cooler, dry season (November to May)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "62.6% (2023 est.)",
     "parsed": {
      "value": 62.6,
@@ -725,13 +725,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 43.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.7% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 18.5% (2023 est.)"
    },
    "forest": {
@@ -751,8 +751,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "64.5% of total population (2023)",
     "parsed": {
      "value": 64.5,
@@ -760,7 +760,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.75% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.75,
@@ -768,8 +768,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "537,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 537000,
@@ -777,7 +777,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "537,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 537000,
@@ -786,7 +786,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "34.9 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 34.9,
@@ -794,8 +794,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "193,400 tons (2024 est.)",
     "parsed": {
      "value": 193400,
@@ -803,7 +803,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "13% (2022 est.)",
     "parsed": {
      "value": 13,
@@ -812,7 +812,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "41.2 million cubic meters (2022 est.)",
     "parsed": {
@@ -838,7 +838,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "8 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 8000000000,
@@ -847,68 +847,68 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of The Gambia"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "The Gambia"
    },
    "etymology": {
     "text": "named for the Gambia River that flows through the country; Portuguese explorers in the 15th century derived the name for the river from its local name, Ba-Dimma, meaning \"the river\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Banjul"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "13 27 N, 16 34 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC 0 (5 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name derives from a misunderstanding between Portuguese colonists and inhabitants in the 15th century; when asked what the area was called, the inhabitants thought they were being asked what they were doing and replied, \"bangjulo,\" or \"rope making\""
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "5 regions, 1 city*, and 1 municipality**; Banjul*, Central River, Kanifing**, Lower River, North Bank, Upper River, West Coast",
    "parsed": {
     "value": 5,
     "unit": "regions"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of English common law, Islamic law, and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1965 (Independence Act), 1970; latest adopted 8 April 1996, approved by referendum 8 August 1996, effective 16 January 1997"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the National Assembly; passage requires at least three-fourths majority vote by the Assembly membership in each of several readings and approval by the president of the republic; a referendum is required for amendments affecting national sovereignty, fundamental rights and freedoms, government structures and authorities, taxation, and public funding; passage by referendum requires participation of at least 50% of eligible voters and approval by at least 75% of votes cast"
    },
    "note": "note: in 2024, The Gambian government announced its commitment to adopting a new constitution"
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "yes"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "yes"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -916,106 +916,106 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Adama BARROW (since 19 January 2022)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Vice President Mohammed JALLOW (since 23 February 2024)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by simple-majority popular vote for a 5-year term (no term limits); vice president appointed by the president"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4 December 2021"
    },
-   "election results": {
+   "election_results": {
     "text": "2021: Adama BARROW reelected president; percent of vote - Adama BARROW (NPP) 53.2%, Ousainou DARBOE (UDP) 27.7%, Mamma KANDEH (GDC) 12.3%, other 6.8%\n\n2016: Adama BARROW elected president; percent of vote - Adama BARROW (Coalition 2016) 43.3%, Yahya JAMMEH (APRC) 39.6%, Mamma KANDEH (GDC) 17.1%",
     "parsed": {
      "value": 2021,
      "unit": ": Adama BARROW reelected president"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2026",
     "parsed": {
      "value": 2026
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "National Assembly"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "58 (53 directly elected; 5 appointed)",
     "parsed": {
      "value": 58
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4/9/2022",
     "parsed": {
      "value": 4,
      "unit": "/9/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "National People's Party (NPP) (18); United Democratic Party (UDP) (15); National Reconciliation Party (NRP) (4); Independents (12); Other (4)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "8.6%",
     "parsed": {
      "value": 8.6,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2027"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of The Gambia (consists of the chief justice and 6 justices; court sessions held with 5 justices)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices appointed by the president after consultation with the Judicial Service Commission, a 6-member independent body of high-level judicial officials, a presidential appointee, and a National Assembly appointee; justices appointed for life or until mandatory retirement at age 75"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Appeal; High Court; Special Criminal Court; Khadis or Muslim courts; district tribunals; magistrates courts; cadi courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Alliance for Patriotic Reorientation and Construction or APRC \nGambia Democratic Congress or GDC \nGambia Moral Congress or GMC \nNational People's Party or NPP \nPeople's Progressive Party or PPP \nUnited Democratic Party or UDP"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Momodou Lamin BAH (12 December 2022)"
    },
    "chancery": {
@@ -1024,21 +1024,21 @@
    "telephone": {
     "text": "[1] (202) 785-1399"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 785-1430"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info@gambiaembassydc.us\n\nhttps://www.gambiaembassydc.us/home"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Eugene S. YOUNG (since 14 October 2025)"
    },
    "embassy": {
     "text": "Kairaba Avenue, Fajara, P.M.B. 19, Banjul"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2070 Banjul Place, Washington DC  20521-2070",
     "parsed": {
      "value": 2070,
@@ -1048,60 +1048,60 @@
    "telephone": {
     "text": "[220] 439-2856"
    },
-   "FAX": {
+   "fax": {
     "text": "[220] 439-2475"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ConsularBanjul@state.gov\n\nhttps://gm.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, AU, ECOWAS, FAO, G-77, IBRD, ICAO, ICCt, ICRM, IDA, IDB, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO (correspondent), ITSO, ITU, ITUC (NGOs), MIGA, NAM, OIC, OPCW, UN, UNAMID, UNCTAD, UNESCO, UNHRC, UNIDO, UNISFA, UNMIL, UNOCI, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "18 February 1965 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 18 February (1965)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal horizontal bands of red (top), blue with white edges, and green\n\nmeaning: red stands for the sun and the savannah, blue for the Gambia River, and green for forests and agriculture; the white stripes denote unity and peace"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "lion"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, blue, green, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"For The Gambia, Our Homeland\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Virginia Julie HOWE/adapted by Jeremy Frederick HOWE"
    },
    "history": {
     "text": "adopted 1965; the music is an adaptation of the traditional Mandinka song \"Foday Kaba Dumbuya\""
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "2 (both cultural)",
     "parsed": {
      "value": 2
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Kunta Kinteh Island and Related Sites; Stone Circles of Senegambia"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "low-income West African economy; agriculture-dominant; high poverty rate; heightened inflation; dependent on foreign assistance and remittances; structural reforms conditioned by IMF Extended Credit Facility program"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$8.365 billion (2024 est.)",
     "parsed": {
      "value": 8365000000,
@@ -1109,7 +1109,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$7.911 billion (2023 est.)",
     "parsed": {
      "value": 7911000000,
@@ -1117,7 +1117,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$7.549 billion (2022 est.)",
     "parsed": {
      "value": 7549000000,
@@ -1127,8 +1127,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "5.7% (2024 est.)",
     "parsed": {
      "value": 5.7,
@@ -1136,7 +1136,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "4.8% (2023 est.)",
     "parsed": {
      "value": 4.8,
@@ -1144,7 +1144,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "5.5% (2022 est.)",
     "parsed": {
      "value": 5.5,
@@ -1154,8 +1154,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$3,000 (2024 est.)",
     "parsed": {
      "value": 3000,
@@ -1163,7 +1163,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$2,900 (2023 est.)",
     "parsed": {
      "value": 2900,
@@ -1171,7 +1171,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$2,900 (2022 est.)",
     "parsed": {
      "value": 2900,
@@ -1181,7 +1181,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$2.508 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1190,8 +1190,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "11.6% (2024 est.)",
     "parsed": {
      "value": 11.6,
@@ -1199,7 +1199,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "17% (2023 est.)",
     "parsed": {
      "value": 17,
@@ -1207,7 +1207,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "11.5% (2022 est.)",
     "parsed": {
      "value": 11.5,
@@ -1217,7 +1217,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "24.1% (2024 est.)",
     "parsed": {
@@ -1244,8 +1244,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "83.2% (2024 est.)",
     "parsed": {
      "value": 83.2,
@@ -1253,7 +1253,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "8.5% (2024 est.)",
     "parsed": {
      "value": 8.5,
@@ -1261,7 +1261,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "39% (2024 est.)",
     "parsed": {
      "value": 39,
@@ -1269,7 +1269,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2024 est.)",
     "parsed": {
      "value": 0,
@@ -1277,7 +1277,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "6.6% (2024 est.)",
     "parsed": {
      "value": 6.6,
@@ -1285,7 +1285,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-37.2% (2024 est.)",
     "parsed": {
      "value": -37.2,
@@ -1295,14 +1295,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "rice, groundnuts, milk, millet, oil palm fruit, maize, vegetables, cassava, fruits, sorghum (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "peanuts, fish, hides, tourism, beverages, agricultural machinery assembly, woodworking, metalworking, clothing"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "2.4% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1311,7 +1311,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "783,100 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1319,8 +1319,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "6.5% (2024 est.)",
     "parsed": {
      "value": 6.5,
@@ -1328,7 +1328,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "6.5% (2023 est.)",
     "parsed": {
      "value": 6.5,
@@ -1336,7 +1336,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "6.1% (2022 est.)",
     "parsed": {
      "value": 6.1,
@@ -1346,7 +1346,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "10.9% (2024 est.)",
     "parsed": {
@@ -1373,7 +1373,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "53.4% (2020 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1382,8 +1382,8 @@
     "year": 2020
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2020": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2020": {
     "text": "38.8 (2020 est.)",
     "parsed": {
      "value": 38.8,
@@ -1392,8 +1392,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.6% (2020 est.)",
     "parsed": {
      "value": 2.6,
@@ -1401,7 +1401,7 @@
      "year": 2020
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "30.5% (2020 est.)",
     "parsed": {
      "value": 30.5,
@@ -1411,8 +1411,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "21.1% of GDP (2024 est.)",
     "parsed": {
      "value": 21.1,
@@ -1420,7 +1420,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "21.5% of GDP (2023 est.)",
     "parsed": {
      "value": 21.5,
@@ -1428,7 +1428,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "22.8% of GDP (2022 est.)",
     "parsed": {
      "value": 22.8,
@@ -1438,7 +1438,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$308.887 million (2018 est.)",
     "parsed": {
@@ -1457,8 +1457,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "82.3% of GDP (2016 est.)",
     "parsed": {
      "value": 82.3,
@@ -1467,20 +1467,20 @@
     }
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$74.374 million (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$120.064 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$90.251 million (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$838.409 million (2024 est.)",
     "parsed": {
      "value": 838409000,
@@ -1488,7 +1488,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$717.774 million (2023 est.)",
     "parsed": {
      "value": 717774000,
@@ -1496,7 +1496,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$267.377 million (2022 est.)",
     "parsed": {
      "value": 267377000,
@@ -1506,16 +1506,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Kazakhstan 92%, Guinea-Bissau 2%, China 1%, India 1%, Greece 1% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "packaged medicine, cars, harvesting machinery, refined petroleum, trailers (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$1.549 billion (2024 est.)",
     "parsed": {
      "value": 1549000000,
@@ -1523,7 +1523,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$1.353 billion (2023 est.)",
     "parsed": {
      "value": 1353000000,
@@ -1531,7 +1531,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$829.516 million (2022 est.)",
     "parsed": {
      "value": 829516000,
@@ -1541,16 +1541,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Kazakhstan 26%, China 18%, Senegal 8%, India 7%, Brazil 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "crude petroleum, refined petroleum, cotton fabric, iron alloys, rice (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2023": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$577.028 million (2023 est.)",
     "parsed": {
      "value": 577028000,
@@ -1558,7 +1558,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$568.244 million (2022 est.)",
     "parsed": {
      "value": 568244000,
@@ -1566,7 +1566,7 @@
      "year": 2022
     }
    },
-   "Reserves of foreign exchange and gold 2021": {
+   "reserves_of_foreign_exchange_and_gold_2021": {
     "text": "$652.671 million (2021 est.)",
     "parsed": {
      "value": 652671000,
@@ -1576,8 +1576,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$902.421 million (2023 est.)",
     "parsed": {
      "value": 902421000,
@@ -1587,39 +1587,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "dalasis (GMD) per US dollar -"
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "61.096 (2023 est.)",
     "parsed": {
      "value": 61.096,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "54.923 (2022 est.)",
     "parsed": {
      "value": 54.923,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "51.484 (2021 est.)",
     "parsed": {
      "value": 51.484,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "51.502 (2020 est.)",
     "parsed": {
      "value": 51.502,
      "year": 2020
     }
    },
-   "Exchange rates 2019": {
+   "exchange_rates_2019": {
     "text": "50.062 (2019 est.)",
     "parsed": {
      "value": 50.062,
@@ -1628,9 +1628,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "65.4% (2022 est.)",
     "parsed": {
      "value": 65.4,
@@ -1638,14 +1638,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "82.8%",
     "parsed": {
      "value": 82.8,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "31.2%",
     "parsed": {
      "value": 31.2,
@@ -1653,8 +1653,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "162,000 kW (2023 est.)",
     "parsed": {
      "value": 162000,
@@ -1670,7 +1670,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "104.176 million kWh (2023 est.)",
     "parsed": {
      "value": 104176000,
@@ -1679,8 +1679,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "99% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 99,
@@ -1705,8 +1705,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "3,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 3000,
@@ -1715,8 +1715,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "2.731 million Btu/person (2023 est.)",
     "parsed": {
      "value": 2731000,
@@ -1726,16 +1726,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "60,000 (2021 est.)",
     "parsed": {
      "value": 60000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "2 (2022 est.)",
     "parsed": {
      "value": 2,
@@ -1743,15 +1743,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "2.68 million (2021 est.)",
     "parsed": {
      "value": 2680000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "101 (2021 est.)",
     "parsed": {
      "value": 101,
@@ -1759,7 +1759,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "1 state-run TV-channel; one privately owned TV station; 1 online TV station; 3 state-owned and 31 privately owned radio stations; 8 community radio stations; transmissions of multiple international broadcasters are available; cable and satellite TV subscription services in some parts of the country (2019)",
    "parsed": {
     "value": 1,
@@ -1767,11 +1767,11 @@
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".gm"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "46% (2023 est.)",
     "parsed": {
      "value": 46,
@@ -1780,7 +1780,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "6,000 (2022 est.)",
     "parsed": {
@@ -1788,23 +1788,23 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2022 est.) less than 1"
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "C5"
   },
-  "Airports": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "15 (2023)",
     "parsed": {
@@ -1812,12 +1812,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 5, other 10"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
@@ -1842,30 +1842,30 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Banjul"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Gambian Armed Forces (GAF; aka Armed Forces of the Gambia): the Gambian National Army (GNA), Gambia Navy, Gambia Air Force, Republican National Guard (RNG)\n\nMinistry of Interior: Gambia Police Force (GPF) (2025)",
    "note": "note: the RNG is responsible for VIP protection, riot control, and presidential security, while the GPF maintains internal security"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.6% of GDP (2024 est.)",
     "parsed": {
      "value": 0.6,
@@ -1873,7 +1873,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.6% of GDP (2023 est.)",
     "parsed": {
      "value": 0.6,
@@ -1881,7 +1881,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.7% of GDP (2022 est.)",
     "parsed": {
      "value": 0.7,
@@ -1889,7 +1889,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "0.8% of GDP (2021 est.)",
     "parsed": {
      "value": 0.8,
@@ -1897,7 +1897,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "0.8% of GDP (2020 est.)",
     "parsed": {
      "value": 0.8,
@@ -1906,25 +1906,25 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "estimated 3,000-4,000 active Gambian Armed Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military of Gambia has a limited inventory of mostly older, obsolescent, or donated equipment originating from several suppliers, including Taiwan, Turkey, the UK, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-28 years of age for men and women depending on enlisted, officer, or specialized positions (2025)",
    "parsed": {
     "value": 18,
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Gambian Armed Forces (GAF) are responsible for external defense and aiding civil authorities in internal emergencies and natural disaster relief; they participate in multinational peacekeeping missions, as well as domestic support activities such as agricultural development, construction, education, and health services; the Gambian security forces have a history of involvement in domestic politics, including multiple coup attempts and mutinies, with the latest being an attempted coup in 2022\n\nsince January 2017, several members of the Economic Community of West African States (ECOWAS) have provided security forces for Gambia's stability, plus assistance and training for the GAF and other Gambian security forces through the ECOWAS Mission in the Gambia (ECOMIG); as of 2025, Ghana, Nigeria, and Senegal were providing military and gendarmerie personnel for ECOMIG (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "4,411 (2024 est.)",
     "parsed": {
@@ -1932,7 +1932,7 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "7,462 (2024 est.)",
     "parsed": {
      "value": 7462,

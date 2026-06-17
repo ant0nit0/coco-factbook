@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "In 1493, Christopher COLUMBUS named Saint Barthelemy for his brother Bartolomeo, but the island was first settled by the French in 1648. In 1784, France sold the island to Sweden, which renamed the largest town Gustavia after the Swedish King GUSTAV III and made it a free port; the island prospered as a trade and supply center during the colonial wars of the 18th century. France repurchased the island in 1877 and took control the following year, placing it under the administration of Guadeloupe. Saint Barthelemy retained its free port status along with various Swedish appellations such as Swedish street and town names, and the three-crown symbol on the coat of arms. In 2003, the islanders voted to secede from Guadeloupe, and in 2007, the island became a French overseas collectivity. In 2012, it became an overseas territory of the EU, allowing it to exert local control over the permanent and temporary immigration of foreign workers, including non-French European citizens. Hurricane Irma hit the island in 2017 and caused extensive damage."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Caribbean, island between the Caribbean Sea and the North Atlantic Ocean; located in the Leeward Islands (northern) group; Saint Barthelemy lies east of the US Virgin Islands"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "17 90 N, 62 85 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Central America and the Caribbean"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "25 sq km",
     "parsed": {
      "value": 25,
@@ -33,10 +33,10 @@
     "text": "negligible"
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "less than one-eighth the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -45,25 +45,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical, with practically no variation in temperature; has two seasons (dry and humid)"
   },
-  "Terrain": {
+  "terrain": {
    "text": "hilly, almost completely surrounded by shallow-water reefs, with plentiful beaches"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Morne du Vitet 286 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Caribbean Sea 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "few natural resources; beaches foster tourism"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2022 est.)",
     "parsed": {
      "value": 0,
@@ -88,15 +88,15 @@
     }
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the populace is concentrated in and around the capital of Gustavia, but scattered settlements exist around the island's periphery"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "a 1,200-hectare (3,000-acre) marine nature reserve, the Reserve Naturelle, is made up of five zones around the island that form a network to protect the island's coral reefs, seagrass, and endangered marine species"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "7,079 (2025 est.)",
     "parsed": {
@@ -117,33 +117,33 @@
     }
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "French, Portuguese, Caribbean, Afro-Caribbean"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "French (primary), English"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "The World Factbook, une source indispensable d'informations de base. (French)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "13.9% (male 506/female 479)",
     "parsed": {
      "value": 13.9,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "63.1% (male 2,413/female 2,057)",
     "parsed": {
      "value": 63.1,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "23% (2024 est.) (male 818/female 813)",
     "parsed": {
      "value": 23,
@@ -152,29 +152,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "60.1 (2025 est.)",
     "parsed": {
      "value": 60.1,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "22 (2025 est.)",
     "parsed": {
      "value": 22,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "38 (2025 est.)",
     "parsed": {
      "value": 38,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "2.6 (2025 est.)",
     "parsed": {
      "value": 2.6,
@@ -182,7 +182,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "47.7 years (2025 est.)",
     "parsed": {
@@ -206,7 +206,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "-0.08% (2025 est.)",
    "parsed": {
     "value": -0.08,
@@ -214,7 +214,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "9.32 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 9.32,
@@ -222,7 +222,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "9.75 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 9.75,
@@ -230,7 +230,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.42 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.42,
@@ -238,39 +238,39 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the populace is concentrated in and around the capital of Gustavia, but scattered settlements exist around the island's periphery"
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.17 male(s)/female",
     "parsed": {
      "value": 1.17,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "1.01 male(s)/female",
     "parsed": {
      "value": 1.01,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.12 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.12,
@@ -279,7 +279,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "6.3 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -303,8 +303,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "81 years (2024 est.)",
     "parsed": {
      "value": 81,
@@ -327,7 +327,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.64 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.64,
@@ -335,51 +335,51 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.79 (2025 est.)",
    "parsed": {
     "value": 0.79,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "land-based pollution; urbanization; limited freshwater resources; overfishing"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical, with practically no variation in temperature; has two seasons (dry and humid)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2022 est.)",
     "parsed": {
      "value": 0,
@@ -405,18 +405,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Overseas Collectivity of Saint Barthelemy"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Saint Barthelemy"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Collectivité d'outre mer de Saint-Barthélemy"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Saint-Barthélemy"
    },
    "abbreviation": {
@@ -426,114 +426,114 @@
     "text": "explorer Christopher COLUMBUS named the island in honor of his brother Bartolomeo in 1493"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy (Territorial Council); overseas collectivity of France"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "overseas collectivity of France"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Gustavia"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "17 53 N, 62 51 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-4 (1 hour ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "named in honor of King GUSTAV III of Sweden, who was ruler when Sweden bought the island from France in 1784; the name was retained when the island was sold back to France in 1878"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "French civil law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "4 October 1958 (French Constitution)"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "amendment procedures of France's constitution apply"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see France"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age, universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Emmanuel MACRON (since 14 May 2017), represented by Prefect Cyrille LE VELY (since 15 January 2025)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President of Territorial Council Xavier LEDEE (since 3 April 2022)"
    },
    "cabinet": {
     "text": "Executive Council elected by the Territorial Council; there is also an advisory, economic, social, and cultural council"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "French president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (eligible for a second term); prefect appointed by the French president on the advice of French Ministry of Interior; president of Territorial Council indirectly elected by its members for a 5-year term"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "27 March 2022"
    },
-   "election results": {
+   "election_results": {
     "text": "2022: Xavier LEDEE (Saint Barth United) elected president; Territorial Council vote - 13 votes for, 6 blank votes\n\n2017: Bruno MAGRAS (Saint Barth First!) elected president; Territorial Council vote - 14 out of 19 votes",
     "parsed": {
      "value": 2022,
      "unit": ": Xavier LEDEE"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2027",
     "parsed": {
      "value": 2027
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Territorial Council"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "19 (directly elected)",
     "parsed": {
      "value": 19
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "mixed"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/27/2022",
     "parsed": {
      "value": 3,
      "unit": "/27/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Saint Barth Action-Équilibre and Unis pour Saint Barthelemy (13); SBA (6)"
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2027",
     "parsed": {
      "value": 2027
@@ -541,38 +541,38 @@
    },
    "note": "note: 1 senator is indirectly elected to the French Senate by an electoral college for a 6-year term, and 1 deputy (shared with Saint Martin) is directly elected to the French National Assembly for a five-year term"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "All for Saint Barth (Tous pour Saint-Barth)\nSaint Barth Action Equilibre\nSaint Barth First! (Saint-Barth d'Abord!) or SBA (affiliated with France's Republican party, Les Republicans)\nSaint Barth United (Unis pour Saint-Barthelemy)"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (overseas collectivity of France)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (overseas collectivity of France)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACS (associate), UPU"
   },
-  "Independence": {
+  "independence": {
    "text": "none (overseas collectivity of France)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Fête de la Fédération, 14 July (1790)",
    "note": "note 1: local holiday is St. Barthelemy Day, 24 August (1572)\n\nnote 2: often incorrectly referred to as Bastille Day, France's national celebration commemorates the storming of the Bastille prison on 14 July 1789 and the establishment of a constitutional monarchy; other names for the holiday are la Fête nationale (National Holiday) and le Quatorze Juillet (14th of July)"
   },
-  "Flag": {
+  "flag": {
    "text": "the flag of France is used"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "pelican"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"La Marseillaise\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Claude-Joseph ROUGET de Lisle"
    },
    "history": {
@@ -580,59 +580,59 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income French Caribbean territorial economy; duty-free luxury commerce and tourism industries; import-dependent for food, water, energy, and manufacturing; large Brazilian and Portuguese labor supply; environmentally fragile"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Spain 57%, Switzerland 24%, France 6%, Ireland 5%, Canada 2% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "refined copper, jewelry (2023)",
    "note": "note: top export commodities based on value in dollars over $500,000"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Switzerland 50%, Portugal 14%, Brazil 6%, Japan 5%, Ireland 5% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "precious metal watches, base metal watches, jewelry, cars, garments (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "euros (EUR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.924 (2024 est.)",
     "parsed": {
      "value": 0.924,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.925 (2023 est.)",
     "parsed": {
      "value": 0.925,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.95 (2022 est.)",
     "parsed": {
      "value": 0.95,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.845 (2021 est.)",
     "parsed": {
      "value": 0.845,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.876 (2020 est.)",
     "parsed": {
      "value": 0.876,
@@ -641,9 +641,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2021)",
     "parsed": {
      "value": 100,
@@ -653,8 +653,8 @@
    }
   }
  },
- "Communications": {
-  "Broadcast media": {
+ "communications": {
+  "broadcast_media": {
    "text": "2 local TV broadcasters; 5 FM radio channels (2021)",
    "parsed": {
     "value": 2,
@@ -662,12 +662,12 @@
     "year": 2021
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".bl",
    "note": "note: .gp, the Internet country code for Guadeloupe, and .fr, the Internet country code for France, are also used"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "71.3% (2022 est.)",
     "parsed": {
      "value": 71.3,
@@ -677,8 +677,8 @@
    }
   }
  },
- "Transportation": {
-  "Airports": {
+ "transportation": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
@@ -686,10 +686,10 @@
    }
   }
  },
- "Military and Security": {
-  "Military - note": {
+ "military_and_security": {
+  "military_note": {
    "text": "defense is the responsibility of France"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

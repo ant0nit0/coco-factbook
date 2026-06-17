@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Humans arrived in the Palauan archipelago from Southeast Asia around 1000 B.C. and developed a complex, highly organized matrilineal society where high-ranking women picked the chiefs. The islands were the westernmost part of the widely scattered Pacific islands north of New Guinea that Spanish explorers named the Caroline Islands in the 17th century. The 18th and 19th centuries saw occasional visits of whalers and traders as Spain gained some influence in the islands and administered it from the Philippines. Spain sold Palau to Germany in 1899 after losing the Philippines in the Spanish-American War.\n\nJapan seized Palau in 1914, was granted a League of Nations mandate to administer the islands in 1920, and made Koror the capital of its South Seas Mandate in 1922. By the outbreak of World War II, there were four times as many Japanese living in Koror as Palauans. In 1944, the US invasion of the island of Peleliu was one of the bloodiest island fights of the Pacific War. After the war, Palau became part of the US-administered Trust Territory of the Pacific Islands.\n\nPalau voted against joining the Federated States of Micronesia in 1978 and adopted its own constitution in 1981, which stated that Palau was a nuclear-free country. In 1982, Palau signed a Compact of Free Association (COFA) with the US, which granted Palau financial assistance and access to many US domestic programs in exchange for exclusive US military access and defense responsibilities. However, many Palauans saw the COFA as incompatible with the Palauan Constitution because of the US military’s nuclear arsenal, and seven referenda failed to achieve ratification. Following a constitutional amendment and eighth referendum in 1993, the COFA was ratified and entered into force in 1994 when the islands gained their independence. Its funding was renewed in 2010.\n\nPalau has been on the frontlines of combatting climate change and protecting marine resources. In 2011, Palau banned commercial shark fishing and created the world’s first shark sanctuary. In 2017, Palau began stamping the Palau Pledge into passports, reminding visitors to act in ecologically and culturally responsible ways. In 2020, Palau banned coral reef-toxic sunscreens and expanded its fishing prohibition to include 80% of its exclusive economic zone."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Oceania, group of islands in the North Pacific Ocean, southeast of the Philippines"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "7 30 N, 134 30 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Oceania"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "459 sq km",
     "parsed": {
      "value": 459,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly more than 2.5 times the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,36 +49,36 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "1,519 km",
    "parsed": {
     "value": 1519,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -86,25 +86,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot and humid; wet season May to November"
   },
-  "Terrain": {
+  "terrain": {
    "text": "varying topography from the high, mountainous main island of Babelthuap to low, coral islands usually fringed by large barrier reefs"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Mount Ngerchelchuus 242 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Pacific Ocean 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "forests, minerals (especially gold), marine products, deep-seabed minerals"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "9.3% (2023 est.)",
     "parsed": {
      "value": 9.3,
@@ -112,13 +112,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 4.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 4.3% (2023 est.)"
    },
    "forest": {
@@ -138,7 +138,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0 sq km (2022)",
    "parsed": {
     "value": 0,
@@ -146,18 +146,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population is located on the southern end of the main island of Babelthuap"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "typhoons (June to December)"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "westernmost archipelago in the Caroline chain, consists of six island groups totaling more than 300 islands; includes world-famous Rock Islands"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "21,947 (2025 est.)",
     "parsed": {
@@ -178,7 +178,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Palauan(s)"
    },
@@ -186,32 +186,32 @@
     "text": "Palauan"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Palauan (Micronesian with Malayan and Melanesian admixtures) 70.6%, Carolinian 1.2%, Asian 26.5%, other 1.7% (2020 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "Palauan (official on most islands) 65.2%, other Micronesian 1.9%, English (official) 19.1%, Filipino 9.9%, Chinese 1.2%, other 2.8% (2015 est.)",
    "note": "note: Sonsoralese is official in Sonsoral; Tobian is official in Tobi; Angaur and Japanese are official in Angaur"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 46.9%, Protestant 30.9% (Evangelical 24.6%, Seventh Day Adventist 5%, other Protestant 1.4%), Modekngei 5.1% (indigenous to Palau), Muslim 4.9%, other 12.3% (2020 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "17.5% (male 1,976/female 1,849)",
     "parsed": {
      "value": 17.5,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "71.3% (male 8,647/female 6,935)",
     "parsed": {
      "value": 71.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "11.2% (2024 est.) (male 612/female 1,845)",
     "parsed": {
      "value": 11.2,
@@ -220,29 +220,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "41.6 (2025 est.)",
     "parsed": {
      "value": 41.6,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "24.9 (2025 est.)",
     "parsed": {
      "value": 24.9,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "16.7 (2025 est.)",
     "parsed": {
      "value": 16.7,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "6 (2025 est.)",
     "parsed": {
      "value": 6,
@@ -250,7 +250,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "35.5 years (2025 est.)",
     "parsed": {
@@ -274,7 +274,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.38% (2025 est.)",
    "parsed": {
     "value": 0.38,
@@ -282,7 +282,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "11.53 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 11.53,
@@ -290,7 +290,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "8.52 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 8.52,
@@ -298,7 +298,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "0.77 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 0.77,
@@ -306,11 +306,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population is located on the southern end of the main island of Babelthuap"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "82.4% of total population (2023)",
     "parsed": {
      "value": 82.4,
@@ -318,7 +318,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.59% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.59,
@@ -326,7 +326,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "277 NGERULMUD (capital) (2018)",
    "parsed": {
     "value": 277,
@@ -334,36 +334,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.07 male(s)/female",
     "parsed": {
      "value": 1.07,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.25 male(s)/female",
     "parsed": {
      "value": 1.25,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.33 male(s)/female",
     "parsed": {
      "value": 0.33,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.06 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.06,
@@ -372,7 +372,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "89 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 89,
@@ -380,7 +380,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "10.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -404,8 +404,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "75.2 years (2024 est.)",
     "parsed": {
      "value": 75.2,
@@ -428,7 +428,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.7 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.7,
@@ -436,35 +436,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.83 (2025 est.)",
    "parsed": {
     "value": 0.83,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.6% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.4% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "16.4% of GDP (2021)",
     "parsed": {
      "value": 16.4,
@@ -472,7 +472,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "9.5% of national budget (2022 est.)",
     "parsed": {
      "value": 9.5,
@@ -481,7 +481,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.81 physicians/1,000 population (2023)",
    "parsed": {
     "value": 1.81,
@@ -489,27 +489,27 @@
     "year": 2023
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 99.1% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 98.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.9% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 1.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 1% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "55.3% (2016)",
    "parsed": {
     "value": 55.3,
@@ -517,7 +517,7 @@
     "year": 2016
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "16.3% (2025 est.)",
     "parsed": {
@@ -543,7 +543,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "48.3% (2020 est.)",
    "parsed": {
     "value": 48.3,
@@ -551,8 +551,8 @@
     "year": 2020
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "3.5% of GDP (2023 est.)",
     "parsed": {
      "value": 3.5,
@@ -560,7 +560,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "9.8% national budget (2023 est.)",
     "parsed": {
      "value": 9.8,
@@ -569,8 +569,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "100% (2020 est.)",
     "parsed": {
      "value": 100,
@@ -595,7 +595,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "15 years (2023 est.)",
     "parsed": {
@@ -622,23 +622,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "inadequate facilities for disposal of solid waste; threats to the marine ecosystem from sand and coral dredging, illegal fishing practices, and overfishing; rising sea level; coral bleaching; drought"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Ship Pollution, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot and humid; wet season May to November"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "9.3% (2023 est.)",
     "parsed": {
      "value": 9.3,
@@ -646,13 +646,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 4.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 4.3% (2023 est.)"
    },
    "forest": {
@@ -672,8 +672,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "82.4% of total population (2023)",
     "parsed": {
      "value": 82.4,
@@ -681,7 +681,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.59% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.59,
@@ -689,7 +689,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "7.9 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 7.9,
@@ -697,8 +697,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "9,400 tons (2024 est.)",
     "parsed": {
      "value": 9400,
@@ -708,18 +708,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Palau"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Palau"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Beluu er a Belau"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Belau"
    },
    "former": {
@@ -729,199 +729,199 @@
     "text": "from the Palauan name for the islands, Belau, which likely derives from the Palauan word beluu, meaning \"village\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic in free association with the US"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Ngerulmud"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "7 30 N, 134 37 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+9 (14 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name comes from a Palauan term meaning \"place of fermented angelfish;\" the site of the capital was the traditional location for women to gather and offer fermented angelfish to the gods"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "16 states; Aimeliik, Airai, Angaur, Hatohobei, Kayangel, Koror, Melekeok, Ngaraard, Ngarchelong, Ngardmau, Ngatpang, Ngchesar, Ngeremlengui, Ngiwal, Peleliu, Sonsorol",
    "parsed": {
     "value": 16,
     "unit": "states"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of civil, common, and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "ratified 9 July 1980, effective 1 January 1981"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by a constitutional convention (held at least once every 15 years with voter approval), by public petition of at least 25% of eligible voters, or by a resolution adopted by at least three fourths of National Congress members; passage requires approval by a majority of votes in at least three fourths of the states in the next regular general election"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Palau"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "note - no procedure for naturalization"
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Surangel WHIPPS, Jr. (since 21 January 2021)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Surangel WHIPPS, Jr. (since 21 January 2021)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president with the advice and consent of the Senate; also includes the vice president; the Council of Chiefs consists of chiefs from each of the states who advise the president on issues concerning traditional laws, customs, and their relationship to the constitution and laws"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president and vice president directly elected on separate ballots by absolute-majority popular vote in 2 rounds, if needed, for a 4-year term (eligible for a second term)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "5 November 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: Surangel WHIPPS, Jr. elected president in second round; percent of vote - Surangel WHIPPS, Jr. (independent) 57.7%, Tommy REMENGESAU (independent) 42.1%, other 0.2% \n\n2020: Surangel WHIPPS, Jr. elected president in second round; percent of vote - Surangel WHIPPS, Jr. (independent) 56.7%, Raynold OILUCH (independent) 43.3%",
     "parsed": {
      "value": 2024,
      "unit": ": Surangel WHIPPS"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2028"
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "National Congress (Olbiil Era Kelulau)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Delegates"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "16 (all directly elected)",
     "parsed": {
      "value": 16
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/5/2024",
     "parsed": {
      "value": 11,
      "unit": "/5/2024"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "25%",
     "parsed": {
      "value": 25,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2028"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "15 (all directly elected)",
     "parsed": {
      "value": 15
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/5/2024",
     "parsed": {
      "value": 11,
      "unit": "/5/2024"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "13.3%",
     "parsed": {
      "value": 13.3,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the chief justice and 3 associate justices organized into appellate trial divisions; the Supreme Court organization also includes the Common Pleas and Land Courts)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices nominated by a 7-member independent body consisting of judges, presidential appointees, and lawyers and appointed by the president; judges can serve until mandatory retirement at age 65"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "National Court and other inferior courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "although not expressly forbidden by law, Palau does not have political parties or coalitions"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Hersey KYOTA (since 12 November 1997)"
    },
    "chancery": {
@@ -934,24 +934,24 @@
    "telephone": {
     "text": "[1] (202) 349-8598"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 452-6281"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info@palauembassy.org\n\nhttps://www.palauembassy.org/"
    },
-   "consulate(s)": {
+   "consulate_s": {
     "text": "Tamuning (Guam)"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Joel EHRENDREICH (since 29 September 2023)"
    },
    "embassy": {
     "text": "Omsangel/Beklelachieb, Airai 96940"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "4260 Koror Place, Washington, DC  20521-4260",
     "parsed": {
      "value": 4260,
@@ -961,60 +961,60 @@
    "telephone": {
     "text": "[680] 587-2920"
    },
-   "FAX": {
+   "fax": {
     "text": "[680] 587-2911"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ConsularKoror@state.gov\n\nhttps://pw.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, ADB, AOSIS, FAO, IAEA, IBRD, ICAO, ICRM, IDA, IFC, IFRCS, ILO, IMF, IMO, IMSO, IOC, IPU, MIGA, OPCW, PIF, Sparteca, SPC, UN, UNAMID, UNCTAD, UNESCO, WHO, WIPO"
   },
-  "Independence": {
+  "independence": {
    "text": "1 October 1994 (from the US-administered UN trusteeship)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Constitution Day, 9 July (1981); Independence Day, 1 October (1994)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: light blue with a large yellow disk to the left side\n\nmeaning: blue stands for the ocean, and the disk for the moon, which is considered a symbol of peace, love, and tranquility"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "bai (native meeting house)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, yellow"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Belau rekid\" (Our Palau)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "multiple/Ymesei O. EZEKIEL"
    },
    "history": {
     "text": "adopted 1980"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (mixed)",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Rock Islands Southern Lagoon"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income Pacific island economy; environmentally fragile; subsistence agriculture and fishing industries; US aid reliance; rebounding post-pandemic tourism industry and services sector; very high living standard and low unemployment"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2023": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$280.025 million (2023 est.)",
     "parsed": {
      "value": 280025000,
@@ -1022,7 +1022,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$274.866 million (2022 est.)",
     "parsed": {
      "value": 274866000,
@@ -1030,7 +1030,7 @@
      "year": 2022
     }
    },
-   "Real GDP (purchasing power parity) 2021": {
+   "real_gdp_purchasing_power_parity_2021": {
     "text": "$278.538 million (2021 est.)",
     "parsed": {
      "value": 278538000,
@@ -1040,8 +1040,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2023": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
     "text": "1.9% (2023 est.)",
     "parsed": {
      "value": 1.9,
@@ -1049,7 +1049,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "-1.3% (2022 est.)",
     "parsed": {
      "value": -1.3,
@@ -1057,7 +1057,7 @@
      "year": 2022
     }
    },
-   "Real GDP growth rate 2021": {
+   "real_gdp_growth_rate_2021": {
     "text": "-13.8% (2021 est.)",
     "parsed": {
      "value": -13.8,
@@ -1067,8 +1067,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2023": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2023": {
     "text": "$15,800 (2023 est.)",
     "parsed": {
      "value": 15800,
@@ -1076,7 +1076,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$15,500 (2022 est.)",
     "parsed": {
      "value": 15500,
@@ -1084,7 +1084,7 @@
      "year": 2022
     }
    },
-   "Real GDP per capita 2021": {
+   "real_gdp_per_capita_2021": {
     "text": "$15,700 (2021 est.)",
     "parsed": {
      "value": 15700,
@@ -1094,7 +1094,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$281.849 million (2023 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1103,8 +1103,8 @@
     "year": 2023
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2.2% (2024 est.)",
     "parsed": {
      "value": 2.2,
@@ -1112,7 +1112,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "12.8% (2023 est.)",
     "parsed": {
      "value": 12.8,
@@ -1120,7 +1120,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "12.4% (2022 est.)",
     "parsed": {
      "value": 12.4,
@@ -1130,7 +1130,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "3% (2023 est.)",
     "parsed": {
@@ -1157,8 +1157,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "77.8% (2022 est.)",
     "parsed": {
      "value": 77.8,
@@ -1166,7 +1166,7 @@
      "year": 2022
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "36.3% (2022 est.)",
     "parsed": {
      "value": 36.3,
@@ -1174,7 +1174,7 @@
      "year": 2022
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "36.6% (2022 est.)",
     "parsed": {
      "value": 36.6,
@@ -1182,7 +1182,7 @@
      "year": 2022
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "1.8% (2022 est.)",
     "parsed": {
      "value": 1.8,
@@ -1190,7 +1190,7 @@
      "year": 2022
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "13.5% (2022 est.)",
     "parsed": {
      "value": 13.5,
@@ -1198,7 +1198,7 @@
      "year": 2022
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-74.3% (2022 est.)",
     "parsed": {
      "value": -74.3,
@@ -1208,13 +1208,13 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "coconuts, cassava (manioc, tapioca), sweet potatoes; fish, pigs, chickens, eggs, bananas, papaya, breadfruit, calamansi, soursop, Polynesian chestnuts, Polynesian almonds, mangoes, taro, guava, beans, cucumbers, squash/pumpkins (various), eggplant, green onions, kangkong (watercress), cabbages (various), radishes, betel nuts, melons, peppers, noni, okra"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, fishing, subsistence agriculture"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-19.5% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1223,8 +1223,8 @@
     "year": 2023
    }
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "0.7% of GDP (2023 est.)",
     "parsed": {
      "value": 0.7,
@@ -1232,7 +1232,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.8% of GDP (2022 est.)",
     "parsed": {
      "value": 0.8,
@@ -1240,7 +1240,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "0.8% of GDP (2021 est.)",
     "parsed": {
      "value": 0.8,
@@ -1250,7 +1250,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$127.757 million (2020 est.)",
     "parsed": {
@@ -1269,8 +1269,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2019": {
+  "public_debt": {
+   "public_debt_2019": {
     "text": "85.2% of GDP (2019 est.)",
     "parsed": {
      "value": 85.2,
@@ -1280,7 +1280,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "18.1% (of GDP) (2020 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1289,20 +1289,20 @@
     "year": 2020
    }
   },
-  "Current account balance": {
-   "Current account balance 2022": {
+  "current_account_balance": {
+   "current_account_balance_2022": {
     "text": "-$135.428 million (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$115.739 million (2021 est.)"
    },
-   "Current account balance 2020": {
+   "current_account_balance_2020": {
     "text": "-$115.61 million (2020 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2022": {
+  "exports": {
+   "exports_2022": {
     "text": "$24.48 million (2022 est.)",
     "parsed": {
      "value": 24480000,
@@ -1310,7 +1310,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$10.566 million (2021 est.)",
     "parsed": {
      "value": 10566000,
@@ -1318,7 +1318,7 @@
      "year": 2021
     }
    },
-   "Exports 2020": {
+   "exports_2020": {
     "text": "$52.897 million (2020 est.)",
     "parsed": {
      "value": 52897000,
@@ -1328,16 +1328,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "India 41%, Turkey 26%, Taiwan 10%, USA 9%, Japan 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "ships, refined petroleum (2023)",
    "note": "note: top export commodities based on value in dollars over $500,000"
   },
-  "Imports": {
-   "Imports 2022": {
+  "imports": {
+   "imports_2022": {
     "text": "$216.681 million (2022 est.)",
     "parsed": {
      "value": 216681000,
@@ -1345,7 +1345,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$169.938 million (2021 est.)",
     "parsed": {
      "value": 169938000,
@@ -1353,7 +1353,7 @@
      "year": 2021
     }
    },
-   "Imports 2020": {
+   "imports_2020": {
     "text": "$207.224 million (2020 est.)",
     "parsed": {
      "value": 207224000,
@@ -1363,21 +1363,21 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Italy 32%, China 25%, USA 11%, Turkey 10%, Japan 6% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "ships, refined petroleum, additive manufacturing machines, cars, plastic products (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
+  "exchange_rates": {
    "text": "the US dollar is used"
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1385,14 +1385,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "99.9%",
     "parsed": {
      "value": 99.9,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
@@ -1401,16 +1401,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "8,000 (2023 est.)",
     "parsed": {
      "value": 8000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "45 (2023 est.)",
     "parsed": {
      "value": 45,
@@ -1418,15 +1418,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "24,000 (2023 est.)",
     "parsed": {
      "value": 24000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "135 (2023 est.)",
     "parsed": {
      "value": 135,
@@ -1434,14 +1434,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "no broadcast TV stations; a cable TV network covers the major islands and provides access to 4 local cable stations, rebroadcasts (on a delayed basis) of a number of US stations, as well as access to a number of real-time satellite TV channels; about a half dozen radio stations (1 government-owned) (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".pw"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "27% (2004 est.)",
     "parsed": {
      "value": 27,
@@ -1450,7 +1450,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "1,000 (2023 est.)",
     "parsed": {
@@ -1458,7 +1458,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "7 (2023 est.)",
     "parsed": {
      "value": 7,
@@ -1467,18 +1467,18 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "T8"
   },
-  "Airports": {
+  "airports": {
    "text": "3 (2025)",
    "parsed": {
     "value": 3,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "427 (2023)",
     "parsed": {
@@ -1486,12 +1486,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 49, container ship 8, general cargo 200, oil tanker 52, other 118"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
@@ -1516,33 +1516,33 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Malakal Harbor"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "no regular military forces; the Bureau of Public Safety (Ministry of Justice) has divisions for police functions and maritime security (2025)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "under the Compact of Free Association between Palau and the US, the US is responsible for the defense of Palau, and the US military is granted access to the islands; the COFA also allows citizens of Palau to serve in the US armed forces\n\nPalau has a \"shiprider\" agreement with the US, which allows local maritime law enforcement officers to embark on US Coast Guard (USCG) and US Navy (USN) vessels, including to board and search vessels suspected of violating laws or regulations within Palau's designated exclusive economic zone (EEZ) or on the high seas; \"shiprider\" agreements also enable USCG personnel and USN vessels with embarked USCG law enforcement personnel to work with host nations to protect critical regional resources (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "5 (2024 est.)",
     "parsed": {

@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "A large portion of present-day Moldovan territory became a province of the Russian Empire in 1812 and then unified with Romania in 1918 in the aftermath of World War I. This territory was then incorporated into the Soviet Union at the close of World War II. Although Moldova has been independent from the Soviet Union since 1991, Russian forces have remained on Moldovan territory east of the Nistru River in the breakaway region of Transnistria.\n\nYears of Communist Party rule in Moldova from 2001 to 2009 ultimately ended with election-related violent protests and a rerun of parliamentary elections in 2009. A series of pro-Europe ruling coalitions governed Moldova from 2010 to 2019, but pro-Russia candidate Igor DODON won the presidency in 2016, and his Socialist Party of the Republic of Moldova won a plurality in the legislative election in 2019. Pro-EU reformist candidate Maia SANDU defeated DODON in his reelection bid in 2020, and SANDU's Party of Action and Solidarity won a parliamentary majority in an early legislative election in 2021. Prime Minister Natalia GAVRILITA and her cabinet took office in 2021. In early 2023, Moldova's parliament confirmed a new cabinet led by Prime Minister Dorin RECEAN, which retained the majority of the former ministers."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Eastern Europe, northeast of Romania"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "47 00 N, 29 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "33,851 sq km",
     "parsed": {
      "value": 33851,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than Maryland"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "1,885 km",
     "parsed": {
@@ -48,34 +48,34 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Romania 683 km; Ukraine 1202 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "moderate winters, warm summers"
   },
-  "Terrain": {
+  "terrain": {
    "text": "rolling steppe, gradual slope south to Black Sea"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Dealul Balanesti 430 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Dniester (Nistru) 2 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "139 m",
     "parsed": {
      "value": 139,
@@ -83,11 +83,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "lignite, phosphorites, gypsum, limestone, arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "74.1% (2023 est.)",
     "parsed": {
      "value": 74.1,
@@ -95,13 +95,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 56.8% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 8.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 9.4% (2023 est.)"
    },
    "forest": {
@@ -121,7 +121,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "2,150 sq km (2022)",
    "parsed": {
     "value": 2150,
@@ -129,26 +129,26 @@
     "year": 2022
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Dunărea (Danube) (shared with Germany [s], Austria, Slovakia, Hungary, Croatia, Serbia, Bulgaria, Ukraine, and Romania [m]) - 2,888 km; Nistru (Dniester) (shared with Ukraine [s/m]) - 1,411 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "(Black Sea) Danube (795,656 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "pockets of agglomeration exist throughout the country, with the largest in the center of the country around the capital of Chisinau, followed by Tiraspol and Balti"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "landslides"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "landlocked; has many types of sedimentary rocks and minerals, including sand, gravel, gypsum, and limestone"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "3,578,930 (2025 est.)",
     "parsed": {
@@ -169,7 +169,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Moldovan(s)"
    },
@@ -177,37 +177,37 @@
     "text": "Moldovan"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Moldovan 75.1%, Romanian 7%, Ukrainian 6.6%, Gagauz 4.6%, Russian 4.1%, Bulgarian 1.9%, other 0.8% (2014 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Moldovan/Romanian 80.2% (official) (56.7% Moldovan; 23.5% Romanian), Russian 9.7%, Gagauz 4.2% (a Turkish language), Ukrainian 3.9%, Bulgarian 1.5%, Romani 0.3%, other 0.2% (2014)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Cartea informativa a lumii, sursa indispensabila pentru informatii de baza. (Moldovan/Romanian)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note: data represent mother tongue; as of March 2023, \"Romanian\" replaced \"Moldovan\" as the name of Moldova's official language"
   },
-  "Religions": {
+  "religions": {
    "text": "Orthodox 90.1%, other Christian 2.6%, other 0.1%, agnostic <0.1%, atheist 0.2%, unspecified 6.9% (2014 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "14.8% (male 266,493/female 266,166)",
     "parsed": {
      "value": 14.8,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "70.2% (male 1,225,535/female 1,300,640)",
     "parsed": {
      "value": 70.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "15% (2024 est.) (male 206,221/female 334,473)",
     "parsed": {
      "value": 15,
@@ -216,29 +216,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "43 (2025 est.)",
     "parsed": {
      "value": 43,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "20.8 (2025 est.)",
     "parsed": {
      "value": 20.8,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "22.2 (2025 est.)",
     "parsed": {
      "value": 22.2,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "4.5 (2025 est.)",
     "parsed": {
      "value": 4.5,
@@ -246,7 +246,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "40.4 years (2025 est.)",
     "parsed": {
@@ -270,7 +270,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "-0.57% (2025 est.)",
    "parsed": {
     "value": -0.57,
@@ -278,7 +278,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "8.35 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 8.35,
@@ -286,7 +286,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "14.06 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 14.06,
@@ -294,7 +294,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "0 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 0,
@@ -302,11 +302,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "pockets of agglomeration exist throughout the country, with the largest in the center of the country around the capital of Chisinau, followed by Tiraspol and Balti"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "43.4% of total population (2023)",
     "parsed": {
      "value": 43.4,
@@ -314,7 +314,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.09% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.09,
@@ -322,7 +322,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "488,000 CHISINAU (capital) (2023)",
    "parsed": {
     "value": 488000,
@@ -330,36 +330,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.07 male(s)/female",
     "parsed": {
      "value": 1.07,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1 male(s)/female",
     "parsed": {
      "value": 1,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.94 male(s)/female",
     "parsed": {
      "value": 0.94,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.62 male(s)/female",
     "parsed": {
      "value": 0.62,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.89 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.89,
@@ -368,7 +368,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "25.2 years (2019 est.)",
    "parsed": {
     "value": 25.2,
@@ -376,7 +376,7 @@
     "year": 2019
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "19 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 19,
@@ -384,7 +384,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "13.5 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -408,8 +408,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "70.1 years (2024 est.)",
     "parsed": {
      "value": 70.1,
@@ -432,7 +432,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.27 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.27,
@@ -440,35 +440,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.61 (2025 est.)",
    "parsed": {
     "value": 0.61,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 97.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 87.7% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 92% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 2.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 12.3% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 8% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "7.8% of GDP (2021)",
     "parsed": {
      "value": 7.8,
@@ -476,7 +476,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "12.3% of national budget (2022 est.)",
     "parsed": {
      "value": 12.3,
@@ -485,7 +485,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "4.02 physicians/1,000 population (2023)",
    "parsed": {
     "value": 4.02,
@@ -493,7 +493,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "5.7 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 5.7,
@@ -501,27 +501,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 98.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 82.9% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 89.7% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 17.1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 10.3% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "18.9% (2016)",
    "parsed": {
     "value": 18.9,
@@ -529,7 +529,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "7.45 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -562,7 +562,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.1 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.1,
@@ -571,7 +571,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "28.7% (2025 est.)",
     "parsed": {
@@ -597,7 +597,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "68.7% (2020 est.)",
    "parsed": {
     "value": 68.7,
@@ -605,8 +605,8 @@
     "year": 2020
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "6.6% of GDP (2023 est.)",
     "parsed": {
      "value": 6.6,
@@ -614,7 +614,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "16% national budget (2024 est.)",
     "parsed": {
      "value": 16,
@@ -623,7 +623,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "15 years (2023 est.)",
     "parsed": {
@@ -650,23 +650,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "soil and water pollution from heavy use of agricultural chemicals; extensive soil erosion and declining soil fertility from farming methods"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Air Pollution, Air Pollution-Heavy Metals, Air Pollution-Persistent Organic Pollutants, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Air Pollution-Multi-effect Protocol"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "moderate winters, warm summers"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "74.1% (2023 est.)",
     "parsed": {
      "value": 74.1,
@@ -674,13 +674,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 56.8% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 8.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 9.4% (2023 est.)"
    },
    "forest": {
@@ -700,8 +700,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "43.4% of total population (2023)",
     "parsed": {
      "value": 43.4,
@@ -709,7 +709,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.09% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.09,
@@ -717,8 +717,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "7.093 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 7093000,
@@ -726,7 +726,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "219,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 219000,
@@ -734,7 +734,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "3.087 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3087000,
@@ -742,7 +742,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "3.786 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3786000,
@@ -751,7 +751,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "12.3 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 12.3,
@@ -759,8 +759,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "3.981 million tons (2024 est.)",
     "parsed": {
      "value": 3981000,
@@ -768,7 +768,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "36.9% (2022 est.)",
     "parsed": {
      "value": 36.9,
@@ -777,7 +777,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "160 million cubic meters (2022 est.)",
     "parsed": {
@@ -803,7 +803,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "12.27 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 12270000000,
@@ -812,18 +812,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Moldova"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Moldova"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republica Moldova"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Moldova"
    },
    "former": {
@@ -833,20 +833,20 @@
     "text": "named for the Moldova River in neighboring eastern Romania; the river's name probably comes from the Indoeuropean root word mel, meaning \"dark\" or \"black\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Chisinau in Romanian (Kishinev in Russian)"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "47 00 N, 28 51 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+2 (7 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
@@ -854,38 +854,38 @@
    },
    "note": "note: pronounced KEE-shee-now (KIH-shi-nyov)"
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "32 districts (raioane, singular - raion), 3 municipalities (municipii, singular - municipiul), 1 autonomous territorial unit (unitatea teritoriala autonoma), and 1 territorial unit (unitatea teritoriala) \n\ndistricts: Anenii Noi, Basarabeasca, Briceni, Cahul, Cantemir, Calarasi, Causeni, Cimislia, Criuleni, Donduseni, Drochia, Dubasari, Edinet, Falesti, Floresti, Glodeni, Hincesti, Ialoveni, Leova, Nisporeni, Ocnita, Orhei, Rezina, Riscani, Singerei, Soldanesti, Soroca, Stefan Voda, Straseni, Taraclia, Telenesti, Ungheni \n\nmunicipalities: Balti, Bender, Chisinau \n\nautonomous territorial unit: Gagauzia \n\nterritorial unit: Stinga Nistrului (Transnistria)",
    "parsed": {
     "value": 32,
     "unit": "districts"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system with Germanic law influences; Constitutional Court reviews legislative acts"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1978; latest adopted 29 July 1994, effective 27 August 1994"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by voter petition (at least 200,000 eligible voters), by at least one third of Parliament members, or by the government; passage requires two-thirds majority vote of Parliament within one year of initial proposal; revisions to constitutional articles on sovereignty, independence, and neutrality require majority vote by referendum; articles on fundamental rights and freedoms cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Moldova"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "10 years",
     "parsed": {
      "value": 10,
@@ -893,106 +893,106 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Maia SANDU (since 24 December 2020)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Alexandru MUNTEANU (since 1 November 2025)"
    },
    "cabinet": {
     "text": "Cabinet proposed by the prime minister-designate, nominated by the president, approved through a vote of confidence in Parliament"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected for a 4-year term (eligible for a second term); prime minister designated by the president in consultation with Parliament; within 15 days from designation, the prime minister-designate must request a vote of confidence for his/her proposed work program from the Parliament"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3 November 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: In the second round of presidential elections, incumbent Maia SANDU (PAS) wins 55.4% of the vote, Alexandr STOIANOGLO (PSRM) 44.6; turnout is 54.3%\n\n2020: Maia SANDU elected president in second round; percent of vote in second round - Maia SANDU (PAS) 57.7%, Igor DODON (PSRM) 42.3%",
     "parsed": {
      "value": 2024
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2028",
     "parsed": {
      "value": 2028
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Parlament)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "101 (all directly elected)",
     "parsed": {
      "value": 101
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "9/28/2025",
     "parsed": {
      "value": 9,
      "unit": "/28/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Action and Solidarity Party (PAS) (55); Electoral Bloc “Patriotic of Socialists, Communists, Heart and Future of Moldova” (26); Alternative Bloc (8); Our Party (6); Democracy at Home Party (6)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "37.6%",
     "parsed": {
      "value": 37.6,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "September 2029"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of Justice (consists of the chief judge, 3 deputy-chief judges, 45 judges, and 7 assistant judges); Constitutional Court (consists of the court president and 6 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court of Justice judges appointed by the president on the recommendation of the Superior Council of Magistracy, an 11-member body of judicial officials; all judges serve 4-year renewable terms; Constitutional Court judges appointed 2 each by Parliament, the president, and the Higher Council of Magistracy for 6-year terms; court president elected by other court judges for a 3-year term"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Courts of Appeal; Court of Business Audit; municipal courts"
    },
    "note": "note: the Constitutional Court is autonomous; it interprets the Constitution and reviews the constitutionality of parliamentary laws and decisions, decrees of the president, and acts of the government"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Common Action Party - Civil Congress or PAC-CC\nDemocracy at Home Party or PPDA\nFuture of Moldova Party or PVM\nNational Alternative Movement or MAN\nOur Party or PN\nParty of Action and Solidarity or PAS\nParty of Communists of the Republic of Moldova or PCRM\nParty of Development and Consolidation of Moldova or PDCM\nParty of Socialists of the Republic of Moldova or PSRM"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Vladislav KULMINSKI (since 5 September 2025)"
    },
    "chancery": {
@@ -1005,15 +1005,15 @@
    "telephone": {
     "text": "[1] (202) 667-1130"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 667-2624"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "washington@mfa.gov.md\n\nhttps://sua.mfa.gov.md/en"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Nick PIETROWICZ (since 2025)"
    },
    "embassy": {
@@ -1023,7 +1023,7 @@
      "unit": "Mateevici Street"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "7080 Chisinau Place, Washington DC  20521-7080",
     "parsed": {
      "value": 7080,
@@ -1033,62 +1033,62 @@
    "telephone": {
     "text": "[373] (22) 408-300"
    },
-   "FAX": {
+   "fax": {
     "text": "[373] (22) 233-044"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ChisinauACS@state.gov\n\nhttps://md.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "BSEC, CD, CE, CEI, CIS, EAEU (observer), EAPC, EBRD, FAO, GCTU, GUAM, IAEA, IBRD, ICAO, ICC (NGOs), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO (correspondent), ITU, ITUC (NGOs), MIGA, OIF, OPCW, OSCE, PFP, SELEC, UN, UNCTAD, UNESCO, UNHCR, UNIDO, Union Latina, UNMIL, UNMISS, UNOCI, UNWTO, UPU, WCO, WHO, WIPO, WMO, WTO",
    "note": "note: Moldova is an EU candidate country whose satisfactory completion of accession criteria is required before being granted full EU membership"
   },
-  "Independence": {
+  "independence": {
    "text": "27 August 1991 (from the Soviet Union)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 27 August (1991)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal vertical bands of Prussian blue (left side), chrome yellow, and vermilion red; the Moldavan coat of arms in the center is a dark gold Roman eagle outlined in black, with a red beak and talons; the eagle carries a yellow cross in its beak, a green olive branch in its right talons, and a yellow scepter in its left talons; on the eagle's breast is a red-and-blue shield divided horizontally, with a stylized aurochs head, star, rose, and crescent in black and outlined yellow; the reverse of the flag displays a mirror image of the coat of arms\n\nhistory: replaced the communist flag in 1990; the coat of arms is based on traditional designs",
    "note": "note 1: colors are based on the Romanian flag, but Moldova's blue band is lighter\n\nnote 2: one of three national flags that differ on each side -- the others are Paraguay and Saudi Arabia"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "aurochs (type of wild cattle)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, yellow, red"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Limba noastra\" (Our Tongue)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Alexei MATEEVICI/Alexandru CRISTEA"
    },
    "history": {
     "text": "adopted 1994; originally a 12-verse poem, but only stanzas 1, 2, 5, 9, and 12 are included in the anthem"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (cultural)",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Struve Geodetic Arc"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper middle-income Eastern European economy; sustained growth reversed by COVID-19; significant remittances; Russian energy and regional dependence; agricultural exporter; declining workforce due to emigration and low fertility"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$39.342 billion (2024 est.)",
     "parsed": {
      "value": 39342000000,
@@ -1096,7 +1096,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$39.301 billion (2023 est.)",
     "parsed": {
      "value": 39301000000,
@@ -1104,7 +1104,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$38.835 billion (2022 est.)",
     "parsed": {
      "value": 38835000000,
@@ -1114,8 +1114,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "0.1% (2024 est.)",
     "parsed": {
      "value": 0.1,
@@ -1123,7 +1123,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "1.2% (2023 est.)",
     "parsed": {
      "value": 1.2,
@@ -1131,7 +1131,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "-4.6% (2022 est.)",
     "parsed": {
      "value": -4.6,
@@ -1141,8 +1141,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$16,500 (2024 est.)",
     "parsed": {
      "value": 16500,
@@ -1150,7 +1150,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$16,000 (2023 est.)",
     "parsed": {
      "value": 16000,
@@ -1158,7 +1158,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$15,400 (2022 est.)",
     "parsed": {
      "value": 15400,
@@ -1168,7 +1168,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$18.2 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1177,8 +1177,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "4.7% (2024 est.)",
     "parsed": {
      "value": 4.7,
@@ -1186,7 +1186,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "13.4% (2023 est.)",
     "parsed": {
      "value": 13.4,
@@ -1194,7 +1194,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "28.7% (2022 est.)",
     "parsed": {
      "value": 28.7,
@@ -1204,7 +1204,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "7.1% (2024 est.)",
     "parsed": {
@@ -1231,8 +1231,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "86.8% (2024 est.)",
     "parsed": {
      "value": 86.8,
@@ -1240,7 +1240,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "17.9% (2024 est.)",
     "parsed": {
      "value": 17.9,
@@ -1248,7 +1248,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "20% (2024 est.)",
     "parsed": {
      "value": 20,
@@ -1256,7 +1256,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "1.1% (2024 est.)",
     "parsed": {
      "value": 1.1,
@@ -1264,7 +1264,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "31.4% (2024 est.)",
     "parsed": {
      "value": 31.4,
@@ -1272,7 +1272,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-57.3% (2024 est.)",
     "parsed": {
      "value": -57.3,
@@ -1282,14 +1282,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "wheat, maize, sunflower seeds, grapes, apples, sugar beets, barley, milk, rapeseed, potatoes (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "sugar processing, vegetable oil, food processing, agricultural machinery; foundry equipment, refrigerators and freezers, washing machines; hosiery, shoes, textiles"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "3.3% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1298,7 +1298,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "1.358 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1306,8 +1306,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "1.5% (2024 est.)",
     "parsed": {
      "value": 1.5,
@@ -1315,7 +1315,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "1.6% (2023 est.)",
     "parsed": {
      "value": 1.6,
@@ -1323,7 +1323,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "0.9% (2022 est.)",
     "parsed": {
      "value": 0.9,
@@ -1333,7 +1333,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "3.3% (2024 est.)",
     "parsed": {
@@ -1360,7 +1360,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "31.1% (2022 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1369,8 +1369,8 @@
     "year": 2022
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2022": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
     "text": "25.9 (2022 est.)",
     "parsed": {
      "value": 25.9,
@@ -1379,8 +1379,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "4.5% (2022 est.)",
     "parsed": {
      "value": 4.5,
@@ -1388,7 +1388,7 @@
      "year": 2022
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "22.5% (2022 est.)",
     "parsed": {
      "value": 22.5,
@@ -1398,8 +1398,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "10.5% of GDP (2024 est.)",
     "parsed": {
      "value": 10.5,
@@ -1407,7 +1407,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "12% of GDP (2023 est.)",
     "parsed": {
      "value": 12,
@@ -1415,7 +1415,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "14% of GDP (2022 est.)",
     "parsed": {
      "value": 14,
@@ -1425,7 +1425,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$5.197 billion (2023 est.)",
     "parsed": {
@@ -1444,8 +1444,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2023": {
+  "public_debt": {
+   "public_debt_2023": {
     "text": "34.3% of GDP (2023 est.)",
     "parsed": {
      "value": 34.3,
@@ -1455,7 +1455,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "18.6% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1464,20 +1464,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$2.917 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$1.893 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$2.482 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$5.717 billion (2024 est.)",
     "parsed": {
      "value": 5717000000,
@@ -1485,7 +1485,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$5.866 billion (2023 est.)",
     "parsed": {
      "value": 5866000000,
@@ -1493,7 +1493,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$5.981 billion (2022 est.)",
     "parsed": {
      "value": 5981000000,
@@ -1503,16 +1503,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Romania 31%, Ukraine 13%, Italy 6%, Germany 6%, Czechia 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "insulated wire, garments, refined petroleum, seed oils, wheat (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$10.418 billion (2024 est.)",
     "parsed": {
      "value": 10418000000,
@@ -1520,7 +1520,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$9.84 billion (2023 est.)",
     "parsed": {
      "value": 9840000000,
@@ -1528,7 +1528,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$10.265 billion (2022 est.)",
     "parsed": {
      "value": 10265000000,
@@ -1538,16 +1538,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Romania 16%, Ukraine 13%, China 11%, Turkey 8%, Germany 7% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, natural gas, cars, packaged medicine, plastic products (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$5.484 billion (2024 est.)",
     "parsed": {
      "value": 5484000000,
@@ -1555,7 +1555,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$5.453 billion (2023 est.)",
     "parsed": {
      "value": 5453000000,
@@ -1563,7 +1563,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$4.474 billion (2022 est.)",
     "parsed": {
      "value": 4474000000,
@@ -1573,8 +1573,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$2.637 billion (2023 est.)",
     "parsed": {
      "value": 2637000000,
@@ -1584,39 +1584,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Moldovan lei (MDL) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "17.792 (2024 est.)",
     "parsed": {
      "value": 17.792,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "18.164 (2023 est.)",
     "parsed": {
      "value": 18.164,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "18.897 (2022 est.)",
     "parsed": {
      "value": 18.897,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "17.68 (2021 est.)",
     "parsed": {
      "value": 17.68,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "17.322 (2020 est.)",
     "parsed": {
      "value": 17.322,
@@ -1625,9 +1625,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1636,8 +1636,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "779,000 kW (2023 est.)",
     "parsed": {
      "value": 779000,
@@ -1669,7 +1669,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "550.069 million kWh (2023 est.)",
     "parsed": {
      "value": 550069000,
@@ -1678,8 +1678,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "88% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 88,
@@ -1711,7 +1711,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.2% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.2,
@@ -1720,7 +1720,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "90,000 metric tons (2023 est.)",
     "parsed": {
@@ -1738,8 +1738,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "22,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 22000,
@@ -1748,7 +1748,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "10,000 cubic meters (2021 est.)",
     "parsed": {
@@ -1774,8 +1774,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "35.686 million Btu/person (2023 est.)",
     "parsed": {
      "value": 35686000,
@@ -1785,16 +1785,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "847,000 (2023 est.)",
     "parsed": {
      "value": 847000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "28 (2023 est.)",
     "parsed": {
      "value": 28,
@@ -1802,15 +1802,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "3.64 million (2024 est.)",
     "parsed": {
      "value": 3640000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "120 (2024 est.)",
     "parsed": {
      "value": 120,
@@ -1818,14 +1818,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-owned national radio-TV broadcaster operates 1 TV and 1 radio station; total of nearly 70 terrestrial TV channels and about 50 radio stations; Russian and Romanian channels are available (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".md"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "80% (2023 est.)",
     "parsed": {
      "value": 80,
@@ -1834,7 +1834,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "841,000 (2023 est.)",
     "parsed": {
@@ -1842,7 +1842,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "27 (2023 est.)",
     "parsed": {
      "value": 27,
@@ -1851,25 +1851,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "ER"
   },
-  "Airports": {
+  "airports": {
    "text": "10 (2025)",
    "parsed": {
     "value": 10,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "1,171 km (2014)",
     "parsed": {
@@ -1878,7 +1878,7 @@
      "year": 2014
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "14 km (2014) 1.435-m gauge",
     "parsed": {
      "value": 14,
@@ -1886,7 +1886,7 @@
      "year": 2014
     }
    },
-   "broad gauge": {
+   "broad_gauge": {
     "text": "1,157 km (2014) 1.520-m gauge",
     "parsed": {
      "value": 1157,
@@ -1895,7 +1895,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "75 (2023)",
     "parsed": {
@@ -1903,18 +1903,18 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 1, container ship 1, general cargo 44, oil tanker 7, other 22"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Armed Forces of the Republic of Moldova (Forțele Armate ale Republicii Moldova): National Army (comprised of Land Forces, Air Force)\n\nMinistry of Internal Affairs: General Inspectorate of Police (GPI), Border Police Department, Carabinieri Troops Department (2025)",
    "note": "note: the Carabinieri is a quasi-militarized gendarmerie responsible for protecting public buildings, maintaining public order, and other national security functions; the GPI is the primary law enforcement body, responsible for internal security, public order, traffic, and criminal investigations"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.6% of GDP (2024 est.)",
     "parsed": {
      "value": 0.6,
@@ -1922,7 +1922,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.6% of GDP (2023 est.)",
     "parsed": {
      "value": 0.6,
@@ -1930,7 +1930,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.4% of GDP (2022 est.)",
     "parsed": {
      "value": 0.4,
@@ -1938,7 +1938,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "0.4% of GDP (2021 est.)",
     "parsed": {
      "value": 0.4,
@@ -1946,7 +1946,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "0.4% of GDP (2020 est.)",
     "parsed": {
      "value": 0.4,
@@ -1955,13 +1955,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 6,500 Moldovan Armed Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military's inventory is limited and almost entirely comprised of Soviet-era equipment; in recent years, it has received small amounts of donated equipment from some Western European nations and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-27 years of age for compulsory or voluntary military service; male registration required at age 16; 12-month service obligation; conscientious objectors can perform non-military service in public institutions for a longer period (up to 24 months) (2025)",
    "note": "note: as of 2024, women made up about 23% of the military's full-time personnel",
    "parsed": {
@@ -1969,12 +1969,12 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the National Army is responsible for defense against external aggression, suppressing illegal military violence along the state border or inside the country, and supporting other internal security forces in maintaining public order if necessary; its primary focuses are Transnistrian separatist forces and their Russian backers; the 1992 war between Moldovan forces and the Transnistrian separatists backed by Russian troops ended with a cease-fire; the separatists maintain several armed paramilitary combat units, plus other security forces and reserves; Russia maintains approximately 1,500 troops in the breakaway region, including some Transnistrian locals who serve as Russian troops; some of those troops are under the authority of a peacekeeping force known as a Joint Control Commission that also includes Moldovan and separatist personnel, while the remainder of the Russian contingent guard a depot of Soviet-era ammunition and train separatist forces\n\nMoldova is constitutionally neutral but has maintained a relationship with NATO since 1992 and since 2022 has enhanced bilateral security cooperation with some NATO members; it has contributed small numbers of troops to NATO’s Kosovo Force (KFOR) since 2014, and a civilian NATO liaison office was established in Moldova in 2017 at the request of the Moldovan Government to promote practical cooperation and facilitate support; in 2024, Moldova signed a security and defense partnership agreement with the EU; it maintains close security relations with Romania, a member of the EU and NATO (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "136,845 (2024 est.)",
     "parsed": {
@@ -1982,14 +1982,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "6 (2024 est.)",
     "parsed": {
      "value": 6,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "3,164 (2024 est.)",
     "parsed": {
      "value": 3164,

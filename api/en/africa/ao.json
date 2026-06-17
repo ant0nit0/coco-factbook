@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Bantu-speaking people settled in the area now called Angola in 6th century A.D.; by the 10th century various Bantu groups had established kingdoms, of which Kongo became the most powerful. From the late-14th to the mid-19th century, a Kingdom of Kongo stretched across central Africa from present-day northern Angola into the current Congo republics. It traded heavily with the Portuguese who, beginning in the 16th century, established coastal colonies and trading posts and introduced Christianity. Angola became a major hub of the transatlantic slave trade conducted by the Portuguese and other European powers -- often in collaboration with local kingdoms, including the Kongo. The Angola area is estimated to have lost as many as 4 million people as a result of the slave trade. The Kingdom of Kongo’s main rival was the Kingdom of Ndongo to its south, whose most famous leader was Nzingha Mbande, the 17th century diplomat to the Portuguese and later Queen, who successfully fought off Portuguese encroachment during her nearly 40-year reign. Smaller kingdoms, such as the Matamba and Ngoyo, often came under the control of the Kongo or Ndongo Kingdoms. During the Berlin Conference of 1884-85, Portugal and other European powers set Angola’s modern borders, but the Portuguese did not fully control large portions of the territory. Portugal gained control of the Kingdom of Kongo in 1888 when Kongo’s King Pedro V sought Portuguese military assistance in exchange for becoming a vassal. After a revolt in 1914, Portugal imposed direct rule over the colony and abolished the Kongo Kingdom.\n The Angolan National Revolution began in 1961, and in 1975, Angola won its independence when Portugal’s dictatorship fell, a collapse that occurred in part because of growing discontent over conflict in Angola and other colonies. Angola’s multiple independence movements soon clashed, with the Popular Movement for Liberation of Angola (MPLA), led by Agostinho NETO, taking power and the National Union for the Total Independence of Angola (UNITA), led by Jonas SAVIMBI, emerging as its main competitor. After NETO’s death in 1979, Jose Eduardo DOS SANTOS, also of the MPLA, became president. Over time, the Angolan civil war escalated and became a major Cold War conflict, with the Soviet Union and Cuba supporting the MPLA and the US and South Africa supporting UNITA. Up to 1.5 million lives may have been lost -- and 4 million people displaced -- during the more than a quarter-century of fighting. SAVIMBI's death in 2002 ended UNITA's insurgency and cemented the MPLA's hold on power. DOS SANTOS did not seek reelection in 2017 and supported Joao LOURENCO’s successful bid to become president. LOURENCO was reelected in 2022. Angola scores low on human development indexes despite using its large oil reserves to rebuild since 2002."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southern Africa, bordering the South Atlantic Ocean, between Namibia and Democratic Republic of the Congo"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "12 30 S, 18 30 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "1,246,700 sq km",
     "parsed": {
      "value": 1246700,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about eight times the size of Georgia; slightly less than twice the size of Texas"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "5,369 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Democratic Republic of the Congo 2,646 km (of which 225 km is the boundary of discontiguous Cabinda Province); Republic of the Congo 231 km; Namibia 1,427 km; Zambia 1,065 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "1,600 km",
    "parsed": {
     "value": 1600,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -82,20 +82,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "semiarid in south and along coast to Luanda; north has cool, dry season (May to October) and hot, rainy season (November to April)"
   },
-  "Terrain": {
+  "terrain": {
    "text": "narrow coastal plain rises abruptly to vast interior plateau"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Moco 2,620 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "1,112 m",
     "parsed": {
      "value": 1112,
@@ -103,11 +103,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "petroleum, diamonds, iron ore, phosphates, copper, feldspar, gold, bauxite, uranium"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "36.9% (2023 est.)",
     "parsed": {
      "value": 36.9,
@@ -115,13 +115,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 4.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 32.4% (2023 est.)"
    },
    "forest": {
@@ -141,7 +141,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "860 sq km (2014)",
    "parsed": {
     "value": 860,
@@ -149,35 +149,35 @@
     "year": 2014
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Rio Zambeze (Zambezi) (shared with Zambia [s], Namibia, Botswana, Zimbabwe, and Mozambique [m]) - 2,740 km; Rio Cubango (Okavango) river source (shared with Namibia and Botswana [m]) - 1,600 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Congo (3,730,881 sq km)"
    },
-   "Indian Ocean drainage": {
+   "indian_ocean_drainage": {
     "text": "Zambezi (1,332,412 sq km)"
    },
-   "Internal (endorheic basin) drainage": {
+   "internal_endorheic_basin_drainage": {
     "text": "Okavango Basin (863,866 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Congo Basin, Upper Kalahari-Cuvelai-Upper Zambezi Basin"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most people live in the western half of the country; urban areas account for the highest concentrations of people, particularly the capital of Luanda"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "locally heavy rainfall causes periodic flooding on the plateau"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "the province of Cabinda is an exclave, separated from the rest of the country by the Democratic Republic of the Congo"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "38,984,796 (2025 est.)",
     "parsed": {
@@ -198,7 +198,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Angolan(s)"
    },
@@ -206,32 +206,32 @@
     "text": "Angolan"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Ovimbundu 37%, Kimbundu 25%, Bakongo 13%, Mestico (mixed European and native African) 2%, European 1%, other 22%"
   },
-  "Languages": {
+  "languages": {
    "text": "Portuguese 71.2% (official), Umbundu 23%, Kikongo 8.2%, Kimbundu 7.8%, Chokwe 6.5%, Nhaneca 3.4%, Nganguela 3.1%, Fiote 2.4%, Kwanhama 2.3%, Muhumbi 2.1%, Luvale 1%, other 3.6%  (2014 est.)",
    "note": "note: shares sum to more than 100% because some respondents gave more than one answer on the census"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 41.1%, Protestant 38.1%, other 8.6%, none 12.3% (2014 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "46.9% (male 8,752,419/female 8,701,422)",
     "parsed": {
      "value": 46.9,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "50.7% (male 9,076,080/female 9,795,035)",
     "parsed": {
      "value": 50.7,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "2.4% (2024 est.) (male 367,559/female 509,546)",
     "parsed": {
      "value": 2.4,
@@ -240,29 +240,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "95.1 (2025 est.)",
     "parsed": {
      "value": 95.1,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "90 (2025 est.)",
     "parsed": {
      "value": 90,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "5.1 (2025 est.)",
     "parsed": {
      "value": 5.1,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "19.6 (2025 est.)",
     "parsed": {
      "value": 19.6,
@@ -270,7 +270,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "16.6 years (2025 est.)",
     "parsed": {
@@ -294,7 +294,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "3.32% (2025 est.)",
    "parsed": {
     "value": 3.32,
@@ -302,7 +302,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "39.75 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 39.75,
@@ -310,7 +310,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.73 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.73,
@@ -318,7 +318,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "0.14 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 0.14,
@@ -326,11 +326,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most people live in the western half of the country; urban areas account for the highest concentrations of people, particularly the capital of Luanda"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "68.7% of total population (2023)",
     "parsed": {
      "value": 68.7,
@@ -338,7 +338,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "4.04% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 4.04,
@@ -346,7 +346,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "9.292 million LUANDA (capital), 959,000 Lubango, 905,000 Cabinda, 809,000 Benguela, 783,000 Malanje  (2023)",
    "parsed": {
     "value": 9292000,
@@ -354,36 +354,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.01 male(s)/female",
     "parsed": {
      "value": 1.01,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.93 male(s)/female",
     "parsed": {
      "value": 0.93,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.72 male(s)/female",
     "parsed": {
      "value": 0.72,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.96 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.96,
@@ -392,7 +392,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "19.4 years (2015/16 est.)",
    "note": "note: data represents median age at first birth among women 20-49",
    "parsed": {
@@ -401,7 +401,7 @@
     "year": 2015
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "183 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 183,
@@ -409,7 +409,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "46.1 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -433,8 +433,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "62.9 years (2024 est.)",
     "parsed": {
      "value": 62.9,
@@ -457,7 +457,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "5.45 children born/woman (2025 est.)",
    "parsed": {
     "value": 5.45,
@@ -465,35 +465,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "2.68 (2025 est.)",
    "parsed": {
     "value": 2.68,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 71.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 27.8% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 57.7% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 28.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 72.2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 42.3% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "3% of GDP (2021)",
     "parsed": {
      "value": 3,
@@ -501,7 +501,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "6.7% of national budget (2022 est.)",
     "parsed": {
      "value": 6.7,
@@ -510,7 +510,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.24 physicians/1,000 population (2022)",
    "parsed": {
     "value": 0.24,
@@ -518,7 +518,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "0.8 beds/1,000 population (2019 est.)",
    "parsed": {
     "value": 0.8,
@@ -526,27 +526,27 @@
     "year": 2019
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 93.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 30.3% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 73.5% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 6.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 69.7% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 26.5% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "8.2% (2016)",
    "parsed": {
     "value": 8.2,
@@ -554,7 +554,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "5.84 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -587,7 +587,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.08 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.08,
@@ -596,7 +596,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "57.2% (2016 est.)",
    "parsed": {
     "value": 57.2,
@@ -604,8 +604,8 @@
     "year": 2016
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "7.9% (2016)",
     "parsed": {
      "value": 7.9,
@@ -613,7 +613,7 @@
      "year": 2016
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "30.3% (2016)",
     "parsed": {
      "value": 30.3,
@@ -621,7 +621,7 @@
      "year": 2016
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "6% (2016)",
     "parsed": {
      "value": 6,
@@ -630,8 +630,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "2.5% of GDP (2023 est.)",
     "parsed": {
      "value": 2.5,
@@ -639,7 +639,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "6.5% national budget (2025 est.)",
     "parsed": {
      "value": 6.5,
@@ -648,8 +648,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "66.2% (2015 est.)",
     "parsed": {
      "value": 66.2,
@@ -675,23 +675,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "overuse of pastures and subsequent soil erosion; desertification; deforestation of tropical rainforest from international demand for timber and domestic use as fuel; loss of biodiversity; soil erosion contributing to water pollution and siltation of rivers and dams; inadequate supplies of potable water"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Protocol, Ozone Layer Protection, Ship Pollution"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "semiarid in south and along coast to Luanda; north has cool, dry season (May to October) and hot, rainy season (November to April)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "36.9% (2023 est.)",
     "parsed": {
      "value": 36.9,
@@ -699,13 +699,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 4.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 32.4% (2023 est.)"
    },
    "forest": {
@@ -725,8 +725,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "68.7% of total population (2023)",
     "parsed": {
      "value": 68.7,
@@ -734,7 +734,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "4.04% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 4.04,
@@ -742,8 +742,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "19.66 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 19660000,
@@ -751,7 +751,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "9,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 9000,
@@ -759,7 +759,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "17.21 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 17210000,
@@ -767,7 +767,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "2.441 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2441000,
@@ -776,7 +776,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "27.2 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 27.2,
@@ -784,7 +784,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "1,009.1 kt (2022-2024 est.)",
     "parsed": {
@@ -814,8 +814,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "4.214 million tons (2024 est.)",
     "parsed": {
      "value": 4214000,
@@ -823,7 +823,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "19% (2022 est.)",
     "parsed": {
      "value": 19,
@@ -832,7 +832,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "319.5 million cubic meters (2022 est.)",
     "parsed": {
@@ -858,7 +858,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "148.4 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 148400000000,
@@ -867,18 +867,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Angola"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Angola"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republica de Angola"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Angola"
    },
    "former": {
@@ -888,58 +888,58 @@
     "text": "in the 15th century, Portuguese explorers derived the name from the title \"N'gola,\" which was held by kings of the Ndongo"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Luanda"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "8 50 S, 13 13 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "does not observe daylight savings time"
    },
    "etymology": {
     "text": "the Portuguese named the city São Paulo da Assunção de Loanda (Saint Paul of the Assumption of Loanda); over time, it was shortened to \"Luanda,\" which may derive from a Bantu word meaning \"tax\" or \"duty,\" in reference to local people paying their dues to the king of the Congo"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "21 provinces (provincias, singular - provincia); Bengo, Benguela, Bie, Cabinda, Cuando, Cubango, Cuanza-Norte, Cuanza-Sul, Cunene, Huambo, Huila, Icolo e Bengo, Luanda, Lunda-Norte, Lunda-Sul, Malanje, Moxico, Moxico Leste, Namibe, Uige, Zaire",
    "parsed": {
     "value": 21,
     "unit": "provinces"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil legal system based on Portuguese civil law; no judicial review of legislation"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1975, 1992; latest passed by National Assembly 21 January 2010, adopted 5 February 2010"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the president of the republic or supported by at least one third of the National Assembly membership; passage requires at least two-thirds majority vote of the Assembly subject to prior Constitutional Court review if requested by the president of the republic"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Angola"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "10 years",
     "parsed": {
      "value": 10,
@@ -947,102 +947,102 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Joao Manuel Goncalves LOURENCO (since 26 September 2017)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Joao Manuel Goncalves LOURENCO (since 26 September 2017)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the candidate of the winning party or coalition in the last legislative election becomes the president; president serves a 5-year term (eligible for a second consecutive or discontinuous term)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "24 August 2022"
    },
-   "election results": {
+   "election_results": {
     "text": "Joao Manuel Goncalves LOURENCO (MPLA) elected president by then winning party following the 24 August 2022 general election"
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2027",
     "parsed": {
      "value": 2027
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "National Assembly (Assembleia nacional)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "220 (all directly elected)",
     "parsed": {
      "value": 220
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "8/24/2022",
     "parsed": {
      "value": 8,
      "unit": "/24/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Popular Movement for the Liberation of Angola (MPLA) (124); National Union for the Total Independence of Angola (UNITA) (90); Other (6)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "39.1%",
     "parsed": {
      "value": 39.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "August 2027"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court or Tribunal Supremo (consists of the court president, vice president, and a minimum of 16 judges); Constitutional Court or Tribunal Constitucional (consists of 11 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court judges appointed by the president on recommendation of the Supreme Judicial Council, an 18-member body chaired by the president; judge tenure NA; Constitutional Court judges - 4 nominated by the president, 4 elected by National Assembly, 2 elected by Supreme National Council, 1 elected by competitive submission of curricula; judges serve single 7-year terms"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "provincial and municipal courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Broad Convergence for the Salvation of Angola Electoral Coalition or CASA-CE \nHumanist Party of Angola or PHI \nNational Front for the Liberation of Angola or FNLA; note - party has two factions\nNational Union for the Total Independence of Angola or UNITA (largest opposition party)\nPopular Movement for the Liberation of Angola or MPLA; note- ruling party in power since 1975\nSocial Renewal Party or PRS"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Agostinho de Carvalho dos Santos VAN-DÚNEM (since 30 June 2023)"
    },
    "chancery": {
@@ -1051,24 +1051,24 @@
    "telephone": {
     "text": "[1] (202) 785-1156"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 822-9049"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info@angola.org\n\nhttps://angola.org/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Houston, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Shannon Nagy CAZEAU (since 2 October 2025)"
    },
    "embassy": {
     "text": "Rua Houari Boumedienne, #32, Luanda"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2550 Luanda Place, Washington, DC 20521-2550",
     "parsed": {
      "value": 2550,
@@ -1078,60 +1078,60 @@
    "telephone": {
     "text": "[244] (222) 64-1000"
    },
-   "FAX": {
+   "fax": {
     "text": "[244] (222) 64-1000"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "Consularluanda@state.gov\n\nhttps://ao.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, AU, CEMAC, CPLP, FAO, G-77, IAEA, IBRD, ICAO, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO (correspondent), ITSO, ITU, ITUC (NGOs), MIGA, NAM, OAS (observer), SADC, UN, UNCTAD, UNESCO, UNHCR, UNIDO, UNMISS, Union Latina, UNOOSA, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "11 November 1975 (from Portugal)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 11 November (1975)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two equal horizontal bands of red (top) and black with a centered yellow emblem of a five-pointed star inside half a cogwheel, crossed by a machete (in the style of a hammer and sickle)\n\nmeaning: red stands for liberty and black for the African continent; the emblem symbolizes workers and peasants"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "giant black sable antelope (Palanca negra gigante)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, black, yellow"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Angola Avante\" (Forward Angola)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Manuel Rui Alves MONTEIRO/Rui Alberto Vieira Dias MINGAO"
    },
    "history": {
     "text": "adopted 1975"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (cultural)",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Mbanza-Kongo"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "middle-income, oil-dependent African economy; widespread poverty; rising inflation and currency depreciation; seeking diversification through agricultural production; significant corruption in public institutions; major infrastructure investments from China and US; exited OPEC in 2023"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$278.239 billion (2024 est.)",
     "parsed": {
      "value": 278239000000,
@@ -1139,7 +1139,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$266.452 billion (2023 est.)",
     "parsed": {
      "value": 266452000000,
@@ -1147,7 +1147,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$263.61 billion (2022 est.)",
     "parsed": {
      "value": 263610000000,
@@ -1157,8 +1157,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "4.4% (2024 est.)",
     "parsed": {
      "value": 4.4,
@@ -1166,7 +1166,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "1.1% (2023 est.)",
     "parsed": {
      "value": 1.1,
@@ -1174,7 +1174,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "3% (2022 est.)",
     "parsed": {
      "value": 3,
@@ -1184,8 +1184,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$7,300 (2024 est.)",
     "parsed": {
      "value": 7300,
@@ -1193,7 +1193,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$7,300 (2023 est.)",
     "parsed": {
      "value": 7300,
@@ -1201,7 +1201,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$7,400 (2022 est.)",
     "parsed": {
      "value": 7400,
@@ -1211,7 +1211,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$80.397 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1220,8 +1220,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "28.2% (2024 est.)",
     "parsed": {
      "value": 28.2,
@@ -1229,7 +1229,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "13.6% (2023 est.)",
     "parsed": {
      "value": 13.6,
@@ -1237,7 +1237,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "21.4% (2022 est.)",
     "parsed": {
      "value": 21.4,
@@ -1247,7 +1247,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "16.4% (2024 est.)",
     "parsed": {
@@ -1274,8 +1274,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "55.3% (2024 est.)",
     "parsed": {
      "value": 55.3,
@@ -1283,7 +1283,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "6.3% (2024 est.)",
     "parsed": {
      "value": 6.3,
@@ -1291,7 +1291,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "25% (2024 est.)",
     "parsed": {
      "value": 25,
@@ -1299,7 +1299,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2024 est.)",
     "parsed": {
      "value": 0,
@@ -1307,7 +1307,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "37.9% (2024 est.)",
     "parsed": {
      "value": 37.9,
@@ -1315,7 +1315,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-24.4% (2024 est.)",
     "parsed": {
      "value": -24.4,
@@ -1325,14 +1325,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "cassava, bananas, maize, sweet potatoes, sugarcane, tomatoes, pineapples, onions, potatoes, citrus fruits (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "petroleum; diamonds, iron ore, phosphates, feldspar, bauxite, uranium, and gold; cement; basic metal products; fish processing; food processing, brewing, tobacco products, sugar; textiles; ship repair"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "5% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1341,7 +1341,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "15.961 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1349,8 +1349,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "14.5% (2024 est.)",
     "parsed": {
      "value": 14.5,
@@ -1358,7 +1358,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "14.6% (2023 est.)",
     "parsed": {
      "value": 14.6,
@@ -1366,7 +1366,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "14.7% (2022 est.)",
     "parsed": {
      "value": 14.7,
@@ -1376,7 +1376,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "27.9% (2024 est.)",
     "parsed": {
@@ -1403,7 +1403,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "32.3% (2018 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1412,8 +1412,8 @@
     "year": 2018
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2018": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2018": {
     "text": "51.3 (2018 est.)",
     "parsed": {
      "value": 51.3,
@@ -1422,8 +1422,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "50% of household expenditures (2023 est.)",
     "parsed": {
      "value": 50,
@@ -1431,7 +1431,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "1.4% of household expenditures (2023 est.)",
     "parsed": {
      "value": 1.4,
@@ -1440,8 +1440,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "1.3% (2018 est.)",
     "parsed": {
      "value": 1.3,
@@ -1449,7 +1449,7 @@
      "year": 2018
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "39.6% (2018 est.)",
     "parsed": {
      "value": 39.6,
@@ -1459,8 +1459,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "0% of GDP (2024 est.)",
     "parsed": {
      "value": 0,
@@ -1468,7 +1468,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "0% of GDP (2023 est.)",
     "parsed": {
      "value": 0,
@@ -1476,7 +1476,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0% of GDP (2022 est.)",
     "parsed": {
      "value": 0,
@@ -1486,7 +1486,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$18.117 billion (2019 est.)",
     "parsed": {
@@ -1505,8 +1505,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "75.3% of GDP (2016 est.)",
     "parsed": {
      "value": 75.3,
@@ -1515,7 +1515,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "10.1% (of GDP) (2019 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1524,8 +1524,8 @@
     "year": 2019
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$6.31 billion (2024 est.)",
     "parsed": {
      "value": 6310000000,
@@ -1533,7 +1533,7 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$4.185 billion (2023 est.)",
     "parsed": {
      "value": 4184999999.9999995,
@@ -1541,7 +1541,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$11.763 billion (2022 est.)",
     "parsed": {
      "value": 11763000000,
@@ -1551,8 +1551,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$36.924 billion (2024 est.)",
     "parsed": {
      "value": 36924000000,
@@ -1560,7 +1560,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$36.961 billion (2023 est.)",
     "parsed": {
      "value": 36961000000,
@@ -1568,7 +1568,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$50.12 billion (2022 est.)",
     "parsed": {
      "value": 50120000000,
@@ -1578,16 +1578,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 40%, India 9%, UAE 6%, Spain 6%, Netherlands 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "crude petroleum, diamonds, natural gas, ships, refined petroleum (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$22.683 billion (2024 est.)",
     "parsed": {
      "value": 22683000000,
@@ -1595,7 +1595,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$23.688 billion (2023 est.)",
     "parsed": {
      "value": 23688000000,
@@ -1603,7 +1603,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$28.564 billion (2022 est.)",
     "parsed": {
      "value": 28564000000,
@@ -1613,16 +1613,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 19%, Portugal 10%, UAE 7%, India 6%, USA 5% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, wheat, ships, cars, trucks (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$14.243 billion (2024 est.)",
     "parsed": {
      "value": 14243000000,
@@ -1630,7 +1630,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$13.942 billion (2023 est.)",
     "parsed": {
      "value": 13942000000,
@@ -1638,7 +1638,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$13.655 billion (2022 est.)",
     "parsed": {
      "value": 13655000000,
@@ -1648,8 +1648,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$45.299 billion (2023 est.)",
     "parsed": {
      "value": 45299000000,
@@ -1659,39 +1659,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "kwanza (AOA) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "869.846 (2024 est.)",
     "parsed": {
      "value": 869.846,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "685.02 (2023 est.)",
     "parsed": {
      "value": 685.02,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "460.568 (2022 est.)",
     "parsed": {
      "value": 460.568,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "631.442 (2021 est.)",
     "parsed": {
      "value": 631.442,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "578.259 (2020 est.)",
     "parsed": {
      "value": 578.259,
@@ -1700,9 +1700,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "48.5% (2022 est.)",
     "parsed": {
      "value": 48.5,
@@ -1710,14 +1710,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "76.2%",
     "parsed": {
      "value": 76.2,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "7.3% (2018 est.)",
     "parsed": {
      "value": 7.3,
@@ -1726,8 +1726,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "7.6 million kW (2023 est.)",
     "parsed": {
      "value": 7600000,
@@ -1743,7 +1743,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "1.725 billion kWh (2023 est.)",
     "parsed": {
      "value": 1725000000,
@@ -1752,8 +1752,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "23.6% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 23.6,
@@ -1777,7 +1777,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.3% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.3,
@@ -1786,7 +1786,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "imports": {
     "text": "3,000 metric tons (2023 est.)",
     "parsed": {
@@ -1796,8 +1796,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "1.175 million bbl/day (2023 est.)",
     "parsed": {
      "value": 1175000,
@@ -1805,7 +1805,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "121,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 121000,
@@ -1813,7 +1813,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "7.783 billion barrels (2021 est.)",
     "parsed": {
      "value": 7783000000,
@@ -1822,7 +1822,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "5.984 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1847,7 +1847,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "343.002 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 343002000000,
@@ -1856,8 +1856,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "9.146 million Btu/person (2023 est.)",
     "parsed": {
      "value": 9146000,
@@ -1867,28 +1867,28 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "80,300 (2024 est.)",
     "parsed": {
      "value": 80300,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2024 est.) less than 1"
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "26.4 million (2024 est.)",
     "parsed": {
      "value": 26400000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "70 (2024 est.)",
     "parsed": {
      "value": 70,
@@ -1896,14 +1896,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-owned media dominate; only four privately owned newspapers still exist in print form; state-run Radio Nacional de Angola (RNA) is the only outlet to offer programs in local languages such as Bantu; private stations operate in cities, including Catholic Radio Ecclesia, but RNA is the only radio broadcaster with near-national coverage (2023)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".ao"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "45% (2023 est.)",
     "parsed": {
      "value": 45,
@@ -1912,7 +1912,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "137,000 (2023 est.)",
     "parsed": {
@@ -1920,30 +1920,30 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2023 est.) less than 1"
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "D2"
   },
-  "Airports": {
+  "airports": {
    "text": "107 (2025)",
    "parsed": {
     "value": 107,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "2,761 km (2022)",
     "parsed": {
@@ -1952,7 +1952,7 @@
      "year": 2022
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "2,638 km (2022) 1.067-m gauge",
     "parsed": {
      "value": 2638,
@@ -1962,7 +1962,7 @@
    },
    "note": "123 km 0.600-mm gauge"
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "64 (2023)",
     "parsed": {
@@ -1970,12 +1970,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 13, oil tanker 8, other 43"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "21 (2024)",
     "parsed": {
      "value": 21,
@@ -2000,29 +2000,29 @@
      "value": 8
     }
    },
-   "very small": {
+   "very_small": {
     "text": "13",
     "parsed": {
      "value": 13
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "17",
     "parsed": {
      "value": 17
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Cabinda, Estrela Oil Field, Lobito, Luanda, Malongo Oil Terminal, Namibe, Palanca Terminal, Takula Terminal"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Angolan Armed Forces (Forcas Armadas Angolanas, FAA): Army, Navy (Marinha de Guerra Angola, MGA), Angolan National Air Force (Forca Aerea Nacional Angolana, FANA)\n\nMinistry of Interior: National Police, Border Guard Police (2025)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "1% of GDP (2024 est.)",
     "parsed": {
      "value": 1,
@@ -2030,7 +2030,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.2% of GDP (2023 est.)",
     "parsed": {
      "value": 1.2,
@@ -2038,7 +2038,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.2% of GDP (2022 est.)",
     "parsed": {
      "value": 1.2,
@@ -2046,7 +2046,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.4% of GDP (2021 est.)",
     "parsed": {
      "value": 1.4,
@@ -2054,7 +2054,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.5% of GDP (2020 est.)",
     "parsed": {
      "value": 1.5,
@@ -2063,31 +2063,31 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 100,000 active duty Armed Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "most Angolan military weapons and equipment are of Russian or Soviet-era origin; there are smaller quantities of items originating from such suppliers as China, Brazil, Israel, Italy, South Africa, and the UAE (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "20-45 years of age for compulsory and 18-45 years for voluntary military service for men; 20-45 years of age for voluntary service for women; 24-month conscript service obligation; the Navy is entirely staffed with volunteers (2025)",
    "parsed": {
     "value": 20,
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Angolan Armed Forces were created in 1991 under the Bicesse Accords signed between the Angolan Government and the National Union for the Total Independence of Angola (UNITA); the current force is responsible for country’s external defense but also has some domestic security responsibilities, such as border protection; it participates in multinational exercises, as well as regional peacekeeping operations, including the deployment of several hundred troops to the Democratic Republic of the Congo in 2023; in recent years, the military has placed additional emphasis on maritime security and protecting offshore resources (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "National Space Program Office (Gabinete de Gestão do Programa Espacial Nacional, GGPEN; established 2013) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a national space strategy with a focus on capacity-building, developing space infrastructure, investing in domestic space sector, supporting socioeconomic growth, and establishing cooperation agreements with foreign technical and scientific institutions in the space industry; contracts with foreign companies to build and launch satellites; operates satellites; cooperates with a variety of foreign space agencies and industries, including those of France, Portugal, Russia, the US, and other African countries; member of the African Space Agency (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "2017 - first communications satellite (AngoSat-1) built, launched, and operated by Russia (satellite failed in 2018)\n\n2022 - second communications satellite (AngoSat-2) with French-built payload, integrated and launched by Russia\n\n2023 - signed US-led Artemis Accords outlining best practices for space exploration\n\n2024 - inaugurated a national maritime coordination and surveillance center and country's first satellite mission control center\n\n2025 - signed financial agreement with France for construction of country’s first high-resolution remote sensing satellite (ANGEO-1)",
    "parsed": {
     "value": 2017,
@@ -2095,8 +2095,8 @@
    }
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "55,542 (2024 est.)",
     "parsed": {
@@ -2104,7 +2104,7 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "75,308 (2024 est.)",
     "parsed": {
      "value": 75308,

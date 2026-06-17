@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Aboriginal Australians arrived on the continent at least 60,000 years ago and developed complex hunter-gatherer societies and oral histories. Dutch navigators led by Abel TASMAN were the first Europeans to land in Australia in 1606, and they mapped the western and northern coasts. They named the continent New Holland but made no attempts to permanently settle it. In 1770, Englishman James COOK sailed to the east coast of Australia, named it New South Wales, and claimed it for Great Britain. In 1788 and 1825 respectively, Great Britain established New South Wales and then Tasmania as penal colonies. Great Britain and Ireland sent more than 150,000 convicts to Australia before ending the practice in 1868. As Europeans began settling areas away from the coasts, they came into more direct contact with Aboriginal Australians. Europeans also cleared land for agriculture, impacting Aboriginal Australians’ ways of life. These issues, along with disease and a policy in the 1900s that forcefully removed Aboriginal children from their parents, reduced the Aboriginal Australian population from more than 700,000 pre-European contact to a low of 74,000 in 1933.\n\nFour additional colonies were established in Australia in the mid-1800s: Western Australia (1829), South Australia (1836), Victoria (1851), and Queensland (1859). Gold rushes beginning in the 1850s brought thousands of new immigrants to New South Wales and Victoria, helping to reorient Australia away from its penal colony roots. In the second half of the 1800s, the colonies were all gradually granted self-government, and in 1901, they federated and became the Commonwealth of Australia. Australia contributed more than 400,000 troops to Allied efforts during World War I, and Australian troops played a large role in the defeat of Japanese troops in the Pacific in World War II. Australia severed most constitutional links with the UK in 1942 but remained part of the British Commonwealth. Australia’s post-war economy boomed and by the 1970s, racial policies that prevented most non-Whites from immigrating to Australia were removed, greatly increasing Asian immigration to the country. In recent decades, Australia has become an internationally competitive, advanced market economy due in large part to economic reforms adopted in the 1980s and its proximity to East and Southeast Asia. \n\nIn the early 2000s, Australian politics became unstable with frequent attempts to oust party leaders, including five changes of prime minister between 2010 and 2018. As a result, both major parties instituted rules to make it harder to remove a party leader."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Oceania, continent between the Indian Ocean and the South Pacific Ocean"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "27 00 S, 133 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Oceania"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "7,741,220 sq km",
     "parsed": {
      "value": 7741220,
@@ -38,10 +38,10 @@
    },
    "note": "note: includes Lord Howe Island and Macquarie Island"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than the 48 contiguous US states"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -50,56 +50,56 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "25,760 km",
    "parsed": {
     "value": 25760,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to the edge of the continental margin",
     "parsed": {
      "value": 200
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "generally arid to semiarid; temperate in south and east; tropical in north"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly low plateau with deserts; fertile plain in southeast"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Mount Kosciuszko 2,228 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Lake Eyre -15 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "330 m",
     "parsed": {
      "value": 330,
@@ -107,12 +107,12 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "alumina, coal, iron ore, copper, lithium, tin, gold, silver, uranium, nickel, tungsten, rare earth elements, mineral sands, lead, zinc, diamonds, opals, natural gas, petroleum",
    "note": "note 1: Australia is the world's largest net exporter of coal accounting for 26.5% of global coal exports in 2021; coal is the country’s most abundant energy resource, and coal ranks as the second-largest export commodity from Australia in terms of revenue; in 2020, Australia held the third-largest recoverable coal reserves in the world behind the United States and Russia\n\nnote 2: Australia is by far the world's largest supplier of opals\n\nnote 3: Australia holds the largest uranium reserves in the world and was the second-largest global uranium producer behind Kazakhstan in 2020\n\nnote 4: Australia was the largest exporter of LNG in the world in 2020"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "47.2% (2023 est.)",
     "parsed": {
      "value": 47.2,
@@ -120,13 +120,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 43.1% (2023 est.)"
    },
    "forest": {
@@ -146,7 +146,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "19,450 sq km (2022)",
    "parsed": {
     "value": 19450,
@@ -154,40 +154,40 @@
     "year": 2022
    }
   },
-  "Major lakes (area sq km)": {
-   "fresh water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
     "text": "Lake Alexandrina - 570 sq km"
    },
-   "salt water lake(s)": {
+   "salt_water_lake_s": {
     "text": "Lake Eyre - 9,690 sq km; Lake Torrens (ephemeral) - 5,780 sq km; Lake Gairdner - 4,470 sq km; Lake Mackay (ephemeral) - 3,494 sq km; Lake Frome - 2,410 sq km; Lake Amadeus (ephemeral) - 1,032 sq km"
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "River Murray - 2,508 km; Darling River - 1,545 km; Murrumbidgee River - 1,485 km; Lachlan River - 1,339 km; Cooper Creek - 1,113 km; Flinders River - 1,004 km"
   },
-  "Major watersheds (area sq km)": {
-   "Indian Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "indian_ocean_drainage": {
     "text": "(Great Australian Bight) Murray-Darling (1,050,116 sq km)"
    },
-   "Internal (endorheic basin) drainage": {
+   "internal_endorheic_basin_drainage": {
     "text": "Lake Eyre (1,212,198 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Great Artesian Basin, Canning Basin"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population is primarily located on the periphery, with the highest concentration of people residing in the east and southeast; a secondary population center is located in and around Perth in the west; of the states and territories, New South Wales has, by far, the largest population; the interior, or \"outback,\" has a very sparse population"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "cyclones along the coast; severe droughts; forest fires \n\nvolcanism: volcanic activity on Heard and McDonald Islands"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "note 1: world's smallest continent but sixth-largest country; the largest country in Oceania, the largest country entirely in the Southern Hemisphere, and the largest country without land borders\n\nnote 2: the Great Dividing Range that runs along eastern Australia is that continent’s longest mountain range and the third-longest land-based range in the world; the term \"Great Dividing Range\" refers to the fact that the mountains form a watershed crest from which all of the rivers of eastern Australia flow – east, west, north, and south\n\nnote 3: Australia is the only continent without glaciers; it is the driest inhabited continent on earth; Perth on the west coast is home to the invigorating sea breeze known as the \"Fremantle Doctor,\" one of the most consistent winds in the world; Australia hosts 10% of the world's biodiversity, and a great number of its flora and fauna exist nowhere else in the world"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "27,490,921 (2025 est.)",
     "parsed": {
@@ -208,7 +208,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Australian(s)"
    },
@@ -216,33 +216,33 @@
     "text": "Australian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "English 33%, Australian 29.9%, Irish 9.5%, Scottish 8.6%, Chinese 5.5%, Italian 4.4%, German 4%, Indian 3.1%, Australian Aboriginal 2.9%, Greek 1.7%, unspecified 4.7% (2021 est.)",
    "note": "note: data represent self-identified ancestry, with the option of reporting two ancestries"
   },
-  "Languages": {
+  "languages": {
    "text": "English 72%, Mandarin 2.7%, Arabic 1.4%, Vietnamese 1.3%, Cantonese 1.2%, other 15.7%, unspecified 5.7% (2021 est.)",
    "note": "note: data represent language spoken at home"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 20%, Protestant 18.1% (Anglican 9.8%, Uniting Church 2.6%, Presbyterian and Reformed 1.6%, Baptist 1.4%, Pentecostal 1%, other Protestant 1.7%), other Christian 3.5%, Muslim 3.2%, Hindu 2.7%, Buddhist 2.4%, Orthodox 2.3% (Eastern Orthodox 2.1%, Oriental Orthodox 0.2%), other 2.1%, none 38.4%, unspecified 7.3% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "18.3% (male 2,526,772/female 2,369,425)",
     "parsed": {
      "value": 18.3,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "64.7% (male 8,688,023/female 8,640,671)",
     "parsed": {
      "value": 64.7,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "17% (2024 est.) (male 2,090,315/female 2,453,392)",
     "parsed": {
      "value": 17,
@@ -251,29 +251,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "53.3 (2025 est.)",
     "parsed": {
      "value": 53.3,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "26.7 (2025 est.)",
     "parsed": {
      "value": 26.7,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "26.5 (2025 est.)",
     "parsed": {
      "value": 26.5,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "3.8 (2025 est.)",
     "parsed": {
      "value": 3.8,
@@ -281,7 +281,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "38.5 years (2025 est.)",
     "parsed": {
@@ -305,7 +305,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.59% (2025 est.)",
    "parsed": {
     "value": 1.59,
@@ -313,7 +313,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "10.75 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 10.75,
@@ -321,7 +321,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.81 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.81,
@@ -329,7 +329,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "11.98 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 11.98,
@@ -337,11 +337,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population is primarily located on the periphery, with the highest concentration of people residing in the east and southeast; a secondary population center is located in and around Perth in the west; of the states and territories, New South Wales has, by far, the largest population; the interior, or \"outback,\" has a very sparse population"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "86.6% of total population (2023)",
     "parsed": {
      "value": 86.6,
@@ -349,7 +349,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.27% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.27,
@@ -358,7 +358,7 @@
    },
    "note": "note: data include Christmas Island, Cocos Islands, and Norfolk Island"
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "5.235 million Melbourne, 5.121 million Sydney, 2.505 million Brisbane, 2.118 million Perth, 1.367 million Adelaide, 472,000 CANBERRA (capital) (2023)",
    "parsed": {
     "value": 5235000,
@@ -366,36 +366,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.07 male(s)/female",
     "parsed": {
      "value": 1.07,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.01 male(s)/female",
     "parsed": {
      "value": 1.01,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.85 male(s)/female",
     "parsed": {
      "value": 0.85,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.99 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.99,
@@ -404,7 +404,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "28.7 years (2019 est.)",
    "parsed": {
     "value": 28.7,
@@ -412,7 +412,7 @@
     "year": 2019
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "2 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 2,
@@ -420,7 +420,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "3 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -444,8 +444,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "83.5 years (2024 est.)",
     "parsed": {
      "value": 83.5,
@@ -468,7 +468,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.5 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.5,
@@ -476,35 +476,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.73 (2025 est.)",
    "parsed": {
     "value": 0.73,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "10.5% of GDP (2021)",
     "parsed": {
      "value": 10.5,
@@ -512,7 +512,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "20.2% of national budget (2022 est.)",
     "parsed": {
      "value": 20.2,
@@ -521,7 +521,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "4.09 physicians/1,000 population (2022)",
    "parsed": {
     "value": 4.09,
@@ -529,7 +529,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "3.8 beds/1,000 population (2016 est.)",
    "parsed": {
     "value": 3.8,
@@ -537,15 +537,15 @@
     "year": 2016
    }
   },
-  "Sanitation facility access": {
-   "improved: total": {
+  "sanitation_facility_access": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "29% (2016)",
    "parsed": {
     "value": 29,
@@ -553,7 +553,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "9.51 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -586,7 +586,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.81 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.81,
@@ -595,7 +595,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "11.4% (2025 est.)",
     "parsed": {
@@ -621,7 +621,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "54% (2021 est.)",
    "parsed": {
     "value": 54,
@@ -629,8 +629,8 @@
     "year": 2021
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.1% of GDP (2022 est.)",
     "parsed": {
      "value": 5.1,
@@ -638,7 +638,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "12.7% national budget (2022 est.)",
     "parsed": {
      "value": 12.7,
@@ -647,7 +647,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "21 years (2023 est.)",
     "parsed": {
@@ -674,23 +674,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "soil erosion from overgrazing, deforestation, industrial development, urbanization, and poor farming practices; limited natural freshwater resources; soil salinity from use of poor-quality water, drought, desertification; habitat loss from agricultural clearing; floral extinctions; Great Barrier Reef preservation; overfishing; pollution; invasive species"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Antarctic-Environmental Protection, Antarctic-Marine Living Resources, Antarctic Seals, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Marine Life Conservation, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "generally arid to semiarid; temperate in south and east; tropical in north"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "47.2% (2023 est.)",
     "parsed": {
      "value": 47.2,
@@ -698,13 +698,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 43.1% (2023 est.)"
    },
    "forest": {
@@ -724,8 +724,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "86.6% of total population (2023)",
     "parsed": {
      "value": 86.6,
@@ -733,7 +733,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.27% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.27,
@@ -742,8 +742,8 @@
    },
    "note": "note: data include Christmas Island, Cocos Islands, and Norfolk Island"
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "394.653 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 394653000,
@@ -751,7 +751,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "146.81 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 146810000,
@@ -759,7 +759,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "154.346 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 154346000,
@@ -767,7 +767,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "93.497 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 93497000,
@@ -776,7 +776,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "9.1 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 9.1,
@@ -784,7 +784,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "2,146 kt (2022-2024 est.)",
     "parsed": {
@@ -814,8 +814,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "13.345 million tons (2024 est.)",
     "parsed": {
      "value": 13345000,
@@ -823,7 +823,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "52.9% (2022 est.)",
     "parsed": {
      "value": 52.9,
@@ -832,7 +832,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "2.43 billion cubic meters (2022)",
     "parsed": {
@@ -858,7 +858,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "492 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 492000000000,
@@ -867,76 +867,76 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Commonwealth of Australia"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Australia"
    },
    "etymology": {
     "text": "the name Australia derives from the Latin australis meaning \"southern;\" the Australian landmass was long referred to as \"Terra Australis,\" or the Southern Land"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "federal parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Canberra"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "35 16 S, 149 08 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+11 (16 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins first Sunday in October; ends first Sunday in April"
    },
-   "time zone note": {
+   "time_zone_note": {
     "text": "Australia has six time zones, including Lord Howe Island (UTC+11)"
    },
    "etymology": {
     "text": "the name may derive from the Aboriginal word nganbirra, meaning \"meeting place\""
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "6 states and 2 territories*; Australian Capital Territory*, New South Wales, Northern Territory*, Queensland, South Australia, Tasmania, Victoria, Western Australia",
    "parsed": {
     "value": 6,
     "unit": "states and 2 territories*"
    }
   },
-  "Dependent areas": {
+  "dependent_areas": {
    "text": "Ashmore and Cartier Islands, Christmas Island, Cocos (Keeling) Islands, Coral Sea Islands, Heard Island and McDonald Islands, Jervis Bay, Norfolk Island (7)"
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law system based on the English model"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "approved in a series of referenda from 1898 through 1900 and became law 9 July 1900, effective 1 January 1901"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by Parliament; passage requires approval of a referendum bill by absolute majority vote in both houses of Parliament, approval in a referendum by a majority of voters in at least four states and in the territories, and Royal Assent; proposals that would reduce a state’s representation in either house or change a state’s boundaries require that state’s approval prior to Royal Assent"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen or permanent resident of Australia"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "4 years",
     "parsed": {
      "value": 4,
@@ -944,140 +944,140 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal and compulsory",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Governor General Samantha (Sam) MOSTYN (since 1 July 2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Anthony ALBANESE (since 23 May 2022)"
    },
    "cabinet": {
     "text": "Cabinet nominated by the prime minister from among members of Parliament and sworn in by the governor general"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; governor general appointed by the monarch on the recommendation of the prime minister; following legislative elections, the leader of the majority party or majority coalition is sworn in as prime minister by the governor general"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Representatives"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "150 (all directly elected)",
     "parsed": {
      "value": 150
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "3 years",
     "parsed": {
      "value": 3,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "5/3/2025",
     "parsed": {
      "value": 5,
      "unit": "/3/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Australian Labor Party (ALP) (94); Liberal National coalition (43); Independents (10); Other (3)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "46%",
     "parsed": {
      "value": 46,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "May 2028"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "76 (all directly elected)",
     "parsed": {
      "value": 76
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "partial renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "6 years",
     "parsed": {
      "value": 6,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "5/3/2025",
     "parsed": {
      "value": 5,
      "unit": "/3/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Australian Labor Party (ALP) (16); Liberal (6); The Greens (6); Liberal/Nationals (4); Pauline Hanson's One Nation (3); Liberal National Party of Queensland (2); Other (3)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "56.6%",
     "parsed": {
      "value": 56.6,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "May 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "High Court of Australia (consists of 7 justices, including the chief justice); each of the 6 states, 2 territories, and Norfolk Island has a Supreme Court; the High Court is the final appellate court"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices appointed by the governor-general in council for life with mandatory retirement at age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "subordinate courts: at the federal level: Federal Court; Federal Circuit and Family Court of Australia;  at the state and territory level: Local Court - New South Wales; Magistrates' Courts – Victoria, Queensland, South Australia, Western Australia, Tasmania, Northern Territory, Australian Capital Territory; District Courts – New South Wales, Queensland, South Australia, Western Australia; County Court – Victoria; Family Court – Western Australia; Court of Petty Sessions – Norfolk Island"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Australian Greens Party or The Greens \nAustralian Labor Party or ALP \nAustralia's Voice\nCentre Alliance (formerly known as the Nick Xenophon Team or NXT)\nJacqui Lambie Network or JLN \nKatter's Australian Party (KAP)\nLiberal Party of Australia \nThe Nationals \nPauline Hanson's One Nation or ONP \nUnited Australia Party",
    "note": "note: the Labor Party is Australia’s oldest political party, established federally in 1901; the present Liberal Party was formed in 1944; the Country Party was formed in 1920, renamed the National Country Party in 1975, the National Party of Australia in 1982, and since 2003 has been known as the Nationals; since the general election of 1949, the Liberal Party and the Nationals (under various names) when forming government have done so as a coalition"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Kevin Michael RUDD (since 19 April 2023)"
    },
    "chancery": {
@@ -1090,24 +1090,24 @@
    "telephone": {
     "text": "[1] (202) 797-3000"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 797-3168"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info.us@dfat.gov.au\n\nhttps://usa.embassy.gov.au/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Chicago, Honolulu, Houston, Los Angeles, New York, San Francisco"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d'Affaires Erika OLSON (since January 2025)"
    },
    "embassy": {
     "text": "Moonah Place, Yarralumla, Australian Capital Territory 2600"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "7800 Canberra Place, Washington DC  20512-7800",
     "parsed": {
      "value": 7800,
@@ -1117,42 +1117,42 @@
    "telephone": {
     "text": "[61] (02) 6214-5600"
    },
-   "FAX": {
+   "fax": {
     "text": "[61] (02) 9373-9184"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "AskEmbassyCanberra@state.gov\n\nhttps://au.usembassy.gov/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Melbourne, Perth, Sydney"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB, ANZUS, APEC, ARF, ASEAN (dialogue partner), Australia Group, BIS, C, CD, CP, EAS, EBRD, EITI (implementing country), FAO, FATF, G-20, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IEA, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, NEA, NSG, OECD, OPCW, OSCE (partner), Pacific Alliance (observer), Paris Club, PCA, PIF, SAARC (observer), Quad, SICA (observer), Sparteca, SPC, UN, UNCTAD, UNESCO, UNHCR, UNMISS, UNMIT, UNOOSA, UNRWA, UNTSO, UNWTO, UPU, Wassenaar Arrangement, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO, ZC"
   },
-  "Independence": {
+  "independence": {
    "text": "1 January 1901 (from the federation of UK colonies)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Australia Day (commemorates the arrival of the First Fleet of Australian settlers), 26 January (1788); ANZAC Day (commemorates the anniversary of the landing of troops of the Australian and New Zealand Army Corps during World War I at Gallipoli, Turkey), 25 April (1915)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: blue, with the UK flag in the upper-left quadrant and a large seven-pointed star in the lower-left quadrant; on the right half is a representation of the Southern Cross constellation in white, with one small five-pointed star and four larger seven-pointed stars\n\nmeaning: the largest star is known as the Commonwealth or Federation Star and represents the federation of the Australian colonies in 1901; the star has one point for each of the six original states, plus one representing all of Australia's internal and external territories"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Commonwealth Star (seven-pointed Star of Federation), golden wattle tree (Acacia pycnantha), kangaroo, emu"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "green, gold"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "King George V of the United Kingdom granted the current Commonwealth Coat of Arms to Australia on 19 September 1912; the center of the shield has the symbols of Australia’s six states; the kangaroo and the emu symbolize a nation moving forward, since neither animal can move backward easily; the gold Commonwealth star sits above the shield, with six points representing the Australian states and the seventh representing the territories; the gold and blue in the wreath under the star are the livery, or identifying, colors for the coat of arms; Australia’s floral emblem, the golden wattle, frames the shield"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
@@ -1160,25 +1160,25 @@
    },
    "note": "note: the well-known and much-loved bush ballad \"Waltzing Matilda\" is often referred to as Australia's unofficial national anthem; Australian poet Banjo PATERSON wrote the original lyrics in 1895, and they were first published as sheet music in 1903; since 2012, a Waltzing Matilda Day has been held annually on 6 April, the anniversary of the first performance of the song in 1895"
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "21 (5 cultural, 12 natural, 4 mixed)",
     "parsed": {
      "value": 21
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Great Barrier Reef (n); Greater Blue Mountains Area (n); Fraser Island (n); Gondwana Rainforests (n); Lord Howe Island Group (n); Royal Exhibition Building and Carlton Gardens (c); Shark Bay (n); Sydney Opera House (c); Uluṟu-Kata Tjuṯa National Park (m); Kakadu National Park (m); Murujuga Cultural Landscape (c)"
    },
    "note": "note: includes one site on Heard Island and McDonald Islands"
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income and globally integrated economy; strong mining, manufacturing, and service sectors driving slow but steady growth; net exporter, driven by commodities to East Asian trade partners; weak productivity and aging population straining labor force participation"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$1.635 trillion (2024 est.)",
     "parsed": {
      "value": 1635000000000,
@@ -1186,7 +1186,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$1.611 trillion (2023 est.)",
     "parsed": {
      "value": 1611000000000,
@@ -1194,7 +1194,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$1.558 trillion (2022 est.)",
     "parsed": {
      "value": 1558000000000,
@@ -1204,8 +1204,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "1.4% (2024 est.)",
     "parsed": {
      "value": 1.4,
@@ -1213,7 +1213,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.4% (2023 est.)",
     "parsed": {
      "value": 3.4,
@@ -1221,7 +1221,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "4.2% (2022 est.)",
     "parsed": {
      "value": 4.2,
@@ -1231,8 +1231,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$60,100 (2024 est.)",
     "parsed": {
      "value": 60100,
@@ -1240,7 +1240,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$60,500 (2023 est.)",
     "parsed": {
      "value": 60500,
@@ -1248,7 +1248,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$59,900 (2022 est.)",
     "parsed": {
      "value": 59900,
@@ -1258,7 +1258,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$1.752 trillion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1267,8 +1267,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "3.2% (2024 est.)",
     "parsed": {
      "value": 3.2,
@@ -1276,7 +1276,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "5.6% (2023 est.)",
     "parsed": {
      "value": 5.6,
@@ -1284,7 +1284,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "6.6% (2022 est.)",
     "parsed": {
      "value": 6.6,
@@ -1294,7 +1294,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "2.2% (2024 est.)",
     "parsed": {
@@ -1321,8 +1321,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "51.2% (2024 est.)",
     "parsed": {
      "value": 51.2,
@@ -1330,7 +1330,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "22.2% (2024 est.)",
     "parsed": {
      "value": 22.2,
@@ -1338,7 +1338,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "24.3% (2024 est.)",
     "parsed": {
      "value": 24.3,
@@ -1346,7 +1346,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.1% (2024 est.)",
     "parsed": {
      "value": 0.1,
@@ -1354,7 +1354,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "24.7% (2024 est.)",
     "parsed": {
      "value": 24.7,
@@ -1362,7 +1362,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-22.6% (2024 est.)",
     "parsed": {
      "value": -22.6,
@@ -1372,14 +1372,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "wheat, sugarcane, barley, rapeseed, milk, cotton, sorghum, beef, lentils, grapes (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "mining, industrial and transportation equipment, food processing, chemicals, steel"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "0.5% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1388,7 +1388,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "14.912 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1396,8 +1396,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "4.1% (2024 est.)",
     "parsed": {
      "value": 4.1,
@@ -1405,7 +1405,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "3.7% (2023 est.)",
     "parsed": {
      "value": 3.7,
@@ -1413,7 +1413,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3.8% (2022 est.)",
     "parsed": {
      "value": 3.8,
@@ -1423,7 +1423,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "9.5% (2024 est.)",
     "parsed": {
@@ -1450,8 +1450,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2018": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2018": {
     "text": "34.3 (2018 est.)",
     "parsed": {
      "value": 34.3,
@@ -1460,8 +1460,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "9.9% of household expenditures (2023 est.)",
     "parsed": {
      "value": 9.9,
@@ -1469,7 +1469,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "3.6% of household expenditures (2023 est.)",
     "parsed": {
      "value": 3.6,
@@ -1478,8 +1478,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.8% (2018 est.)",
     "parsed": {
      "value": 2.8,
@@ -1487,7 +1487,7 @@
      "year": 2018
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "26.2% (2018 est.)",
     "parsed": {
      "value": 26.2,
@@ -1497,8 +1497,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "0.1% of GDP (2024 est.)",
     "parsed": {
      "value": 0.1,
@@ -1506,7 +1506,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "0.1% of GDP (2023 est.)",
     "parsed": {
      "value": 0.1,
@@ -1514,7 +1514,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.1% of GDP (2022 est.)",
     "parsed": {
      "value": 0.1,
@@ -1524,7 +1524,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$431.27 billion (2022 est.)",
     "parsed": {
@@ -1543,8 +1543,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2022": {
+  "public_debt": {
+   "public_debt_2022": {
     "text": "58% of GDP (2022 est.)",
     "parsed": {
      "value": 58,
@@ -1554,7 +1554,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "23.6% (of GDP) (2022 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1563,14 +1563,14 @@
     "year": 2022
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$34.402 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$5.186 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$5.707 billion (2022 est.)",
     "parsed": {
      "value": 5707000000,
@@ -1580,8 +1580,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$425.16 billion (2024 est.)",
     "parsed": {
      "value": 425160000000,
@@ -1589,7 +1589,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$448.507 billion (2023 est.)",
     "parsed": {
      "value": 448507000000,
@@ -1597,7 +1597,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$465.99 billion (2022 est.)",
     "parsed": {
      "value": 465990000000,
@@ -1607,16 +1607,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 37%, Japan 16%, S. Korea 6%, India 5%, Taiwan 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "iron ore, coal, natural gas, gold, minerals (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$405.336 billion (2024 est.)",
     "parsed": {
      "value": 405336000000,
@@ -1624,7 +1624,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$389.211 billion (2023 est.)",
     "parsed": {
      "value": 389211000000,
@@ -1632,7 +1632,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$379.981 billion (2022 est.)",
     "parsed": {
      "value": 379981000000,
@@ -1642,16 +1642,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 26%, USA 11%, S. Korea 6%, Japan 6%, Thailand 5% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, cars, trucks, broadcasting equipment, garments (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$60.404 billion (2024 est.)",
     "parsed": {
      "value": 60404000000,
@@ -1659,7 +1659,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$61.703 billion (2023 est.)",
     "parsed": {
      "value": 61703000000,
@@ -1667,7 +1667,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$56.702 billion (2022 est.)",
     "parsed": {
      "value": 56702000000,
@@ -1677,39 +1677,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Australian dollars (AUD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "1.515 (2024 est.)",
     "parsed": {
      "value": 1.515,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "1.505 (2023 est.)",
     "parsed": {
      "value": 1.505,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "1.442 (2022 est.)",
     "parsed": {
      "value": 1.442,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "1.331 (2021 est.)",
     "parsed": {
      "value": 1.331,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "1.453 (2020 est.)",
     "parsed": {
      "value": 1.453,
@@ -1718,9 +1718,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1729,8 +1729,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "108.193 million kW (2023 est.)",
     "parsed": {
      "value": 108193000,
@@ -1746,7 +1746,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "11.455 billion kWh (2023 est.)",
     "parsed": {
      "value": 11455000000,
@@ -1755,8 +1755,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "64.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 64.9,
@@ -1788,7 +1788,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "1.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 1.1,
@@ -1797,7 +1797,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "445.077 million metric tons (2023 est.)",
     "parsed": {
@@ -1830,7 +1830,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "149.472 billion metric tons (2023 est.)",
     "parsed": {
      "value": 149472000000,
@@ -1839,8 +1839,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "386,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 386000,
@@ -1848,7 +1848,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "1.151 million bbl/day (2024 est.)",
     "parsed": {
      "value": 1151000,
@@ -1856,7 +1856,7 @@
      "year": 2024
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "2.446 billion barrels (2021 est.)",
     "parsed": {
      "value": 2446000000,
@@ -1865,7 +1865,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "151.307 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1898,7 +1898,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "3.228 trillion cubic meters (2021 est.)",
     "parsed": {
      "value": 3228000000000,
@@ -1907,8 +1907,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "223.158 million Btu/person (2023 est.)",
     "parsed": {
      "value": 223158000,
@@ -1918,16 +1918,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "5.95 million (2024 est.)",
     "parsed": {
      "value": 5950000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "22 (2024 est.)",
     "parsed": {
      "value": 22,
@@ -1935,15 +1935,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "30.1 million (2024 est.)",
     "parsed": {
      "value": 30100000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "113 (2024 est.)",
     "parsed": {
      "value": 113,
@@ -1951,14 +1951,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "tradition of public broadcasting, but privately owned TV and radio have the biggest audiences; ownership of print and broadcast media is concentrated; Australian Broadcasting Corporation (ABC) runs national and local public radio and TV; other main public broadcaster is the multilingual Special Broadcasting Service (SBS); national commercial TV is dominated by three big free-to-air networks; broadcasters must carry a minimum percentage of Australian-made programs; pay TV via cable, satellite, and IPTV has a strong foothold (2023)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".au"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "97% (2023 est.)",
     "parsed": {
      "value": 97,
@@ -1967,7 +1967,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "9.63 million (2023 est.)",
     "parsed": {
@@ -1975,7 +1975,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "36 (2023 est.)",
     "parsed": {
      "value": 36,
@@ -1984,25 +1984,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "VH"
   },
-  "Airports": {
+  "airports": {
    "text": "2,257 (2025)",
    "parsed": {
     "value": 2257,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "392 (2025)",
    "parsed": {
     "value": 392,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "32,606 km (2022) 3,448 km electrified",
     "parsed": {
@@ -2011,7 +2011,7 @@
      "year": 2022
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "18,007 km (2022) 1.435 mm",
     "parsed": {
      "value": 18007,
@@ -2019,7 +2019,7 @@
      "year": 2022
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "11,914 km (2022) 1.067 mm",
     "parsed": {
      "value": 11914,
@@ -2027,7 +2027,7 @@
      "year": 2022
     }
    },
-   "broad gauge": {
+   "broad_gauge": {
     "text": "2,685 km (2022) 1.600 mm",
     "parsed": {
      "value": 2685,
@@ -2036,7 +2036,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "604 (2023)",
     "parsed": {
@@ -2044,12 +2044,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 2, general cargo 76, oil tanker 6, other 520"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "66 (2024)",
     "parsed": {
      "value": 66,
@@ -2074,30 +2074,30 @@
      "value": 24
     }
    },
-   "very small": {
+   "very_small": {
     "text": "29",
     "parsed": {
      "value": 29
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "38",
     "parsed": {
      "value": 38
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Brisbane, Dampier, Darwin, Fremantle, Geelong, Hobart, Melbourne, Newcastle, Port Adelaide, Port Dalrymple, Port Kembla, Port Lincoln, Sydney"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Australian Defense Force (ADF): Australian Army, Royal Australian Navy, Royal Australian Air Force (2025)",
    "note": "note: the Australian Federal Police (AFP) is an independent agency of the Attorney-General’s Department; the AFP, state, and territorial police forces are responsible for internal security; the Australian Border Force (ABF) is under the Department of Home Affairs"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "2% of GDP (2024 est.)",
     "parsed": {
      "value": 2,
@@ -2105,7 +2105,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "2% of GDP (2023 est.)",
     "parsed": {
      "value": 2,
@@ -2113,7 +2113,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "2% of GDP (2022 est.)",
     "parsed": {
      "value": 2,
@@ -2121,7 +2121,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "2% of GDP (2021 est.)",
     "parsed": {
      "value": 2,
@@ -2129,7 +2129,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "2% of GDP (2020 est.)",
     "parsed": {
      "value": 2,
@@ -2138,14 +2138,14 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 60,000 active ADF personnel (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military's inventory includes a mix of domestically produced and imported Western weapons systems; in recent years, the US has been the largest supplier of arms; the Australian defense industry produces a variety of land and sea weapons platforms; the defense industry also participates in joint development and production ventures with other Western countries, including the US and Canada (2025)",
    "note": "note: in 2023, the Australian defense ministry announced a new strategic review that called for the acquisition of more long-range deterrence capabilities, including missiles, submarines, and cyber tools; in early 2024, Australia announced a 10-year plan to more than double the number of the Navy's major surface combatant ships"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "17 years of age (with parental consent; 18 years of age to deploy) for voluntary military service for men and women; no conscription (abolished 1972) (2025)",
    "note": "note 1: as of July 2024, New Zealanders who are permanent residents and have lived in Australia for at least 12 months could apply to join the ADF; from January 2025, eligible permanent residents from Canada, the UK, and the US were also to be allowed to apply\n\nnote 2: women have served in all roles, including combat arms, since 2013; in 2024, they comprised slightly more than 20% of the military",
    "parsed": {
@@ -2154,39 +2154,39 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "note: the number of Australian military forces varies by mission; since the 1990s, Australia has deployed more than 30,000 personnel on nearly 100 UN peacekeeping and coalition military operations around the World"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the ADF's missions include protecting Australia’s borders and maritime interests, responding to domestic natural disasters, and deploying overseas for humanitarian, peacekeeping, and other security-related missions; in 2024, it established a cyber command; the ADF regularly participates in bi-lateral and multi-lateral exercises with foreign militaries \n\nAustralia has been part of the Australia, New Zealand, and US Security (ANZUS) Treaty since 1951; Australia is also a member of the Five Powers Defense Arrangements (FPDA), a series of mutual assistance agreements reached in 1971 embracing Australia, Malaysia, New Zealand, Singapore, and the UK\n\nAustralia has long-standing bi-lateral defense and security ties to the UK, including defense and security cooperation treaties in 2024 and 2013; the Australia-UK Ministerial Consultations (AUKMIN) is their premier bilateral forum on foreign policy, defense, and security issues \n\nAustralia also has a long-standing military relationship with the US; Australian and US forces first fought together in France in 1918 and have fought together in every major US conflict since; Australia and the US signed an agreement in 2014 that allowed for closer bi-lateral defense and security cooperation, including rotations of US military forces and equipment to Australia; Australian military forces train often with US forces; Australia has Major Non-NATO Ally (MNNA) status with the US, a designation under US law that provides foreign partners with certain benefits in the areas of defense trade and security cooperation \n\nin 2021, Australia, the UK, and the US announced an enhanced trilateral security partnership called “AUKUS” which would build on existing bilateral ties, including deeper integration of defense and security-related science, technology, industrial bases, and supply chains, as well as deeper cooperation on a range of defense and security capabilities (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Australian Space Agency (ASA; established 2018; headquarters opened in 2020) (2025)",
    "note": "note: Australia established a Defense Space Command in 2022"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "Whalers Way Orbital Launch Complex (commercial site, South Australia); Arnhem Space Center (commercial site, Northern Territory); Bown Orbital Spaceport (commercial site, North Queensland) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a history of involvement in space-related activities, including astronomy, rockets, satellites, and space tracking; develops, builds, operates, and tracks satellites, including communications, remote sensing (RS), and navigational, often in partnership with other countries; develops other space technologies, including communications, RS capabilities, and telescopes; encouraging growth in domestic commercial space-industry sector, including satellite launch vehicles; cooperates with a variety of foreign space agencies and industries, including those of China, the ESA, individual ESA member states, India, Japan, New Zealand, South Korea, the UK, and the US; co-leads the Global Earth Observation System of Systems and hosts one of the telescopes for the international Square Kilometer Array radio telescope  (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1960 - built first space-tracking station outside the US\n\n1967 - first domestically built satellite (WRSEA) launched on a US rocket from Australian test range\n\n1981 - commissioned first national satellite system\n\n1996 - first Australian in space on US Space Shuttle\n\n2021 - announced intent to provide a robotic lunar lander for US Artemis project\n\n2022 - launched a US NASA rocket from a commercial launch site; joint Australia-US space surveillance telescope based in Western Australia became operational\n\n2025 - first attempted launch of Australian-designed and -manufactured orbital launch vehicle failed to reach orbit",
    "parsed": {
     "value": 1960
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Islamic State of Iraq and ash-Sham (ISIS)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "120,789 (2024 est.)",
     "parsed": {
@@ -2194,14 +2194,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "185 (2024 est.)",
     "parsed": {
      "value": 185,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "6,922 (2024 est.)",
     "parsed": {
      "value": 6922,

@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Populated for centuries by aboriginal peoples, Puerto Rico was claimed by the Spanish Crown in 1493 after Christopher COLUMBUS' second voyage to the Americas. In 1898, after 400 years of colonial rule that saw the indigenous population nearly exterminated and African slave labor introduced, Puerto Rico was ceded to the US as a result of the Spanish-American War. Puerto Ricans were granted US citizenship in 1917. Popularly elected governors have served since 1948. In 1952, a constitution was enacted that provided for internal self-government. In plebiscites held in 1967, 1993, and 1998, voters chose not to alter the existing political status with the US, but the results of a 2012 vote left open the possibility of American statehood. A referendum held in late 2020 showed a narrow preference for statehood.\n\nEconomic recession on the island has led to a net population loss since about 2005, as large numbers of residents moved to the US mainland. In 2017, Hurricane Maria was the worst storm to hit the island in eight decades, and damage was estimated in the tens of billions of dollars."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Caribbean, island between the Caribbean Sea and the North Atlantic Ocean, east of the Dominican Republic"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "18 15 N, 66 30 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Central America and the Caribbean"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "9,104 sq km",
     "parsed": {
      "value": 9104,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly less than three times the size of Rhode Island"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,22 +49,22 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "501 km",
    "parsed": {
     "value": 501,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -72,20 +72,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical marine, mild; little seasonal temperature variation"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly mountains with coastal plain in north; precipitous mountains to the sea on west coast; sandy beaches along most coastal areas"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Cerro de Punta 1,338 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Caribbean Sea 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "261 m",
     "parsed": {
      "value": 261,
@@ -93,11 +93,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "some copper and nickel; potential for onshore and offshore oil"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "19% (2023 est.)",
     "parsed": {
      "value": 19,
@@ -105,13 +105,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 5.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.8% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 11.6% (2023 est.)"
    },
    "forest": {
@@ -131,7 +131,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "220 sq km (2012)",
    "parsed": {
     "value": 220,
@@ -139,18 +139,18 @@
     "year": 2012
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population clusters tend to be found along the coast, with the largest of these in and around San Juan; an exception is a sizeable population located in the interior of the island immediately south of the capital around Caguas; most of the interior, particularly in the western half of the island, is dominated by the Cordillera Central mountains, where population density is low"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "periodic droughts; hurricanes"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "important location along the Mona Passage, a key shipping lane to the Panama Canal; San Juan is one of the biggest and best natural harbors in the Caribbean; many small rivers and high central mountains ensure land is well-watered; south coast relatively dry; fertile coastal plain belt in north"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "2,984,841 (2025 est.)",
     "parsed": {
@@ -171,7 +171,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Puerto Rican(s) (US citizens)"
    },
@@ -179,37 +179,37 @@
     "text": "Puerto Rican"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "White 75.8%, Black/African American 12.4%, other 8.5% (includes American Indian, Alaskan Native, Native Hawaiian, other Pacific Islander, and others), mixed 3.3% (2010 est.)",
    "note": "note: 99% of the population is Latino"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Spanish, English"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "La Libreta Informativa del Mundo, la fuente indispensable de información básica. (Spanish)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 56%, Protestant 33% (largely Pentecostal), other 2%, atheist 1%, none 7% (2014 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "12.5% (male 191,649/female 184,597)",
     "parsed": {
      "value": 12.5,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "62.6% (male 904,406/female 986,778)",
     "parsed": {
      "value": 62.6,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "24.9% (2024 est.) (male 322,698/female 429,322)",
     "parsed": {
      "value": 24.9,
@@ -218,29 +218,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "60.7 (2025 est.)",
     "parsed": {
      "value": 60.7,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "19.4 (2025 est.)",
     "parsed": {
      "value": 19.4,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "41.2 (2025 est.)",
     "parsed": {
      "value": 41.2,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "2.4 (2025 est.)",
     "parsed": {
      "value": 2.4,
@@ -248,7 +248,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "46.7 years (2025 est.)",
     "parsed": {
@@ -272,7 +272,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "-1.1% (2025 est.)",
    "parsed": {
     "value": -1.1,
@@ -280,7 +280,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "7.78 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.78,
@@ -288,7 +288,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "10.48 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 10.48,
@@ -296,7 +296,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-8.35 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -8.35,
@@ -304,11 +304,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population clusters tend to be found along the coast, with the largest of these in and around San Juan; an exception is a sizeable population located in the interior of the island immediately south of the capital around Caguas; most of the interior, particularly in the western half of the island, is dominated by the Cordillera Central mountains, where population density is low"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "93.6% of total population (2023)",
     "parsed": {
      "value": 93.6,
@@ -316,7 +316,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "-0.12% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": -0.12,
@@ -324,7 +324,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "2.440 million SAN JUAN (capital) (2023)",
    "parsed": {
     "value": 2440000,
@@ -332,36 +332,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.92 male(s)/female",
     "parsed": {
      "value": 0.92,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.75 male(s)/female",
     "parsed": {
      "value": 0.75,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.89 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.89,
@@ -370,7 +370,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "11 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 11,
@@ -378,7 +378,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "5.7 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -402,8 +402,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "82.1 years (2024 est.)",
     "parsed": {
      "value": 82.1,
@@ -426,7 +426,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.27 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.27,
@@ -434,22 +434,22 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.62 (2025 est.)",
    "parsed": {
     "value": 0.62,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: total": {
+  "drinking_water_source": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "3.06 physicians/1,000 population (2018)",
    "parsed": {
     "value": 3.06,
@@ -457,15 +457,15 @@
     "year": 2018
    }
   },
-  "Sanitation facility access": {
-   "improved: total": {
+  "sanitation_facility_access": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "40.9% (2022 est.)",
    "parsed": {
     "value": 40.9,
@@ -473,8 +473,8 @@
     "year": 2022
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.3% of GDP (2024 est.)",
     "parsed": {
      "value": 4.3,
@@ -482,7 +482,7 @@
      "year": 2024
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "16% national budget (2025 est.)",
     "parsed": {
      "value": 16,
@@ -491,8 +491,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "92.4% (2017 est.)",
     "parsed": {
      "value": 92.4,
@@ -517,7 +517,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "17 years (2023 est.)",
     "parsed": {
@@ -544,15 +544,15 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "soil erosion; occasional droughts cause water shortages; industrial pollution"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical marine, mild; little seasonal temperature variation"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "19% (2023 est.)",
     "parsed": {
      "value": 19,
@@ -560,13 +560,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 5.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.8% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 11.6% (2023 est.)"
    },
    "forest": {
@@ -586,8 +586,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "93.6% of total population (2023)",
     "parsed": {
      "value": 93.6,
@@ -595,7 +595,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "-0.12% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": -0.12,
@@ -603,8 +603,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "18.833 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 18833000,
@@ -612,7 +612,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "2.49 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2490000,
@@ -620,7 +620,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "11.801 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 11801000,
@@ -628,7 +628,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "4.542 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 4542000,
@@ -637,8 +637,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "4.171 million tons (2024 est.)",
     "parsed": {
      "value": 4171000.0000000005,
@@ -647,7 +647,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "796 million cubic meters (2022 est.)",
     "parsed": {
@@ -673,7 +673,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "7.1 billion cubic meters (2022)",
    "parsed": {
     "value": 7100000000,
@@ -682,12 +682,12 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Commonwealth of Puerto Rico"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Puerto Rico"
    },
    "abbreviation": {
@@ -697,44 +697,44 @@
     "text": "Christopher COLUMBUS originally named the island San Juan Bautista (Saint John the Baptist) and the capital city and main port Cuidad de Puerto Rico (Rich Port City); over time, the names were shortened and transposed"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "unincorporated organized territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches; note - reference Puerto Rican Federal Relations Act, 2 March 1917, as amended by Public Law 600, 3 July 1950"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "unincorporated organized territory of the US with commonwealth status; policy relations between Puerto Rico and the US conducted under the jurisdiction of the Office of the President"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "San Juan"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "18 28 N, 66 07 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-4 (1 hour ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "Spanish explorer Juan PONCE de Leon named the city in 1511 both for himself and for his name saint, Saint John"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "no first-order administrative divisions as defined by the US government, but 78 municipalities (municipios, singular - municipio) are considered second-order: Adjuntas, Aguada, Aguadilla, Aguas Buenas, Aibonito, Anasco, Arecibo, Arroyo, Barceloneta, Barranquitas, Bayamon, Cabo Rojo, Caguas, Camuy, Canovanas, Carolina, Catano, Cayey, Ceiba, Ciales, Cidra, Coamo, Comerio, Corozal, Culebra, Dorado, Fajardo, Florida, Guanica, Guayama, Guayanilla, Guaynabo, Gurabo, Hatillo, Hormigueros, Humacao, Isabela, Jayuya, Juana Diaz, Juncos, Lajas, Lares, Las Marias, Las Piedras, Loiza, Luquillo, Manati, Maricao, Maunabo, Mayaguez, Moca, Morovis, Naguabo, Naranjito, Orocovis, Patillas, Penuelas, Ponce, Quebradillas, Rincon, Rio Grande, Sabana Grande, Salinas, San German, San Juan, San Lorenzo, San Sebastian, Santa Isabel, Toa Alta, Toa Baja, Trujillo Alto, Utuado, Vega Alta, Vega Baja, Vieques, Villalba, Yabucoa, Yauco"
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system based on the Spanish civil code, within the framework of the US federal system"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1900 (Organic Act, or Foraker Act); latest ratified by referendum 3 March 1952, approved 3 July 1952, effective 25 July 1952"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by a concurrent resolution of at least two-thirds majority by the total Legislative Assembly membership; approval requires at least two-thirds majority vote by the membership of both houses and approval by a majority of voters in a special referendum; if passed by at least three-fourths Assembly vote, the referendum can be held concurrently with the next general election; constitutional articles such as the republican form of government or the bill of rights cannot be amended"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see United States"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "note": "note: residents are US citizens but do not vote in US presidential elections",
    "parsed": {
@@ -742,40 +742,40 @@
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Donald J. TRUMP (since 20 January 2025)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Governor Jenniffer GONZÁLEZ-COLÓN (since 2 January 2025)"
    },
    "cabinet": {
     "text": "Cabinet appointed by governor with the consent of the Legislative Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president and vice president indirectly elected on the same ballot by an Electoral College of electors chosen from each state; president and vice president serve a 4-year term (eligible for a second term); under the US Constitution, residents of Puerto Rico do not vote in elections for US president and vice president, but they can vote in Democratic and Republican party presidential primary elections; governor directly elected by simple-majority popular vote for a 4-year term (no term limits)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "5 November 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: Jenniffer GONZÁLEZ-COLÓN elected governor; percent of vote - Jenniffer GONZÁLEZ-COLÓN (PNP) 39.4%, Juan DALMAU Ramírez (PIP) 32.7%, Jesús Manuel ORTIZ (PPD) 21.1%, Javier JIMÉNEZ (PD) 6.7%, other 0.1%\n\n2020: Pedro PIERLUISI elected governor; percent of vote - Pedro PIERLUISI (PNP) 32.9%, Carlos DELGADO (PPD) 31.6%, Alexandra LUGARO (independent) 14.2%, Juan DALMAU (PIP) 13.7%, other 7.6%",
     "parsed": {
      "value": 2024
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "7 November 2028"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Legislative Assembly (Asamblea Legislativa)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
@@ -784,164 +784,164 @@
    },
    "note": "note: Puerto Rico directly elects 1 member by simple majority vote to serve a 4-year term as a commissioner to the US House of Representatives; the commissioner can vote when serving on a committee and when the House meets as the Committee of the Whole House but not when legislation is submitted for a 'full floor' House vote; election of commissioner last held on 6 November 2018 (next to be held in November 2022)"
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Representatives (Camara de Representantes)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "51 (directly elected)",
     "parsed": {
      "value": 51
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/3/2020",
     "parsed": {
      "value": 11,
      "unit": "/3/2020"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "PPD (26); PNP (21); MVC (2); PIP (1); PD (1)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "19.6%",
     "parsed": {
      "value": 19.6,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2024"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate (Senado)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "30 (directly elected)",
     "parsed": {
      "value": 30
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/3/2020",
     "parsed": {
      "value": 11,
      "unit": "/3/2020"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "PPD (12); NP (10); MVC (2); PD (1); PIP (1); independent (1)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "48.1%",
     "parsed": {
      "value": 48.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2024"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the chief justice and 8 associate justices)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices appointed by the governor and confirmed by majority Senate vote; judges serve until compulsory retirement at age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Appeals; First Instance Court comprised of superior and municipal courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Citizens' Victory Movement (Movimiento Victoria Ciudadana) or MVC\nDemocratic Party of Puerto Rico\nNew Progressive Party or PNP (pro-US statehood)\nPopular Democratic Party or PPD (pro-commonwealth)\nProject Dignity (Projecto Dignidad) or PD\nPuerto Rican Independence Party or PIP (pro-independence)\nRepublican Party of Puerto Rico"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (territory of the US)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (territory of the US with commonwealth status)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "AOSIS (observer), Caricom (observer), Interpol (subbureau), IOC, UNWTO (associate), UPU, WFTU (NGOs)"
   },
-  "Independence": {
+  "independence": {
    "text": "none (territory of the US with commonwealth status)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "US Independence Day, 4 July (1776); Puerto Rico Constitution Day, 25 July (1952)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: five equal horizontal bands of red alternating with white; a blue isosceles triangle based on the left side has a large five-pointed white star in the center\n\nmeaning: the star stands for the country; the three sides of the triangle stand for the executive, legislative, and judicial branches of the government; blue stands for the sky and the coastal waters, red for the blood shed by warriors, and white for liberty, victory, and peace",
    "note": "note: design initially influenced by the US flag, but similar to the Cuban flag, with the colors of the bands and triangle reversed"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Puerto Rican spindalis (bird), coqui (frog)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white, blue"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"The Star-Spangled Banner\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Francis Scott KEY/John Stafford SMITH"
    },
    "history": {
     "text": "official anthem, as a US commonwealth"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (cultural); note - excerpted from the US entry",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "La Fortaleza and San Juan National Historic Site"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "US Caribbean island territorial economy; hit hard by COVID-19 and hurricanes; declining labor force and job growth after a decade of continuous recession; capital-based industry and tourism; high poverty; energy import-dependent"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$141.344 billion (2024 est.)",
     "parsed": {
      "value": 141344000000,
@@ -949,7 +949,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$136.926 billion (2023 est.)",
     "parsed": {
      "value": 136925999999.99998,
@@ -957,7 +957,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$136.247 billion (2022 est.)",
     "parsed": {
      "value": 136247000000.00002,
@@ -967,8 +967,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "3.2% (2024 est.)",
     "parsed": {
      "value": 3.2,
@@ -976,7 +976,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "0.5% (2023 est.)",
     "parsed": {
      "value": 0.5,
@@ -984,7 +984,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "3% (2022 est.)",
     "parsed": {
      "value": 3,
@@ -994,8 +994,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$44,100 (2024 est.)",
     "parsed": {
      "value": 44100,
@@ -1003,7 +1003,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$42,700 (2023 est.)",
     "parsed": {
      "value": 42700,
@@ -1011,7 +1011,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$42,300 (2022 est.)",
     "parsed": {
      "value": 42300,
@@ -1021,7 +1021,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$125.842 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1030,8 +1030,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "4.3% (2022 est.)",
     "parsed": {
      "value": 4.3,
@@ -1039,7 +1039,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "2.4% (2021 est.)",
     "parsed": {
      "value": 2.4,
@@ -1047,7 +1047,7 @@
      "year": 2021
     }
    },
-   "Inflation rate (consumer prices) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "-0.5% (2020 est.)",
     "parsed": {
      "value": -0.5,
@@ -1057,7 +1057,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "0.7% (2024 est.)",
     "parsed": {
@@ -1084,8 +1084,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "76% (2024 est.)",
     "parsed": {
      "value": 76,
@@ -1093,7 +1093,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "8.2% (2024 est.)",
     "parsed": {
      "value": 8.2,
@@ -1101,7 +1101,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "14.6% (2024 est.)",
     "parsed": {
      "value": 14.6,
@@ -1109,7 +1109,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.2% (2024 est.)",
     "parsed": {
      "value": 0.2,
@@ -1117,7 +1117,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "51.9% (2024 est.)",
     "parsed": {
      "value": 51.9,
@@ -1125,7 +1125,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-42.8% (2024 est.)",
     "parsed": {
      "value": -42.8,
@@ -1135,14 +1135,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "milk, plantains, bananas, tomatoes, chicken, oranges, mangoes/guavas, pineapples, eggs, pumpkins/squash (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "pharmaceuticals, electronics, apparel, food products, tourism"
   },
-  "Labor force": {
+  "labor_force": {
    "text": "1.152 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1150,8 +1150,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "5.5% (2024 est.)",
     "parsed": {
      "value": 5.5,
@@ -1159,7 +1159,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "5.8% (2023 est.)",
     "parsed": {
      "value": 5.8,
@@ -1167,7 +1167,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "6% (2022 est.)",
     "parsed": {
      "value": 6,
@@ -1177,7 +1177,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "12.5% (2024 est.)",
     "parsed": {
@@ -1204,7 +1204,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$9.268 billion (2017 est.)",
     "parsed": {
@@ -1222,8 +1222,8 @@
     }
    }
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "50.1% of GDP (2016 est.)",
     "parsed": {
      "value": 50.1,
@@ -1232,8 +1232,8 @@
     }
    }
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$65.368 billion (2024 est.)",
     "parsed": {
      "value": 65367999999.99999,
@@ -1241,7 +1241,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$63.563 billion (2023 est.)",
     "parsed": {
      "value": 63563000000,
@@ -1249,7 +1249,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$59.712 billion (2022 est.)",
     "parsed": {
      "value": 59712000000,
@@ -1259,15 +1259,15 @@
    },
    "note": "note: GDP expenditure basis - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Italy 15%, Netherlands 15%, Belgium 9%, Japan 8%, Germany 8%, Austria 8%, Spain 7%, China 5% (2019)"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "packaged medicines, medical cultures/vaccines, hormones, orthopedic and medical appliances, sulfur compounds (2019)",
    "note": "top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$53.898 billion (2024 est.)",
     "parsed": {
      "value": 53898000000,
@@ -1275,7 +1275,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$56.889 billion (2023 est.)",
     "parsed": {
      "value": 56889000000,
@@ -1283,7 +1283,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$52.15 billion (2022 est.)",
     "parsed": {
      "value": 52150000000,
@@ -1293,19 +1293,19 @@
    },
    "note": "note: GDP expenditure basis - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Ireland 38%, Singapore 9%, Switzerland 8%, South Korea 5% (2019)"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "nitrogen compounds, sulfur compounds, refined petroleum, medical cultures/vaccines, cars (2019)"
   },
-  "Exchange rates": {
+  "exchange_rates": {
    "text": "the US dollar is used"
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1314,8 +1314,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "6.898 million kW (2023 est.)",
     "parsed": {
      "value": 6898000,
@@ -1331,7 +1331,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "1.224 billion kWh (2023 est.)",
     "parsed": {
      "value": 1224000000,
@@ -1340,8 +1340,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "94.6% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 94.6,
@@ -1373,7 +1373,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.1,
@@ -1382,7 +1382,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "1.124 million metric tons (2023 est.)",
     "parsed": {
@@ -1408,8 +1408,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "80,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 80000,
@@ -1418,7 +1418,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "consumption": {
     "text": "2.315 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1444,8 +1444,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "86.286 million Btu/person (2023 est.)",
     "parsed": {
      "value": 86286000,
@@ -1455,16 +1455,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "758,000 (2023 est.)",
     "parsed": {
      "value": 758000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "23 (2023 est.)",
     "parsed": {
      "value": 23,
@@ -1472,15 +1472,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "4.1 million (2024 est.)",
     "parsed": {
      "value": 4099999.9999999995,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "126 (2024 est.)",
     "parsed": {
      "value": 126,
@@ -1488,14 +1488,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "more than 30 TV stations; cable TV subscription services are available; roughly 125 radio stations"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".pr"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "87% (2022 est.)",
     "parsed": {
      "value": 87,
@@ -1504,7 +1504,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "751,000 (2023 est.)",
     "parsed": {
@@ -1512,7 +1512,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "23 (2023 est.)",
     "parsed": {
      "value": 23,
@@ -1521,23 +1521,23 @@
    }
   }
  },
- "Transportation": {
-  "Airports": {
+ "transportation": {
+  "airports": {
    "text": "20 (2025)",
    "parsed": {
     "value": 20,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "40 (2025)",
    "parsed": {
     "value": 40,
     "year": 2025
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "14 (2024)",
     "parsed": {
      "value": 14,
@@ -1562,35 +1562,35 @@
      "value": 4
     }
    },
-   "very small": {
+   "very_small": {
     "text": "7",
     "parsed": {
      "value": 7
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "7",
     "parsed": {
      "value": 7
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Arroyo, Ensenada Honda, Mayaguez, Playa de Guanica, Playa de Guayanilla, Playa de Ponce, San Juan"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Puerto Rico Police; Puerto Rico (US) National Guard (Guardia Nacional de Puerto Rico or GNPR) (2025)",
    "note": "note: the GNPR was created by order of the US Congress in June 1919; the organization traces its lineage and history to Spanish militias created in 1511 and is one of the oldest organizations in the US National Guard system"
   },
-  "Military - note": {
+  "military_note": {
    "text": "defense is the responsibility of the US"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
-   "IDPs": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "idps": {
     "text": "146 (2024 est.)",
     "parsed": {
      "value": 146,

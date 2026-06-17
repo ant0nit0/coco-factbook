@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Austronesian speakers from the Solomon Islands first settled Vanuatu around 2000 B.C. By around 1000, localized chieftain systems began to develop on the islands. Around 1600, Melanesian Chief ROI MATA united some of the islands of modern-day Vanuatu under his rule. In 1606, a Portuguese explorer was the first European to see Vanuatu's Banks Islands and Espiritu Santo, setting up a short-lived settlement on the latter. The next European explorers arrived in the 1760s, and the islands -- then known as the New Hebrides -- were frequented by whalers in the 1800s. European interest in harvesting the islands’ sandalwood trees caused conflict with the inhabitants. In the 1860s, European planters in Australia, Fiji, New Caledonia, and Samoa needed labor and kidnapped almost half the adult males on the islands to work as indentured servants.\n\nWith growing and overlapping interests in the islands, France and the UK agreed that the New Hebrides would be neutral in 1878 and established a joint naval commission in 1887. In 1906, the two countries created the UK-France condominium to jointly administer the islands, with separate laws, police forces, currencies, and education and health systems. The condominium arrangement was dysfunctional, and the UK used France’s initial defeat in World War II to assert greater control over the islands. During the war, the US stationed up to 50,000 soldiers in Vanuatu. In 1945, they withdrew and sold their equipment, leading to the rise of political and religious movements known as \"cargo cults,\" such as the John Frum movement. \n\nThe UK-France condominium was reestablished after World War II. The UK was interested in moving the condominium toward independence in the 1960s, but France was hesitant. Political parties agitating for independence began to form, largely divided along linguistic lines. France eventually relented, and elections were held in 1974, with independence granted to the newly named Vanuatu in 1980 under English-speaking Prime Minister Walter LINI. The Nagriamel Movement, with support from French-speaking landowners, then declared the island of Espiritu Santo independent from Vanuatu, but the short-lived state was dissolved 12 weeks later. Linguistic divisions have lessened over time, but highly fractious political parties have led to weak coalition governments that require support from both Anglophone and Francophone parties. Since 2008, prime ministers have been ousted more than a dozen times through no-confidence motions or temporary procedural issues."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Oceania, group of islands in the South Pacific Ocean, about three-quarters of the way from Hawaii to Australia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "16 00 S, 167 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Oceania"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "12,189 sq km",
     "parsed": {
      "value": 12189,
@@ -38,10 +38,10 @@
    },
    "note": "note: includes more than 80 islands, about 65 of which are inhabited"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than Connecticut"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -50,36 +50,36 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "2,528 km",
    "parsed": {
     "value": 2528,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to the edge of the continental margin",
     "parsed": {
      "value": 200
@@ -87,25 +87,25 @@
    },
    "note": "note: measured from claimed archipelagic baselines"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; moderated by southeast trade winds from May to October; moderate rainfall from November to April; may be affected by cyclones from December to April"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly mountainous islands of volcanic origin; narrow coastal plains"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Tabwemasana 1,877 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Pacific Ocean 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "manganese, hardwood forests, fish"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "15.3% (2023 est.)",
     "parsed": {
      "value": 15.3,
@@ -113,13 +113,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 1.6% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 10.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 3.4% (2023 est.)"
    },
    "forest": {
@@ -139,7 +139,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0 sq km (2022)",
    "parsed": {
     "value": 0,
@@ -147,18 +147,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "three quarters of the population lives in rural areas; the urban populace lives primarily in two cities, Port-Vila and Lugenville; the three largest islands -- Espiritu Santo, Malakula, and Efate -- accommodate over half of the populace"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "tropical cyclones (January to April); volcanic activity; volcanism also causes minor earthquakes; tsunamis \n\nvolcanism: significant volcanic activity with multiple eruptions in recent years; Yasur (361 m), one of the world's most active volcanoes, has experienced continuous activity in recent centuries; other historically active volcanoes include Aoba, Ambrym, Epi, Gaua, Kuwae, Lopevi, Suretamatai, and Traitor's Head"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "a Y-shaped chain of four main islands and 80 smaller islands; several of the islands have active volcanoes, including several underwater volcanoes"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "318,007 (2024 est.)",
     "parsed": {
@@ -179,7 +179,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Ni-Vanuatu (singular and plural)"
    },
@@ -187,32 +187,32 @@
     "text": "Ni-Vanuatu"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Ni-Vanuatu 99%, other 1% (European, Asian, other Melanesian, Polynesian, Micronesian, other) (2020 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "indigenous languages (more than 100) 82.6%, Bislama (official; creole) 14.5%, English (official) 2.1%, French (official) 0.8% (2020 est.)",
    "note": "note: data represent first language spoken for population aged 3 years and above"
   },
-  "Religions": {
+  "religions": {
    "text": "Protestant 39.9% (Presbyterian 27.2%, Seventh Day Adventist 14.8%, Anglican 12%, Churches of Christ 5%, Assemblies of God 4.9%, Neil Thomas Ministry/Inner Life Ministry 3.2%), Roman Catholic 12.1%, Apostolic 2.3%, Church of Jesus Christ 1.8%, customary beliefs (including Jon Frum cargo cult) 3.1%, other 12%, none 1.4%, unspecified 0.1% (2020 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "31.1% (male 50,584/female 48,475)",
     "parsed": {
      "value": 31.1,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "63.8% (male 99,496/female 103,425)",
     "parsed": {
      "value": 63.8,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "5% (2024 est.) (male 7,852/female 8,175)",
     "parsed": {
      "value": 5,
@@ -221,29 +221,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "56.7 (2024 est.)",
     "parsed": {
      "value": 56.7,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "48.8 (2024 est.)",
     "parsed": {
      "value": 48.8,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "7.9 (2024 est.)",
     "parsed": {
      "value": 7.9,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "12.7 (2024 est.)",
     "parsed": {
      "value": 12.7,
@@ -251,7 +251,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "24.9 years (2025 est.)",
     "parsed": {
@@ -275,7 +275,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.51% (2025 est.)",
    "parsed": {
     "value": 1.51,
@@ -283,7 +283,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "20.36 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 20.36,
@@ -291,7 +291,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "4.02 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.02,
@@ -299,7 +299,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-1.24 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -1.24,
@@ -307,11 +307,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "three quarters of the population lives in rural areas; the urban populace lives primarily in two cities, Port-Vila and Lugenville; the three largest islands -- Espiritu Santo, Malakula, and Efate -- accommodate over half of the populace"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "26% of total population (2023)",
     "parsed": {
      "value": 26,
@@ -319,7 +319,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.55% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.55,
@@ -327,7 +327,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "53,000 PORT-VILA (capital) (2018)",
    "parsed": {
     "value": 53000,
@@ -335,36 +335,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.96 male(s)/female",
     "parsed": {
      "value": 0.96,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.96 male(s)/female",
     "parsed": {
      "value": 0.96,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.99 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.99,
@@ -373,7 +373,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "100 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 100,
@@ -381,7 +381,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "13.4 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -405,8 +405,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "75.7 years (2024 est.)",
     "parsed": {
      "value": 75.7,
@@ -429,7 +429,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.46 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.46,
@@ -437,35 +437,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.2 (2025 est.)",
    "parsed": {
     "value": 1.2,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99.2% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 88.6% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 91.3% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.8% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 11.4% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 8.7% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "4.4% of GDP (2021)",
     "parsed": {
      "value": 4.4,
@@ -473,7 +473,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "3.9% of national budget (2022 est.)",
     "parsed": {
      "value": 3.9,
@@ -482,7 +482,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.16 physicians/1,000 population (2019)",
    "parsed": {
     "value": 0.16,
@@ -490,27 +490,27 @@
     "year": 2019
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 94% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 66.9% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 73.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 6% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 33.1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 26.1% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "25.2% (2016)",
    "parsed": {
     "value": 25.2,
@@ -518,7 +518,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "1.6 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -551,7 +551,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -560,7 +560,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "17.8% (2020 est.)",
     "parsed": {
@@ -586,7 +586,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "68.6% (2020 est.)",
    "parsed": {
     "value": 68.6,
@@ -594,8 +594,8 @@
     "year": 2020
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "7.6% of GDP (2023 est.)",
     "parsed": {
      "value": 7.6,
@@ -603,7 +603,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "20.1% national budget (2024 est.)",
     "parsed": {
      "value": 20.1,
@@ -612,8 +612,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "88% (2023 est.)",
     "parsed": {
      "value": 88,
@@ -639,23 +639,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "water pollution; limited potable water; inadequate sanitation; deforestation"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Antarctic-Marine Living Resources, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; moderated by southeast trade winds from May to October; moderate rainfall from November to April; may be affected by cyclones from December to April"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "15.3% (2023 est.)",
     "parsed": {
      "value": 15.3,
@@ -663,13 +663,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 1.6% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 10.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 3.4% (2023 est.)"
    },
    "forest": {
@@ -689,8 +689,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "26% of total population (2023)",
     "parsed": {
      "value": 26,
@@ -698,7 +698,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.55% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.55,
@@ -706,8 +706,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "292,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 292000,
@@ -715,7 +715,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "292,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 292000,
@@ -724,7 +724,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "9.1 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 9.1,
@@ -732,8 +732,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "70,200 tons (2024 est.)",
     "parsed": {
      "value": 70200,
@@ -741,7 +741,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "52.9% (2022 est.)",
     "parsed": {
      "value": 52.9,
@@ -750,7 +750,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "10 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 10000000000,
@@ -759,18 +759,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Vanuatu"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Vanuatu"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Ripablik blong Vanuatu"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Vanuatu"
    },
    "former": {
@@ -780,55 +780,55 @@
     "text": "the name means \"Our land forever\" in several of the Austronesian languages spoken on the islands; the former name, New Hebrides, was given by Captain James COOK in 1774 because he thought they looked similar to the Hebrides islands off the coast of Scotland"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Port-Vila (on Efate)"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "17 44 S, 168 19 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+11 (16 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the local name of Vila is sometimes used alone for the the port town; its meaning is unknown"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "6 provinces; Malampa, Penama, Sanma, Shefa, Tafea, Torba",
    "parsed": {
     "value": 6,
     "unit": "provinces"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of English common law, French law, and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "draft completed August 1979, finalized by constitution conference 19 September 1979, ratified by French and British Governments 23 October 1979, effective 30 July 1980 at independence"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the prime minister or by the Parliament membership; passage requires at least two-thirds majority vote by Parliament in special session with at least three fourths of the membership; passage of amendments affecting the national and official languages, or the electoral and parliamentary system also requires approval in a referendum"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "both parents must be citizens of Vanuatu; in the case of only one parent, it must be the father who is a citizen"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "10 years",
     "parsed": {
      "value": 10,
@@ -836,36 +836,36 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Nikenike VUROBARAVU (since 23 July 2022)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Jotham NAPAT (since 11 February 2025)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by the prime minister, responsible to Parliament"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president indirectly elected by an electoral college consisting of Parliament and presidents of the 6 provinces; national president serves a 5-year term; following legislative elections, the Parliament usually elects the leader of the majority party or majority coalition (who must also be a member of Parliament) as prime minister"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "23 July 2022"
    },
-   "election results": {
+   "election_results": {
     "text": "2022: Nikenike VUROBARAVU elected president in eighth round; electoral college vote - Nikenike VUROBARAVU (VP) 48 votes, Solas MOLISA (VP) 4 votes",
     "parsed": {
      "value": 2022
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2027",
     "parsed": {
      "value": 2027
@@ -873,69 +873,69 @@
    },
    "note": "note: the National Council of Chiefs (Malvatu Mauri) is a formal advisory body of chiefs recognized by the country's constitution; it advises the government on matters of culture and language"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "52 (all directly elected)",
     "parsed": {
      "value": 52
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "1/16/2025",
     "parsed": {
      "value": 1,
      "unit": "/16/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Leaders Party of Vanuatu (LPV) (9); Vanua'aku Pati (VP) (7); Iauko Group (IG) (6); Union of Moderate Parties (UMP) (6); Rural Development Party (RDP) (6); Graon mo Jastis Pati (Land and Justice Party, GJP) (5); Reunification Movement for Change (RMC) (5); Other (8)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "1.9%",
     "parsed": {
      "value": 1.9,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "January 2029"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Court of Appeal (consists of 2 or more judges of the Supreme Court designated by the chief justice); Supreme Court (consists of the chief justice and 6 puisne judges -- 3 local and 3 expatriate)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court chief justice appointed by the president after consultation with the prime minister and the leader of the opposition; other judges appointed by the president on the advice of the Judicial Service Commission, a 4-member advisory body; judges serve until the age of retirement"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Magistrates Courts; Island Courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Iauko Group (Eagle Party) or IG \nLand and Justice Party (Graon mo Jastis Pati or GJP) \nLeaders Party of Vanuatu or LPV \nRural Development Party or RDP \nReunification of Movement for Change or RMC \nUnion of Moderate Parties or UMP\nVanua'aku Pati (Our Land Party) or VP"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Odo TEVI (since 8 September 2017)\nnote - also Permanent Representative to the UN"
    },
    "chancery": {
@@ -948,73 +948,73 @@
    "telephone": {
     "text": "[1] (212) 661-4303"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (212) 422-3427"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "vanunmis@aol.com\n\nhttps://www.un.int/vanuatu/"
    },
    "note": "note: the Vanuatu Permanent Mission to the UN serves as the embassy"
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Ann Marie YASTISHOCK (since 16 April 2024); note - also accredited to the Papua New Guinea and the Solomon Islands, based in Port Moresby, Papua New Guinea"
    },
    "embassy": {
     "text": "Port Vila"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "https://vt.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, ADB, AOSIS, C, FAO, G-77, IBRD, ICAO, ICRM, IDA, IFC, IFRCS, ILO, IMF, IMO, IMSO, IOC, IOM, ITU, ITUC (NGOs), MIGA, NAM, OAS (observer), OIF, OPCW, PIF, Sparteca, SPC, UN, UNCTAD, UNESCO, UNIDO, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "30 July 1980 (from France and the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 30 July (1980)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two equal horizontal bands of red (top) and green with a black isosceles triangle (based on the left side); a black-edged yellow stripe in the shape of a horizontal \"Y\" faces the left side and encloses the triangle; a boar's tusk in the triangle circles two crossed namele fern fronds, all in yellow\n\nmeaning: red stands for unity and the blood of men and boars, green for the richness of the islands, and black for the ni-Vanuatu people; the yellow \"Y\" reflects the islands' layout in the Pacific Ocean and symbolizes the light of the Gospel; the boar's tusk is a symbol of prosperity; the ferns represent peace",
    "note": "note: one of four national flags that reflect the shape of the country in the flag design; the others are Bosnia and Herzegovina, Brazil, and Eritrea"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "boar's tusk with crossed fern fronds"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, black, green, yellow"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Yumi, Yumi, Yumi\" (We, We, We)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Francois Vincent AYSSAV"
    },
    "history": {
     "text": "adopted 1980; the anthem is written in the native Bislama"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (cultural)",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Chief Roi Mata’s Domain"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "lower-middle income Pacific island economy; extremely reliant on subsistence agriculture and tourism; environmentally fragile; struggling post-pandemic and Tropical Cyclone Harold rebound; sizeable inflation; road infrastructure aid from Australia"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$1.039 billion (2024 est.)",
     "parsed": {
      "value": 1038999999.9999999,
@@ -1022,7 +1022,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$999.162 million (2023 est.)",
     "parsed": {
      "value": 999162000,
@@ -1030,7 +1030,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$1.009 billion (2022 est.)",
     "parsed": {
      "value": 1008999999.9999999,
@@ -1040,8 +1040,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "4% (2024 est.)",
     "parsed": {
      "value": 4,
@@ -1049,7 +1049,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "-1% (2023 est.)",
     "parsed": {
      "value": -1,
@@ -1057,7 +1057,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "5.2% (2022 est.)",
     "parsed": {
      "value": 5.2,
@@ -1067,8 +1067,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$3,200 (2024 est.)",
     "parsed": {
      "value": 3200,
@@ -1076,7 +1076,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$3,100 (2023 est.)",
     "parsed": {
      "value": 3100,
@@ -1084,7 +1084,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$3,200 (2022 est.)",
     "parsed": {
      "value": 3200,
@@ -1094,7 +1094,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$1.161 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1103,8 +1103,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2023": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "11.2% (2023 est.)",
     "parsed": {
      "value": 11.2,
@@ -1112,7 +1112,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "6.7% (2022 est.)",
     "parsed": {
      "value": 6.7,
@@ -1120,7 +1120,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "2.3% (2021 est.)",
     "parsed": {
      "value": 2.3,
@@ -1130,7 +1130,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "24.9% (2022 est.)",
     "parsed": {
@@ -1157,8 +1157,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "77.2% (2022 est.)",
     "parsed": {
      "value": 77.2,
@@ -1166,7 +1166,7 @@
      "year": 2022
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "23.9% (2022 est.)",
     "parsed": {
      "value": 23.9,
@@ -1174,7 +1174,7 @@
      "year": 2022
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "38.8% (2022 est.)",
     "parsed": {
      "value": 38.8,
@@ -1182,7 +1182,7 @@
      "year": 2022
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.4% (2022 est.)",
     "parsed": {
      "value": 0.4,
@@ -1190,7 +1190,7 @@
      "year": 2022
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "9.6% (2022 est.)",
     "parsed": {
      "value": 9.6,
@@ -1198,7 +1198,7 @@
      "year": 2022
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-55.5% (2022 est.)",
     "parsed": {
      "value": -55.5,
@@ -1208,14 +1208,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "coconuts, oranges, yams, cabbages, taro, bananas, chillies/peppers, chestnuts, sweet potatoes, cassava (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "food and fish freezing, wood processing, meat canning"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-19.7% (2022 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1224,7 +1224,7 @@
     "year": 2022
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "118,100 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1232,8 +1232,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "5.1% (2024 est.)",
     "parsed": {
      "value": 5.1,
@@ -1241,7 +1241,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "5.1% (2023 est.)",
     "parsed": {
      "value": 5.1,
@@ -1249,7 +1249,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "5.2% (2022 est.)",
     "parsed": {
      "value": 5.2,
@@ -1259,7 +1259,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "11.6% (2024 est.)",
     "parsed": {
@@ -1286,7 +1286,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "15.9% (2019 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1295,8 +1295,8 @@
     "year": 2019
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2019": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2019": {
     "text": "32.3 (2019 est.)",
     "parsed": {
      "value": 32.3,
@@ -1305,8 +1305,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3% (2019 est.)",
     "parsed": {
      "value": 3,
@@ -1314,7 +1314,7 @@
      "year": 2019
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "24.7% (2019 est.)",
     "parsed": {
      "value": 24.7,
@@ -1324,8 +1324,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "12.9% of GDP (2023 est.)",
     "parsed": {
      "value": 12.9,
@@ -1333,7 +1333,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "19.2% of GDP (2022 est.)",
     "parsed": {
      "value": 19.2,
@@ -1341,7 +1341,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "20.3% of GDP (2021 est.)",
     "parsed": {
      "value": 20.3,
@@ -1351,7 +1351,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$386.577 million (2023 est.)",
     "parsed": {
@@ -1370,8 +1370,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2023": {
+  "public_debt": {
+   "public_debt_2023": {
     "text": "71.7% of GDP (2023 est.)",
     "parsed": {
      "value": 71.7,
@@ -1381,7 +1381,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "17.4% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1390,20 +1390,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2022": {
+  "current_account_balance": {
+   "current_account_balance_2022": {
     "text": "-$127.432 million (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$75.451 million (2021 est.)"
    },
-   "Current account balance 2020": {
+   "current_account_balance_2020": {
     "text": "-$57.858 million (2020 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2022": {
+  "exports": {
+   "exports_2022": {
     "text": "$152.087 million (2022 est.)",
     "parsed": {
      "value": 152087000,
@@ -1411,7 +1411,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$82.08 million (2021 est.)",
     "parsed": {
      "value": 82080000,
@@ -1419,7 +1419,7 @@
      "year": 2021
     }
    },
-   "Exports 2020": {
+   "exports_2020": {
     "text": "$132.943 million (2020 est.)",
     "parsed": {
      "value": 132943000.00000001,
@@ -1429,16 +1429,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Thailand 49%, Japan 19%, Cote d'Ivoire 10%, China 7%, USA 3% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "fish, ships, perfume plants, wood, copra (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2022": {
+  "imports": {
+   "imports_2022": {
     "text": "$579.347 million (2022 est.)",
     "parsed": {
      "value": 579347000,
@@ -1446,7 +1446,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$520.391 million (2021 est.)",
     "parsed": {
      "value": 520390999.99999994,
@@ -1454,7 +1454,7 @@
      "year": 2021
     }
    },
-   "Imports 2020": {
+   "imports_2020": {
     "text": "$438.373 million (2020 est.)",
     "parsed": {
      "value": 438373000,
@@ -1464,16 +1464,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 26%, Australia 15%, Angola 11%, Fiji 9%, NZ 8% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, ships, plastic products, poultry, trucks (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$614.65 million (2024 est.)",
     "parsed": {
      "value": 614650000,
@@ -1481,7 +1481,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$643.768 million (2023 est.)",
     "parsed": {
      "value": 643768000,
@@ -1489,7 +1489,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$638.537 million (2022 est.)",
     "parsed": {
      "value": 638537000,
@@ -1499,8 +1499,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$299.746 million (2023 est.)",
     "parsed": {
      "value": 299746000,
@@ -1510,39 +1510,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "vatu (VUV) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "119.167 (2024 est.)",
     "parsed": {
      "value": 119.167,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "119.112 (2023 est.)",
     "parsed": {
      "value": 119.112,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "115.354 (2022 est.)",
     "parsed": {
      "value": 115.354,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "109.452 (2021 est.)",
     "parsed": {
      "value": 109.452,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "115.38 (2020 est.)",
     "parsed": {
      "value": 115.38,
@@ -1551,9 +1551,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "70% (2022 est.)",
     "parsed": {
      "value": 70,
@@ -1561,14 +1561,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "97%",
     "parsed": {
      "value": 97,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "60.7%",
     "parsed": {
      "value": 60.7,
@@ -1576,8 +1576,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "39,000 kW (2023 est.)",
     "parsed": {
      "value": 39000,
@@ -1593,7 +1593,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "5.264 million kWh (2023 est.)",
     "parsed": {
      "value": 5264000,
@@ -1602,8 +1602,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "74.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 74.9,
@@ -1635,7 +1635,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.1,
@@ -1644,8 +1644,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "2,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 2000,
@@ -1654,8 +1654,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "12.934 million Btu/person (2023 est.)",
     "parsed": {
      "value": 12934000,
@@ -1665,16 +1665,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "3,000 (2022 est.)",
     "parsed": {
      "value": 3000,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "1 (2022 est.)",
     "parsed": {
      "value": 1,
@@ -1682,15 +1682,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "256,000 (2022 est.)",
     "parsed": {
      "value": 256000,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "78 (2022 est.)",
     "parsed": {
      "value": 78,
@@ -1698,7 +1698,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "1 state-owned TV station; multi-channel pay TV available; state-owned Radio Vanuatu has 2 radio stations; 2 privately owned radio broadcasters; multiple international broadcasts available (2023)",
    "parsed": {
     "value": 1,
@@ -1706,11 +1706,11 @@
     "year": 2023
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".vu"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "46% (2023 est.)",
     "parsed": {
      "value": 46,
@@ -1719,7 +1719,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "4,000 (2022 est.)",
     "parsed": {
@@ -1727,7 +1727,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "1 (2022 est.)",
     "parsed": {
      "value": 1,
@@ -1736,18 +1736,18 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "YJ"
   },
-  "Airports": {
+  "airports": {
    "text": "31 (2025)",
    "parsed": {
     "value": 31,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "338 (2023)",
     "parsed": {
@@ -1755,12 +1755,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 11, container ship 3, general cargo 101, other 223"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "3 (2024)",
     "parsed": {
      "value": 3,
@@ -1785,35 +1785,35 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Forari Bay, Luganville, Port Vila"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "no regular military forces; Vanuatu Police Force (VPF)",
    "note": "note: the VPF includes the paramilitary Vanuatu Mobile Force (VMF) and Police Maritime Wing (VMW); the VMF has external security responsibilities"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the separate British and French police forces were unified in 1980 as the New Hebrides Constabulary, which was commanded by Ni-Vanuatu officers while retaining some British and French officers as advisors; the Constabulary was subsequently renamed the Vanuatu Police Force later in 1980\n\nthe Vanuatu Mobile Force has received training and other support from Australia, China, France, New Zealand, and the US\n\nVanuatu has a \"shiprider\" agreement with the US, which allows local maritime law enforcement officers to embark on US Coast Guard (USCG) and US Navy (USN) vessels, including to board and search vessels suspected of violating laws or regulations within Vanuatu's designated exclusive economic zone (EEZ) or on the high seas; \"shiprider\" agreements also enable USCG personnel and USN vessels with embarked USCG law enforcement personnel to work with host nations to protect critical regional resources (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
-   "IDPs": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "idps": {
     "text": "2,336 (2024 est.)",
     "parsed": {
      "value": 2336,
@@ -1821,8 +1821,8 @@
     }
    }
   },
-  "Trafficking in persons": {
-   "tier rating": {
+  "trafficking_in_persons": {
+   "tier_rating": {
     "text": "Tier 2 Watch List — Vanuatu does not fully meet the minimum standards for the elimination of trafficking, but the government has devoted sufficient resources to a written plan that, if implemented, would constitute significant efforts to meet the minimum standards; therefore, Vanuatu was granted a waiver per the Trafficking Victims Protection Act from an otherwise required downgrade to Tier 3 and remained on Tier 2 Watch List for the third consecutive year; for more details, go to: https://www.state.gov/reports/2025-trafficking-in-persons-report/vanuatu/"
    }
   }

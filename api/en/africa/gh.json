@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Ghana is a multiethnic country rich in natural resources and is one of the most stable and democratic countries in West Africa. Ghana has been inhabited for at least several thousand years, but little is known about its early inhabitants. By the 12th century, the gold trade started to boom in Bono (Bonoman) state in what is today southern Ghana, and it became the genesis of the Akan people's power and wealth in the region. Beginning in the 15th century, the Portuguese, followed by other European powers, arrived and competed for trading rights. Numerous kingdoms and empires emerged in the area, among the most powerful were the Kingdom of Dagbon in the north and the Asante (Ashanti) Empire in the south. By the mid-18th century, Asante was a highly organized state with immense wealth; it provided enslaved people for the Atlantic slave trade, and in return received firearms that facilitated its territorial expansion. The Asante resisted increasing British influence in the coastal areas, engaging in a series of wars during the 19th century before ultimately falling under British control. Formed from the merger of the British colony of the Gold Coast and the Togoland trust territory, Ghana in 1957 became the first Sub-Saharan country in colonial Africa to gain its independence, with Kwame NKRUMAH as its first leader.\n\nGhana endured a series of coups before Lt. Jerry RAWLINGS took power in 1981 and banned political parties. After approving a new constitution and restoring multiparty politics in 1992, RAWLINGS won presidential elections in 1992 and 1996 but was constitutionally prevented from running for a third term in 2000. John KUFUOR of the opposition New Patriotic Party (NPP) succeeded him and was reelected in 2004. John Atta MILLS of the National Democratic Congress won the 2008 presidential election and took over as head of state. MILLS died in 2012 and was constitutionally succeeded by his vice president, John Dramani MAHAMA, who subsequently won the 2012 presidential election. In 2016, Nana Addo Dankwa AKUFO-ADDO of the NPP defeated MAHAMA, marking the third time that Ghana’s presidency had changed parties since the return to democracy. AKUFO-ADDO was reelected in 2020. In recent years, Ghana has taken an active role in promoting regional stability and is highly integrated in international affairs."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Western Africa, bordering the Gulf of Guinea, between Cote d'Ivoire and Togo"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "8 00 N, 2 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "238,533 sq km",
     "parsed": {
      "value": 238533,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than Oregon"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "2,420 km",
     "parsed": {
@@ -48,40 +48,40 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Burkina Faso 602 km; Cote d'Ivoire 720 km; Togo 1098 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "539 km",
    "parsed": {
     "value": 539,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -89,20 +89,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; warm and comparatively dry along southeast coast; hot and humid in southwest; hot and dry in north"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly low plains with dissected plateau in south-central area"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Mount Afadjato 885 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "190 m",
     "parsed": {
      "value": 190,
@@ -110,11 +110,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "gold, timber, industrial diamonds, bauxite, manganese, fish, rubber, hydropower, petroleum, silver, salt, limestone"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "55.4% (2023 est.)",
     "parsed": {
      "value": 55.4,
@@ -122,13 +122,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 20.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 11.9% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 22.8% (2023 est.)"
    },
    "forest": {
@@ -148,7 +148,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "360 sq km (2013)",
    "parsed": {
     "value": 360,
@@ -156,26 +156,26 @@
     "year": 2013
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Volta river mouth (shared with Burkina Faso [s]) - 1,600 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Volta (410,991 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population is concentrated in the southern half of the country, with the highest concentrations on or near the Atlantic coast, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "dry, dusty, northeastern harmattan winds from January to March; droughts"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "Lake Volta is the world's largest artificial lake (manmade reservoir) by surface area (8,482 sq km; 3,275 sq mi); the lake was created after the Akosombo Dam was completed in 1965"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "35,336,133 (2025 est.)",
     "parsed": {
@@ -196,7 +196,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Ghanaian(s)"
    },
@@ -204,32 +204,32 @@
     "text": "Ghanaian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Akan 45.7%, Mole-Dagbani 18.5%, Ewe 12.8%, Ga-Dangme 7.1%, Gurma 6.4%, Guan 3.2%, Grusi 2.7%, Mande 2%, other 1.6% (2021 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "Asante 16%, Ewe 14%, Fante 11.6%, Boron (Brong) 4.9%, Dagomba 4.4%, Dangme 4.2%, Dagarte (Dagaba) 3.9%, Kokomba 3.5%, Akyem 3.2%, Ga 3.1%, other 31.2% (2010 est.)",
    "note": "note: English is the official language"
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 71.3% (Pentecostal/Charismatic 31.6%, Protestant 17.4%, Catholic 10%, other 12.3%), Muslim 19.9%, traditionalist 3.2%, other 4.5%, none 1.1% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "37.4% (male 6,527,386/female 6,400,245)",
     "parsed": {
      "value": 37.4,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "58.2% (male 9,690,498/female 10,444,197)",
     "parsed": {
      "value": 58.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "4.4% (2024 est.) (male 684,189/female 842,577)",
     "parsed": {
      "value": 4.4,
@@ -238,29 +238,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "70.8 (2025 est.)",
     "parsed": {
      "value": 70.8,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "63.2 (2025 est.)",
     "parsed": {
      "value": 63.2,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "7.6 (2025 est.)",
     "parsed": {
      "value": 7.6,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "13.1 (2025 est.)",
     "parsed": {
      "value": 13.1,
@@ -268,7 +268,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "21.6 years (2025 est.)",
     "parsed": {
@@ -292,7 +292,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "2.12% (2025 est.)",
    "parsed": {
     "value": 2.12,
@@ -300,7 +300,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "27.09 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 27.09,
@@ -308,7 +308,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "5.73 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 5.73,
@@ -316,7 +316,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.15 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.15,
@@ -324,11 +324,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population is concentrated in the southern half of the country, with the highest concentrations on or near the Atlantic coast, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "59.2% of total population (2023)",
     "parsed": {
      "value": 59.2,
@@ -336,7 +336,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.06% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.06,
@@ -344,7 +344,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "3.768 million Kumasi, 2.660 million ACCRA (capital), 1.078 million Sekondi Takoradi (2023)",
    "parsed": {
     "value": 3768000,
@@ -352,36 +352,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.93 male(s)/female",
     "parsed": {
      "value": 0.93,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.81 male(s)/female",
     "parsed": {
      "value": 0.81,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.96 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.96,
@@ -390,7 +390,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "22.1 years (2022 est.)",
    "note": "note: data represents median age at first birth among women 25-49",
    "parsed": {
@@ -399,7 +399,7 @@
     "year": 2022
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "234 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 234,
@@ -407,7 +407,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "30.5 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -431,8 +431,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "70.1 years (2024 est.)",
     "parsed": {
      "value": 70.1,
@@ -455,7 +455,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "3.51 children born/woman (2025 est.)",
    "parsed": {
     "value": 3.51,
@@ -463,35 +463,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.73 (2025 est.)",
    "parsed": {
     "value": 1.73,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 98.4% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 74.1% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 88.4% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.6% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 25.9% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 11.6% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "4.2% of GDP (2021)",
     "parsed": {
      "value": 4.2,
@@ -499,7 +499,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "7.4% of national budget (2022 est.)",
     "parsed": {
      "value": 7.4,
@@ -508,7 +508,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.27 physicians/1,000 population (2023)",
    "parsed": {
     "value": 0.27,
@@ -516,7 +516,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "0.7 beds/1,000 population (2015 est.)",
    "parsed": {
     "value": 0.7,
@@ -524,27 +524,27 @@
     "year": 2015
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 85.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 55.3% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 73.1% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 14.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 44.7% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 26.9% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "10.9% (2016)",
    "parsed": {
     "value": 10.9,
@@ -552,7 +552,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "1.59 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -585,7 +585,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.61 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.61,
@@ -594,7 +594,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "2.8% (2025 est.)",
     "parsed": {
@@ -620,7 +620,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "12% (2022 est.)",
    "parsed": {
     "value": 12,
@@ -628,7 +628,7 @@
     "year": 2022
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "53.4% (2022 est.)",
    "parsed": {
     "value": 53.4,
@@ -636,8 +636,8 @@
     "year": 2022
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "3.3% (2022)",
     "parsed": {
      "value": 3.3,
@@ -645,7 +645,7 @@
      "year": 2022
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "16.1% (2022)",
     "parsed": {
      "value": 16.1,
@@ -653,7 +653,7 @@
      "year": 2022
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "2.4% (2022)",
     "parsed": {
      "value": 2.4,
@@ -662,8 +662,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "2.9% of GDP (2022 est.)",
     "parsed": {
      "value": 2.9,
@@ -671,7 +671,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "13.2% national budget (2022 est.)",
     "parsed": {
      "value": 13.2,
@@ -680,8 +680,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "76.5% (2021 est.)",
     "parsed": {
      "value": 76.5,
@@ -706,7 +706,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "12 years (2022 est.)",
     "parsed": {
@@ -733,23 +733,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "drought in north; deforestation; overgrazing; soil erosion; poaching and habitat destruction; water pollution; inadequate potable water"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Protocol, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Marine Life Conservation"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; warm and comparatively dry along southeast coast; hot and humid in southwest; hot and dry in north"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "55.4% (2023 est.)",
     "parsed": {
      "value": 55.4,
@@ -757,13 +757,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 20.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 11.9% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 22.8% (2023 est.)"
    },
    "forest": {
@@ -783,8 +783,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "59.2% of total population (2023)",
     "parsed": {
      "value": 59.2,
@@ -792,7 +792,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.06% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.06,
@@ -800,8 +800,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "20.822 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 20822000,
@@ -809,7 +809,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "107,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 107000,
@@ -817,7 +817,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "13.349 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 13349000,
@@ -825,7 +825,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "7.366 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 7366000,
@@ -834,7 +834,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "43.4 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 43.4,
@@ -842,7 +842,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "164.9 kt (2022-2024 est.)",
     "parsed": {
@@ -872,8 +872,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "3.538 million tons (2024 est.)",
     "parsed": {
      "value": 3538000,
@@ -881,7 +881,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "13.3% (2022 est.)",
     "parsed": {
      "value": 13.3,
@@ -890,7 +890,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "299.6 million cubic meters (2022 est.)",
     "parsed": {
@@ -916,7 +916,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "56.2 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 56200000000,
@@ -925,12 +925,12 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Ghana"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Ghana"
    },
    "former": {
@@ -940,55 +940,55 @@
     "text": "named for a tribal chieftain who ruled a large part of the region prior to the 13th century, even though his territory was northwest of modern-day Ghana; the former name, Gold Coast, came from the gold that Portuguese explorers discovered in the region in the late 15th century"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Accra"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "5 33 N, 0 13 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC 0 (5 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name derives from the Akan word nkran, meaning \"ant,\" and may refer to the nickname local forest dwellers gave to the Nigerian tribes who settled in the area in the 16th century"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "16 regions; Ahafo, Ashanti, Bono, Bono East, Central, Eastern, Greater Accra, North East, Northern, Oti, Savannah, Upper East, Upper West, Volta, Western, Western North",
    "parsed": {
     "value": 16,
     "unit": "regions"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of English common law and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest drafted 31 March 1992, approved and promulgated 28 April 1992, entered into force 7 January 1993"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by Parliament; consideration requires prior referral to the Council of State, a body of prominent citizens who advise the president of the republic; passage of amendments to \"entrenched\" constitutional articles (including those on national sovereignty, fundamental rights and freedoms, the structure and authorities of the branches of government, and amendment procedures) requires approval in a referendum by at least 40% participation of eligible voters and at least 75% of votes cast, followed by at least two-thirds majority vote in Parliament, and assent of the president; amendments to non-entrenched articles do not require referenda"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent or grandparent must be a citizen of Ghana"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -996,103 +996,103 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President John Dramani MAHAMA (since 7 January 2025)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President John Dramani MAHAMA (since 7 January 2025)"
    },
    "cabinet": {
     "text": "Council of Ministers; nominated by the president, approved by Parliament"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president and vice president directly elected on the same ballot by absolute-majority popular vote in 2 rounds, if needed, for a 4-year term (eligible for a second term); the president is both chief of state and head of government"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "7 December 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: John Dramani MAHAMA elected president in the first round; percent of vote- John Dramani MAHAMA (NDC) 56.5%, Mahamudu BAWUMIA (NPC) 41%, other 2.5% \n\n2020: Nana Addo Dankwa AKUFO-ADDO reelected president in the first round; percent of vote - Nana Addo Dankwa AKUFO-ADDO (NPP) 51.3%, John Dramani MAHAMA (NDC) 47.4%, other 1.3% (2020)",
     "parsed": {
      "value": 2024,
      "year": 2020
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "7 December 2028"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "276 (all directly elected)",
     "parsed": {
      "value": 276
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "12/7/2024",
     "parsed": {
      "value": 12,
      "unit": "/7/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "National Democratic Congress (NDC) (183); New Patriotic Party (NPP) (88); Other (4)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "14.5%",
     "parsed": {
      "value": 14.5,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "December 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the chief justice and 13 justices)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "chief justice appointed by the president in consultation with the Council of State (a small advisory body of prominent citizens) and with the approval of Parliament; other justices appointed by the president on the advice of the Judicial Council (an 18-member independent body of judicial, military and police officials, and presidential nominees) and on the advice of the Council of State; justices can retire at age 60, with compulsory retirement at age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Appeal; High Court; Circuit Court; District Court; regional tribunals"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "All Peoples Congress or APC \nConvention People's Party or CPP \nGhana Freedom Party or GFP \nGhana Union Movement or GUM \nGreat Consolidated Popular Party or GCPP \nLiberal Party of Ghana or LPG \nNational Democratic Congress or NDC \nNational Democratic Party or NDP \nNew Patriotic Party or NPP \nPeople's National Convention or PNC \nProgressive People's Party or PPP \nUnited Front Party or UFP \nUnited Progressive Party or UPP"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Victor Emmanuel SMITH (since 19 September 2025)"
    },
    "chancery": {
@@ -1105,24 +1105,24 @@
    "telephone": {
     "text": "[1] (202) 686-4520"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 686-4527"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info.washington@mfa.gov.gh\n\nhttps://washington.mfa.gov.gh/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Rolf OLSON (since 29 May 2025)"
    },
    "embassy": {
     "text": "No. 24, Fourth Circular Road, Cantonments, Accra, P.O. Box 2288, Accra"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2020 Accra Place, Washington DC  20521-2020",
     "parsed": {
      "value": 2020,
@@ -1132,58 +1132,58 @@
    "telephone": {
     "text": "[233] (0) 30-274-1000"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ACSAccra@state.gov\n\nhttps://gh.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, ATMIS, AU, C, ECOWAS, EITI (compliant country), FAO, G-24, G-77, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, MINURSO, MONUSCO, NAM, OAS (observer), OIF, OPCW, UN, UNAMID, UNCTAD, UNESCO, UNHCR, UNHRC, UNIDO, UNIFIL, UNISFA, UNMIL, UNMISS, UNOCI, UNOOSA, UNSOM, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "6 March 1957 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 6 March (1957)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal horizontal bands of red (top), yellow, and green, with a large five-pointed black star centered in the yellow band\n\nmeaning: red stands for the blood shed for independence, yellow for the country's mineral wealth, and green for its forests and natural wealth; the black star is said to be the lodestar of African freedom\n\nhistory: uses the colors of the Pan-African movement",
    "note": "note: similar to the flag of Bolivia, which has a coat of arms centered in the yellow band"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "black star, golden eagle"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, yellow, green, black"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Bless Our Homeland Ghana\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown/Philip GBEHO"
    },
    "history": {
     "text": "music adopted 1957, lyrics adopted 1966; the lyrics were changed twice, in 1960 when a republic was declared and after a 1966 coup"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "2 (both cultural)",
     "parsed": {
      "value": 2
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Forts and Castles, Volta, Greater Accra, Central and Western Regions; Asante Traditional Buildings"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "West African lower-middle income economy; major gold, oil and cocoa exporter; macroeconomic challenges following nearly four decades of sustained growth; recent progress in debt restructuring, fiscal reforms, financial stability, and curbing runaway inflation under 2023-26 IMF credit facility program"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$243.124 billion (2024 est.)",
     "parsed": {
      "value": 243124000000,
@@ -1191,7 +1191,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$230.046 billion (2023 est.)",
     "parsed": {
      "value": 230046000000,
@@ -1199,7 +1199,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$223.043 billion (2022 est.)",
     "parsed": {
      "value": 223043000000,
@@ -1209,8 +1209,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "5.7% (2024 est.)",
     "parsed": {
      "value": 5.7,
@@ -1218,7 +1218,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.1% (2023 est.)",
     "parsed": {
      "value": 3.1,
@@ -1226,7 +1226,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "3.8% (2022 est.)",
     "parsed": {
      "value": 3.8,
@@ -1236,8 +1236,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$7,100 (2024 est.)",
     "parsed": {
      "value": 7100,
@@ -1245,7 +1245,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$6,800 (2023 est.)",
     "parsed": {
      "value": 6800,
@@ -1253,7 +1253,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$6,700 (2022 est.)",
     "parsed": {
      "value": 6700,
@@ -1263,7 +1263,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$82.825 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1272,8 +1272,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "22.8% (2024 est.)",
     "parsed": {
      "value": 22.8,
@@ -1281,7 +1281,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "38.1% (2023 est.)",
     "parsed": {
      "value": 38.1,
@@ -1289,7 +1289,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "31.3% (2022 est.)",
     "parsed": {
      "value": 31.3,
@@ -1299,7 +1299,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "20.7% (2024 est.)",
     "parsed": {
@@ -1326,8 +1326,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "84.1% (2024 est.)",
     "parsed": {
      "value": 84.1,
@@ -1335,7 +1335,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "4.8% (2024 est.)",
     "parsed": {
      "value": 4.8,
@@ -1343,7 +1343,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "9.8% (2024 est.)",
     "parsed": {
      "value": 9.8,
@@ -1351,7 +1351,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.2% (2024 est.)",
     "parsed": {
      "value": 0.2,
@@ -1359,7 +1359,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "35.3% (2024 est.)",
     "parsed": {
      "value": 35.3,
@@ -1367,7 +1367,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-34.1% (2024 est.)",
     "parsed": {
      "value": -34.1,
@@ -1377,14 +1377,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "cassava, yams, plantains, maize, oil palm fruit, taro, rice, oranges, pineapples, cocoa beans (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "mining, lumbering, light manufacturing, aluminum smelting, food processing, cement, small commercial ship building, petroleum"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "7.1% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1393,7 +1393,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "13.928 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1401,8 +1401,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "3.1% (2024 est.)",
     "parsed": {
      "value": 3.1,
@@ -1410,7 +1410,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "3.1% (2023 est.)",
     "parsed": {
      "value": 3.1,
@@ -1418,7 +1418,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3.1% (2022 est.)",
     "parsed": {
      "value": 3.1,
@@ -1428,7 +1428,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "5.4% (2024 est.)",
     "parsed": {
@@ -1455,7 +1455,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "23.4% (2016 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1464,8 +1464,8 @@
     "year": 2016
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2016": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2016": {
     "text": "43.5 (2016 est.)",
     "parsed": {
      "value": 43.5,
@@ -1474,8 +1474,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "39.1% of household expenditures (2023 est.)",
     "parsed": {
      "value": 39.1,
@@ -1483,7 +1483,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "0.4% of household expenditures (2023 est.)",
     "parsed": {
      "value": 0.4,
@@ -1492,8 +1492,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "1.6% (2016 est.)",
     "parsed": {
      "value": 1.6,
@@ -1501,7 +1501,7 @@
      "year": 2016
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "32.2% (2016 est.)",
     "parsed": {
      "value": 32.2,
@@ -1511,8 +1511,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "3% of GDP (2023 est.)",
     "parsed": {
      "value": 3,
@@ -1520,7 +1520,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "2.8% of GDP (2022 est.)",
     "parsed": {
      "value": 2.8,
@@ -1528,7 +1528,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "2.4% of GDP (2021 est.)",
     "parsed": {
      "value": 2.4,
@@ -1538,7 +1538,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$11.684 billion (2022 est.)",
     "parsed": {
@@ -1557,8 +1557,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "73.4% of GDP (2016 est.)",
     "parsed": {
      "value": 73.4,
@@ -1567,7 +1567,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "12.3% (of GDP) (2022 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1576,8 +1576,8 @@
     "year": 2022
    }
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "$1.407 billion (2023 est.)",
     "parsed": {
      "value": 1407000000,
@@ -1585,16 +1585,16 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$1.741 billion (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$2.541 billion (2021 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$25.365 billion (2023 est.)",
     "parsed": {
      "value": 25365000000,
@@ -1602,7 +1602,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$25.52 billion (2022 est.)",
     "parsed": {
      "value": 25520000000,
@@ -1610,7 +1610,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$23.901 billion (2021 est.)",
     "parsed": {
      "value": 23901000000,
@@ -1620,16 +1620,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Switzerland 24%, UAE 18%, India 8%, South Africa 7%, China 7% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "gold, crude petroleum, cocoa beans, manganese ore, cocoa paste (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$26.024 billion (2023 est.)",
     "parsed": {
      "value": 26024000000,
@@ -1637,7 +1637,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$26.329 billion (2022 est.)",
     "parsed": {
      "value": 26329000000,
@@ -1645,7 +1645,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$25.967 billion (2021 est.)",
     "parsed": {
      "value": 25967000000,
@@ -1655,16 +1655,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 30%, Netherlands 8%, India 5%, USA 5%, Russia 5% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, cars, plastics, plastic products, footwear (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2023": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$3.624 billion (2023 est.)",
     "parsed": {
      "value": 3624000000,
@@ -1672,7 +1672,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$5.205 billion (2022 est.)",
     "parsed": {
      "value": 5205000000,
@@ -1680,7 +1680,7 @@
      "year": 2022
     }
    },
-   "Reserves of foreign exchange and gold 2021": {
+   "reserves_of_foreign_exchange_and_gold_2021": {
     "text": "$9.917 billion (2021 est.)",
     "parsed": {
      "value": 9917000000,
@@ -1690,8 +1690,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$29.241 billion (2023 est.)",
     "parsed": {
      "value": 29241000000,
@@ -1701,39 +1701,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "cedis (GHC) per US dollar -"
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "11.02 (2023 est.)",
     "parsed": {
      "value": 11.02,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "8.272 (2022 est.)",
     "parsed": {
      "value": 8.272,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "5.806 (2021 est.)",
     "parsed": {
      "value": 5.806,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "5.596 (2020 est.)",
     "parsed": {
      "value": 5.596,
      "year": 2020
     }
    },
-   "Exchange rates 2019": {
+   "exchange_rates_2019": {
     "text": "5.217 (2019 est.)",
     "parsed": {
      "value": 5.217,
@@ -1742,9 +1742,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "85.1% (2022 est.)",
     "parsed": {
      "value": 85.1,
@@ -1752,14 +1752,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "95%",
     "parsed": {
      "value": 95,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "71.6%",
     "parsed": {
      "value": 71.6,
@@ -1767,8 +1767,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "5.519 million kW (2023 est.)",
     "parsed": {
      "value": 5519000,
@@ -1800,7 +1800,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "2.796 billion kWh (2023 est.)",
     "parsed": {
      "value": 2796000000,
@@ -1809,8 +1809,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "61.5% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 61.5,
@@ -1834,7 +1834,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.1,
@@ -1843,7 +1843,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "51,000 metric tons (2023 est.)",
     "parsed": {
@@ -1869,8 +1869,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "176,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 176000,
@@ -1878,7 +1878,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "96,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 96000,
@@ -1886,7 +1886,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "660 million barrels (2021 est.)",
     "parsed": {
      "value": 660000000,
@@ -1895,7 +1895,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "3.116 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1920,7 +1920,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "22.653 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 22653000000,
@@ -1929,8 +1929,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "10.493 million Btu/person (2023 est.)",
     "parsed": {
      "value": 10493000,
@@ -1940,28 +1940,28 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "269,000 (2024 est.)",
     "parsed": {
      "value": 269000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2024 est.) less than 1"
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "39.1 million (2024 est.)",
     "parsed": {
      "value": 39100000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "114 (2024 est.)",
     "parsed": {
      "value": 114,
@@ -1969,14 +1969,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-owned TV station, 2 state-owned radio networks; several privately owned TV stations and a large number of privately owned radio stations; transmissions of multiple international broadcasters are accessible; several cable and satellite TV subscription services are obtainable"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".gh"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "70% (2023 est.)",
     "parsed": {
      "value": 70,
@@ -1985,7 +1985,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "223,000 (2023 est.)",
     "parsed": {
@@ -1993,7 +1993,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "1 (2023 est.)",
     "parsed": {
      "value": 1,
@@ -2002,29 +2002,29 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "9G",
    "parsed": {
     "value": 9,
     "unit": "G"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "11 (2025)",
    "parsed": {
     "value": 11,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "7 (2025)",
    "parsed": {
     "value": 7,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "947 km (2022)",
     "parsed": {
@@ -2033,7 +2033,7 @@
      "year": 2022
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "947 km (2022) 1.067-m gauge",
     "parsed": {
      "value": 947,
@@ -2042,7 +2042,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "52 (2023)",
     "parsed": {
@@ -2050,12 +2050,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 8, oil tanker 3, other 41"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "4 (2024)",
     "parsed": {
      "value": 4,
@@ -2080,30 +2080,30 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "3",
     "parsed": {
      "value": 3
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Saltpond, Sekondi, Takoradi, Tema"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Ghana Armed Forces (GAF): Army, Air Force, Ghana Navy\n\nMinistry of Interior: Ghana Police Service (2025)",
    "note": "note: the GAF also has a Medical Service/Corps"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.4% of GDP (2024 est.)",
     "parsed": {
      "value": 0.4,
@@ -2111,7 +2111,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.4% of GDP (2023 est.)",
     "parsed": {
      "value": 0.4,
@@ -2119,7 +2119,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.4% of GDP (2022 est.)",
     "parsed": {
      "value": 0.4,
@@ -2127,7 +2127,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "0.5% of GDP (2021 est.)",
     "parsed": {
      "value": 0.5,
@@ -2135,7 +2135,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "0.4% of GDP (2020 est.)",
     "parsed": {
      "value": 0.4,
@@ -2144,14 +2144,14 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "estimated 15-20,000 active Armed Forces (2025)",
    "note": "note: over the past decade, Ghana has sought to increase the size of the GAF, particularly the Army, which has added a number of new units"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military's inventory is a mix of older (mostly Soviet-era) and some newer armaments from such suppliers as China, Japan, Jordan, Türkiye, the UK, and the US; the government has committed to an increase in funding for equipment acquisitions, including armor, mechanized, and special forces capabilities for the Army, light attack aircraft for the Air Force, and more modern coastal patrol vessels for the Navy (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-27 years of age for voluntary military service; no conscription (2025)",
    "note": "note: as of 2024, women comprised approximately 15% of the military; Ghanaian women first began serving in the late 1950s",
    "parsed": {
@@ -2159,7 +2159,7 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "875 Lebanon (UNIFIL); 725 (plus about 275 police) South Sudan (UNMISS); 670 Sudan (UNISFA) (2025)",
    "note": "note: since sending a contingent of troops to the Congo in 1960, the military has been a regular contributor to African- and UN-sponsored peacekeeping missions",
    "parsed": {
@@ -2168,19 +2168,19 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the military’s primary missions are border defense, assisting with internal security, peacekeeping, and protecting the country’s territorial waters, particularly its offshore oil and gas infrastructure; it has benefited from cooperation with foreign partners, such as the UK and the US, and experience gained from participation in multiple international peacekeeping missions\n \nin recent years, Ghana has expanded the Army and reinforced its presence in the northern part of the country to shore up porous borders, interdict smuggling routes, and counter threats from the terrorist organization Jama’at Nasr al-Islam wal Muslimin (JNIM), a coalition of al-Qa'ida linked militant groups which has a considerable presence in Burkina Faso and has conducted attacks in Cote d'Ivoire and Togo; Ghana has also made efforts to increase the Navy's capabilities to protect its maritime claims and counter threats such as piracy and illegal fishing (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Ghana Space Science and Technology Institute (GSSTI; established 2011) (2025)",
    "note": "note: the GSSTI is eventually slated to become the Ghana Space Agency"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has nascent space program focused on Earth observation, space science education, and telecommunications; seeks to exploit remote sensing (RS) technology for agriculture, natural-resource management, weather forecasting, and national security; relies on foreign imagery for analysis but seeks to develop its own RS satellite capabilities; has established cooperative relationships with China, Japan, and a number of regional states, particularly South Africa; working with Egypt, Kenya, Nigeria, Sudan, and Uganda on a satellite to monitor climate changes in the African continent; member of the African Space Agency; partner in the Square Kilometer Array radio telescope (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "2017 - first satellite (GhanaSat-1), a technology demonstration/remote sensing nanosatellite built by a Gabonese university with assistance from Japan and released from the International Space Station; established Ghana Radio Astronomy Observatory\n\n2024 - released a national space policy",
    "parsed": {
     "value": 2017,
@@ -2188,8 +2188,8 @@
    }
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "17,334 (2024 est.)",
     "parsed": {
@@ -2197,7 +2197,7 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "4,937 (2024 est.)",
     "parsed": {
      "value": 4937,

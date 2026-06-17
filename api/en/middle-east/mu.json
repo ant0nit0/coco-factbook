@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The inhabitants of the area of present-day Oman have long prospered from Indian Ocean trade. In the late 18th century, the nascent sultanate in Muscat signed the first in a series of friendship treaties with Britain. Over time, Oman's dependence on British political and military advisors increased, although the sultanate never became a British colony. In 1970, QABOOS bin Said Al Said overthrew his father and ruled as sultan for the next five decades. His extensive modernization program opened the country to the outside world. He prioritized strategic ties to the UK and US, and his moderate, independent foreign policy allowed Oman to maintain good relations with its neighbors and avoid external entanglements.\n\nIn 2011, the popular uprisings that swept the Middle East and North Africa inspired demonstrations in Oman that called for more jobs and economic benefits and an end to corruption. In response, QABOOS implemented economic and political reforms such as granting Oman’s legislative body more power and authorizing direct elections for its lower house. Additionally, the sultan increased unemployment benefits and issued a royal directive mandating a national public- and private-sector job creation plan. As part of the government's efforts to decentralize authority and allow greater citizen participation in local governance, Oman successfully conducted its first municipal council elections in 2012. QABOOS, Oman's longest reigning monarch, died in 2020. His cousin, HAYTHAM bin Tariq Al Said, former Minister of Heritage and Culture, was sworn in as Oman's new sultan the same day."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Middle East, bordering the Arabian Sea, Gulf of Oman, and Persian Gulf, between Yemen and the UAE"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "21 00 N, 57 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Middle East"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "309,500 sq km",
     "parsed": {
      "value": 309500,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "twice the size of Georgia"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "1,561 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Saudi Arabia 658 km; UAE 609 km; Yemen 294 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "2,092 km",
    "parsed": {
     "value": 2092,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -82,20 +82,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "dry desert; hot, humid along coast; hot, dry interior; strong southwest summer monsoon (May to September) in far south"
   },
-  "Terrain": {
+  "terrain": {
    "text": "central desert plain, rugged mountains in north and south"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Jabal Shams 3,004 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Arabian Sea 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "310 m",
     "parsed": {
      "value": 310,
@@ -103,11 +103,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "petroleum, copper, asbestos, some marble, limestone, chromium, gypsum, natural gas"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "4.8% (2023 est.)",
     "parsed": {
      "value": 4.8,
@@ -115,13 +115,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 4.4% (2023 est.)"
    },
    "forest": {
@@ -141,7 +141,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "1,162 sq km (2022)",
    "parsed": {
     "value": 1162,
@@ -149,21 +149,21 @@
     "year": 2022
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Arabian Aquifer System"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the vast majority of the population is located in and around the Al Hagar Mountains in the north; another smaller cluster is found around the city of Salalah in the far south; most of the country remains sparsely populated"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "summer winds often raise large sandstorms and dust storms in interior; periodic droughts"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "consists of Oman proper and two northern exclaves, Musandam and Al Madhah; the former is a peninsula that occupies a strategic location adjacent to the Strait of Hormuz"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "3,969,824 (2025 est.)",
     "parsed": {
@@ -184,7 +184,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Omani(s)"
    },
@@ -192,37 +192,37 @@
     "text": "Omani"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Arab, Baluchi, South Asian (Indian, Pakistani, Sri Lankan, Bangladeshi), African"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Arabic (official), English, Baluchi, Swahili, Urdu, Indian dialects"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "كتاب حقائق العالم، المصدر الذي لا يمكن الاستغناء عنه للمعلومات الأساسية (Arabic)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim 85.9%, Christian 6.4%, Hindu 5.7%, other and unaffiliated 2% (2020 est.)",
    "note": "note: Omani citizens represent approximately 56.4% of the population and are overwhelming Muslim (Ibadhi and Sunni sects each constitute about 45% and Shia about 5%); Christians, Hindus, and Buddhists account for roughly 5% of Omani citizens"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "29.8% (male 594,909/female 566,682)",
     "parsed": {
      "value": 29.8,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "66.2% (male 1,428,141/female 1,155,438)",
     "parsed": {
      "value": 66.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "4% (2024 est.) (male 73,076/female 83,746)",
     "parsed": {
      "value": 4,
@@ -231,29 +231,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "50.8 (2025 est.)",
     "parsed": {
      "value": 50.8,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "44.6 (2025 est.)",
     "parsed": {
      "value": 44.6,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "6.2 (2025 est.)",
     "parsed": {
      "value": 6.2,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "16.2 (2025 est.)",
     "parsed": {
      "value": 16.2,
@@ -261,7 +261,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "27.5 years (2025 est.)",
     "parsed": {
@@ -285,7 +285,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.7% (2025 est.)",
    "parsed": {
     "value": 1.7,
@@ -293,7 +293,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "20.65 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 20.65,
@@ -301,7 +301,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "3.17 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 3.17,
@@ -309,7 +309,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.49 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.49,
@@ -317,11 +317,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the vast majority of the population is located in and around the Al Hagar Mountains in the north; another smaller cluster is found around the city of Salalah in the far south; most of the country remains sparsely populated"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "88.4% of total population (2023)",
     "parsed": {
      "value": 88.4,
@@ -329,7 +329,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.32% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.32,
@@ -337,7 +337,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "1.650 million MUSCAT (capital) (2023)",
    "parsed": {
     "value": 1650000,
@@ -345,36 +345,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.24 male(s)/female",
     "parsed": {
      "value": 1.24,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.87 male(s)/female",
     "parsed": {
      "value": 0.87,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.16 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.16,
@@ -383,7 +383,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "13 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 13,
@@ -391,7 +391,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "13.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -415,8 +415,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "77.4 years (2024 est.)",
     "parsed": {
      "value": 77.4,
@@ -439,7 +439,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.61 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.61,
@@ -447,35 +447,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.27 (2025 est.)",
    "parsed": {
     "value": 1.27,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 94.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 76.3% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 92.4% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 5.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 23.7% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 7.6% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "4.4% of GDP (2021)",
     "parsed": {
      "value": 4.4,
@@ -483,7 +483,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "8.3% of national budget (2022 est.)",
     "parsed": {
      "value": 8.3,
@@ -492,7 +492,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.99 physicians/1,000 population (2022)",
    "parsed": {
     "value": 1.99,
@@ -500,7 +500,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "1.2 beds/1,000 population (2020 est.)",
    "parsed": {
     "value": 1.2,
@@ -508,27 +508,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "27% (2016)",
    "parsed": {
     "value": 27,
@@ -536,7 +536,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "0.47 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -569,7 +569,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -578,7 +578,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "11.6% (2025 est.)",
     "parsed": {
@@ -604,7 +604,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "11.2% (2017 est.)",
    "parsed": {
     "value": 11.2,
@@ -612,7 +612,7 @@
     "year": 2017
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "55.8% (2020 est.)",
    "parsed": {
     "value": 55.8,
@@ -620,8 +620,8 @@
     "year": 2020
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.3% of GDP (2022 est.)",
     "parsed": {
      "value": 4.3,
@@ -629,7 +629,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "14.2% national budget (2022 est.)",
     "parsed": {
      "value": 14.2,
@@ -638,8 +638,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "97.3% (2022 est.)",
     "parsed": {
      "value": 97.3,
@@ -664,7 +664,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "13 years (2021 est.)",
     "parsed": {
@@ -691,23 +691,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "limited natural freshwater resources; high levels of soil and water salinity in the coastal plains; beach pollution from oil spills; industrial effluents in the water table and aquifers; desertification due to high winds driving desert sand into arable lands"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Ozone Layer Protection, Ship Pollution, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "dry desert; hot, humid along coast; hot, dry interior; strong southwest summer monsoon (May to September) in far south"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "4.8% (2023 est.)",
     "parsed": {
      "value": 4.8,
@@ -715,13 +715,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 4.4% (2023 est.)"
    },
    "forest": {
@@ -741,8 +741,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "88.4% of total population (2023)",
     "parsed": {
      "value": 88.4,
@@ -750,7 +750,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.32% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.32,
@@ -758,8 +758,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "84.073 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 84073000,
@@ -767,7 +767,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "661,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 661000,
@@ -775,7 +775,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "28.611 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 28611000,
@@ -783,7 +783,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "54.8 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 54800000,
@@ -792,7 +792,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "34.9 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 34.9,
@@ -800,7 +800,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "673.6 kt (2022-2024 est.)",
     "parsed": {
@@ -830,8 +830,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "3.308 million tons (2024 est.)",
     "parsed": {
      "value": 3308000,
@@ -839,7 +839,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "13.9% (2022 est.)",
     "parsed": {
      "value": 13.9,
@@ -848,7 +848,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "130 million cubic meters (2022 est.)",
     "parsed": {
@@ -874,7 +874,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "1.4 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 1400000000,
@@ -883,18 +883,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Sultanate of Oman"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Oman"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Saltanat Uman"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Uman"
    },
    "former": {
@@ -904,59 +904,59 @@
     "text": "the origin of the name is uncertain, but it may date back at least 2,000 years, with  an \"Omana\" mentioned by Pliny the Elder (1st century A.D.) and an \"Omanon\" by Ptolemy (2nd century A.D.); it is said to derive from Oman ben Ibrahim al Khalil (Oman ben Kahtan), who founded the state"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "absolute monarchy"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Muscat"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "23 37 N, 58 35 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+4 (9 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name derives from the Arabic name for the city, Masqat, which is said to mean \"hidden\" and refers to the range of hills that isolate the port city from the rest of the country"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "11 governorates (muhafazat, singular - muhafaza); Ad Dakhiliyah, Al Buraymi, Al Wusta, Az Zahirah, Janub al Batinah (Al Batinah South), Janub ash Sharqiyah (Ash Sharqiyah South), Masqat (Muscat), Musandam, Shamal al Batinah (Al Batinah North), Shamal ash Sharqiyah (Ash Sharqiyah North), Zufar (Dhofar)",
    "parsed": {
     "value": 11,
     "unit": "governorates"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of Anglo-Saxon law and Islamic law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "promulgated by royal decree 6 November 1996 (the Basic Law of the Sultanate of Oman serves as the constitution); amended by royal decree in 2011"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "promulgated by the sultan or proposed by the Council of Oman and drafted by a technical committee as stipulated by royal decree and then promulgated through royal decree"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "the father must be a citizen of Oman"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "unknown"
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "21 years of age; universal",
    "note": "note: members of the military and security forces by law cannot vote",
    "parsed": {
@@ -964,11 +964,11 @@
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "Sultan and Prime Minister HAITHAM bin Tarik Al Said (since 11 January 2020)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Sultan and Prime Minister HAITHAM bin Tarik Al Said (since 11 January 2020)"
    },
    "cabinet": {
@@ -976,109 +976,109 @@
    },
    "note": "note: the monarch is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Majles"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "Shura Council (Majles A'Shura)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "90 (all directly elected)",
     "parsed": {
      "value": 90
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "other systems"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/1/2023",
     "parsed": {
      "value": 11,
      "unit": "/1/2023"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "0%",
     "parsed": {
      "value": 0,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2027"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "State Council (Majles Addawla)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "87 (all appointed)",
     "parsed": {
      "value": 87
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "10/29/2023",
     "parsed": {
      "value": 10,
      "unit": "/29/2023"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "20.9%",
     "parsed": {
      "value": 20.9,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2027"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of 5 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judges nominated by the 9-member Supreme Judicial Council (chaired by the monarch) and appointed by the monarch; judges appointed for life"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Courts of Appeal; Administrative Court; Courts of First Instance; sharia courts; magistrates' courts; military courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "note: organized political parties are banned in Oman, and loyalties tend to form around tribal affiliations"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Talal Sulaiman AL-RAHBI (since 24 July 2025)"
    },
    "chancery": {
@@ -1091,21 +1091,21 @@
    "telephone": {
     "text": "[1] (202) 387-1980"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 745-4933"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "washington@fm.gov.om\n\nEmbassy of the Sultanate of Oman, Washington, USA - FM.gov.om"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Ana ESCROGIMA (since 4 December 2023)"
    },
    "embassy": {
     "text": "P.C. 115, Madinat Al Sultan Qaboos, Muscat"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "6220 Muscat Place, Washington DC  20521",
     "parsed": {
      "value": 6220,
@@ -1115,64 +1115,64 @@
    "telephone": {
     "text": "[968] 2464-3400"
    },
-   "FAX": {
+   "fax": {
     "text": "[968] 2464-3740"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ConsularMuscat@state.gov\n\nhttps://om.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ABEDA, AFESD, AMF, CAEU, FAO, G-77, GCC, IAEA, IBRD, ICAO, ICC (NGOs), IDA, IDB, IFAD, IFC, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IPU, ISO, ITSO, ITU, LAS, MIGA, NAM, OIC, OPCW, UN, UNCTAD, UNESCO, UNIDO, UNOOSA, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "1650 (expulsion of the Portuguese)",
    "parsed": {
     "value": 1650
    }
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "National Day, 18 November",
    "note": "note: celebrates Oman's independence from Portugal in 1650 and the birthday of Sultan QABOOS bin Said al Said, who reigned from 1970 to 2020"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal horizontal bands of white (top), red, and green, with a vertical red band on the left side; the national emblem (a khanjar dagger in its sheath on top of crossed swords in scabbards) in white is centered near the top of the vertical band\n\nmeaning: white stands for peace and prosperity, red for battles against foreign invaders, and green for the Jebel al Akhdar (Green Mountains) and fertility"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "khanjar dagger on top of two crossed swords"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white, green"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Nashid as-Salaam as-Sultani\" (The Sultan's Anthem)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Rashid bin Uzayyiz al KHUSAIDI/James Frederick MILLS, arranged by Bernard EBBINGHAUS"
    },
    "history": {
     "text": "adopted 1932; new lyrics written after QABOOS bin Said al Said came to power in 1970; first performed by the band of the HMS Hawkins as a salute to the Sultan during a 1932 visit to Muscat; the ship's bandmaster did the arrangement"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "5 (all cultural)",
     "parsed": {
      "value": 5
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Bahla Fort; Archaeological Sites of Bat; Land of Frankincense; Aflaj Irrigation Systems of Oman; Ancient Qalhat"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, oil-based economy; large welfare system; growing government debt; citizenship-based labor force growth policy; US free trade agreement; diversifying portfolio; high female labor force participation"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$193.591 billion (2024 est.)",
     "parsed": {
      "value": 193591000000,
@@ -1180,7 +1180,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$190.403 billion (2023 est.)",
     "parsed": {
      "value": 190403000000,
@@ -1188,7 +1188,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$188.169 billion (2022 est.)",
     "parsed": {
      "value": 188169000000,
@@ -1198,8 +1198,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "1.7% (2024 est.)",
     "parsed": {
      "value": 1.7,
@@ -1207,7 +1207,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "1.2% (2023 est.)",
     "parsed": {
      "value": 1.2,
@@ -1215,7 +1215,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "8% (2022 est.)",
     "parsed": {
      "value": 8,
@@ -1225,8 +1225,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$36,700 (2024 est.)",
     "parsed": {
      "value": 36700,
@@ -1234,7 +1234,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$37,700 (2023 est.)",
     "parsed": {
      "value": 37700,
@@ -1242,7 +1242,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$39,800 (2022 est.)",
     "parsed": {
      "value": 39800,
@@ -1252,7 +1252,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$106.943 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1261,8 +1261,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2023": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "1% (2023 est.)",
     "parsed": {
      "value": 1,
@@ -1270,7 +1270,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "2.5% (2022 est.)",
     "parsed": {
      "value": 2.5,
@@ -1278,7 +1278,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "1.7% (2021 est.)",
     "parsed": {
      "value": 1.7,
@@ -1288,7 +1288,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "2.6% (2024 est.)",
     "parsed": {
@@ -1315,8 +1315,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "37.8% (2023 est.)",
     "parsed": {
      "value": 37.8,
@@ -1324,7 +1324,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "19.1% (2023 est.)",
     "parsed": {
      "value": 19.1,
@@ -1332,7 +1332,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "24.3% (2023 est.)",
     "parsed": {
      "value": 24.3,
@@ -1340,7 +1340,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "2.4% (2023 est.)",
     "parsed": {
      "value": 2.4,
@@ -1348,7 +1348,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "61.1% (2023 est.)",
     "parsed": {
      "value": 61.1,
@@ -1356,7 +1356,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-44.8% (2023 est.)",
     "parsed": {
      "value": -44.8,
@@ -1366,14 +1366,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "vegetables, dates, milk, tomatoes, sorghum, chillies/peppers, goat milk, cucumbers/gherkins, cantaloupes/melons, cabbages (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "crude oil production and refining, natural and liquefied natural gas production; construction, cement, copper, steel, chemicals, optic fiber"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "0.2% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1382,7 +1382,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "2.696 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1390,8 +1390,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "3.2% (2024 est.)",
     "parsed": {
      "value": 3.2,
@@ -1399,7 +1399,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "3.2% (2023 est.)",
     "parsed": {
      "value": 3.2,
@@ -1407,7 +1407,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3.3% (2022 est.)",
     "parsed": {
      "value": 3.3,
@@ -1417,7 +1417,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "13.9% (2024 est.)",
     "parsed": {
@@ -1444,8 +1444,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "18.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 18.7,
@@ -1453,7 +1453,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "0.1% of household expenditures (2023 est.)",
     "parsed": {
      "value": 0.1,
@@ -1462,8 +1462,8 @@
     }
    }
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "0% of GDP (2023 est.)",
     "parsed": {
      "value": 0,
@@ -1471,7 +1471,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0% of GDP (2022 est.)",
     "parsed": {
      "value": 0,
@@ -1479,7 +1479,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "0% of GDP (2021 est.)",
     "parsed": {
      "value": 0,
@@ -1489,7 +1489,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$29.334 billion (2018 est.)",
     "parsed": {
@@ -1507,8 +1507,8 @@
     }
    }
   },
-  "Public debt": {
-   "Public debt 2017": {
+  "public_debt": {
+   "public_debt_2017": {
     "text": "46.9% of GDP (2017 est.)",
     "parsed": {
      "value": 46.9,
@@ -1518,8 +1518,8 @@
    },
    "note": "note: excludes indebtedness of state-owned enterprises"
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "$2.638 billion (2023 est.)",
     "parsed": {
      "value": 2638000000,
@@ -1527,7 +1527,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$4.362 billion (2022 est.)",
     "parsed": {
      "value": 4362000000,
@@ -1535,13 +1535,13 @@
      "year": 2022
     }
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$4.836 billion (2021 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$64.749 billion (2023 est.)",
     "parsed": {
      "value": 64748999999.99999,
@@ -1549,7 +1549,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$69.483 billion (2022 est.)",
     "parsed": {
      "value": 69483000000,
@@ -1557,7 +1557,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$46.572 billion (2021 est.)",
     "parsed": {
      "value": 46572000000,
@@ -1567,16 +1567,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 43%, India 6%, Saudi Arabia 5%, UAE 5%, South Africa 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "crude petroleum, refined petroleum, natural gas, semi-finished iron, fertilizers (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$47.412 billion (2023 est.)",
     "parsed": {
      "value": 47412000000,
@@ -1584,7 +1584,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$46.682 billion (2022 est.)",
     "parsed": {
      "value": 46682000000,
@@ -1592,7 +1592,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$37.216 billion (2021 est.)",
     "parsed": {
      "value": 37216000000,
@@ -1602,16 +1602,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "UAE 25%, Saudi Arabia 12%, India 8%, China 7%, Qatar 5% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, cars, crude petroleum, iron ore, iron pipes (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$18.287 billion (2024 est.)",
     "parsed": {
      "value": 18287000000,
@@ -1619,7 +1619,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$17.455 billion (2023 est.)",
     "parsed": {
      "value": 17455000000,
@@ -1627,7 +1627,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$17.606 billion (2022 est.)",
     "parsed": {
      "value": 17606000000,
@@ -1637,39 +1637,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Omani rials (OMR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.384 (2024 est.)",
     "parsed": {
      "value": 0.384,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.384 (2023 est.)",
     "parsed": {
      "value": 0.384,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.384 (2022 est.)",
     "parsed": {
      "value": 0.384,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.384 (2021 est.)",
     "parsed": {
      "value": 0.384,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.384 (2020 est.)",
     "parsed": {
      "value": 0.384,
@@ -1678,9 +1678,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1689,8 +1689,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "11.589 million kW (2023 est.)",
     "parsed": {
      "value": 11589000,
@@ -1706,7 +1706,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "4.267 billion kWh (2023 est.)",
     "parsed": {
      "value": 4267000000.0000005,
@@ -1715,8 +1715,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "96% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 96,
@@ -1741,7 +1741,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "82,000 metric tons (2023 est.)",
     "parsed": {
@@ -1767,8 +1767,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "1.056 million bbl/day (2023 est.)",
     "parsed": {
      "value": 1056000,
@@ -1776,7 +1776,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "218,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 218000,
@@ -1784,7 +1784,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "5.373 billion barrels (2021 est.)",
     "parsed": {
      "value": 5373000000,
@@ -1793,7 +1793,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "41.726 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1826,7 +1826,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "651.287 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 651287000000,
@@ -1835,8 +1835,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "296.586 million Btu/person (2023 est.)",
     "parsed": {
      "value": 296586000,
@@ -1846,16 +1846,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "579,000 (2023 est.)",
     "parsed": {
      "value": 579000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "11 (2023 est.)",
     "parsed": {
      "value": 11,
@@ -1863,15 +1863,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "6.35 million (2024 est.)",
     "parsed": {
      "value": 6350000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "121 (2024 est.)",
     "parsed": {
      "value": 121,
@@ -1879,7 +1879,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "1 state-run TV broadcaster; TV stations transmitting from Saudi Arabia, the UAE, Iran, and Yemen available via satellite TV; state-run radio operates multiple stations; first private radio station began operating in 2007, and several additional stations now operating (2019)",
    "parsed": {
     "value": 1,
@@ -1887,11 +1887,11 @@
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".om"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "95% (2024 est.)",
     "parsed": {
      "value": 95,
@@ -1900,7 +1900,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "562,000 (2023 est.)",
     "parsed": {
@@ -1908,7 +1908,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "11 (2023 est.)",
     "parsed": {
      "value": 11,
@@ -1917,25 +1917,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "A4O"
   },
-  "Airports": {
+  "airports": {
    "text": "37 (2025)",
    "parsed": {
     "value": 37,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "20 (2025)",
    "parsed": {
     "value": 20,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "57 (2023)",
     "parsed": {
@@ -1943,12 +1943,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 11, other 46"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "7 (2024)",
     "parsed": {
      "value": 7,
@@ -1973,30 +1973,30 @@
      "value": 4
     }
    },
-   "very small": {
+   "very_small": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "6",
     "parsed": {
      "value": 6
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Duqm, Khawr Khasab, Mina Al Fahl, Mina Raysut, Sohar"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Sultan's Armed Forces (SAF): Royal Army of Oman (RAO), Royal Navy of Oman (RNO), Royal Air Force of Oman (RAFO), Royal Guard of Oman (RGO), Sultan's Special Forces\n\nRoyal Oman Police (ROP): Civil Defense, Immigration, Infrastructure Security Police, Coast Guard Police, Special Security Police, Special Task Force (2024)",
    "note": "note: in addition to its policing duties, the ROP conducts many administrative functions similar to the responsibilities of a Ministry of Interior in other countries"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "6% of GDP (2024 est.)",
     "parsed": {
      "value": 6,
@@ -2004,7 +2004,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "5.5% of GDP (2023 est.)",
     "parsed": {
      "value": 5.5,
@@ -2012,7 +2012,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "5.5% of GDP (2022 est.)",
     "parsed": {
      "value": 5.5,
@@ -2020,7 +2020,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "8% of GDP (2021 est.)",
     "parsed": {
      "value": 8,
@@ -2028,7 +2028,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "11% of GDP (2020 est.)",
     "parsed": {
      "value": 11,
@@ -2037,13 +2037,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 40,000 active Sultan's Armed Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the SAF's inventory includes a mix of older and some more modern weapons systems from a variety of suppliers, particularly the UK and the US; other suppliers have included China, EU countries, South Africa, and Türkiye (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-25 for voluntary military service for men and women; no conscription (2025)",
    "note": "note:  women have served since 2011",
    "parsed": {
@@ -2051,18 +2051,18 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Sultan's Armed Forces (SAF) are responsible for defending the country, ensuring internal security, and protecting the monarchy; it trains with foreign partners such as the Gulf Cooperation Council (GCC) countries, the UK, and the US; the SAF has a security relationship with the British military going back to the 18th century; today, the SAF and the British maintain a joint training base in Oman, and the British military uses the facilities at Al Duqm Port; in 2019, the US obtained access to the port, expanding on previous military cooperation agreements in 2014, 2010, and 1980; Oman also allows other nations to use some of its maritime facilities, including China; the SAF is part of the Peninsula Shield Forces, a joint military force established by the GCC countries with the aim of maintaining security and stability in the region\n\nOman's naval forces conduct maritime security operations along the country’s long coastline, including patrolling, ensuring freedom of navigation in the key naval chokepoint of the Strait of Hormuz, and countering piracy and smuggling; Oman participates in the US-led, multinational Combined Maritime Forces (CMF), which operates multinational task forces conducting maritime security in regional waters (2025)"
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Islamic State of Iraq and ash-Sham (ISIS)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "714 (2024 est.)",
     "parsed": {

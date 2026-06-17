@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "First settled by the French in the early 17th century, Saint Pierre and Miquelon are the sole remaining vestige of France's once vast North American possessions. They attained the status of an overseas collectivity in 2003."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Northern North America, islands in the North Atlantic Ocean, south of Newfoundland (Canada)"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "46 50 N, 56 20 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "North America"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "242 sq km",
     "parsed": {
      "value": 242,
@@ -38,14 +38,14 @@
    },
    "note": "note: includes eight small islands in the Saint Pierre and the Miquelon groups"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "1.5 times the size of Washington, D.C.",
    "parsed": {
     "value": 1.5,
     "unit": "times the size of Washington"
    }
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -54,22 +54,22 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "120 km",
    "parsed": {
     "value": 120,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -77,25 +77,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "cold and wet, with considerable mist and fog; spring and autumn are often windy"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly barren rock"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Morne de la Grande Montagne 240 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "fish, deepwater ports"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "8.7% (2023 est.)",
     "parsed": {
      "value": 8.7,
@@ -103,13 +103,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 8.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2022 est.)"
    },
    "forest": {
@@ -129,7 +129,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0 sq km (2022)",
    "parsed": {
     "value": 0,
@@ -137,18 +137,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population is found on Saint Pierre Island; a small settlement is located on the north end of Miquelon Island"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "persistent fog throughout the year can be a maritime hazard"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "vegetation scanty; the islands are part of the northern Appalachians, along with Newfoundland"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "5,070 (2025 est.)",
     "parsed": {
@@ -169,7 +169,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Frenchman(men), Frenchwoman(women)"
    },
@@ -177,36 +177,36 @@
     "text": "French"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Basques and Bretons (French fishermen)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "French (official)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "The World Factbook, une source indispensable d'informations de base. (French)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 99%, other 1%"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "13.1% (male 346/female 328)",
     "parsed": {
      "value": 13.1,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "61.6% (male 1,559/female 1,600)",
     "parsed": {
      "value": 61.6,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "25.3% (2024 est.) (male 571/female 728)",
     "parsed": {
      "value": 25.3,
@@ -215,29 +215,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "63.3 (2025 est.)",
     "parsed": {
      "value": 63.3,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "21 (2025 est.)",
     "parsed": {
      "value": 21,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "42.3 (2025 est.)",
     "parsed": {
      "value": 42.3,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "2.4 (2025 est.)",
     "parsed": {
      "value": 2.4,
@@ -245,7 +245,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "51.8 years (2025 est.)",
     "parsed": {
@@ -269,7 +269,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "-1.24% (2025 est.)",
    "parsed": {
     "value": -1.24,
@@ -277,7 +277,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "6.31 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.31,
@@ -285,7 +285,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "11.83 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 11.83,
@@ -293,7 +293,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-6.9 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -6.9,
@@ -301,11 +301,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population is found on Saint Pierre Island; a small settlement is located on the north end of Miquelon Island"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "90.1% of total population (2023)",
     "parsed": {
      "value": 90.1,
@@ -313,7 +313,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.75% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.75,
@@ -321,7 +321,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "6,000 SAINT-PIERRE (capital) (2018)",
    "parsed": {
     "value": 6000,
@@ -329,36 +329,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.97 male(s)/female",
     "parsed": {
      "value": 0.97,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.78 male(s)/female",
     "parsed": {
      "value": 0.78,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.93 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.93,
@@ -367,7 +367,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "7.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -391,8 +391,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "81.8 years (2024 est.)",
     "parsed": {
      "value": 81.8,
@@ -415,7 +415,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.6 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.6,
@@ -423,22 +423,22 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.79 (2025 est.)",
    "parsed": {
     "value": 0.79,
     "year": 2025
    }
   },
-  "Sanitation facility access": {
-   "improved: total": {
+  "sanitation_facility_access": {
+   "improved_total": {
     "text": "total: 99.9% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.1% of population (2022 est.)"
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "65.2% (2020 est.)",
    "parsed": {
     "value": 65.2,
@@ -447,15 +447,15 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "overfishing"
   },
-  "Climate": {
+  "climate": {
    "text": "cold and wet, with considerable mist and fog; spring and autumn are often windy"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "8.7% (2023 est.)",
     "parsed": {
      "value": 8.7,
@@ -463,13 +463,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 8.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2022 est.)"
    },
    "forest": {
@@ -489,8 +489,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "90.1% of total population (2023)",
     "parsed": {
      "value": 90.1,
@@ -498,7 +498,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.75% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.75,
@@ -506,8 +506,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "57,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 57000,
@@ -515,7 +515,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "57,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 57000,
@@ -525,180 +525,180 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Territorial Collectivity of Saint Pierre and Miquelon"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Saint Pierre and Miquelon"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Département de Saint-Pierre et Miquelon"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Saint-Pierre et Miquelon"
    },
    "etymology": {
     "text": "Saint-Pierre and Miquelon is reputed to be named after two navigators, one called Peter and one called Michael (in a nickname form) or Mikelon, a Basque name"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy (Territorial Council); overseas collectivity of France"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "overseas collectivity of France"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Saint-Pierre"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "46 46 N, 56 11 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-3 (2 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins second Sunday in March; ends first Sunday in November"
    },
    "etymology": {
     "text": "may be named after Saint Peter, the patron saint of fisherman; alternatively, the name may come from one of the two navigators for whom the island as a whole is named"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "no first-order administrative divisions as defined by the US government, but 2 communes are considered second-order: Saint Pierre, Miquelon"
   },
-  "Legal system": {
+  "legal_system": {
    "text": "French civil law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "4 October 1958 (French Constitution)"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "amendment procedures of France's constitution apply"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see France"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Emmanuel MACRON (since 14 May 2017); represented by Prefect Bruno ANDRE (since September 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President of Territorial Council Marc DIDIO (since 12 January 2026)"
    },
    "cabinet": {
     "text": "Le Cabinet du Préfet"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "French president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (eligible for a second term); prefect appointed by French president on the advice of French Ministry of Interior; Territorial Council president elected by Territorial Council councilors by absolute majority vote; term NA"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "13 October 2020"
    },
-   "election results": {
+   "election_results": {
     "text": "2020: Bernard BRIAND elected President of Territorial Council; Territorial Council vote - 17 for, 2 abstentions\n\n2017: Stephane LENORMAND elected President of Territorial Council vote - NA",
     "parsed": {
      "value": 2020
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Territorial Council (Conseil Territorial)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "19 (directly elected)",
     "parsed": {
      "value": 19
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "6 years",
     "parsed": {
      "value": 6,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/27/2022",
     "parsed": {
      "value": 3,
      "unit": "/27/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "AD (15); Focus on the Future (4)"
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "March 2028"
    },
    "note": "note: 1 senator is indirectly elected to the French Senate by an electoral college for a 6-year term, and 1 deputy is directly elected to the French National Assembly for a 5-year term"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Superior Tribunal of Appeals or Tribunal Supérieur d'Appel (composition NA)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judge selection and tenure NA"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Archipelago Tomorrow (Archipel Domain) or AD (affiliated with The Republicans)\nFocus on the Future (Cap sur l'Avenir) (affiliated with Left Radical Party)\nTogether to Build (Ensemble pour Construire)"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (overseas territory of France)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (territorial overseas collectivity of France)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "UPU, WFTU (NGOs)"
   },
-  "Independence": {
+  "independence": {
    "text": "none (overseas collectivity collectivity of France; has been under French control since 1763)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Fête de la Fédération, 14 July (1790)",
    "note": "note: often incorrectly referred to as Bastille Day, France's national celebration commemorates the storming of the Bastille prison on 14 July 1789 and the establishment of a constitutional monarchy; other names for the holiday are la Fête nationale (National Holiday) and le Quatorze Juillet (14th of July)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: a yellow three-masted sailing ship facing the left side rides on a blue background with wavy white lines; a black-over-white wavy line divides the ship from the white wavy lines; on the left side, a vertical band is divided into three heraldic arms: the top (called ikkurina) is red with a green diagonal cross extending to the corners and overlaid with a white cross, the middle is white with an ermine pattern, and the bottom is red with two yellow lions outlined in black\n\nmeaning: the arms represent settlers from the Basque Country (top), Brittany, and Normandy in France; blue symbolizes the Atlantic Ocean, and the ship represents explorer Jacques Cartier's ship when he visited the islands in 1536",
    "note": "note: the flag of France used for official occasions"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "16th-century sailing ship",
    "parsed": {
     "value": 16,
     "unit": "th-century sailing ship"
    }
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"La Marseillaise\" (The Song of Marseille)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Claude-Joseph ROUGET de Lisle"
    },
    "history": {
@@ -706,12 +706,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, French North American territorial economy; primarily fishing exports; substantial French Government support; highly seasonal labor force; euro user; increasing tourism and aquaculture investments"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2015": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2015": {
     "text": "$261.3 million (2015 est.)",
     "parsed": {
      "value": 261300000,
@@ -721,7 +721,7 @@
    },
    "note": "note: supplemented by annual payments from France of about $60 million"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$261.3 million (2015 est.)",
    "parsed": {
     "value": 261300000,
@@ -729,61 +729,61 @@
     "year": 2015
    }
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "vegetables; poultry, cattle, sheep, pigs; fish"
   },
-  "Industries": {
+  "industries": {
    "text": "fish processing and supply base for fishing fleets; tourism"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Canada 78%, Ireland 5%, France 5%, Djibouti 4%, UK 2% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "processed crustaceans, shellfish (2023)",
    "note": "note: top export commodities based on value in dollars over $500,000"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "France 57%, Canada 37%, Netherlands 3%, Belgium 2%, Spain 0% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, packaged medicine, cars, plastic products, other foods (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "euros (EUR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.924 (2024 est.)",
     "parsed": {
      "value": 0.924,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.925 (2023 est.)",
     "parsed": {
      "value": 0.925,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.95 (2022 est.)",
     "parsed": {
      "value": 0.95,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.845 (2021 est.)",
     "parsed": {
      "value": 0.845,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.876 (2020 est.)",
     "parsed": {
      "value": 0.876,
@@ -792,9 +792,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity": {
-   "installed generating capacity": {
+ "energy": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "26,000 kW (2023 est.)",
     "parsed": {
      "value": 26000,
@@ -810,7 +810,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "2 million kWh (2023 est.)",
     "parsed": {
      "value": 2000000,
@@ -819,8 +819,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "100% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 100,
@@ -829,8 +829,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "400 bbl/day (2023 est.)",
     "parsed": {
      "value": 400,
@@ -840,16 +840,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "4,800 (2015 est.)",
     "parsed": {
      "value": 4800,
      "year": 2015
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "76 (2015 est.)",
     "parsed": {
      "value": 76,
@@ -857,7 +857,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "8 TV stations, all part of the French Overseas Network, and local cable provided by SPM Telecom; 3 of 4 radio stations are part of the French Overseas Network (2021)",
    "parsed": {
     "value": 8,
@@ -865,11 +865,11 @@
     "year": 2021
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".pm"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "88.7% (2022 est.)",
     "parsed": {
      "value": 88.7,
@@ -879,16 +879,16 @@
    }
   }
  },
- "Transportation": {
-  "Airports": {
+ "transportation": {
+  "airports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "2 (2024)",
     "parsed": {
      "value": 2,
@@ -913,33 +913,33 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "size unknown": {
+   "size_unknown": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Miquelon, St. Pierre"
    }
   }
  },
- "Military and Security": {
-  "Military - note": {
+ "military_and_security": {
+  "military_note": {
    "text": "defense is the responsibility of France"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

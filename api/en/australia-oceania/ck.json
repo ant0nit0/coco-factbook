@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "British sea captain William KEELING discovered the Cocos (Keeling) Islands in 1609, and they were named for their coconut trees in 1622. Some maps began referring to them as the Keeling Islands in 1703. In 1825, Scottish trader John CLUNIES-ROSS was trying to get to Christmas Island but was blown off course and landed on Cocos (Keeling) Islands. The next year, a British trader hired CLUNIES-ROSS's brother to bring slaves and a harem of Malay women to create the first permanent settlement on the island. By the 1830s, the Clunies-Ross family had firmly established themselves as the leaders of the islands, and they ruled Cocos (Keeling) Islands in a feudal style until 1978.\n\nThe UK annexed the islands in 1857 and administered them from Ceylon after 1878 and from Singapore after 1886. The Cocos (Keeling) Islands hosted a cable relaying station and was attacked by the Germans in World War I. The Japanese similarly attacked the islands in World War II. The UK transferred the islands to Australia in 1955, when they were officially named the Cocos (Keeling) Islands, and in 1978, Australia bought all the land held by the Clunies-Ross family, ending their control of the islands. In a referendum in 1984, most islanders voted to integrate with Australia, and Western Australian laws have applied on the islands since 1992."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southeastern Asia, group of islands in the Indian Ocean, southwest of Indonesia, about halfway between Australia and Sri Lanka"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "12 30 S, 96 50 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Southeast Asia"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "14 sq km",
     "parsed": {
      "value": 14,
@@ -38,10 +38,10 @@
    },
    "note": "note: includes the two main islands of West Island and Home Island"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about 24 times the size of the National Mall in Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -50,22 +50,22 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "26 km",
    "parsed": {
     "value": 26,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -73,25 +73,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical with high humidity, moderated by the southeast trade winds for about nine months of the year"
   },
-  "Terrain": {
+  "terrain": {
    "text": "flat, low-lying coral atolls"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "South Point on South Island 9 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Indian Ocean 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "fish"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2018 est.)",
     "parsed": {
      "value": 0,
@@ -116,21 +116,21 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "NA"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "only Home Island and West Island are populated"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "cyclone season is October to April"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "there are 27 coral islands in the group; apart from North Keeling Island, which lies 30 km north of the main group, the islands form a horseshoe-shaped atoll around a lagoon"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "593 (2021 est.)",
     "parsed": {
@@ -151,7 +151,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Cocos Islander(s)"
    },
@@ -159,36 +159,36 @@
     "text": "Cocos Islander"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Europeans, Cocos Malays"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Malay (Cocos dialect) 68.8%, English 22.3%, unspecified 8.9%; note - data represent language spoken at home (2016 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Buku Fakta Dunia, sumber yang diperlukan untuk maklumat asas. (Malay)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim (predominantly Sunni) 75%, Anglican 3.5%, Roman Catholic 2.2%, none 12.9%, unspecified 6.3% (2016 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "21.2%",
     "parsed": {
      "value": 21.2,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "61.5%",
     "parsed": {
      "value": 61.5,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "17.3% (2021)",
     "parsed": {
      "value": 17.3,
@@ -197,7 +197,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "40 years (2021 est.)",
     "parsed": {
@@ -207,7 +207,7 @@
     }
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "8.89 deaths/1,000 population (2021 est.)",
    "parsed": {
     "value": 8.89,
@@ -215,19 +215,19 @@
     "year": 2021
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "only Home Island and West Island are populated"
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "limited freshwater resources; illegal fishing"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical with high humidity, moderated by the southeast trade winds for about nine months of the year"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2018 est.)",
     "parsed": {
      "value": 0,
@@ -253,144 +253,144 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Territory of Cocos (Keeling) Islands"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Cocos (Keeling) Islands"
    },
    "etymology": {
     "text": "the name refers to the abundant coconut trees on the islands and to English Captain William KEELING, the first European to sight the islands in 1609"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "non-self-governing overseas territory of Australia"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "non-self-governing territory of Australia; administered from Canberra by the Department of Infrastructure, Transport, Cities & Regional Development"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "West Island"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "12 10 S, 96 50 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+6.5 (11.5 hours ahead of Washington, DC, during Standard Time)"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law based on the Australian model"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "23 November 1955 (Cocos (Keeling) Islands Act 1955)"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see Australia"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Governor-General of the Commonwealth of Australia General Sam MOSTYN (since 1 July 2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Administrator Farzian ZAINAL (since 11 May 2023)"
    },
    "cabinet": {
     "text": "NA"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; governor general appointed by the monarch on the recommendation of the Australian prime minister; administrator appointed by the governor-general for a 2-year term and represents the monarch and Australia"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Cocos (Keeling) Islands Shire Council"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "7 (directly elected)",
     "parsed": {
      "value": 7
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "partial renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "10/21/2023",
     "parsed": {
      "value": 10,
      "unit": "/21/2023"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "16.7%",
     "parsed": {
      "value": 16.7,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2025"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "under the terms of the Territorial Law Reform Act 1992, Western Australia provides court services as needed for the island including the Supreme Court and subordinate courts (District Court, Magistrate Court, Family Court, Children's Court, and Coroners' Court)"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "none"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (territory of Australia)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (territory of Australia)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "none"
   },
-  "Independence": {
+  "independence": {
    "text": "none (territory of Australia)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Australia Day (commemorates the arrival of the First Fleet of Australian settlers), 26 January (1788)"
   },
-  "Flag": {
+  "flag": {
    "text": "the flag of Australia is used"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
@@ -398,61 +398,61 @@
    }
   }
  },
- "Economy": {
-  "Agricultural products": {
+ "economy": {
+  "agricultural_products": {
    "text": "vegetables, bananas, pawpaws, coconuts"
   },
-  "Industries": {
+  "industries": {
    "text": "copra products, tourism"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 31%, Singapore 29%, UK 12%, Australia 3%, Brazil 3% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "ships (2023)",
    "note": "note: top export commodities based on value in dollars over $500,000"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Australia 87%, USA 3%, Philippines 2%, Sweden 2%, Brazil 1% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "iron structures, special purpose motor vehicles, cars, ships, aluminum structures (2023)"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Australian dollars (AUD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "1.515 (2024 est.)",
     "parsed": {
      "value": 1.515,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "1.505 (2023 est.)",
     "parsed": {
      "value": 1.505,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "1.442 (2022 est.)",
     "parsed": {
      "value": 1.442,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "1.331 (2021 est.)",
     "parsed": {
      "value": 1.331,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "1.453 (2020 est.)",
     "parsed": {
      "value": 1.453,
@@ -461,19 +461,19 @@
    }
   }
  },
- "Communications": {
-  "Broadcast media": {
+ "communications": {
+  "broadcast_media": {
    "text": "1 local radio station staffed by community volunteers; satellite broadcasts of several Australian radio and TV stations available (2017)",
    "parsed": {
     "value": 1,
     "year": 2017
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".cc"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "13.4% (2021 est.)",
     "parsed": {
      "value": 13.4,
@@ -483,8 +483,8 @@
    }
   }
  },
- "Transportation": {
-  "Airports": {
+ "transportation": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
@@ -492,10 +492,10 @@
    }
   }
  },
- "Military and Security": {
-  "Military - note": {
+ "military_and_security": {
+  "military_note": {
    "text": "defense is the responsibility of Australia"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

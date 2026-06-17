@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "South Sudan, which gained independence from Sudan in 2011, is the world’s newest country. Home to a diverse array of mainly Nilotic ethnolinguistic groups that settled in the territory in the 15th through 19th centuries, South Sudanese society is heavily dependent on seasonal migration and seasonal fluctuations in precipitation. Modern-day South Sudan was conquered first by Egypt and later ruled jointly by Egyptian-British colonial administrators in the late 19th century. Christian missionaries helped spread the English language and Christianity in the area, leading to significant cultural differences with the northern part of Sudan, where Arabic and Islam are dominant. When Sudan gained its independence in 1956, the southern region received assurances that it would participate fully in the political system. However, the Arab government in Khartoum reneged on its promises, prompting two periods of civil war (1955-1972 and 1983-2005) in which as many as 2.5 million people died -- mostly civilians -- due largely to starvation and drought. The second Sudanese civil war was one of the deadliest since WWII and left southern Sudanese society devastated. Peace talks resulted in a US-backed Comprehensive Peace Agreement in 2005, which granted the South six years of autonomy followed by a referendum on final status. The result of this referendum, held in 2011, was a vote of 98% in favor of secession.\n\nSince independence, South Sudan has struggled to form a viable governing system and has been plagued by widespread corruption, political conflict, and communal violence. In 2013, conflict erupted between forces loyal to President Salva KIIR, a Dinka, and forces loyal to Vice President Riek MACHAR, a Nuer. The conflict quickly spread through the country along ethnic lines, killing tens of thousands and creating a humanitarian crisis with millions of South Sudanese displaced. KIIR and MACHAR signed a peace agreement in 2015 that created a Transitional Government of National Unity the next year. However, renewed fighting broke out in Juba between KIIR and MACHAR’s forces, plunging the country back into conflict and drawing in additional armed opposition groups. A \"revitalized\" peace agreement was signed in 2018, mostly ending the fighting and laying the groundwork for a unified national army, a transitional government, and elections. The transitional government was formed in 2020, when MACHAR returned to Juba as first vice president. Since 2020, implementation of the peace agreement has been stalled amid wrangling over power-sharing, which has contributed to an uptick in communal violence and the country’s worst food crisis since independence, with 7 of 11 million South Sudanese citizens in need of humanitarian assistance. The transitional period was extended an additional two years in 2022, pushing elections to late 2024."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "East-Central Africa; south of Sudan, north of Uganda and Kenya, west of Ethiopia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "8 00 N, 30 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "644,329 sq km",
     "parsed": {
      "value": 644329,
@@ -29,10 +29,10 @@
     "text": "NA"
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "more than four times the size of Georgia; slightly smaller than Texas"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "6,018 km",
     "parsed": {
@@ -40,40 +40,40 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Central African Republic 1,055 km; Democratic Republic of the Congo 714 km; Ethiopia 1,299 km; Kenya 317 km; Sudan 2,158 km; Uganda 475 km"
    },
    "note": "note: South Sudan-Sudan boundary represents 1 January 1956 alignment; final alignment pending negotiations and demarcation; final sovereignty status of Abyei Area pending negotiations between South Sudan and Sudan"
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "hot with seasonal rainfall influenced by the annual shift of the Inter-Tropical Convergence Zone; rainfall heaviest in upland areas of the south and diminishes to the north"
   },
-  "Terrain": {
+  "terrain": {
    "text": "plains in the north and center rise to southern highlands along the border with Uganda and Kenya; the White Nile, flowing north out of the uplands of Central Africa, is the major geographic feature of the country; The Sudd (a name derived from floating vegetation that hinders navigation) is a large swampy area of more than 100,000 sq km fed by the waters of the White Nile that dominates the center of the country"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Kinyeti 3,187 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "White Nile 381 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "hydropower, fertile agricultural land, gold, diamonds, petroleum, hardwoods, limestone, iron ore, copper, chromium ore, zinc, tungsten, mica, silver"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "44.9% (2023 est.)",
     "parsed": {
      "value": 44.9,
@@ -81,13 +81,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 3.9% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 40.8% (2023 est.)"
    },
    "forest": {
@@ -107,7 +107,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "1,000 sq km (2012)",
    "parsed": {
     "value": 1000,
@@ -115,23 +115,23 @@
     "year": 2012
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Nile (shared with Rwanda [s], Tanzania, Uganda, Sudan, and Egypt [m]) - 6,650 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Congo (3,730,881 sq km), (Mediterranean Sea) Nile (3,254,853 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "clusters found in urban areas, particularly in the western interior and around the White Nile, as shown in this population distribution map"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "landlocked; The Sudd is a vast swamp in the north central region of South Sudan, formed by the White Nile; its size is variable but can reach some 15% of the country's total area during the rainy season; it is one of the world's largest wetlands"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "12,703,714 (2024 est.)",
     "parsed": {
@@ -152,7 +152,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "South Sudanese (singular and plural)"
    },
@@ -160,37 +160,37 @@
     "text": "South Sudanese"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Dinka (Jieng) approximately 35-40%, Nuer (Naath) approximately 15%, Shilluk (Chollo), Azande, Bari, Kakwa, Kuku, Murle, Mandari, Didinga, Ndogo, Bviri, Lndi, Anuak, Bongo, Lango, Dungotona, Acholi, Baka, Fertit (2011 est.)",
    "note": "note: Figures are estimations due to population changes during South Sudan's civil war and the lack of updated demographic studies"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "English (official), Arabic (includes Juba and Sudanese variants), ethnic languages include Dinka, Nuer, Bari, Zande, Shilluk"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "The World Factbook, the indispensable source for basic information. (English)\n\nكتاب حقائق العالم، المصدر الذي لا يمكن الاستغناء عنه للمعلومات الأساسية (Arabic)"
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 60.5%, folk religion 32.9%, Muslim 6.2%, other <1%, unaffiliated <1% (2020 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "42.1% (male 2,725,520/female 2,619,035)",
     "parsed": {
      "value": 42.1,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "55.3% (male 3,568,064/female 3,458,804)",
     "parsed": {
      "value": 55.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "2.6% (2024 est.) (male 182,757/female 149,534)",
     "parsed": {
      "value": 2.6,
@@ -199,29 +199,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "80.8 (2024 est.)",
     "parsed": {
      "value": 80.8,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "76.1 (2024 est.)",
     "parsed": {
      "value": 76.1,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "4.7 (2024 est.)",
     "parsed": {
      "value": 4.7,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "21.1 (2024 est.)",
     "parsed": {
      "value": 21.1,
@@ -229,7 +229,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "18.7 years (2025 est.)",
     "parsed": {
@@ -253,7 +253,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "4.52% (2025 est.)",
    "parsed": {
     "value": 4.52,
@@ -261,7 +261,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "35.68 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 35.68,
@@ -269,7 +269,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "8.65 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 8.65,
@@ -277,7 +277,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "18.2 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 18.2,
@@ -285,11 +285,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "clusters found in urban areas, particularly in the western interior and around the White Nile, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "21.2% of total population (2023)",
     "parsed": {
      "value": 21.2,
@@ -297,7 +297,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "4.12% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 4.12,
@@ -305,7 +305,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "459,000 JUBA (capital) (2023)",
    "parsed": {
     "value": 459000,
@@ -313,36 +313,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "1.22 male(s)/female",
     "parsed": {
      "value": 1.22,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.04 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.04,
@@ -351,7 +351,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "692 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 692,
@@ -359,7 +359,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "58.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -383,8 +383,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "60.3 years (2024 est.)",
     "parsed": {
      "value": 60.3,
@@ -407,7 +407,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "4.98 children born/woman (2025 est.)",
    "parsed": {
     "value": 4.98,
@@ -415,35 +415,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "2.43 (2025 est.)",
    "parsed": {
     "value": 2.43,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 70% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 33.6% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 41.2% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 30% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 66.4% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 58.8% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "5.9% of GDP (2021)",
     "parsed": {
      "value": 5.9,
@@ -451,7 +451,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "2.1% of national budget (2022 est.)",
     "parsed": {
      "value": 2.1,
@@ -460,7 +460,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.04 physicians/1,000 population (2022)",
    "parsed": {
     "value": 0.04,
@@ -468,27 +468,27 @@
     "year": 2022
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 60.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 15.5% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 24.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 39.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 84.5% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 75.1% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "6.6% (2014)",
    "parsed": {
     "value": 6.6,
@@ -496,8 +496,8 @@
     "year": 2014
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "1.6% of GDP (2016 est.)",
     "parsed": {
      "value": 1.6,
@@ -505,7 +505,7 @@
      "year": 2016
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "3.3% national budget (2015 est.)",
     "parsed": {
      "value": 3.3,
@@ -515,23 +515,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "water pollution; inadequate supplies of potable water; wildlife conservation and loss of biodiversity; deforestation; soil erosion; desertification; drought"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Paris Agreement, Desertification, Ozone Layer Protection, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "hot with seasonal rainfall influenced by the annual shift of the Inter-Tropical Convergence Zone; rainfall heaviest in upland areas of the south and diminishes to the north"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "44.9% (2023 est.)",
     "parsed": {
      "value": 44.9,
@@ -539,13 +539,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 3.9% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 40.8% (2023 est.)"
    },
    "forest": {
@@ -565,8 +565,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "21.2% of total population (2023)",
     "parsed": {
      "value": 21.2,
@@ -574,7 +574,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "4.12% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 4.12,
@@ -582,8 +582,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "1.725 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 1725000,
@@ -591,7 +591,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "1.725 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 1725000,
@@ -600,7 +600,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "20.6 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 20.6,
@@ -608,7 +608,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "59.4 kt (2022-2024 est.)",
     "parsed": {
@@ -638,8 +638,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "2.681 million tons (2024 est.)",
     "parsed": {
      "value": 2681000,
@@ -648,7 +648,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "193 million cubic meters (2022 est.)",
     "parsed": {
@@ -674,7 +674,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "49.5 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 49500000000,
@@ -683,36 +683,36 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of South Sudan"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "South Sudan"
    },
    "etymology": {
     "text": "self-descriptive name from the country's geographic position within Sudan prior to independence; the name Sudan derives from the Arabic balad-as-sudan, meaning \"Land of the Black [peoples]\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Juba"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "04 51 N, 31 37 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+2 (8 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name comes from the name of a small Bari village that was located near the present-day city"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "10 states; Central Equatoria, Eastern Equatoria, Jonglei, Lakes, Northern Bahr el Ghazal, Unity, Upper Nile, Warrap, Western Bahr el Ghazal, Western Equatoria",
    "note": "note: in 2015, 28 new states were created, and 4 additional states in 2017; after the 2020 peace agreement, the country was again reorganized into the 10 original states, plus 2 administrative areas, Pibor and Ruweng, and 1 special administrative status area, Abyei (which is disputed between South Sudan and Sudan)",
    "parsed": {
@@ -720,25 +720,25 @@
     "unit": "states"
    }
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 2005 (pre-independence); latest signed 7 July 2011, effective 9 July 2011 (Transitional Constitution of the Republic of South Sudan, 2011)"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the National Legislature or by the president of the republic; passage requires submission of the proposal to the Legislature at least one month prior to consideration, approval by at least two-thirds majority vote in both houses of the Legislature, and assent of the president"
    }
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of South Sudan"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "10 years",
     "parsed": {
      "value": 10,
@@ -746,131 +746,131 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Salva KIIR Mayardit (since 9 July 2011)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Salva KIIR Mayardit (since 9 July 2011)"
    },
    "cabinet": {
     "text": "National Council of Ministers appointed by the president, approved by the Transitional National Legislative Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by simple-majority popular vote for a 4-year term (eligible for a second term)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11-15 April 2010",
     "parsed": {
      "value": 11,
      "unit": "-15 April 2010"
     }
    },
-   "election results": {
+   "election_results": {
     "text": "2010: Salva KIIR Mayardit elected leader of then-Southern Sudan; percent of vote - Salva KIIR Mayardit (SPLM) 93%, Lam AKOL (SPLM-DC) 7%",
     "parsed": {
      "value": 2010
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "scheduled for 2015 but has been postponed multiple times, currently to be held in December 2026"
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Législature nationale (National Legislature)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "Transitional National Legislative Assembly (Al-Majlis Al-Tachirii)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "550 (all appointed)",
     "parsed": {
      "value": 550
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "5/10/2021",
     "parsed": {
      "value": 5,
      "unit": "/10/2021"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "32.4%",
     "parsed": {
      "value": 32.4,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "December 2026"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Council of States (Al-Watani)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "100 (all appointed)",
     "parsed": {
      "value": 100
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "8/2/2021",
     "parsed": {
      "value": 8,
      "unit": "/2/2021"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "32.1%",
     "parsed": {
      "value": 32.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "December 2026"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of South Sudan (consists of a chief justice, deputy chief justice, and 5 additional justices); the 2011 Transitional Constitution of South Sudan calls for 9, rather than 5 additional justices"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "the 2011 Transitional Constitution of South Sudan calls for the establishment of a Judicial Service Council to recommend prospective justices to the president, and for the justices' tenures to be set by the National Legislature"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "national level - Courts of Appeal; High Courts; County Courts; state level - High Courts; County Courts; customary courts; other specialized courts and tribunals"
    },
    "note": "note: in mid-2022, the Government of South Sudan inaugurated an ad-hoc judiciary committee, a 12-member body led by two eminent jurists, that is charged with reviewing relevant laws, advising on judicial reform, and restructuring the judiciary"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Democratic Change or DC\nDemocratic Forum or DF\nLabour Party or LPSS\nSouth Sudan Opposition Alliance or SSOA\nSudan African National Union or SANU\nSudan People's Liberation Movement or SPLM\nSudan People’s Liberation Movement-In Opposition or SPLM-IO\nUnited Democratic Salvation Front or UDSF    \nUnited South Sudan African Party or USSAP\nUnited South Sudan Party or USSP"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Santino Fardol Watod DICKEN (since 18 September 2024)"
    },
    "chancery": {
@@ -879,21 +879,21 @@
    "telephone": {
     "text": "[1] (202) 600-2238"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 644-9910"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info.ssdembassy@gmail.com\n\nhttps://www.ssembassydc.org/"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Michael J. ADLER (since 24 August 2022)"
    },
    "embassy": {
     "text": "Kololo Road adjacent to the EU's compound, Juba"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "4420 Juba Place, Washington DC  20521-4420",
     "parsed": {
      "value": 4420,
@@ -903,34 +903,34 @@
    "telephone": {
     "text": "[211] 912-105-188"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ACSJuba@state.gov\n\nhttps://ss.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "AU, EAC, FAO, G-77, IBRD, ICAO, IDA, IFAD, IFC, IFRCS, IGAD, ILO, IMF, Interpol, IOM, IPU, ITU, MIGA, UN, UNCTAD, UNESCO, UPU, WCO, WHO, WMO"
   },
-  "Independence": {
+  "independence": {
    "text": "9 July 2011 (from Sudan)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 9 July (2011)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal horizontal bands of black (top), red, and green; the red band is edged in white; a five-pointed gold star is in the middle of a blue isosceles triangle based on the left side\n\nmeaning: black stands for the people, red for the blood shed in the struggle for freedom, green for the land, and blue for the Nile; the gold star represents the unity of the country's states",
    "note": "note 1: similar to the flag of Kenya\n\nnote 2: South Sudan has one of two national flags that display six colors as part of the primary design -- the other is South Africa's"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "African fish eagle"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, green, blue, yellow, black, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"South Sudan Oyee!\" (South Sudan, Hooray!)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "collective/Mido SAMUEL and Juba University students"
    },
    "history": {
@@ -938,12 +938,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "low-income, oil-based Sahelian economy; extreme poverty and food insecurity; COVID-19 and ongoing violence threaten socioeconomic potential; environmentally fragile; ongoing land and property rights issues; natural resource rich but lacks infrastructure"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2023": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$6.752 billion (2023 est.)",
     "parsed": {
      "value": 6752000000,
@@ -951,7 +951,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$6.585 billion (2022 est.)",
     "parsed": {
      "value": 6585000000,
@@ -959,7 +959,7 @@
      "year": 2022
     }
    },
-   "Real GDP (purchasing power parity) 2021": {
+   "real_gdp_purchasing_power_parity_2021": {
     "text": "$6.945 billion (2021 est.)",
     "parsed": {
      "value": 6945000000,
@@ -969,8 +969,8 @@
    },
    "note": "note: data in 2015 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2017": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2017": {
     "text": "-5.2% (2017 est.)",
     "parsed": {
      "value": -5.2,
@@ -978,7 +978,7 @@
      "year": 2017
     }
    },
-   "Real GDP growth rate 2016": {
+   "real_gdp_growth_rate_2016": {
     "text": "-13.9% (2016 est.)",
     "parsed": {
      "value": -13.9,
@@ -986,7 +986,7 @@
      "year": 2016
     }
    },
-   "Real GDP growth rate 2015": {
+   "real_gdp_growth_rate_2015": {
     "text": "-10.8% (2015 est.)",
     "parsed": {
      "value": -10.8,
@@ -996,8 +996,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2023": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2023": {
     "text": "$400 (2023 est.)",
     "parsed": {
      "value": 400,
@@ -1005,7 +1005,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$400 (2022 est.)",
     "parsed": {
      "value": 400,
@@ -1013,7 +1013,7 @@
      "year": 2022
     }
    },
-   "Real GDP per capita 2021": {
+   "real_gdp_per_capita_2021": {
     "text": "$400 (2021 est.)",
     "parsed": {
      "value": 400,
@@ -1023,7 +1023,7 @@
    },
    "note": "note: data in 2015 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$4.629 billion (2023 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1032,8 +1032,8 @@
     "year": 2023
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "91.4% (2024 est.)",
     "parsed": {
      "value": 91.4,
@@ -1041,7 +1041,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "2.4% (2023 est.)",
     "parsed": {
      "value": 2.4,
@@ -1049,7 +1049,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "-6.7% (2022 est.)",
     "parsed": {
      "value": -6.7,
@@ -1059,7 +1059,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "10.4% (2015 est.)",
     "parsed": {
@@ -1086,11 +1086,11 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "milk, cassava, sorghum, goat milk, vegetables, fruits, groundnuts, sesame seeds, beef, maize (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-36.8% (2015 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1099,7 +1099,7 @@
     "year": 2015
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "5.091 million (2023 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1107,8 +1107,8 @@
     "year": 2023
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2023": {
+  "unemployment_rate": {
+   "unemployment_rate_2023": {
     "text": "12.5% (2023 est.)",
     "parsed": {
      "value": 12.5,
@@ -1116,7 +1116,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "12.6% (2022 est.)",
     "parsed": {
      "value": 12.6,
@@ -1124,7 +1124,7 @@
      "year": 2022
     }
    },
-   "Unemployment rate 2021": {
+   "unemployment_rate_2021": {
     "text": "14.1% (2021 est.)",
     "parsed": {
      "value": 14.1,
@@ -1134,7 +1134,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "18.5% (2023 est.)",
     "parsed": {
@@ -1161,7 +1161,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "82.3% (2016 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1170,8 +1170,8 @@
     "year": 2016
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2016": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2016": {
     "text": "44 (2016 est.)",
     "parsed": {
      "value": 44,
@@ -1180,8 +1180,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "1.8% (2016 est.)",
     "parsed": {
      "value": 1.8,
@@ -1189,7 +1189,7 @@
      "year": 2016
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "33% (2016 est.)",
     "parsed": {
      "value": 33,
@@ -1199,8 +1199,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2015": {
+  "remittances": {
+   "remittances_2015": {
     "text": "9.5% of GDP (2015 est.)",
     "parsed": {
      "value": 9.5,
@@ -1208,7 +1208,7 @@
      "year": 2015
     }
    },
-   "Remittances 2014": {
+   "remittances_2014": {
     "text": "0% of GDP (2014 est.)",
     "parsed": {
      "value": 0,
@@ -1216,7 +1216,7 @@
      "year": 2014
     }
    },
-   "Remittances 2013": {
+   "remittances_2013": {
     "text": "0% of GDP (2013 est.)",
     "parsed": {
      "value": 0,
@@ -1226,7 +1226,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$2.513 billion (2023 est.)",
     "parsed": {
@@ -1245,8 +1245,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "86.6% of GDP (2016 est.)",
     "parsed": {
      "value": 86.6,
@@ -1255,8 +1255,8 @@
     }
    }
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "$577.9 million (2023 est.)",
     "parsed": {
      "value": 577900000,
@@ -1264,16 +1264,16 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$596.748 million (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$6.55 million (2021 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$4.499 billion (2023 est.)",
     "parsed": {
      "value": 4499000000,
@@ -1281,7 +1281,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$5.811 billion (2022 est.)",
     "parsed": {
      "value": 5811000000,
@@ -1289,7 +1289,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$4.652 billion (2021 est.)",
     "parsed": {
      "value": 4652000000,
@@ -1299,16 +1299,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 51%, Singapore 29%, UAE 10%, Germany 4%, Uganda 3% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "crude petroleum, refined petroleum, forage crops, gold, scrap iron (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$4.443 billion (2023 est.)",
     "parsed": {
      "value": 4443000000,
@@ -1316,7 +1316,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$6.402 billion (2022 est.)",
     "parsed": {
      "value": 6402000000,
@@ -1324,7 +1324,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$4.037 billion (2021 est.)",
     "parsed": {
      "value": 4037000000,
@@ -1334,16 +1334,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Uganda 33%, UAE 26%, Kenya 14%, China 10%, USA 3% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "garments, cement, other foods, iron bars, cereal flours (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2023": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$72.881 million (2023 est.)",
     "parsed": {
      "value": 72881000,
@@ -1351,7 +1351,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$94.914 million (2022 est.)",
     "parsed": {
      "value": 94914000,
@@ -1359,7 +1359,7 @@
      "year": 2022
     }
    },
-   "Reserves of foreign exchange and gold 2021": {
+   "reserves_of_foreign_exchange_and_gold_2021": {
     "text": "$341.932 million (2021 est.)",
     "parsed": {
      "value": 341932000,
@@ -1369,39 +1369,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "South Sudanese pounds (SSP) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "2,163.104 (2024 est.)",
     "parsed": {
      "value": 2163.104,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "930.331 (2023 est.)",
     "parsed": {
      "value": 930.331,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "534.511 (2022 est.)",
     "parsed": {
      "value": 534.511,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "306.355 (2021 est.)",
     "parsed": {
      "value": 306.355,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "165.907 (2020 est.)",
     "parsed": {
      "value": 165.907,
@@ -1410,9 +1410,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "8.4% (2022 est.)",
     "parsed": {
      "value": 8.4,
@@ -1420,14 +1420,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "15%",
     "parsed": {
      "value": 15,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "1.7%",
     "parsed": {
      "value": 1.7,
@@ -1435,8 +1435,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "136,000 kW (2023 est.)",
     "parsed": {
      "value": 136000,
@@ -1452,7 +1452,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "23.966 million kWh (2023 est.)",
     "parsed": {
      "value": 23966000,
@@ -1461,8 +1461,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "93.2% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 93.2,
@@ -1479,7 +1479,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "imports": {
     "text": "100 metric tons (2022 est.)",
     "parsed": {
@@ -1489,8 +1489,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "146,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 146000,
@@ -1498,7 +1498,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "11,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 11000,
@@ -1506,7 +1506,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "3.75 billion barrels (2021 est.)",
     "parsed": {
      "value": 3750000000,
@@ -1515,8 +1515,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "2.092 million Btu/person (2023 est.)",
     "parsed": {
      "value": 2092000,
@@ -1526,28 +1526,28 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "0 (2023 est.)",
     "parsed": {
      "value": 0,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2023 est.) less than 1"
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "6.17 million (2023 est.)",
     "parsed": {
      "value": 6170000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "30 (2022 est.)",
     "parsed": {
      "value": 30,
@@ -1555,18 +1555,18 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "1 state-controlled TV channel and radio station; several community and commercial FM stations, mostly sponsored by outside aid donors; some foreign radio broadcasts available (2019)",
    "parsed": {
     "value": 1,
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".ss"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "9% (2022 est.)",
     "parsed": {
      "value": 9,
@@ -1575,7 +1575,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "0 (2023 est.)",
     "parsed": {
@@ -1583,30 +1583,30 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2023 est.) less than 1"
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "Z8"
   },
-  "Airports": {
+  "airports": {
    "text": "89 (2025)",
    "parsed": {
     "value": 89,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "248 km (2018)",
     "parsed": {
@@ -1618,13 +1618,13 @@
    "note": "note: a narrow gauge, single-track railroad between Babonosa (Sudan) and Wau, the only existing rail system, was repaired in 2010 with $250 million in UN funds, but is not currently operational"
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "South Sudan People’s Defense Force (SSPDF): Land Forces (includes Presidential Guard), Air Forces, Marine (Riverine) Forces, Reserve Forces; National (or Necessary) Unified Forces (NUF)\n\nMinistry of Interior: South Sudan National Police Service (SSNPS) (2025)",
    "note": "note 1: the NUF are being formed by retraining rebel and pro-government militia fighters into military, police, and other government security forces; the first operational NUF deployed in November 2023\n\nnote 2: numerous irregular forces operate in the country with official knowledge, including militias operated by the National Security Service (an internal security force under the Ministry of National Security) and proxy forces"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "2% of GDP (2024 est.)",
     "parsed": {
      "value": 2,
@@ -1632,7 +1632,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "2% of GDP (2023 est.)",
     "parsed": {
      "value": 2,
@@ -1640,7 +1640,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "2% of GDP (2022 est.)",
     "parsed": {
      "value": 2,
@@ -1648,7 +1648,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "2% of GDP (2021 est.)",
     "parsed": {
      "value": 2,
@@ -1656,7 +1656,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "2% of GDP (2020 est.)",
     "parsed": {
      "value": 2,
@@ -1665,15 +1665,15 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "information varies; estimated 150-200,000 active Defense Forces (2025)",
    "note": "note: some active SSPDF personnel may be militia; the National/Necessary Unified Forces (NUF) were expected to have up to 80,000 personnel when training and integration is completed; the first batch of approximately 20,000 NUF personnel completed training in late 2022"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the SSPDF inventory is a mix of primarily of Soviet-era armaments alongside limited quantities of more modern equipment such as armored personnel carriers from UAE (2025)",
    "note": "note: South Sudan has been under a UN arms embargo since 2018 (extended for 1 year in May 2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 (legal minimum age)-35 for voluntary military service for men and women; 12-24 months service (2025)",
    "note": "note: the UN reports that there are thousands of child soldiers in South Sudan serving in the SSPDF and militia forces although the South Sudanese Government has pledged to end the practice",
    "parsed": {
@@ -1681,12 +1681,12 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the South Sudan People's Defense Forces (SSPDF) are largely focused on border and internal security; areas of concern include disputed national borders, conflict spillover from neighboring Sudan, banditry, and armed rebel groups and militias that continue to operate in the country since the civil war ended in 2020\n\nthe SSPDF, formerly the Sudan People’s Liberation Army (SPLA), was founded as a guerrilla movement against the Sudanese Government in 1983 and participated in the Second Sudanese Civil War (1983-2005); the Juba Declaration that followed the Comprehensive Peace Agreement of 2005 unified the SPLA and the South Sudan Defense Forces (SSDF), the second-largest rebel militia remaining from the civil war, under the SPLA name; in 2017, the SPLA was renamed the South Sudan Defense Forces (SSDF) and in September 2018 was renamed again as the SSPDF\n\nthe UN Mission in South Sudan (UNMISS) has operated in the country since 2011 with the objectives of consolidating peace and security and helping establish conditions for the successful economic and political development of South Sudan; UNMISS has about 18,000 personnel assigned; the UN Interim Security Force for Abyei (UNISFA) has operated in the disputed Abyei region along the border between Sudan and South Sudan since 2011; its mission includes ensuring security, protecting civilians, strengthening the capacity of the Abyei Police Service, de-mining, monitoring/verifying the redeployment of armed forces from the area, and facilitating the flow of humanitarian aid; UNISFA has approximately 3,800 personnel assigned (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "517,471 (2024 est.)",
     "parsed": {
@@ -1694,14 +1694,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "1,359,795 (2024 est.)",
     "parsed": {
      "value": 1359795,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "18,000 (2024 est.)",
     "parsed": {
      "value": 18000,
@@ -1709,8 +1709,8 @@
     }
    }
   },
-  "Trafficking in persons": {
-   "tier rating": {
+  "trafficking_in_persons": {
+   "tier_rating": {
     "text": "Tier 3 — South Sudan does not fully meet the minimum standards for the elimination of trafficking and is not making significant efforts to do so, therefore, South Sudan remained on Tier 3; for more details, go to: https://www.state.gov/reports/2025-trafficking-in-persons-report/south-sudan/"
    }
   }

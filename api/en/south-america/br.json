@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "After more than three centuries under Portuguese rule, Brazil gained its independence in 1822, maintaining a monarchical system of government until the abolition of slavery in 1888 and the subsequent proclamation of a republic by the military in 1889. Brazilian coffee exporters politically dominated the country until populist leader Getúlio VARGAS rose to power in 1930. VARGAS governed through various versions of democratic and authoritarian regimes from 1930 to 1945. Democratic rule returned in 1945 -- including a democratically elected VARGAS administration from 1951 to 1954 -- and lasted until 1964, when the military overthrew President João GOULART. The military regime censored journalists and repressed and tortured dissidents in the late 1960s and early 1970s. The dictatorship lasted until 1985, when the military regime peacefully ceded power to civilian rulers, and the Brazilian Congress passed its current constitution in 1988. \n\nBy far the largest and most populous country in South America, Brazil continues to pursue industrial and agricultural growth and development of its interior. Having successfully weathered a period of global financial difficulty in the late 20th century, Brazil was soon seen as one of the world's strongest emerging markets and a contributor to global growth under President Luiz Inácio LULA da Silva (2003-2010). The awarding of the 2014 FIFA World Cup and 2016 Summer Olympic Games -- the first ever to be held in South America -- to Brazil was symbolic of the country's rise. However, from about 2013 to 2016, Brazil was plagued by a sagging economy, high unemployment, and high inflation, only emerging from recession in 2017. Congress removed then-President Dilma ROUSSEFF (2011-2016) from office in 2016 for having committed impeachable acts against Brazil's budgetary laws, and her vice president, Michel TEMER, served the remainder of her second term. A money-laundering investigation, Operation Lava Jato, uncovered a vast corruption scheme and prosecutors charged several high-profile Brazilian politicians with crimes. Former President LULA was convicted of accepting bribes and served jail time (2018-19), although his conviction was overturned in 2021. LULA's revival became complete in 2022 when he narrowly defeated incumbent Jair BOLSONARO (2019-2022) in the presidential election. Positioning Brazil as an independent global leader on climate change and promoting sustainable development, LULA took on the 2024 G20 presidency, balancing the fight against deforestation with sustainable energy and other projects designed to alleviate poverty and promote economic growth, such as expanding fossil fuel exploration."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Eastern South America, bordering the Atlantic Ocean"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "10 00 S, 55 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "South America"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "8,515,770 sq km",
     "parsed": {
      "value": 8515770,
@@ -38,10 +38,10 @@
    },
    "note": "note: includes Arquipelago de Fernando de Noronha, Atol das Rocas, Ilha da Trindade, Ilhas Martin Vaz, and Penedos de Sao Pedro e Sao Paulo"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than the US"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "16,145 km",
     "parsed": {
@@ -49,40 +49,40 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Argentina 1,263 km; Bolivia 3,403 km; Colombia 1,790 km; French Guiana 649 km; Guyana 1,308 km; Paraguay 1,371 km; Peru 2,659 km; Suriname 515 km; Uruguay 1,050 km; Venezuela 2,137 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "7,491 km",
    "parsed": {
     "value": 7491,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to edge of the continental margin",
     "parsed": {
      "value": 200,
@@ -90,20 +90,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "mostly tropical, but temperate in south"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly flat to rolling lowlands in north; some plains, hills, mountains, and narrow coastal belt"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Pico da Neblina 2,994 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "320 m",
     "parsed": {
      "value": 320,
@@ -111,11 +111,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "alumina, bauxite, beryllium, gold, iron ore, manganese, nickel, niobium, phosphates, platinum, tantalum, tin, rare earth elements, uranium, petroleum, hydropower, timber"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "28.3% (2023 est.)",
     "parsed": {
      "value": 28.3,
@@ -123,13 +123,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 6.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.9% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 20.7% (2023 est.)"
    },
    "forest": {
@@ -149,7 +149,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "91,833 sq km (2022)",
    "parsed": {
     "value": 91833,
@@ -157,37 +157,37 @@
     "year": 2022
    }
   },
-  "Major lakes (area sq km)": {
-   "fresh water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
     "text": "Lagoa dos Patos - 10,140 sq km"
    },
-   "salt water lake(s)": {
+   "salt_water_lake_s": {
     "text": "Lagoa Mirim (shared with Uruguay) - 2,970 sq km"
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Amazon river mouth (shared with Peru [s]) - 6,400 km; Río de la Plata/Paraná river source (shared with Paraguay, Argentina, and Uruguay [m]) - 4,880 km; Tocantins - 3,650 km; São Francisco - 3,180 km; Paraguay river source (shared with Argentina and Paraguay [m]) - 2,549 km; Rio Negro river mouth (shared with Colombia [s] and Venezuela) - 2,250 km; Uruguay river source (shared with Argentina and Uruguay [m]) - 1,610 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Amazon (6,145,186 sq km), Orinoco (953,675 sq km), Paraná (2,582,704 sq km), São Francisco (617,814 sq km), Tocantins (764,213 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Amazon Basin, Guarani Aquifer System, Maranhao Basin"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the vast majority of people live along or near the Atlantic coast in the east; the population core is in the southeast, anchored by the cities of São Paolo, Brasília, and Rio de Janeiro"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "recurring droughts in northeast; floods and occasional frost in south"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "note 1: largest country in South America and in the Southern Hemisphere; shares common boundaries with every South American country except Chile and Ecuador; most of the Pantanal, the world's largest tropical wetland, extends through the west central part of the country; shares Iguaçu Falls (Iguazú Falls), the world's largest waterfalls system, with Argentina\n\nnote 2: Rocas Atoll, located off the northeast coast of Brazil, is the only atoll in the South Atlantic"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "221,359,387 (2025 est.)",
     "parsed": {
@@ -208,7 +208,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Brazilian(s)"
    },
@@ -216,36 +216,36 @@
     "text": "Brazilian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "mixed 45.3%, White 43.5%, Black 10.2%, Indigenous 0.6%, Asian 0.4% (2022 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Portuguese (official and most widely spoken language); less common languages include Spanish (border areas and schools), German, Italian, Japanese, English, and many minor Amerindian languages"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "O Livro de Fatos Mundiais, a fonte indispensável para informação básica. (Brazilian Portuguese)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 56.8%, Evangelical 26.9%, none 9.3%, other 4%, Spirtism (Espírita) 1.8%, unspecified 1.4%, Umbanda and Candomblé 1.1%, Indigenous religions .06%, undeclared 0.2% (2022)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "19.6% (male 22,025,593/female 21,088,398)",
     "parsed": {
      "value": 19.6,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "69.5% (male 75,889,089/female 77,118,722)",
     "parsed": {
      "value": 69.5,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "10.9% (2024 est.) (male 10,251,809/female 13,677,901)",
     "parsed": {
      "value": 10.9,
@@ -254,29 +254,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "44.3 (2025 est.)",
     "parsed": {
      "value": 44.3,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "28.1 (2025 est.)",
     "parsed": {
      "value": 28.1,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "16.2 (2025 est.)",
     "parsed": {
      "value": 16.2,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "6.2 (2025 est.)",
     "parsed": {
      "value": 6.2,
@@ -284,7 +284,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "35.4 years (2025 est.)",
     "parsed": {
@@ -308,7 +308,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.58% (2025 est.)",
    "parsed": {
     "value": 0.58,
@@ -316,7 +316,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "13.04 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 13.04,
@@ -324,7 +324,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "7.07 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.07,
@@ -332,7 +332,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.19 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.19,
@@ -340,11 +340,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the vast majority of people live along or near the Atlantic coast in the east; the population core is in the southeast, anchored by the cities of São Paolo, Brasília, and Rio de Janeiro"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "87.8% of total population (2023)",
     "parsed": {
      "value": 87.8,
@@ -352,7 +352,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.87% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.87,
@@ -360,7 +360,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "22.620 million São Paulo, 13.728 million Rio de Janeiro, 6.248 million Belo Horizonte, 4.873 million BRASÍLIA (capital), 4.264 million Recife, 4.212 million Porto Alegre (2023)",
    "parsed": {
     "value": 22620000,
@@ -368,36 +368,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.98 male(s)/female",
     "parsed": {
      "value": 0.98,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.75 male(s)/female",
     "parsed": {
      "value": 0.75,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.97 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.97,
@@ -406,7 +406,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "67 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 67,
@@ -414,7 +414,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "12.7 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -438,8 +438,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "76.3 years (2024 est.)",
     "parsed": {
      "value": 76.3,
@@ -462,7 +462,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.73 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.73,
@@ -470,35 +470,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.84 (2025 est.)",
    "parsed": {
     "value": 0.84,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99.8% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 98% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.6% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.4% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "9.9% of GDP (2021)",
     "parsed": {
      "value": 9.9,
@@ -506,7 +506,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "9% of national budget (2022 est.)",
     "parsed": {
      "value": 9,
@@ -515,7 +515,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "2.36 physicians/1,000 population (2023)",
    "parsed": {
     "value": 2.36,
@@ -523,7 +523,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2.5 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 2.5,
@@ -531,27 +531,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 94.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 65% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 91% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 5.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 35% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 9% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "22.1% (2016)",
    "parsed": {
     "value": 22.1,
@@ -559,7 +559,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "6.12 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -592,7 +592,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.04 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.04,
@@ -601,7 +601,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "11.2% (2025 est.)",
     "parsed": {
@@ -627,7 +627,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "3.5% (2019 est.)",
    "parsed": {
     "value": 3.5,
@@ -635,7 +635,7 @@
     "year": 2019
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "56.9% (2019 est.)",
    "parsed": {
     "value": 56.9,
@@ -643,8 +643,8 @@
     "year": 2019
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.6% of GDP (2022 est.)",
     "parsed": {
      "value": 5.6,
@@ -652,7 +652,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "12.9% national budget (2022 est.)",
     "parsed": {
      "value": 12.9,
@@ -661,8 +661,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "94.8% (2024 est.)",
     "parsed": {
      "value": 94.8,
@@ -687,7 +687,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "16 years (2022 est.)",
     "parsed": {
@@ -714,23 +714,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "deforestation in Amazon Basin; illegal wildlife trade; illegal poaching; air and water pollution in Rio de Janeiro, Sao Paulo, and other large cities; land degradation and water pollution from mining; wetland degradation; oil spills"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Antarctic-Environmental Protection, Antarctic-Marine Living Resources, Antarctic Seals, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Marine Dumping-London Protocol"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "mostly tropical, but temperate in south"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "28.3% (2023 est.)",
     "parsed": {
      "value": 28.3,
@@ -738,13 +738,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 6.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.9% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 20.7% (2023 est.)"
    },
    "forest": {
@@ -764,8 +764,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "87.8% of total population (2023)",
     "parsed": {
      "value": 87.8,
@@ -773,7 +773,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.87% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.87,
@@ -781,8 +781,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "437.769 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 437769000,
@@ -790,7 +790,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "53.664 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 53664000,
@@ -798,7 +798,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "331.079 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 331079000,
@@ -806,7 +806,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "53.026 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 53026000,
@@ -815,7 +815,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "10.9 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 10.9,
@@ -823,7 +823,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "1,759.1 kt (2022-2024 est.)",
     "parsed": {
@@ -853,8 +853,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "79.07 million tons (2024 est.)",
     "parsed": {
      "value": 79070000,
@@ -862,7 +862,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "2.8% (2022 est.)",
     "parsed": {
      "value": 2.8,
@@ -871,7 +871,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "16.397 billion cubic meters (2022)",
     "parsed": {
@@ -897,7 +897,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "8.647 trillion cubic meters (2022 est.)",
    "parsed": {
     "value": 8647000000000,
@@ -905,89 +905,89 @@
     "year": 2022
    }
   },
-  "Geoparks": {
-   "total global geoparks and regional networks": {
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
     "text": "6",
     "parsed": {
      "value": 6
     }
    },
-   "global geoparks and regional networks": {
+   "global_geoparks_and_regional_networks": {
     "text": "Araripe; Cacapava; Quarta Colonia; Serido; Southern Canyons Pathways; Uberaba (2024)"
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Federative Republic of Brazil"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Brazil"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "República Federativa do Brasil"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Brasil"
    },
    "etymology": {
     "text": "the country name derives from the brazil tree that used to grow plentifully along the coast of Brazil and that was used to produce a deep red dye"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "federal presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Brasília"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "15 47 S, 47 55 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-3 (2 hours ahead of Washington, DC, during Standard Time)"
    },
-   "time zone note": {
+   "time_zone_note": {
     "text": "Brazil has four time zones, including one for the Fernando de Noronha Islands"
    },
    "etymology": {
     "text": "the name is the Latinized form of the country name, bestowed on the new capital of Brazil in 1960; previous Brazilian capitals were Salvador (1549-1763) and Rio de Janeiro (1763 to 1960)"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "26 states (estados, singular - estado) and 1 federal district* (distrito federal); Acre, Alagoas, Amapa, Amazonas, Bahia, Ceara, Distrito Federal*, Espirito Santo, Goias, Maranhao, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Para, Paraiba, Parana, Pernambuco, Piaui, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe, Tocantins",
    "parsed": {
     "value": 26,
     "unit": "states"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law",
    "note": "note: a new civil-law code in 2002 replaced the 1916 code"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest ratified 5 October 1988"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by at least one third of either house of the National Congress, by the president of the republic, or by simple majority vote by more than half of the state legislative assemblies; passage requires at least three-fifths majority vote by both houses in each of two readings; constitutional provisions affecting the federal form of government, separation of powers, suffrage, or individual rights and guarantees cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "yes"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "yes"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "4 years",
     "parsed": {
      "value": 4,
@@ -995,149 +995,149 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "voluntary between 16 to 18 years of age, over 70, and if illiterate; compulsory between 18 to 70 years of age",
    "note": "note: military conscripts by law cannot vote"
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Luiz Inácio LULA da Silva (since 1 January 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Luiz Inácio LULA da Silva (since 1 January 2023)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president and vice president directly elected on the same ballot by absolute-majority popular vote in 2 rounds, if needed, for a 4-year term (eligible for a single consecutive term and additional terms after at least one term has elapsed)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "2 October 2022, with runoff on 30 October 2022"
    },
-   "election results": {
+   "election_results": {
     "text": "2022: Luiz Inácio LULA da Silva elected president in second round; percent of vote in first round - Luiz Inácio LULA da Silva (PT) 48.4%, Jair BOLSONARO (PSL) 43.2%, Simone Nassar TEBET (MDB) 4.2%, Ciro GOMES (PDT) 3%, other 1.2%; percent of vote in second round - Luiz Inácio LULA da Silva (PT) 50.9%, Jair BOLSONARO (PSL) 49.1%\n\n2018: Jair BOLSONARO elected president in second round; percent of vote in first round - Jair BOLSONARO (PSL) 46%, Fernando HADDAD (PT) 29.3%, Ciro GOMEZ (PDT) 12.5%, Geraldo ALCKMIN (PSDB) 4.8%, other 7.4%; percent of vote in second round - Jair BOLSONARO (PSL) 55.1%, Fernando HADDAD (PT) 44.9%",
     "parsed": {
      "value": 2022
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "4 October 2026"
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "National Congress (Congresso nacional)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "Chamber of Deputies (Cámara dos Deputados)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "513 (all directly elected)",
     "parsed": {
      "value": 513
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "10/2/2022",
     "parsed": {
      "value": 10,
      "unit": "/2/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Liberal Party (PL) (99); Workers' Party (PT) (69); Brazil Union (União) (59); Progressive Party (PP) (47); Brazilian Democratic Movement (MDB) (42); Social Democratic Party (PSD) (42); Republicans (Republicanos) (40); Other (106)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "18.1%",
     "parsed": {
      "value": 18.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2026"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Federal Senate (Senado Federal)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "81 (all directly elected)",
     "parsed": {
      "value": 81
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "partial renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "8 years",
     "parsed": {
      "value": 8,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "10/2/2022",
     "parsed": {
      "value": 10,
      "unit": "/2/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Liberal Party (PL) (8); Brazil Union (União) (5); Workers' Party (PT) (4); Progressive Party (PP) (3); Social Democratic Party (PSD) (2); Republicans (Republicanos) (2); Other (3)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "19.8%",
     "parsed": {
      "value": 19.8,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2026"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Federal Court or Supremo Tribunal Federal (consists of 11 justices)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices appointed by the president and approved by absolute majority by the Federal Senate; justices appointed to serve until mandatory retirement at age 75"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Tribunal of the Union, Federal Appeals Court, Superior Court of Justice, Superior Electoral Court, regional federal courts; state court system"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Act (Agir) (formerly Christian Labor Party or PTC)\nAvante (formerly Labor Party of Brazil or PTdoB)\nBrazil Union (União Brasil); note - founded from a merger between the Democrats (DEM) and the Social Liberal Party (PSL)  \nBrazilian Communist Party or PCB\nBrazilian Democratic Movement or MDB\nBrazilian Labor Party or PTB\nBrazilian Renewal Labor Party or PRTB\nBrazilian Labor Party or PTB\nBrazilian Social Democracy Party or PSDB\nBrazilian Socialist Party or PSB\nChristian Democracy or DC (formerly Christian Social Democratic Party)\nCidadania (formerly Popular Socialist Party or PPS)\nCommunist Party of Brazil or PCdoB\nDemocratic Labor Party or PDT\nDemocratic Party or PSDC\nDemocrats or DEM (formerly Liberal Front Party or PFL); note - dissolved in February 2022\nGreen Party or PV\nLiberal Party or PL [Valdemar Costa Neto] (formerly Party of the Republic or PR)\nNational Mobilization Party or PMN\nNew Party or NOVO\nPatriota (formerly National Ecologic Party or PEN)\nPodemos (formerly National Labor Party or PTN) \nProgressive Party (Progressistas) or PP\nRepublican Social Order Party or PROS\nRepublicans (Republicanos) (formerly Brazilian Republican Party or PRB)\nSocial Christian Party or PSC\nSocial Democratic Party or PSD\nSocial Liberal Party or PSL\nSocialism and Freedom Party or PSOL\nSolidarity or SD\nSustainability Network or REDE\nUnited Socialist Workers' Party or PSTU\nWorkers' Cause Party or PCO\nWorkers' Party or PT"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Maria Luiza Ribeiro VIOTTI (since 30 June 2023)"
    },
    "chancery": {
@@ -1150,24 +1150,24 @@
    "telephone": {
     "text": "[1] (202) 238-2700"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 238-2827"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "contact.washington@itamaraty.gov.br \n\nhttps://www.gov.br/mre/pt-br/embaixada-washington"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Atlanta, Boston, Chicago, Hartford (CT), Houston, Los Angeles, Miami, New York, Orlando, San Francisco"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d'Affaires Gabriel ESCOBAR (since 21 January 2025)"
    },
    "embassy": {
     "text": "SES - Avenida das Nações, Quadra 801, Lote 03, 70403-900 - Brasília, DF"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "7500 Brasilia Place, Washington DC  20521-7500",
     "parsed": {
      "value": 7500,
@@ -1177,67 +1177,67 @@
    "telephone": {
     "text": "[55] (61) 3312-7000"
    },
-   "FAX": {
+   "fax": {
     "text": "[55] (61) 3225-9136"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "BrasilliaACS@state.gov\n\nhttps://br.usembassy.gov/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Recife, Porto Alegre, Rio de Janeiro, São Paulo"
    },
-   "branch office(s)": {
+   "branch_office_s": {
     "text": "Belo Horizonte"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "AfDB (nonregional member), BIS, BRICS, CAN (associate), CD, CELAC, CPLP, FAO, FATF, G-15, G-20, G-24, G-5, G-77, IADB, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), LAES, LAIA, LAS (observer), Mercosur, MIGA, MINURSO, MINUSTAH, MONUSCO, NAM (observer), NSG, OAS, OECD (enhanced engagement), OPANAL, OPCW, Paris Club (associate), PCA, PROSUR, SICA (observer), UN, UNASUR, UNCTAD, UNESCO, UNFICYP, UNHCR, UNHRC, UNIDO, UNISFA, UNIFIL, Union Latina, UNISFA, UNITAR, UNMIL, UNMISS, UNOCI, UNOOSA, UNRWA, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "7 September 1822 (from Portugal)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 7 September (1822)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: green with a large yellow diamond in the center, showing a blue celestial globe with 27 five-pointed white stars; the globe has a white equatorial band with the motto ORDEM E PROGRESSO (Order and Progress)\n\nmeaning: green stands for the country's forests, and yellow for its mineral wealth, with the diamond representing the country's shape; the blue globe and stars depict the sky over Rio de Janeiro on the morning of 15 November 1889, the day the Republic of Brazil was declared; the number of stars has risen with the creation of new states, from 21 to 27 (one for each state and the Federal District)\n\nhistory: the flag was inspired by the former Empire of Brazil's flag (1822-1889)",
    "note": "note: one of four national flags that reflect the shape of the country in the flag design; the others are Bosnia and Herzegovina, Eritrea, and Vanuatu"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Southern Cross constellation"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "green, yellow, blue"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Hino Nacional Brasileiro\" (Brazilian National Anthem)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Joaquim Osorio Duque ESTRADA/Francisco Manoel DA SILVA"
    },
    "history": {
     "text": "music adopted 1890, lyrics adopted 1922; the anthem's music, composed in 1822, was used unofficially for many years"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "24 (15 cultural, 9 natural, 1 mixed)",
     "parsed": {
      "value": 24
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Brasilia (c); Historic Salvador de Bahia (c); Historic Ouro Preto (c); Historic Center of the Town of Olinda (c); Iguaçu National Park (n); Jesuit Missions of the Guaranis (c); Rio de Janeiro: Carioca Landscapes (c); Central Amazon Conservation Complex (n); Atlantic Forest South-East Reserves (n); Historic Center of Salvador de Bahia (c); Sanctuary of Bom Jesus do Congonhas  (c ); Brasilia (c ); Serra da Capivara National Park (c ); Historic Center of Sao Luis( c); Discovery Coast Atlantic Forest Reserves  (n); Historic Center of the Town of Diamantina (c ); Pantanal Conservation Area (n); Brazilian Atlantic Islands: Fernando de Noronha and Atol das Rocas Reserves (n); Cerrado Protected Areas: Chapada dos Veadeiros and Emas National Parks (n); Historic Centre of the Town of Goiás  (c); São Francisco Square in the Town of São Cristóvão (c ); Rio de Janeiro: Carioca Landscapes between the Mountain and the Sea (c ); Pampulha Modern Ensemble (c ); Valongo Wharf Archaeological Site (c ); Paraty and Ilha Grande – Culture and Biodiversity (m); Sítio Roberto Burle Marx (c ); Lençóis Maranhenses National Park (n);Peruaçu River Canyon (n)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper-middle-income, largest Latin American economy; Mercosur, BRICS, G20 member and OECD accession candidate; growth driven by strong domestic consumption; monetary tightening helping curb inflation rate; high inequality in income and access to health and education"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$4.165 trillion (2024 est.)",
     "parsed": {
      "value": 4165000000000,
@@ -1245,7 +1245,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$4.029 trillion (2023 est.)",
     "parsed": {
      "value": 4029000000000,
@@ -1253,7 +1253,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$3.902 trillion (2022 est.)",
     "parsed": {
      "value": 3902000000000,
@@ -1263,8 +1263,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "3.4% (2024 est.)",
     "parsed": {
      "value": 3.4,
@@ -1272,7 +1272,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.2% (2023 est.)",
     "parsed": {
      "value": 3.2,
@@ -1280,7 +1280,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "3% (2022 est.)",
     "parsed": {
      "value": 3,
@@ -1290,8 +1290,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$19,600 (2024 est.)",
     "parsed": {
      "value": 19600,
@@ -1299,7 +1299,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$19,100 (2023 est.)",
     "parsed": {
      "value": 19100,
@@ -1307,7 +1307,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$18,600 (2022 est.)",
     "parsed": {
      "value": 18600,
@@ -1317,7 +1317,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$2.179 trillion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1326,8 +1326,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "4.4% (2024 est.)",
     "parsed": {
      "value": 4.4,
@@ -1335,7 +1335,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "4.6% (2023 est.)",
     "parsed": {
      "value": 4.6,
@@ -1343,7 +1343,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "9.3% (2022 est.)",
     "parsed": {
      "value": 9.3,
@@ -1353,7 +1353,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "5.6% (2024 est.)",
     "parsed": {
@@ -1380,8 +1380,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "63.8% (2024 est.)",
     "parsed": {
      "value": 63.8,
@@ -1389,7 +1389,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "18.8% (2024 est.)",
     "parsed": {
      "value": 18.8,
@@ -1397,7 +1397,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "17% (2024 est.)",
     "parsed": {
      "value": 17,
@@ -1405,7 +1405,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "-0.1% (2024 est.)",
     "parsed": {
      "value": -0.1,
@@ -1413,7 +1413,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "18% (2024 est.)",
     "parsed": {
      "value": 18,
@@ -1421,7 +1421,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-17.5% (2024 est.)",
     "parsed": {
      "value": -17.5,
@@ -1431,14 +1431,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "sugarcane, soybeans, maize, milk, cassava, oranges, chicken, beef, rice, wheat (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "textiles, shoes, chemicals, cement, lumber, iron ore, tin, steel, aircraft, motor vehicles and parts, other machinery and equipment"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "3.3% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1447,7 +1447,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "106.79 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1455,8 +1455,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "7.7% (2024 est.)",
     "parsed": {
      "value": 7.7,
@@ -1464,7 +1464,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "8% (2023 est.)",
     "parsed": {
      "value": 8,
@@ -1472,7 +1472,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "9.3% (2022 est.)",
     "parsed": {
      "value": 9.3,
@@ -1482,7 +1482,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "18% (2024 est.)",
     "parsed": {
@@ -1509,7 +1509,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "4.2% (2016 est.)",
    "note": "note: approximately 4% of the population are below the \"extreme\" poverty line",
    "parsed": {
@@ -1518,8 +1518,8 @@
     "year": 2016
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2023": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2023": {
     "text": "51.6 (2023 est.)",
     "parsed": {
      "value": 51.6,
@@ -1528,8 +1528,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "16.2% of household expenditures (2023 est.)",
     "parsed": {
      "value": 16.2,
@@ -1537,7 +1537,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "1.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 1.7,
@@ -1546,8 +1546,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "1.3% (2023 est.)",
     "parsed": {
      "value": 1.3,
@@ -1555,7 +1555,7 @@
      "year": 2023
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "40.8% (2023 est.)",
     "parsed": {
      "value": 40.8,
@@ -1565,8 +1565,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "0.2% of GDP (2024 est.)",
     "parsed": {
      "value": 0.2,
@@ -1574,7 +1574,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "0.2% of GDP (2023 est.)",
     "parsed": {
      "value": 0.2,
@@ -1582,7 +1582,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.3% of GDP (2022 est.)",
     "parsed": {
      "value": 0.3,
@@ -1592,7 +1592,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$556.303 billion (2023 est.)",
     "parsed": {
@@ -1611,8 +1611,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2023": {
+  "public_debt": {
+   "public_debt_2023": {
     "text": "83% of GDP (2023 est.)",
     "parsed": {
      "value": 83,
@@ -1622,7 +1622,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "14% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1631,20 +1631,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$61.194 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$27.933 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$42.157 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$388.333 billion (2024 est.)",
     "parsed": {
      "value": 388333000000,
@@ -1652,7 +1652,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$389.192 billion (2023 est.)",
     "parsed": {
      "value": 389192000000,
@@ -1660,7 +1660,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$380.492 billion (2022 est.)",
     "parsed": {
      "value": 380492000000,
@@ -1670,16 +1670,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 30%, USA 10%, Argentina 5%, Netherlands 3%, Chile 2% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "soybeans, crude petroleum, iron ore, raw sugar, corn (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$377.05 billion (2024 est.)",
     "parsed": {
      "value": 377050000000,
@@ -1687,7 +1687,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$340.195 billion (2023 est.)",
     "parsed": {
      "value": 340195000000,
@@ -1695,7 +1695,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$369.861 billion (2022 est.)",
     "parsed": {
      "value": 369861000000,
@@ -1705,16 +1705,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 23%, USA 16%, Germany 5%, Argentina 5%, Russia 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, fertilizers, crude petroleum, vehicle parts/accessories, gas turbines (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$329.732 billion (2024 est.)",
     "parsed": {
      "value": 329732000000,
@@ -1722,7 +1722,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$355.021 billion (2023 est.)",
     "parsed": {
      "value": 355021000000,
@@ -1730,7 +1730,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$324.673 billion (2022 est.)",
     "parsed": {
      "value": 324673000000,
@@ -1740,8 +1740,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$198.582 billion (2023 est.)",
     "parsed": {
      "value": 198582000000,
@@ -1751,39 +1751,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "reals (BRL) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "5.389 (2024 est.)",
     "parsed": {
      "value": 5.389,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "4.994 (2023 est.)",
     "parsed": {
      "value": 4.994,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "5.164 (2022 est.)",
     "parsed": {
      "value": 5.164,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "5.394 (2021 est.)",
     "parsed": {
      "value": 5.394,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "5.155 (2020 est.)",
     "parsed": {
      "value": 5.155,
@@ -1792,9 +1792,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1802,14 +1802,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "97.3%",
     "parsed": {
      "value": 97.3,
@@ -1817,8 +1817,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "240.251 million kW (2023 est.)",
     "parsed": {
      "value": 240251000,
@@ -1850,7 +1850,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "106.916 billion kWh (2023 est.)",
     "parsed": {
      "value": 106916000000,
@@ -1859,8 +1859,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "8.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 8.9,
@@ -1900,7 +1900,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "8.3% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 8.3,
@@ -1909,22 +1909,22 @@
     }
    }
   },
-  "Nuclear energy": {
-   "Number of operational nuclear reactors": {
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
     "text": "2 (2025)",
     "parsed": {
      "value": 2,
      "year": 2025
     }
    },
-   "Number of nuclear reactors under construction": {
+   "number_of_nuclear_reactors_under_construction": {
     "text": "1 (2025)",
     "parsed": {
      "value": 1,
      "year": 2025
     }
    },
-   "Net capacity of operational nuclear reactors": {
+   "net_capacity_of_operational_nuclear_reactors": {
     "text": "1.88GW (2025 est.)",
     "parsed": {
      "value": 1.88,
@@ -1932,7 +1932,7 @@
      "year": 2025
     }
    },
-   "Percent of total electricity production": {
+   "percent_of_total_electricity_production": {
     "text": "2.2% (2023 est.)",
     "parsed": {
      "value": 2.2,
@@ -1941,7 +1941,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "15.556 million metric tons (2023 est.)",
     "parsed": {
@@ -1974,7 +1974,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "6.596 billion metric tons (2023 est.)",
     "parsed": {
      "value": 6596000000,
@@ -1983,8 +1983,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "4.221 million bbl/day (2023 est.)",
     "parsed": {
      "value": 4221000,
@@ -1992,7 +1992,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "3.163 million bbl/day (2023 est.)",
     "parsed": {
      "value": 3163000,
@@ -2000,7 +2000,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "12.715 billion barrels (2021 est.)",
     "parsed": {
      "value": 12715000000,
@@ -2009,7 +2009,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "22.702 billion cubic meters (2023 est.)",
     "parsed": {
@@ -2042,7 +2042,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "363.985 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 363985000000,
@@ -2051,8 +2051,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "48.889 million Btu/person (2023 est.)",
     "parsed": {
      "value": 48889000,
@@ -2062,16 +2062,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "22.5 million (2024 est.)",
     "parsed": {
      "value": 22500000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "11 (2024 est.)",
     "parsed": {
      "value": 11,
@@ -2079,15 +2079,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "216 million (2024 est.)",
     "parsed": {
      "value": 216000000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "102 (2024 est.)",
     "parsed": {
      "value": 102,
@@ -2095,14 +2095,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-run Radiobras operates a radio and a TV network; more than 1,000 radio stations and more than 100 TV channels operating, mostly privately owned; private media ownership highly concentrated (2022)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".br"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "84% (2023 est.)",
     "parsed": {
      "value": 84,
@@ -2111,7 +2111,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "48.4 million (2023 est.)",
     "parsed": {
@@ -2119,7 +2119,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "23 (2023 est.)",
     "parsed": {
      "value": 23,
@@ -2128,25 +2128,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "PP"
   },
-  "Airports": {
+  "airports": {
    "text": "5,297 (2025)",
    "parsed": {
     "value": 5297,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "1,871 (2025)",
    "parsed": {
     "value": 1871,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "29,849.9 km (2014)",
     "parsed": {
@@ -2155,7 +2155,7 @@
      "year": 2014
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "194 km (2014) 1.435-m gauge",
     "parsed": {
      "value": 194,
@@ -2163,7 +2163,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "23,341.6 km (2014) 1.000-m gauge (24 km electrified)",
     "parsed": {
      "value": 23341.6,
@@ -2171,7 +2171,7 @@
      "year": 2014
     }
    },
-   "broad gauge": {
+   "broad_gauge": {
     "text": "5,822.3 km (2014) 1.600-m gauge (498.3 km electrified)",
     "parsed": {
      "value": 5822.3,
@@ -2179,7 +2179,7 @@
      "year": 2014
     }
    },
-   "dual gauge": {
+   "dual_gauge": {
     "text": "492 km (2014) 1.600-1.000-m gauge",
     "parsed": {
      "value": 492,
@@ -2188,7 +2188,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "888 (2023)",
     "parsed": {
@@ -2196,12 +2196,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 13, container ship 20, general cargo 38, oil tanker 27, other 790"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "45 (2024)",
     "parsed": {
      "value": 45,
@@ -2226,30 +2226,30 @@
      "value": 19
     }
    },
-   "very small": {
+   "very_small": {
     "text": "15",
     "parsed": {
      "value": 15
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "31",
     "parsed": {
      "value": 31
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Belem, DTSE/Gegua Oil Terminal, Itajai, Port de Salvador, Porto Alegre, Recife, Rio de Janeiro, Rio Grande, Santos, Tubarao, Vitoria"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Brazilian Armed Forces (Forças Armadas Brasileiras): Brazilian Army (Exercito Brasileiro, EB), Brazilian Navy (Marinha do Brasil; includes Naval Aviation (Aviacao Naval Brasileira) and Marine Corps (Corpo de Fuzileiros Navais)), Brazilian Air Force (Forca Aerea Brasileira) (2025)",
    "note": "note: the three national police forces – the Federal Police, Federal Highway Police, and Federal Railway Police – have domestic security responsibilities and report to the Ministry of Justice and Public Security (Ministry of Justice)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "1.1% of GDP (2024 est.)",
     "parsed": {
      "value": 1.1,
@@ -2257,7 +2257,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.1% of GDP (2023 est.)",
     "parsed": {
      "value": 1.1,
@@ -2265,7 +2265,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.2% of GDP (2022 est.)",
     "parsed": {
      "value": 1.2,
@@ -2273,7 +2273,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.3% of GDP (2021 est.)",
     "parsed": {
      "value": 1.3,
@@ -2281,7 +2281,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.4% of GDP (2020 est.)",
     "parsed": {
      "value": 1.4,
@@ -2290,13 +2290,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 360,000 active Armed Forces (220,000 Army; 70,000 Navy; 70,000 Air Force) (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the Brazilian military's inventory consists of a mix of domestically produced and imported weapons, largely from Europe and the US; Brazil's defense industry designs and manufactures equipment for all three military services and for export; it also jointly produces equipment with other countries (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-45 years of age for compulsory military service for men (only 5-10% of those inducted are required to serve); compulsory service obligation is generally 12 months; 17-45 (18 for women) years of age for voluntary service (2025)",
    "note": "note: in 2024, women were reported to comprise approximately 10% of the Brazilian military",
    "parsed": {
@@ -2304,35 +2304,35 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Brazilian Armed Forces (BAF) are the second largest military in the Western Hemisphere behind the US; they are responsible for external security and protecting the country's sovereignty but also have an internal security role; the BAF’s missions include patrolling and protecting the country’s long borders and coastline and extensive territorial waters and river network, assisting with internal security, providing domestic disaster response and humanitarian assistance, and participating in multinational peacekeeping missions; it also cooperates with neighboring countries such as Argentina and Paraguay to combat cross-border smuggling and trafficking \n\nBrazil has Major Non-NATO Ally (MNNA) status with the US, a designation under US law that provides foreign partners with certain benefits in the areas of defense trade and security cooperation\n\nthe origins of Brazil's military stretch back to the 1640s; Brazil provided a 25,000-man expeditionary force with air and ground units to fight with the Allies in the Mediterranean Theater during World War II; the Navy participated in the Battle of the Atlantic (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Brazilian Space Agency (Agência Espacial Brasileira, AEB; established in 1994 when Brazil’s space program was transferred from the military to civilian control); National Institute for Space Research (INPE, under the Ministry of Science, Technology and Innovations); Department of Aerospace Science and Technology (DCTA, under the Aeronautics Command (COMAER) of the Ministry of Defense) (2025)"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "Alcantara Launch Center (Maranhão state); Barreira do Inferno Launch Center (Rio Grande do Norte state) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "develops, builds, operates, and tracks satellites, including communications, remote sensing (RS), multi-mission, navigational, and scientific/testing/research; satellites are launched by foreign partners, but Brazil has a long-standing sounding (research) rocket and satellite launch vehicle (SLV) program and rocket launch facilities; cooperates with a variety of foreign space agencies and commercial entities, including those of Argentina, Canada, the ESA, individual ESA member states (particularly France and Germany), India, Japan, Russia, South Africa, South Korea, Ukraine, and the US; has a state-controlled communications company that operates Brazil’s communications satellites and a growing commercial space sector (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1960s - established a national space program under the Air Force\n\n1984 - began satellite launch vehicle (SLV) program (Veículo Lançador de Satélites or VLS-1) \n\n1985 - first communications satellite jointly produced with Canada and launched on European SLV\n\n1993 - first domestically built experimental communications satellite (Satélite de Coleta de Dados, SCD-1) launched by US\n\n2004 - launched a sounding rocket into sub-orbital space, but the subsequent catastrophic failure of a VLS-1 during a test launch led to scaling back the program\n\n2006 - first Brazilian astronaut to the International Space Station on a Russian rocket\n\n2008 - began work on a 3-stage microsatellite launch vehicle (Veículo Lançador de Microssatélite or VLM-1) in partnership with Germany\n\n2021 - first independently produced remote sensing (RS) satellite (Amazonia-1) launched by India; signed US-led Artemis Accords on space exploration cooperation and signed cooperation agreements with the space agencies of China, India, Russia, and South Africa for the joint development of an RS satellite constellation\n\n2022 - successfully launched suborbital rocket more than 225 km (140 miles) in height",
    "parsed": {
     "value": 1960
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Hizballah; Tren de Aragua (TdA)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "331,097 (2024 est.)",
     "parsed": {
@@ -2340,14 +2340,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "19,043 (2024 est.)",
     "parsed": {
      "value": 19043,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "27 (2024 est.)",
     "parsed": {
      "value": 27,
@@ -2355,13 +2355,13 @@
     }
    }
   },
-  "Trafficking in persons": {
-   "tier rating": {
+  "trafficking_in_persons": {
+   "tier_rating": {
     "text": "Tier 2 Watch List — Brazil did not demonstrate overall increasing efforts to eliminate trafficking compared with the previous reporting period and was downgraded to Tier 2 Watch List; for more details, go to: https://www.state.gov/reports/2025-trafficking-in-persons-report/brazil/"
    }
   },
-  "Illicit drugs": {
-   "USG identification": {
+  "illicit_drugs": {
+   "usg_identification": {
     "text": "major precursor-chemical producer (2025)"
    }
   }

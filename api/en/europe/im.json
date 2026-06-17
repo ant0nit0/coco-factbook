@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The Isle of Man was part of the Norwegian Kingdom of the Hebrides until the 13th century, when it was ceded to Scotland. The isle came under English lordship in the 14th century before being purchased by the British Government in 1765. Current concerns include reviving the almost extinct Manx Gaelic language. The Isle of Man is a British Crown dependency, which makes it a self-governing possession of the British Crown that is not part of the UK. The UK Government, however, remains constitutionally responsible for its defense and international representation."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Western Europe, island in the Irish Sea, between Great Britain and Ireland"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "54 15 N, 4 30 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "572 sq km",
     "parsed": {
      "value": 572,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly more than three times the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,22 +49,22 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "160 km",
    "parsed": {
     "value": 160,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
@@ -72,25 +72,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; cool summers and mild winters; overcast about a third of the time"
   },
-  "Terrain": {
+  "terrain": {
    "text": "hills in north and south bisected by central valley"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Snaefell 621 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Irish Sea 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "none"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "69.1% (2023 est.)",
     "parsed": {
      "value": 69.1,
@@ -98,13 +98,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 41.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 28% (2023 est.)"
    },
    "forest": {
@@ -124,7 +124,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0 sq km (2022)",
    "parsed": {
     "value": 0,
@@ -132,18 +132,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most people concentrated in cities and large towns; Douglas, in the southeast, is the largest"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "occasional high winds and rough seas"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "one small islet, the Calf of Man, lies to the southwest and is a bird sanctuary"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "92,666 (2025 est.)",
     "parsed": {
@@ -164,7 +164,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Manxman (men), Manxwoman (women)"
    },
@@ -172,32 +172,32 @@
     "text": "Manx"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "White 94.7%, Asian 3.1%, Mixed 1%, Black 0.6%, other 0.4% (2021 est.)",
    "note": "note: data represent population by nationality"
   },
-  "Languages": {
+  "languages": {
    "text": "English, Manx Gaelic (about 2% of the population has some knowledge)"
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 54.7%, Muslim 0.5%, Buddhist 0.5%, Hindu 0.4%, Jewish 0.2%, none 43.8% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "16% (male 7,701/female 7,100)",
     "parsed": {
      "value": 16,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "61.9% (male 29,035/female 28,044)",
     "parsed": {
      "value": 61.9,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "22.1% (2024 est.) (male 9,595/female 10,794)",
     "parsed": {
      "value": 22.1,
@@ -206,29 +206,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "62.4 (2025 est.)",
     "parsed": {
      "value": 62.4,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "25.9 (2025 est.)",
     "parsed": {
      "value": 25.9,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "36.5 (2025 est.)",
     "parsed": {
      "value": 36.5,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "2.7 (2025 est.)",
     "parsed": {
      "value": 2.7,
@@ -236,7 +236,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "45.1 years (2025 est.)",
     "parsed": {
@@ -260,7 +260,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.41% (2025 est.)",
    "parsed": {
     "value": 0.41,
@@ -268,7 +268,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "10.25 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 10.25,
@@ -276,7 +276,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "10.2 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 10.2,
@@ -284,7 +284,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "4.06 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.06,
@@ -292,11 +292,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most people concentrated in cities and large towns; Douglas, in the southeast, is the largest"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "53.5% of total population (2023)",
     "parsed": {
      "value": 53.5,
@@ -304,7 +304,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.97% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.97,
@@ -312,7 +312,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "27,000 DOUGLAS (capital) (2018)",
    "parsed": {
     "value": 27000,
@@ -320,36 +320,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.08 male(s)/female",
     "parsed": {
      "value": 1.08,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.08 male(s)/female",
     "parsed": {
      "value": 1.08,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.89 male(s)/female",
     "parsed": {
      "value": 0.89,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.01 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.01,
@@ -358,7 +358,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "4 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -382,8 +382,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "82.5 years (2024 est.)",
     "parsed": {
      "value": 82.5,
@@ -406,7 +406,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.87 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.87,
@@ -414,45 +414,45 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.9 (2025 est.)",
    "parsed": {
     "value": 0.9,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: total": {
+  "drinking_water_source": {
+   "improved_total": {
     "text": "total: 99.9% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.1% of population (2022 est.)"
    }
   },
-  "Sanitation facility access": {
-   "improved: total": {
+  "sanitation_facility_access": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: NA"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: NA"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.) NA"
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution, marine pollution; waste disposal (both household and industrial)"
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; cool summers and mild winters; overcast about a third of the time"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "69.1% (2023 est.)",
     "parsed": {
      "value": 69.1,
@@ -460,13 +460,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 41.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 28% (2023 est.)"
    },
    "forest": {
@@ -486,8 +486,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "53.5% of total population (2023)",
     "parsed": {
      "value": 53.5,
@@ -495,7 +495,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.97% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.97,
@@ -503,8 +503,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "50,600 tons (2024 est.)",
     "parsed": {
      "value": 50600,
@@ -512,7 +512,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "50% (2011 est.)",
     "parsed": {
      "value": 50,
@@ -522,15 +522,15 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Isle of Man"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Ellan Vannin"
    },
    "abbreviation": {
@@ -540,224 +540,224 @@
     "text": "the name \"man\" may be derived from the Gaelic word for \"mountain;\" the local name is from the words ellan, or \"island,\" and Vannin, a form of the name Mannan"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy (Tynwald)"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "British crown dependency"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Douglas"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "54 09 N, 4 29 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC 0 (5 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
     "text": "the name comes from the Gaelic name Dubhghlais, or \"black stream,\" referring to a nearby river; a second river was called Fionnghlais, or \"white stream;\" both river names were later shortened to Dhoo and Glass, respectively, which coincidentally comprised the elements of the town's name"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "no first-order administrative divisions as defined by the US government, but 24 local authorities each hold elections"
   },
-  "Legal system": {
+  "legal_system": {
    "text": "UK laws apply, as well as Manx statutes"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "development of the Isle of Man constitution dates to at least the 14th century"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed as a bill in the House of Keys, by the \"Government,\" by a \"Member of the House,\" or through petition to the House or Legislative Council; passage normally requires three separate readings and approval of at least 13 House members; following both House and Council agreement, assent is required by the lieutenant governor on behalf of the Crown"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see United Kingdom"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "16 years of age; universal",
    "parsed": {
     "value": 16,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "Lord of Mann King CHARLES III (since 8 September 2022); represented by Lieutenant Governor Sir John LORIMER (since 29 September 2021)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Chief Minister Alfred CANNAN (since 12 October 2021)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by the lieutenant governor"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; lieutenant governor appointed by the monarch; chief minister indirectly elected by the Tynwald for a 5-year term (eligible for second term)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "23 September 2021"
    },
-   "election results": {
+   "election_results": {
     "text": "2021: Alfred CANNAN (independent) elected chief minister; Tynwald House of Keys vote - 21 of 24\n\n2016: Howard QUAYLE elected chief minister; Tynwald House of Keys vote - 21 of 33",
     "parsed": {
      "value": 2021,
      "unit": ": Alfred CANNAN"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2026",
     "parsed": {
      "value": 2026
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Tynwald (High Court of Tynwald)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    },
    "note": "note: Legislative Council includes the President of Tynwald, 2 non-voting members (the Lord Bishop of Sodor and Man and the attorney general), and 8 members indirectly elected by the House of Keys"
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Keys"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "24 (directly elected)",
     "parsed": {
      "value": 24
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "9/23/2021",
     "parsed": {
      "value": 9,
      "unit": "/23/2021"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "independent (21); Manx Labour Party (2); Liberal Vannin (1)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "40%",
     "parsed": {
      "value": 40,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "September 2026"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Legislative Council"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "11 (3 appointed, 8 indirectly elected)",
     "parsed": {
      "value": 11
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "partial renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/14/2023",
     "parsed": {
      "value": 3,
      "unit": "/14/2023"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "36.4%",
     "parsed": {
      "value": 36.4,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "March 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Isle of Man High Court of Justice (consists of 3 permanent judges or \"deemsters\" and 1 judge of appeal; organized into the Staff of Government Division or Court of Appeal and the Civil Division); the Court of General Gaol Delivery (not formally part of the High Court but is administered as such) deals with serious criminal cases"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "deemsters appointed by the Lord Chancellor of England on the nomination of the lieutenant governor; deemsters can serve until age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "High Court; Court of Summary Gaol Delivery; Summary Courts; Magistrate's Court; specialized courts"
    },
    "note": "note: appeals beyond the Court of Appeal are referred to the Judicial Committee of the Privy Council (in London)"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Green Party \nLiberal Vannin Party or LVP \nManx Labor Party",
    "note": "note: most members sit as independents"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (British crown dependency)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (British crown dependency)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "UPU"
   },
-  "Independence": {
+  "independence": {
    "text": "none (British Crown dependency)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Tynwald Day, 5 July (1417); date Tynwald Day was first recorded"
   },
-  "Flag": {
+  "flag": {
    "text": "description: red with the Three Legs of Man emblem (triskelion) in the center; the three legs are joined at the thigh and bent at the knee; a two-sided emblem is used to allow the toes to point clockwise on both sides of the flag \n\nhistory: the flag is based on the coat of arms of the last recognized Norse King of Mann, MAGNUS III (r. 1252-65); the triskelion has its roots in an early Celtic sun symbol"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "triskelion (a motif of three legs)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "Queen Elizabeth II of the United Kingdom granted the Isle of Man’s coat of arms on July 12, 1996; the triskelion (three conjoined legs) on the shield represents resilience, resourcefulness, and hope; the Latin motto means “Wherever you throw it, it will stand,” a reference to the islanders’ ability to stand strong; the peregrine falcon represents the two falcons that the Isle of Man has paid to the UK monarch on Coronation Day since 1406, and the raven symbolizes the island’s former status as a Viking colony; the crown represents the UK monarch’s status as the Lord of Mann, although the island is self-governing"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
@@ -765,12 +765,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income British island economy; known financial services and tourism industries; taxation incentives for technology and financial firms to operate; historic fishing and agriculture industries are declining; major online gambling and film industry locale"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2022": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2022": {
     "text": "-4.2% (2022 est.)",
     "parsed": {
      "value": -4.2,
@@ -778,7 +778,7 @@
      "year": 2022
     }
    },
-   "Real GDP growth rate 2021": {
+   "real_gdp_growth_rate_2021": {
     "text": "3.8% (2021 est.)",
     "parsed": {
      "value": 3.8,
@@ -786,7 +786,7 @@
      "year": 2021
     }
    },
-   "Real GDP growth rate 2020": {
+   "real_gdp_growth_rate_2020": {
     "text": "-8.8% (2020 est.)",
     "parsed": {
      "value": -8.8,
@@ -796,7 +796,7 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$7.431 billion (2022 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -805,7 +805,7 @@
     "year": 2022
    }
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "0.4% (2022 est.)",
     "parsed": {
@@ -832,13 +832,13 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "cereals, vegetables; cattle, sheep, pigs, poultry"
   },
-  "Industries": {
+  "industries": {
    "text": "financial services, light manufacturing, tourism"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-29.5% (2022 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -847,52 +847,52 @@
     "year": 2022
    }
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "almost entirely United Kingdom (2022)"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "crude petroleum, artwork, vegetables, fruits, whiskies (2022)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "almost entirely United Kingdom (2022)"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "ships, delivery trucks (2022)"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Manx pounds (IMP) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.782 (2024 est.)",
     "parsed": {
      "value": 0.782,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.805 (2023 est.)",
     "parsed": {
      "value": 0.805,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.811 (2022 est.)",
     "parsed": {
      "value": 0.811,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.727 (2021 est.)",
     "parsed": {
      "value": 0.727,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.78 (2020 est.)",
     "parsed": {
      "value": 0.78,
@@ -901,9 +901,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -913,33 +913,33 @@
    }
   }
  },
- "Communications": {
-  "Broadcast media": {
+ "communications": {
+  "broadcast_media": {
    "text": "national public radio has 3 FM stations and 1 AM station; 2 commercial  radio broadcasters; receives radio and TV services via relays from British TV and radio broadcasters"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".im"
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "M"
   },
-  "Airports": {
+  "airports": {
    "text": "4 (2025)",
    "parsed": {
     "value": 4,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "63 km (2008)",
     "parsed": {
@@ -948,7 +948,7 @@
      "year": 2008
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "6 km (2008) 1.076-m gauge (6 km electrified)",
     "parsed": {
      "value": 6,
@@ -958,7 +958,7 @@
    },
    "note": "57 0.914-mm gauge (29 km electrified) note: primarily summer tourist attractions"
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "269 (2023)",
     "parsed": {
@@ -966,12 +966,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 102, container ship 6, general cargo 27, oil tanker 56, other 78"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "2 (2024)",
     "parsed": {
      "value": 2,
@@ -996,27 +996,27 @@
      "value": 2
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Douglas, Ramsey"
    }
   }
  },
- "Military and Security": {
-  "Military - note": {
+ "military_and_security": {
+  "military_note": {
    "text": "defense is the responsibility of the UK"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

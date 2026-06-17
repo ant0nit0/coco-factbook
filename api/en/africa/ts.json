@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Many empires have controlled Tunisia, including the Phoenicians (as early as the 12 century B.C.), Carthaginians, Romans, Vandals, Byzantines, various Arab and Berber kingdoms, and Ottomans (16th to late-19th centuries). Rivalry between French and Italian interests in Tunisia culminated in a French invasion in 1881 and the creation of a protectorate. Agitation for independence in the decades after World War I finally convinced the French to recognize Tunisia as an independent state in 1956. The country's first president, Habib BOURGUIBA, established a strict one-party state. He dominated the country for 31 years, repressing Islamic fundamentalism and establishing rights for women. In 1987, Zine el Abidine BEN ALI replaced BOURGUIBA in a bloodless coup. \n\nStreet protests that began in Tunis in 2010 over high unemployment, corruption, widespread poverty, and high food prices escalated in 2011, culminating in rioting that led to hundreds of deaths and later became known as the start of the regional Arab Spring uprising. BEN ALI dismissed the government and fled the country, and a \"national unity government\" was formed. Elections for the new Constituent Assembly were held later that year, and human rights activist Moncef MARZOUKI was elected as interim president. The Assembly began drafting a new constitution in 2012 and, after several iterations and a months-long political crisis that stalled the transition, ratified the document in 2014. Parliamentary and presidential elections for a permanent government were held at the end of 2014. Beji CAID ESSEBSI was elected as the first president under the country's new constitution. After ESSEBSI’s death in office in 2019, Kais SAIED was elected. SAIED's term, as well as that of Tunisia's 217-member parliament, was set to expire in 2024. However, in 2021, SAIED used the exceptional powers allowed under Tunisia's constitution to dismiss the prime minister and suspend the legislature. Tunisians approved a new constitution through public referendum in 2022, expanding presidential powers and creating a new bicameral legislature."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Northern Africa, bordering the Mediterranean Sea, between Algeria and Libya"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "34 00 N, 9 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "163,610 sq km",
     "parsed": {
      "value": 163610,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than Georgia"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "1,495 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Algeria 1,034 km; Libya 461 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "1,148 km",
    "parsed": {
     "value": 1148,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
@@ -82,20 +82,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate in north with mild, rainy winters and hot, dry summers; desert in south"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mountains in north; hot, dry central plain; semiarid south merges into the Sahara"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Jebel ech Chambi 1,544 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Shatt al Gharsah -17 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "246 m",
     "parsed": {
      "value": 246,
@@ -103,11 +103,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "petroleum, phosphates, iron ore, lead, zinc, salt"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "62.4% (2023 est.)",
     "parsed": {
      "value": 62.4,
@@ -115,13 +115,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 18.2% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 13.6% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 30.6% (2023 est.)"
    },
    "forest": {
@@ -141,7 +141,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "3,920 sq km (2013)",
    "parsed": {
     "value": 3920,
@@ -149,21 +149,21 @@
     "year": 2013
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "North Western Sahara Aquifer System"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the overwhelming majority of the population is located in the northern half of the country; the south remains largely underpopulated, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "flooding; earthquakes; droughts"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "strategic location in central Mediterranean"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "11,962,995 (2025 est.)",
     "parsed": {
@@ -184,7 +184,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Tunisian(s)"
    },
@@ -192,37 +192,37 @@
     "text": "Tunisian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Arab 98%, European 1%, Jewish and other 1%"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Arabic (official, one of the languages of commerce), French (commerce), Tamazight"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "كتاب حقائق العالم، أحسن كتاب تتعلم به المعلومات الأساسية (Arabic)\n\nThe World Factbook, une source indispensable d'informations de base. (French)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note: despite having no official status, French plays a major role in the country and is spoken by about two thirds of the population"
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim (official; Sunni) 99%, other (includes Christian, Jewish, Shia Muslim, and Baha'i) <1%"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "24.4% (male 1,516,871/female 1,426,522)",
     "parsed": {
      "value": 24.4,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "65.2% (male 3,861,731/female 3,990,802)",
     "parsed": {
      "value": 65.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "10.4% (2024 est.) (male 593,640/female 659,281)",
     "parsed": {
      "value": 10.4,
@@ -231,29 +231,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "50.7 (2025 est.)",
     "parsed": {
      "value": 50.7,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "35.6 (2025 est.)",
     "parsed": {
      "value": 35.6,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "15.1 (2025 est.)",
     "parsed": {
      "value": 15.1,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "6.6 (2025 est.)",
     "parsed": {
      "value": 6.6,
@@ -261,7 +261,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "34.1 years (2025 est.)",
     "parsed": {
@@ -285,7 +285,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.38% (2025 est.)",
    "parsed": {
     "value": 0.38,
@@ -293,7 +293,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "11.35 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 11.35,
@@ -301,7 +301,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.4 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.4,
@@ -309,7 +309,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-1.16 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -1.16,
@@ -317,11 +317,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the overwhelming majority of the population is located in the northern half of the country; the south remains largely underpopulated, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "70.5% of total population (2023)",
     "parsed": {
      "value": 70.5,
@@ -329,7 +329,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.34% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.34,
@@ -337,7 +337,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "2.475 million TUNIS (capital) (2023)",
    "parsed": {
     "value": 2475000,
@@ -345,36 +345,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.97 male(s)/female",
     "parsed": {
      "value": 0.97,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.9 male(s)/female",
     "parsed": {
      "value": 0.9,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.98 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.98,
@@ -383,7 +383,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "36 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 36,
@@ -391,7 +391,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "10.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -415,8 +415,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "77.3 years (2024 est.)",
     "parsed": {
      "value": 77.3,
@@ -439,7 +439,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.59 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.59,
@@ -447,35 +447,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.77 (2025 est.)",
    "parsed": {
     "value": 0.77,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 98.8% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 93.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 97.2% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 6.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 2.8% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "7% of GDP (2021)",
     "parsed": {
      "value": 7,
@@ -483,7 +483,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "11.2% of national budget (2022 est.)",
     "parsed": {
      "value": 11.2,
@@ -492,7 +492,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.32 physicians/1,000 population (2021)",
    "parsed": {
     "value": 1.32,
@@ -500,7 +500,7 @@
     "year": 2021
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2.4 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 2.4,
@@ -508,27 +508,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 98.8% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 1% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "26.9% (2016)",
    "parsed": {
     "value": 26.9,
@@ -536,7 +536,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "1.51 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -569,7 +569,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.03 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.03,
@@ -578,7 +578,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "19% (2025 est.)",
     "parsed": {
@@ -604,7 +604,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "1.6% (2018 est.)",
    "parsed": {
     "value": 1.6,
@@ -612,7 +612,7 @@
     "year": 2018
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "52.5% (2023 est.)",
    "parsed": {
     "value": 52.5,
@@ -620,8 +620,8 @@
     "year": 2023
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "0% (2018)",
     "parsed": {
      "value": 0,
@@ -629,7 +629,7 @@
      "year": 2018
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "1.5% (2018)",
     "parsed": {
      "value": 1.5,
@@ -637,7 +637,7 @@
      "year": 2018
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "0% (2018)",
     "parsed": {
      "value": 0,
@@ -646,8 +646,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "6.7% of GDP (2023 est.)",
     "parsed": {
      "value": 6.7,
@@ -655,7 +655,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "17.3% national budget (2025 est.)",
     "parsed": {
      "value": 17.3,
@@ -664,8 +664,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "86.2% (2023 est.)",
     "parsed": {
      "value": 86.2,
@@ -690,7 +690,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "14 years (2016 est.)",
     "parsed": {
@@ -717,23 +717,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "toxic and hazardous waste disposal; water pollution from raw sewage; limited freshwater resources; deforestation; overgrazing; soil erosion; desertification"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Marine Life Conservation"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate in north with mild, rainy winters and hot, dry summers; desert in south"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "62.4% (2023 est.)",
     "parsed": {
      "value": 62.4,
@@ -741,13 +741,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 18.2% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 13.6% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 30.6% (2023 est.)"
    },
    "forest": {
@@ -767,8 +767,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "70.5% of total population (2023)",
     "parsed": {
      "value": 70.5,
@@ -776,7 +776,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.34% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.34,
@@ -784,8 +784,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "24.645 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 24645000,
@@ -793,7 +793,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "4,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 4000,
@@ -801,7 +801,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "14.249 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 14249000,
@@ -809,7 +809,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "10.392 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 10392000,
@@ -818,7 +818,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "26.5 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 26.5,
@@ -826,7 +826,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "88 kt (2022-2024 est.)",
     "parsed": {
@@ -856,8 +856,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "2.7 million tons (2024 est.)",
     "parsed": {
      "value": 2700000,
@@ -865,7 +865,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "10.9% (2022 est.)",
     "parsed": {
      "value": 10.9,
@@ -874,7 +874,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "815.5 million cubic meters (2022 est.)",
     "parsed": {
@@ -900,7 +900,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "4.615 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 4615000000,
@@ -909,73 +909,73 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Tunisia"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Tunisia"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Al Jumhuriyah at Tunisiyah"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Tunis"
    },
    "etymology": {
     "text": "the country name derives from the capital city of Tunis"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Tunis"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "36 48 N, 10 11 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the origin of the ancient name is unclear; it is sometimes associated with the name of the Phoenician goddess Tanith"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "24 governorates (wilayat, singular - wilayah); Beja (Bajah), Ben Arous (Bin 'Arus), Bizerte (Banzart), Gabes (Qabis), Gafsa (Qafsah), Jendouba (Jundubah), Kairouan (Al Qayrawan), Kasserine (Al Qasrayn), Kebili (Qibili), Kef (Al Kaf), L'Ariana (Aryanah), Mahdia (Al Mahdiyah), Manouba (Manubah), Medenine (Madanin), Monastir (Al Munastir), Nabeul (Nabul), Sfax (Safaqis), Sidi Bouzid (Sidi Bu Zayd), Siliana (Silyanah), Sousse (Susah), Tataouine (Tatawin), Tozeur (Tawzar), Tunis, Zaghouan (Zaghwan)",
    "parsed": {
     "value": 24,
     "unit": "governorates"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of civil law, based on the French civil code and Islamic (sharia) law; Supreme Court reviews some legislative acts in joint session"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest draft published by the president 30 June 2022, approved by referendum 25 July 2022, and adopted 27 July 2022"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the president of the republic or one third of the Assembly of the Representatives of the People membership; following Constitutional Court review, approval to proceed requires an absolute majority vote in the Assembly, and final passage requires a two-thirds Assembly majority vote; the president can opt to submit an amendment to a referendum, which requires an absolute majority of votes cast for passage"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Tunisia"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -983,36 +983,36 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal except for active government security forces (including the police and the military), people with mental disabilities, people who have served more than three months in prison (criminal cases only), and people given a suspended sentence of more than six months",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Kais SAIED (since 23 October 2019)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Sarra ZAAFRANI Zenzri (since 21 March 2025)"
    },
    "cabinet": {
     "text": "prime minister appointed by the president; cabinet members appointed by the president in consultation with the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (eligible for a second term)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "6 October 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: Kais SAIED reelected president in first round - Kais SAIED (independent) 90.7%, Ayachi ZAMMEL (Long Live Tunisia) 7.3%, Zouhair MAGHZAOUI (People's Movement) 2%\n\n2019: Kais SAIED elected president in second round; percent of vote in first round - Kais SAIED (independent) 18.4%, Nabil KAROUI (Heart of Tunisia) 15.6%, Abdelfattah MOUROU (Nahda Movement) 12.9%, Abdelkrim ZBIDI (independent) 10.7%, Youssef CHAHED (Long Live Tunisia) 7.4%, Safi SAID (independent) 7.1%, Lotfi MRAIHI (Republican People's Union) 6.6%, other 21.3%; percent of vote in second round - Kais SAIED 72.7%, Nabil KAROUI 27.3%",
     "parsed": {
      "value": 2024
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2029",
     "parsed": {
      "value": 2029
@@ -1020,109 +1020,109 @@
    },
    "note": "note: the president can dismiss any member of government on his own initiative or in consultation with the prime minister"
   },
-  "Legislative branch": {
-   "legislative structure": {
+  "legislative_branch": {
+   "legislative_structure": {
     "text": "bicameral"
    },
    "note": "note: in 2022, President SAIED issued a new electoral law that requires all legislative candidates to run as independents"
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "Assembly of People's Representatives (Majlis Nawwab ash-Sha'ab)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "161 (all directly elected)",
     "parsed": {
      "value": 161
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "12/17/2022 to 1/29/2023",
     "parsed": {
      "value": 12,
      "unit": "/17/2022 to 1/29/2023"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "15.8%",
     "parsed": {
      "value": 15.8,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "December 2027"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "National Council of Regions and Districts"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "77 (all indirectly elected)",
     "parsed": {
      "value": 77
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4/19/2024",
     "parsed": {
      "value": 4,
      "unit": "/19/2024"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "13%",
     "parsed": {
      "value": 13,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2029"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Court of Cassation (consists of the first president, chamber presidents, and magistrates; organized into 27 civil and 11 criminal chambers)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court judges nominated by the Supreme Judicial Council, an independent 4-part body consisting mainly of elected judges and the remainder legal specialists; judge tenure based on terms of appointment; Constitutional Court (established in the 2014 and 2022 constitutions, but never implemented)"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Courts of Appeal; administrative courts; Court of Audit; Housing Court; courts of first instance; lower district courts; military courts"
    },
    "note": "note: the Tunisian constitution of January 2014 called for the establishment of a constitutional court by the end of 2015, but the court was never formed; the new constitution of July 2022 calls for the establishment of a constitutional court consisting of 9 members appointed by presidential decree; members to include former senior judges of other courts"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Afek Tounes\nAl Badil Al-Tounisi (The Tunisian Alternative)\nAl-Amal Party\nCall for Tunisia Party (Nidaa Tounes)\nCurrent of Love (formerly the Popular Petition party)\nDemocratic Current\nDemocratic Patriots' Unified Party\nDignity Coalition or Al Karama Coalition\nEnnahda Movement (The Renaissance)\nEttakatol Party\nFree Destourian Party or PDL\nGreen Tunisia Party\nHarakat Hak\nHeart of Tunisia (Qalb Tounes)\nJuly 25 Movement\nLabor and Achievement Party\nLong Live Tunisia (Tahya Tounes)\nMovement of Socialist Democrats or MDS\nNational Coalition Party\nNational Salvation Front\nNew Carthage Party\nParty of the Democratic Arab Vanguard\nPeople's Movement\nRepublican Party (Al Joumhouri)\nThe Movement Party (Hizb Harak)\nThird Republic Party\nTunisian Ba'ath Movement\nVoice of the Republic\nWorkers' Party",
    "note": "note: President SAIED in 2022 issued a decree that forbids political parties' participation in legislative elections; although parties remain a facet of Tunisian political life, they have lost significant influence"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d'Affaires Anis HAJRI (since 1 August 2025)"
    },
    "chancery": {
@@ -1135,21 +1135,21 @@
    "telephone": {
     "text": "[1] (202) 862-1850"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 862-1858"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "AT.Washington@Tunisiaembassy.org\n\nhttps://www.tunisianembassy.org/"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Bill BAZZI (since 21 November 2025)"
    },
    "embassy": {
     "text": "Les Berges du Lac, 1053 Tunis"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "6360 Tunis Place, Washington DC  20521-6360",
     "parsed": {
      "value": 6360,
@@ -1159,60 +1159,60 @@
    "telephone": {
     "text": "[216] 71-107-000"
    },
-   "FAX": {
+   "fax": {
     "text": "[216] 71-107-090"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "tuniswebsitecontact@state.gov\n\nhttps://tn.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ABEDA, AfDB, AFESD, AIIB, AMF, AMU, AU, BSEC (observer), CAEU, CD, EBRD, FAO, G-11, G-77, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IDB, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), LAS, MIGA, MONUSCO, NAM, OAS (observer), OIC, OIF, OPCW, OSCE (partner), UN, UNCTAD, UNESCO, UNHCR, UNIDO, UNOCI, UNOOSA, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "20 March 1956 (from France)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 20 March (1956); Revolution and Youth Day, 14 January (2011)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: red with a white disk in the center that displays a red crescent around a five-pointed red star\n\nmeaning: red stands for martyrs' blood shed the fight against oppression, and white for peace; the crescent and star are traditional symbols of Islam\n\nhistory: resembles the Ottoman flag (red banner with white crescent and star), a reference to Tunisia's history as part of the Ottoman Empire"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "red crescent moon and five-pointed star in a white circle"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Humat Al Hima\" (Defenders of the Homeland)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Mustafa Sadik AL-RAFII and Aboul-Qacem ECHEBBI/Mohamad Abdel WAHAB"
    },
    "history": {
     "text": "adopted 1957, replaced 1958, restored 1987; Mohamad Abdel WAHAB also composed the music for the anthem of the United Arab Emirates"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "9 (8 cultural, 1 natural)",
     "parsed": {
      "value": 9
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Amphitheatre of El Jem (c); Archaeological Site of Carthage (c); Medina of Tunis (c); Ichkeul National Park (n); Punic Town of Kerkuane (c); Kairouan (c); Medina of Sousse (c); Dougga / Thugga (c); Djerba: Testimony to a settlement pattern in an island territory (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "lower middle-income North African economy; drafting reforms for foreign lenders; high unemployment, especially for youth and women; hit hard by COVID-19; high public sector wages; high public debt; protectionist austerity measures; key EU trade partner"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$156.086 billion (2024 est.)",
     "parsed": {
      "value": 156086000000,
@@ -1220,7 +1220,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$154.006 billion (2023 est.)",
     "parsed": {
      "value": 154006000000,
@@ -1228,7 +1228,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$153.945 billion (2022 est.)",
     "parsed": {
      "value": 153945000000,
@@ -1238,8 +1238,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "1.4% (2024 est.)",
     "parsed": {
      "value": 1.4,
@@ -1247,7 +1247,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "0% (2023 est.)",
     "parsed": {
      "value": 0,
@@ -1255,7 +1255,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "2.7% (2022 est.)",
     "parsed": {
      "value": 2.7,
@@ -1265,8 +1265,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$12,700 (2024 est.)",
     "parsed": {
      "value": 12700,
@@ -1274,7 +1274,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$12,600 (2023 est.)",
     "parsed": {
      "value": 12600,
@@ -1282,7 +1282,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$12,700 (2022 est.)",
     "parsed": {
      "value": 12700,
@@ -1292,7 +1292,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$53.41 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1301,8 +1301,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "7.2% (2024 est.)",
     "parsed": {
      "value": 7.2,
@@ -1310,7 +1310,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "9.3% (2023 est.)",
     "parsed": {
      "value": 9.3,
@@ -1318,7 +1318,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "8.3% (2022 est.)",
     "parsed": {
      "value": 8.3,
@@ -1328,7 +1328,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "9.3% (2023 est.)",
     "parsed": {
@@ -1355,8 +1355,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "76.2% (2024 est.)",
     "parsed": {
      "value": 76.2,
@@ -1364,7 +1364,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "18.6% (2024 est.)",
     "parsed": {
      "value": 18.6,
@@ -1372,7 +1372,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "13.4% (2024 est.)",
     "parsed": {
      "value": 13.4,
@@ -1380,7 +1380,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2024 est.)",
     "parsed": {
      "value": 0,
@@ -1388,7 +1388,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "48.4% (2024 est.)",
     "parsed": {
      "value": 48.4,
@@ -1396,7 +1396,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-56.6% (2024 est.)",
     "parsed": {
      "value": -56.6,
@@ -1406,14 +1406,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "milk, tomatoes, olives, onions, chillies/peppers, watermelons, potatoes, wheat, dates, oranges (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "petroleum, mining (particularly phosphate, iron ore), tourism, textiles, footwear, agribusiness, beverages"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-2.5% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1422,7 +1422,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "4.247 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1430,8 +1430,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "16.3% (2024 est.)",
     "parsed": {
      "value": 16.3,
@@ -1439,7 +1439,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "15.2% (2023 est.)",
     "parsed": {
      "value": 15.2,
@@ -1447,7 +1447,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "15.3% (2022 est.)",
     "parsed": {
      "value": 15.3,
@@ -1457,7 +1457,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "40.1% (2024 est.)",
     "parsed": {
@@ -1484,7 +1484,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "16.6% (2021 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1493,8 +1493,8 @@
     "year": 2021
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2021": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
     "text": "33.7 (2021 est.)",
     "parsed": {
      "value": 33.7,
@@ -1503,8 +1503,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "22.3% of household expenditures (2023 est.)",
     "parsed": {
      "value": 22.3,
@@ -1512,7 +1512,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "3.3% of household expenditures (2023 est.)",
     "parsed": {
      "value": 3.3,
@@ -1521,8 +1521,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3.1% (2021 est.)",
     "parsed": {
      "value": 3.1,
@@ -1530,7 +1530,7 @@
      "year": 2021
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "27% (2021 est.)",
     "parsed": {
      "value": 27,
@@ -1540,8 +1540,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "6% of GDP (2023 est.)",
     "parsed": {
      "value": 6,
@@ -1549,7 +1549,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "6.2% of GDP (2022 est.)",
     "parsed": {
      "value": 6.2,
@@ -1557,7 +1557,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "6.3% of GDP (2021 est.)",
     "parsed": {
      "value": 6.3,
@@ -1567,7 +1567,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$10.866 billion (2019 est.)",
     "parsed": {
@@ -1585,8 +1585,8 @@
     }
    }
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "62.3% of GDP (2016 est.)",
     "parsed": {
      "value": 62.3,
@@ -1595,20 +1595,20 @@
     }
    }
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "-$1.111 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$3.969 billion (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$2.77 billion (2021 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$19.732 billion (2023 est.)",
     "parsed": {
      "value": 19732000000,
@@ -1616,7 +1616,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$17.254 billion (2022 est.)",
     "parsed": {
      "value": 17254000000,
@@ -1624,7 +1624,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$14.054 billion (2021 est.)",
     "parsed": {
      "value": 14054000000,
@@ -1634,16 +1634,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "France 22%, Italy 17%, Germany 13%, USA 4%, Libya 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "garments, insulated wire, olive oil, refined petroleum, crude petroleum (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$21.953 billion (2023 est.)",
     "parsed": {
      "value": 21953000000,
@@ -1651,7 +1651,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$22.453 billion (2022 est.)",
     "parsed": {
      "value": 22453000000,
@@ -1659,7 +1659,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$18.178 billion (2021 est.)",
     "parsed": {
      "value": 18178000000,
@@ -1669,16 +1669,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Italy 13%, France 12%, China 10%, Russia 8%, Germany 7% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, natural gas, plastic products, cars, plastics (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$9.344 billion (2024 est.)",
     "parsed": {
      "value": 9344000000,
@@ -1686,7 +1686,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$9.24 billion (2023 est.)",
     "parsed": {
      "value": 9240000000,
@@ -1694,7 +1694,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$8.094 billion (2022 est.)",
     "parsed": {
      "value": 8093999999.999999,
@@ -1704,8 +1704,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$21.212 billion (2023 est.)",
     "parsed": {
      "value": 21212000000,
@@ -1715,39 +1715,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Tunisian dinars (TND) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "3.107 (2024 est.)",
     "parsed": {
      "value": 3.107,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "3.106 (2023 est.)",
     "parsed": {
      "value": 3.106,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "3.104 (2022 est.)",
     "parsed": {
      "value": 3.104,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "2.794 (2021 est.)",
     "parsed": {
      "value": 2.794,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "2.812 (2020 est.)",
     "parsed": {
      "value": 2.812,
@@ -1756,9 +1756,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1766,14 +1766,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "99.7%",
     "parsed": {
      "value": 99.7,
@@ -1781,8 +1781,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "6.639 million kW (2023 est.)",
     "parsed": {
      "value": 6639000,
@@ -1814,7 +1814,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "4.629 billion kWh (2023 est.)",
     "parsed": {
      "value": 4629000000,
@@ -1823,8 +1823,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "96.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 96.1,
@@ -1849,7 +1849,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "2,000 metric tons (2022 est.)",
     "parsed": {
@@ -1875,8 +1875,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "35,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 35000,
@@ -1884,7 +1884,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "104,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 104000,
@@ -1892,7 +1892,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "425 million barrels (2021 est.)",
     "parsed": {
      "value": 425000000,
@@ -1901,7 +1901,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "1.313 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1926,7 +1926,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "65.129 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 65129000000.00001,
@@ -1935,8 +1935,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "33.754 million Btu/person (2023 est.)",
     "parsed": {
      "value": 33754000,
@@ -1946,16 +1946,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "1.863 million (2023 est.)",
     "parsed": {
      "value": 1863000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "15 (2023 est.)",
     "parsed": {
      "value": 15,
@@ -1963,15 +1963,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "14.4 million (2024 est.)",
     "parsed": {
      "value": 14400000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "118 (2024 est.)",
     "parsed": {
      "value": 118,
@@ -1979,7 +1979,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "2 state-owned TV stations; 10 private local TV stations; satellite TV service available; state-owned radio network with 2 stations; several dozen private radio stations and community radio stations; transmissions of multiple international broadcasters available (2019)",
    "parsed": {
     "value": 2,
@@ -1987,11 +1987,11 @@
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".tn"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "72% (2023 est.)",
     "parsed": {
      "value": 72,
@@ -2000,7 +2000,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "1.73 million (2023 est.)",
     "parsed": {
@@ -2008,7 +2008,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "14 (2023 est.)",
     "parsed": {
      "value": 14,
@@ -2017,25 +2017,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "TS"
   },
-  "Airports": {
+  "airports": {
    "text": "14 (2025)",
    "parsed": {
     "value": 14,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "11 (2025)",
    "parsed": {
     "value": 11,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "2,173 km (2014) (1,991 in use)",
     "parsed": {
@@ -2044,7 +2044,7 @@
      "year": 2014
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "471 km (2014) 1.435-m gauge",
     "parsed": {
      "value": 471,
@@ -2052,7 +2052,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "1,694 km (2014) 1.000-m gauge (65 km electrified)",
     "parsed": {
      "value": 1694,
@@ -2060,7 +2060,7 @@
      "year": 2014
     }
    },
-   "dual gauge": {
+   "dual_gauge": {
     "text": "8 km (2014) 1.435-1.000-m gauge",
     "parsed": {
      "value": 8,
@@ -2069,7 +2069,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "72 (2023)",
     "parsed": {
@@ -2077,12 +2077,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "container ship 1, general cargo 8, oil tanker 1, other 62"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "16 (2024)",
     "parsed": {
      "value": 16,
@@ -2107,30 +2107,30 @@
      "value": 7
     }
    },
-   "very small": {
+   "very_small": {
     "text": "6",
     "parsed": {
      "value": 6
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "10",
     "parsed": {
      "value": 10
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Ashtart Oil Terminal, Banzart, Didon Terminal, Gabes, La Goulette, Menzel Bourguiba, Mersa Sfax, Sousse, Tazerka Oil Terminal, Tunis"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Tunisian Armed Forces (Forces Armées Tunisiennes, FAT): Tunisian Army (includes Air Defense Force), Tunisian Navy, Tunisia Air Force\n\nMinistry of Interior (MoI): Internal Security Forces (National Police, National Guard) (2025)",
    "note": "note: the National Police has primary responsibility for law enforcement in the major cities, while the National Guard (gendarmerie) oversees border security and patrols smaller towns and rural areas"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "2.5% of GDP (2024 est.)",
     "parsed": {
      "value": 2.5,
@@ -2138,7 +2138,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "2.5% of GDP (2023 est.)",
     "parsed": {
      "value": 2.5,
@@ -2146,7 +2146,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "2.7% of GDP (2022 est.)",
     "parsed": {
      "value": 2.7,
@@ -2154,7 +2154,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "3% of GDP (2021 est.)",
     "parsed": {
      "value": 3,
@@ -2162,7 +2162,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "3% of GDP (2020 est.)",
     "parsed": {
      "value": 3,
@@ -2171,13 +2171,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 35,000 active-duty Armed Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the Tunisian military's inventory consists mostly of older or secondhand equipment from a variety of suppliers, including Austria, France, Italy, Türkiye, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 years of age for voluntary service for men and women; men 20-35 years of age subject to 12 months of compulsory national service (2025)",
    "note": "note: compulsory national service may be in the Armed Forces or other government ministries as needed",
    "parsed": {
@@ -2185,7 +2185,7 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "840 Central African Republic (MINUSCA) (2025)",
    "parsed": {
     "value": 840,
@@ -2193,18 +2193,18 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Tunisian Armed Forces (FAT) are responsible for territorial defense and internal security; operational areas of focus include counterterrorism and assisting with securing the border regions, particularly along the frontiers with Algerian and Libya\n \nthe FAT conducts bilateral and multinational training exercises with a variety of countries, including Algeria and other North African and Middle Eastern countries, France, and the US, as well as NATO; it also participates in UN peacekeeping operations; Tunisia has Major Non-NATO Ally (MNNA) status with the US, a designation under US law that provides foreign partners with certain benefits in the areas of defense trade and security cooperation (2025)"
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Ansar al-Sharia in Tunisia; Islamic State of Iraq and ash-Sham (ISIS) network in Tunisia (known locally as Ajnad al-Khilafah or the Army of the Caliphate); al-Qa'ida in the Islamic Maghreb",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "12,575 (2024 est.)",
     "parsed": {
@@ -2213,8 +2213,8 @@
     }
    }
   },
-  "Trafficking in persons": {
-   "tier rating": {
+  "trafficking_in_persons": {
+   "tier_rating": {
     "text": "Tier 2 Watch List — the government did not demonstrate overall increasing efforts to eliminate trafficking compared with the previous reporting period, therefore Tunisia was downgraded to Tier 2 Watch List; for more details, go to:\nhttps://www.state.gov/reports/2025-trafficking-in-persons-report/tunisia"
    }
   }

@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Although Europeans sighted Christmas Island in 1615, it was named for the day of its rediscovery in 1643. Steep cliffs and dense jungle hampered attempts to explore the island over the next two centuries. The discovery of phosphate on the island in 1887 led to the UK annexing it the following year. In 1898, 200 Chinese indentured servants were brought in to work the mines, along with Malays, Sikhs, and a small number of Europeans. The UK administered Christmas Island from Singapore.\n\nJapan invaded the island in 1942, but islanders sabotaged Japanese mining operations, making the mines relatively unproductive. After World War II, Australia and New Zealand bought the company mining the phosphate, and in 1958, the UK transferred sovereignty from Singapore to Australia in exchange for $20 million to compensate for the loss of future phosphate income. In 1980, Australia set up the Christmas Island National Park and expanded its boundaries throughout the 1980s until it covered more than 60% of the island’s territory. The phosphate mine was closed in 1987 because of environmental concerns, and Australia has rejected several efforts to reopen it.\n\nIn the 1980s, boats of asylum seekers started landing on Christmas Island, and the migrants claimed refugee status because they were on Australian territory. In 2001, Australia declared Christmas Island to be outside the Australian migration zone and built an immigration detention center on the island. Completed in 2008, the controversial detention center was closed in 2018 but then reopened in 2019. In 2020, the center served as a coronavirus quarantine facility for Australian citizens evacuated from China."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southeastern Asia, island in the Indian Ocean, south of Indonesia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "10 30 S, 105 40 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Southeast Asia"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "135 sq km",
     "parsed": {
      "value": 135,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about three-quarters the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,29 +49,29 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "138.9 km",
    "parsed": {
     "value": 138.9,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -79,25 +79,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical with a wet season (December to April) and dry season; heat and humidity moderated by trade winds"
   },
-  "Terrain": {
+  "terrain": {
    "text": "steep cliffs along coast rise abruptly to central plateau"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Murray Hill 361 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Indian Ocean 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "phosphate, beaches"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2018 est.)",
     "parsed": {
      "value": 0,
@@ -114,21 +114,21 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "NA"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "majority of the population lives on the northern tip of the island"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "the narrow fringing reef surrounding the island can be a maritime hazard"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "located along major sea lanes of the Indian Ocean"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "1,692 (2021 est.)",
     "parsed": {
@@ -149,7 +149,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Christmas Islander(s)"
    },
@@ -157,33 +157,33 @@
     "text": "Christmas Island"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Chinese 70%, European 20%, Malay 10% (2001)",
    "note": "note: no indigenous population"
   },
-  "Languages": {
+  "languages": {
    "text": "English (official) 27.6%, Mandarin 17.2%, Malay 17.1%, Cantonese 3.9%, Min Nan 1.6%, Tagalog 1%, other 4.5%, unspecified 27.1% (2016 est.)",
    "note": "note: data represent language spoken at home"
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim 19.4%, Buddhist 18.3%, Roman Catholic 8.8%, Protestant 6.5% (includes Anglican 3.6%, Uniting Church 1.2%, other 1.7%), other Christian 3.3%, other 0.6%, none 15.3%, unspecified 27.7% (2016 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "16.6%",
     "parsed": {
      "value": 16.6,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "70.4%",
     "parsed": {
      "value": 70.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "13% (2021)",
     "parsed": {
      "value": 13,
@@ -192,7 +192,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "38 years (2021 est.)",
     "parsed": {
@@ -202,7 +202,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.11% (2014 est.)",
    "parsed": {
     "value": 1.11,
@@ -210,19 +210,19 @@
     "year": 2014
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "majority of the population lives on the northern tip of the island"
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "loss of rainforest; impact of phosphate mining"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical with a wet season (December to April) and dry season; heat and humidity moderated by trade winds"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2018 est.)",
     "parsed": {
      "value": 0,
@@ -240,154 +240,154 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Territory of Christmas Island"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Christmas Island"
    },
    "etymology": {
     "text": "named by English Captain William MYNORS for the day of its rediscovery, Christmas Day (25 December 1643); Europeans had sighted the island as early as 1615"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "non-self-governing overseas territory of Australia"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "non-self-governing territory of Australia; administered from Canberra by the Department of Infrastructure, Transport, Cities & Regional Development"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "The Settlement (Flying Fish Cove)"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "10 25 S, 105 43 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+7 (12 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "Flying Fish Cove was named after a British explorer's ship in 1886"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "system is under the authority of the governor general of Australia and Australian law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "1 October 1958 (Christmas Island Act 1958)"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see Australia"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Governor-General of the Commonwealth of Australia General Sam MOSTYN (since 1 July 2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Administrator Farzian ZAINAL (since 11 May 2023)"
    },
    "cabinet": {
     "text": "NA"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; governor general appointed by the monarch on the recommendation of the Australian prime minister; administrator appointed by the governor-general of Australia for a 2-year term and represents the monarch and Australia"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Christmas Island Shire Council"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "9 (directly elected)",
     "parsed": {
      "value": 9
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "partial renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "10/2023",
     "parsed": {
      "value": 10,
      "unit": "/2023"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "independent (9)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "13%",
     "parsed": {
      "value": 13,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2025"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "under the terms of the Territorial Law Reform Act 1992, Western Australia provides court services as needed for the island, including the Supreme Court and subordinate courts (District Court, Magistrate Court, Family Court, Children's Court, and Coroners' Court)"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "none"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (territory of Australia)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (territory of Australia)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "none"
   },
-  "Independence": {
+  "independence": {
    "text": "none (territory of Australia)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Australia Day (commemorates the arrival of the First Fleet of Australian settlers), 26 January (1788)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: territorial flag; divided diagonally from upper left to lower right; the upper triangle is green with a yellow silhouette of the golden bosun bird; the lower triangle is blue and shows the Southern Cross constellation, representing Australia; a centered yellow disk displays a green outline of the island",
    "note": "note: the flag of Australia is used for official purposes"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "golden bosun bird"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
@@ -395,62 +395,62 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income Australian territorial economy; development through government services and phosphate mining; operates Australia’s Immigration Detention Centre; increasing tourism and government investments; sustained environmental protections"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, phosphate extraction (near depletion)"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Indonesia 30%, USA 26%, Malaysia 12%, Ireland 8%, UK 7% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "fertilizers, paintings, amine compounds (2023)",
    "note": "note: top export commodities based on value in dollars over $500,000"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "USA 58%, Australia 40%, Malaysia 1%, Fiji 0%, Singapore 0% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "aircraft, refined petroleum, cars, air conditioners, plastic products (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Australian dollars (AUD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "1.515 (2024 est.)",
     "parsed": {
      "value": 1.515,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "1.505 (2023 est.)",
     "parsed": {
      "value": 1.505,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "1.442 (2022 est.)",
     "parsed": {
      "value": 1.442,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "1.331 (2021 est.)",
     "parsed": {
      "value": 1.331,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "1.453 (2020 est.)",
     "parsed": {
      "value": 1.453,
@@ -459,8 +459,8 @@
    }
   }
  },
- "Communications": {
-  "Broadcast media": {
+ "communications": {
+  "broadcast_media": {
    "text": "1 community radio station; satellite broadcasts of several Australian radio and TV stations (2017)",
    "parsed": {
     "value": 1,
@@ -468,11 +468,11 @@
     "year": 2017
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".cx"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "78.6% (2016 est.)",
     "parsed": {
      "value": 78.6,
@@ -482,15 +482,15 @@
    }
   }
  },
- "Transportation": {
-  "Airports": {
+ "transportation": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "18 km (2017)",
     "parsed": {
@@ -499,7 +499,7 @@
      "year": 2017
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "18 km (2017) 1.435-m (not in operation)",
     "parsed": {
      "value": 18,
@@ -509,8 +509,8 @@
    },
    "note": "note: the 18-km Christmas Island Phosphate Company Railway between Flying Fish Cove and South Point was decommissioned in 1987; some tracks and scrap remain in place"
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
@@ -535,27 +535,27 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Flying Fish Cove"
    }
   }
  },
- "Military and Security": {
-  "Military - note": {
+ "military_and_security": {
+  "military_note": {
    "text": "defense is the responsibility of Australia"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

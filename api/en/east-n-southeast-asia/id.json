@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The archipelago was once largely under the control of Buddhist and Hindu rulers. By around the 7th century, a Buddhist kingdom arose on Sumatra and expanded into Java and the Malay Peninsula until it was conquered in the late 13th century by the Hindu Majapahit Empire from Java. Majapahit (1290-1527) united most of modern-day Indonesia and Malaysia. Traders introduced Islam around the 11th century, and the religion gradually expanded over the next 500 years. The Portuguese conquered parts of Indonesia in the 16th century, but the Dutch ousted them (except in East Timor) and began colonizing the islands in the early 17th century. It would be the early 20th century before Dutch colonial rule was established across the entirety of what would become the boundaries of the modern Indonesian state.\n\nJapan occupied the islands from 1942 to 1945. Indonesia declared its independence shortly before Japan's surrender, but it required four years of sometimes brutal fighting, intermittent negotiations, and UN mediation before the Netherlands agreed to transfer sovereignty in 1949. A period of sometimes unruly parliamentary democracy ended in 1957 when President SOEKARNO declared martial law and instituted \"Guided Democracy.\" After an abortive coup in 1965 by alleged communist sympathizers, SOEKARNO was gradually eased from power. From 1967 until 1998, President SUHARTO ruled Indonesia with his \"New Order\" government. After street protests toppled SUHARTO in 1998, free and fair legislative elections took place in 1999 while the country's first direct presidential election occurred in 2004. Indonesia has since become a robust democracy, holding four direct presidential elections, each considered by international observers to have been largely free and fair. \n\nIndonesia is now the world's third-most-populous  democracy and the world's largest Muslim-majority nation. It has had strong economic growth since overcoming the Asian financial crisis of the late 1990s. By the 2020s, it had the largest economy in Southeast Asia, and its economy ranked in the world's top 10 in terms of purchasing power parity. It has also made considerable gains in reducing poverty. Although relations amongst its diverse population--there are more than 300 ethnic groups--have been harmonious in the 2000s, there have been areas of sectarian discontent and violence, as well as instances of religious extremism and terrorism. A political settlement to an armed separatist conflict in Aceh was achieved in 2005, but a separatist group in Papua continued to conduct a low-intensity conflict as of 2024."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southeastern Asia, archipelago between the Indian Ocean and the Pacific Ocean"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "5 00 S, 120 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Southeast Asia"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "1,904,569 sq km",
     "parsed": {
      "value": 1904569,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly less than three times the size of Texas"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "2,958 km",
     "parsed": {
@@ -48,26 +48,26 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Malaysia 1,881 km; Papua New Guinea 824 km; Timor-Leste 253 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "54,716 km",
    "parsed": {
     "value": 54716,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -76,20 +76,20 @@
    },
    "note": "note: measured from claimed archipelagic straight baselines"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot, humid; more moderate in highlands"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly coastal lowlands; larger islands have interior mountains"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Puncak Jaya 4,884 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Indian/Pacific Oceans 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "367 m",
     "parsed": {
      "value": 367,
@@ -97,12 +97,12 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "petroleum, tin, natural gas, nickel, timber, bauxite, copper, fertile soils, coal, gold, silver",
    "note": "note: Indonesia is the World's leading producer of nickel with an output of 1.6 million mt in 2022"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "29.1% (2023 est.)",
     "parsed": {
      "value": 29.1,
@@ -110,13 +110,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 9.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 13.9% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 5.8% (2023 est.)"
    },
    "forest": {
@@ -136,7 +136,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "67,220 sq km (2012)",
    "parsed": {
     "value": 67220,
@@ -144,26 +144,26 @@
     "year": 2012
    }
   },
-  "Major lakes (area sq km)": {
-   "fresh water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
     "text": "Danau Toba - 1,150 sq km\nnote - located in the caldera of a super volcano that erupted more than 70,000 years ago; it is the largest volcanic lake in the World"
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Sepik (shared with Papua New Guinea [s]) - 1,126 km; Fly (shared with Papua New Guinea [s]) - 1,050 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "major concentration on the island of Java, which is considered one of the most densely populated places on earth; of the outer islands, Sumatra contains some of the most significant clusters, particularly in the south near the Selat Sunda and along the northeastern coast near Medan; the cities of Makasar (Sulawesi), Banjarmasin (Kalimantan) are also heavily populated"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "occasional floods; severe droughts; tsunamis; earthquakes; volcanoes; forest fires \n\nvolcanism: Indonesia contains the most volcanoes of any country in the world, with over 75 historically active; significant volcanic activity occurs on Java, Sumatra, the Sunda Islands, Halmahera Island, Sulawesi Island, Sangihe Island, and in the Banda Sea; Merapi (2,968 m), Indonesia's most active volcano, has been deemed a Decade Volcano by the International Association of Volcanology and Chemistry of the Earth's Interior, worthy of study due to its explosive history and close proximity to human populations; in 2018, a large explosion and flank collapse destroyed most of the island of Anak Krakatau (Child of Krakatau) and generated a deadly tsunami that left more than 400 dead; other notable historically active volcanoes include Agung, Awu, Karangetang, Krakatau (Krakatoa), Makian, Raung, Sinabung, and Tambora; see note 2 under \"Geography - note\""
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "note 1: 13,466 islands are in the archipelago, of which 922 are permanently inhabited; Indonesia is the world's largest country composed solely of islands; the country straddles the equator and occupies a strategic location along major sea lanes from the Indian Ocean to the Pacific Ocean\n\nnote 2: Indonesia is one of the countries along the Ring of Fire, which is a belt bordering the Pacific Ocean that contains about 75% of the world's volcanoes, up to 90% of the world's earthquakes, and 80% of tsunamis\n\nnote 3: despite having the fourth largest population in the world, Indonesia is the most heavily forested region on earth after the Amazon"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "283,587,097 (2025 est.)",
     "parsed": {
@@ -184,7 +184,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Indonesian(s)"
    },
@@ -192,36 +192,36 @@
     "text": "Indonesian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Javanese 40.1%, Sundanese 15.5%, Malay 3.7%, Batak 3.6%, Madurese 3%, Betawi 2.9%, Minangkabau 2.7%, Buginese 2.7%, Bantenese 2%, Banjarese 1.7%, Balinese 1.7%, Acehnese 1.4%, Dayak 1.4%, Sasak 1.3%, Chinese 1.2%, other 15% (2010 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Bahasa Indonesia (official, modified form of Malay), English, Dutch, local dialects (of which the most widely spoken is Javanese); note - more than 700 languages are used in Indonesia"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Fakta Dunia, sumber informasi dasar yang sangat diperlukan. (Indonesian)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim 87.4%, Protestant 7.5%, Roman Catholic 3.1%, Hindu 1.7%, other 0.8% (includes Buddhist and Confucian) (2022 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "23.8% (male 34,247,218/female 32,701,367)",
     "parsed": {
      "value": 23.8,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "68.3% (male 96,268,201/female 95,961,293)",
     "parsed": {
      "value": 68.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "8% (2024 est.) (male 10,284,628/female 12,099,758)",
     "parsed": {
      "value": 8,
@@ -230,29 +230,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "46.1 (2025 est.)",
     "parsed": {
      "value": 46.1,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "34.1 (2025 est.)",
     "parsed": {
      "value": 34.1,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "12 (2025 est.)",
     "parsed": {
      "value": 12,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "8.3 (2025 est.)",
     "parsed": {
      "value": 8.3,
@@ -260,7 +260,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "31.8 years (2025 est.)",
     "parsed": {
@@ -284,7 +284,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.7% (2025 est.)",
    "parsed": {
     "value": 0.7,
@@ -292,7 +292,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "14.55 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 14.55,
@@ -300,7 +300,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.82 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.82,
@@ -308,7 +308,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.7 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.7,
@@ -316,11 +316,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "major concentration on the island of Java, which is considered one of the most densely populated places on earth; of the outer islands, Sumatra contains some of the most significant clusters, particularly in the south near the Selat Sunda and along the northeastern coast near Medan; the cities of Makasar (Sulawesi), Banjarmasin (Kalimantan) are also heavily populated"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "58.6% of total population (2023)",
     "parsed": {
      "value": 58.6,
@@ -328,7 +328,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.99% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.99,
@@ -336,7 +336,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "11.249 million JAKARTA (capital), 3.729 million Bekasi, 3.044 million Surabaya, 3.041 million Depok, 2.674 million Bandung, 2.514 million Tangerang (2023)",
    "parsed": {
     "value": 11249000,
@@ -344,36 +344,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1 male(s)/female",
     "parsed": {
      "value": 1,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.85 male(s)/female",
     "parsed": {
      "value": 0.85,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1,
@@ -382,7 +382,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "22.4 years (2017 est.)",
    "note": "note: data represents median age at first birth among women 25-49",
    "parsed": {
@@ -391,7 +391,7 @@
     "year": 2017
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "140 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 140,
@@ -399,7 +399,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "18.5 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -423,8 +423,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "73.6 years (2024 est.)",
     "parsed": {
      "value": 73.6,
@@ -447,7 +447,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.93 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.93,
@@ -455,35 +455,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.94 (2025 est.)",
    "parsed": {
     "value": 0.94,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 98.3% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 88.3% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 94.1% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.7% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 11.7% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 5.9% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "3.7% of GDP (2021)",
     "parsed": {
      "value": 3.7,
@@ -491,7 +491,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "8% of national budget (2022 est.)",
     "parsed": {
      "value": 8,
@@ -500,7 +500,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.52 physicians/1,000 population (2023)",
    "parsed": {
     "value": 0.52,
@@ -508,7 +508,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "1.4 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 1.4,
@@ -516,27 +516,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 97.4% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 91.1% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 94.7% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 2.6% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 8.9% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 5.3% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "6.9% (2016)",
    "parsed": {
     "value": 6.9,
@@ -544,7 +544,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "0.08 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -577,7 +577,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -586,7 +586,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "39% (2025 est.)",
     "parsed": {
@@ -612,7 +612,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "15.9% (2023 est.)",
    "parsed": {
     "value": 15.9,
@@ -620,7 +620,7 @@
     "year": 2023
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "70.3% (2022 est.)",
    "parsed": {
     "value": 70.3,
@@ -628,8 +628,8 @@
     "year": 2022
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "2% (2017)",
     "parsed": {
      "value": 2,
@@ -637,7 +637,7 @@
      "year": 2017
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "16.3% (2017)",
     "parsed": {
      "value": 16.3,
@@ -646,8 +646,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "1.3% of GDP (2023 est.)",
     "parsed": {
      "value": 1.3,
@@ -655,7 +655,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "10.6% national budget (2025 est.)",
     "parsed": {
      "value": 10.6,
@@ -664,8 +664,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "96% (2020 est.)",
     "parsed": {
      "value": 96,
@@ -690,7 +690,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "13 years (2023 est.)",
     "parsed": {
@@ -716,27 +716,27 @@
     }
    }
   },
-  "People - note": {
+  "people_note": {
    "text": "Indonesia is the fourth most populous nation in the World after China, India, and the United States; more than half of the Indonesian population - roughly 150 million people or 55% - live on the island of Java (about the size of California) making it the most crowded island on earth"
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "large-scale deforestation (much of it illegal) and related wildfires cause heavy smog; over-exploitation of marine resources; air pollution from vehicle emissions; waste disposal; water pollution from industrial wastes, sewage"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Marine Life Conservation"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot, humid; more moderate in highlands"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "29.1% (2023 est.)",
     "parsed": {
      "value": 29.1,
@@ -744,13 +744,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 9.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 13.9% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 5.8% (2023 est.)"
    },
    "forest": {
@@ -770,8 +770,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "58.6% of total population (2023)",
     "parsed": {
      "value": 58.6,
@@ -779,7 +779,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.99% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.99,
@@ -787,8 +787,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "829.655 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 829655000,
@@ -796,7 +796,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "527.923 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 527923000,
@@ -804,7 +804,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "223.352 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 223352000,
@@ -812,7 +812,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "78.38 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 78380000,
@@ -821,7 +821,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "18.4 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 18.4,
@@ -829,7 +829,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "3,621.7 kt (2022-2024 est.)",
     "parsed": {
@@ -859,8 +859,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "65.2 million tons (2024 est.)",
     "parsed": {
      "value": 65200000,
@@ -868,7 +868,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "15.2% (2022 est.)",
     "parsed": {
      "value": 15.2,
@@ -877,7 +877,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "23.8 billion cubic meters (2022 est.)",
     "parsed": {
@@ -903,7 +903,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "2.019 trillion cubic meters (2022 est.)",
    "parsed": {
     "value": 2019000000000.0002,
@@ -911,31 +911,31 @@
     "year": 2022
    }
   },
-  "Geoparks": {
-   "total global geoparks and regional networks": {
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
     "text": "12 (2025)",
     "parsed": {
      "value": 12,
      "year": 2025
     }
    },
-   "global geoparks and regional networks": {
+   "global_geoparks_and_regional_networks": {
     "text": "Batur; Belitong; Ciletuh - Palabuhanratu; Gunung Sewu; Ijen; Kebumen; Maros Pangkep; Merangin Jambi; Meratus; Raja Ampat; Rinjani-Lombok; Toba Caldera (2025)"
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Indonesia"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Indonesia"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republik Indonesia"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Indonesia"
    },
    "former": {
@@ -945,20 +945,20 @@
     "text": "the name is an 18th-century construct of two Greek words, \"Indos\" (India) and \"nesoi\" (islands), meaning \"Indian islands\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Jakarta"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "6 10 S, 106 49 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+7 (12 hours ahead of Washington, DC, during Standard Time)"
    },
-   "time zone note": {
+   "time_zone_note": {
     "text": "Indonesia has three time zones"
    },
    "etymology": {
@@ -966,38 +966,38 @@
    },
    "note": "note: in 2022, the relocation of the country’s capital was approved, from Jakarta to a site on the island of Borneo between Samarinda City and the port city of Balikpapan; Nusantara (\"archipelago\"), the new capital, was in development as of 2024 and is expected to be completed in 2045"
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "35 provinces (provinsi-provinsi, singular - provinsi), 1 autonomous province*, 1 special region** (daerah istimewa), and 1 national capital district*** (daerah khusus ibukota); Aceh*, Bali, Banten, Bengkulu, Gorontalo, Jakarta***, Jambi, Jawa Barat (West Java), Jawa Tengah (Central Java), Jawa Timur (East Java), Kalimantan Barat (West Kalimantan), Kalimantan Selatan (South Kalimantan), Kalimantan Tengah (Central Kalimantan), Kalimantan Timur (East Kalimantan), Kalimantan Utara (North Kalimantan), Kepulauan Bangka Belitung (Bangka Belitung Islands), Kepulauan Riau (Riau Islands), Lampung, Maluku, Maluku Utara (North Maluku), Nusa Tenggara Barat (West Nusa Tenggara), Nusa Tenggara Timur (East Nusa Tenggara), Papua, Papua Barat (West Papua), Papua Barat Daya (Southwest Papua), Papua Pegunungan (Papua Highlands), Papua Selatan (South Papua), Papua Tengah (Central Papua), Riau, Sulawesi Barat (West Sulawesi), Sulawesi Selatan (South Sulawesi), Sulawesi Tengah (Central Sulawesi), Sulawesi Tenggara (Southeast Sulawesi), Sulawesi Utara (North Sulawesi), Sumatera Barat (West Sumatra), Sumatera Selatan (South Sumatra), Sumatera Utara (North Sumatra), Yogyakarta**",
    "parsed": {
     "value": 35,
     "unit": "provinces"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system based on the Roman-Dutch model and influenced by customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "drafted July to August 1945, effective 18 August 1945, abrogated by 1949 and 1950 constitutions; 1945 constitution restored 5 July 1959"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the People’s Consultative Assembly, with at least two thirds of its members present; passage requires simple majority vote by the Assembly membership; constitutional articles on the unitary form of the state cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Indonesia"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 continuous years",
     "parsed": {
      "value": 5,
@@ -1005,37 +1005,37 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "17 years of age; universal; married persons regardless of age",
    "parsed": {
     "value": 17,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President PRABOWO Subianto Djojohadikusumo (since 20 October 2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President PRABOWO Subianto Djojohadikusumo (since 20 October 2024)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president and vice president directly elected by absolute-majority popular vote for a 5-year term (eligible for a second term)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "14 February 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: PRABOWO Subianto elected president (assumes office 20 October 2024); percent of vote - PRABOWO Subianto (GERINDRA) 58.6%, Anies Rasyid BASWEDAN (Independent) 24.9%, GANJAR Pranowo (PDI-P) 16.5%\n\n2019: Joko WIDODO reelected president; percent of vote - Joko WIDODO (PDI-P) 55.5%, PRABOWO Subianto Djojohadikusumo (GERINDRA) 44.5%",
     "parsed": {
      "value": 2024,
      "unit": ": PRABOWO Subianto elected president"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2029",
     "parsed": {
      "value": 2029
@@ -1043,69 +1043,69 @@
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "House of Representatives (Dewan Perwakilan Rakyat)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "580 (all directly elected)",
     "parsed": {
      "value": 580
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "2/14/2024",
     "parsed": {
      "value": 2,
      "unit": "/14/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Indonesian Democratic Party - Struggle (PDI-P) (110); Party of Functional Groups (Golkar) (102); Great Indonesia Movement (Gerindra) (86); National Democratic Party (NasDem) (69); National Awakening Party (PKB) (68); Prosperous Justice Party (PKS) (53); National Mandate Party (PAN) (48); Democratic Party (PD) (44)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "21.9%",
     "parsed": {
      "value": 21.9,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2029"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court or Mahkamah Agung (51 judges divided into 8 chambers); Constitutional Court or Mahkamah Konstitusi (consists of 9 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court judges nominated by Judicial Commission, appointed by president with concurrence of parliament; judges serve until retirement at age 65; Constitutional Court judges - 3 nominated by president, 3 by Supreme Court, and 3 by parliament; judges appointed by the president; judges serve until mandatory retirement at age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "High Courts of Appeal, district courts, religious courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Democrat Party or PD \nFunctional Groups Party or GOLKAR \nGreat Indonesia Movement Party or GERINDRA \nIndonesia Democratic Party-Struggle or PDI-P \nNational Awakening Party or PKB \nNational Democratic Party or NasDem \nNational Mandate Party or PAN \nProsperous Justice Party or PKS"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador INDROYONO Soesilo (since 16 December 2025)"
    },
    "chancery": {
@@ -1118,24 +1118,24 @@
    "telephone": {
     "text": "[1] (202) 775-5200"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 775-5236"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "washington.kbri@kemlu.go.id\n\nEmbassy of The Republic of Indonesia, in Washington D.C., The United States of America (kemlu.go.id)"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Chicago, Houston, Los Angeles, New York, San Francisco"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Peter M. HAYMOND (since 15 June 2025)"
    },
    "embassy": {
     "text": "Jl. Medan Merdeka Selatan No. 3-5, Jakarta 10110"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "8200 Jakarta Place, Washington DC  20521-8200",
     "parsed": {
      "value": 8200,
@@ -1145,67 +1145,67 @@
    "telephone": {
     "text": "[62] (21) 5083-1000"
    },
-   "FAX": {
+   "fax": {
     "text": "[62] (21) 385-7189"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "jakartaacs@state.gov\n\nhttps://id.usembassy.gov/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Surabaya"
    },
-   "consulate(s)": {
+   "consulate_s": {
     "text": "Medan"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB, APEC, ARF, ASEAN, BIS, CD, CICA (observer), CP, D-8, EAS, EITI (compliant country), FAO, G-11, G-15, G-20, G-77, IAEA, IBRD, ICAO, ICC (national committees), ICRM, IDA, IDB, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM (observer), IORA, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, MINURSO, MINUSTAH, MONUSCO, MSG (associate member), NAM, OECD (enhanced engagement), OIC, OPCW, PIF (partner), UN, UNAMID, UNCTAD, UNESCO, UNHRC, UNIDO, UNIFIL, UNISFA, UNMIL, UNOOSA, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "17 August 1945 (declared independence from the Netherlands)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 17 August (1945)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two equal horizontal bands of red (top) and white\n\nmeaning: red stands for courage and white for purity\n\nhistory: the colors derive from the banner of the Majapahit Empire of the 13th-15th centuries",
    "note": "note: similar to the flags of Monaco, which is shorter, and Poland, which is white (top) and red"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "garuda (mythical bird)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Indonesia Raya\" (Great Indonesia)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Wage Rudolf SOEPRATMAN"
    },
    "history": {
     "text": "adopted 1945"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "10 (6 cultural, 4 natural)",
     "parsed": {
      "value": 10
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Borobudur Temple Compounds (c); Komodo National Park (n); Prambanan Temple Compounds (c); Ujung Kulon National Park (n); Sangiran Early Man Site (c); Lorentz National Park (n); Tropical Rainforest Heritage of Sumatra (n); Cultural Landscape of Bali Province (c); Ombilin Coal Mining Heritage of Sawahlunto (c); Cosmological Axis of Yogyakarta and its Historic Landmarks (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper middle-income, largest and growing Southeast Asian economy; higher lending rates to moderate inflation; ongoing relocation of capital fueling infrastructure projects; major tourism sector prompting green economy goals"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$4.102 trillion (2024 est.)",
     "parsed": {
      "value": 4102000000000.0005,
@@ -1213,7 +1213,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$3.906 trillion (2023 est.)",
     "parsed": {
      "value": 3906000000000,
@@ -1221,7 +1221,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$3.718 trillion (2022 est.)",
     "parsed": {
      "value": 3718000000000,
@@ -1231,8 +1231,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "5% (2024 est.)",
     "parsed": {
      "value": 5,
@@ -1240,7 +1240,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "5% (2023 est.)",
     "parsed": {
      "value": 5,
@@ -1248,7 +1248,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "5.3% (2022 est.)",
     "parsed": {
      "value": 5.3,
@@ -1258,8 +1258,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$14,500 (2024 est.)",
     "parsed": {
      "value": 14500,
@@ -1267,7 +1267,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$13,900 (2023 est.)",
     "parsed": {
      "value": 13900,
@@ -1275,7 +1275,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$13,300 (2022 est.)",
     "parsed": {
      "value": 13300,
@@ -1285,7 +1285,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$1.396 trillion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1294,8 +1294,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2023": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "3.7% (2023 est.)",
     "parsed": {
      "value": 3.7,
@@ -1303,7 +1303,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "4.2% (2022 est.)",
     "parsed": {
      "value": 4.2,
@@ -1311,7 +1311,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "1.6% (2021 est.)",
     "parsed": {
      "value": 1.6,
@@ -1321,7 +1321,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "12.6% (2024 est.)",
     "parsed": {
@@ -1348,8 +1348,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "55.4% (2024 est.)",
     "parsed": {
      "value": 55.4,
@@ -1357,7 +1357,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "7.7% (2024 est.)",
     "parsed": {
      "value": 7.7,
@@ -1365,7 +1365,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "29.1% (2024 est.)",
     "parsed": {
      "value": 29.1,
@@ -1373,7 +1373,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "2.3% (2024 est.)",
     "parsed": {
      "value": 2.3,
@@ -1381,7 +1381,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "22.2% (2024 est.)",
     "parsed": {
      "value": 22.2,
@@ -1389,7 +1389,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-20.4% (2024 est.)",
     "parsed": {
      "value": -20.4,
@@ -1399,14 +1399,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "oil palm fruit, rice, sugarcane, maize, coconuts, cassava, bananas, eggs, chicken, mangoes/guavas (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "petroleum and natural gas, textiles, automotive, electrical appliances, apparel, footwear, mining, cement, medical instruments and appliances, handicrafts, chemical fertilizers, plywood, rubber, processed food, jewelry, and tourism"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "5.2% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1415,7 +1415,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "143.144 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1423,8 +1423,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "3.3% (2024 est.)",
     "parsed": {
      "value": 3.3,
@@ -1432,7 +1432,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "3.4% (2023 est.)",
     "parsed": {
      "value": 3.4,
@@ -1440,7 +1440,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3.5% (2022 est.)",
     "parsed": {
      "value": 3.5,
@@ -1450,7 +1450,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "13.1% (2024 est.)",
     "parsed": {
@@ -1477,7 +1477,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "9% (2024 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1486,8 +1486,8 @@
     "year": 2024
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2024": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2024": {
     "text": "34.9 (2024 est.)",
     "parsed": {
      "value": 34.9,
@@ -1496,8 +1496,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "33.5% of household expenditures (2023 est.)",
     "parsed": {
      "value": 33.5,
@@ -1505,7 +1505,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "7.3% of household expenditures (2023 est.)",
     "parsed": {
      "value": 7.3,
@@ -1514,8 +1514,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3.5% (2024 est.)",
     "parsed": {
      "value": 3.5,
@@ -1523,7 +1523,7 @@
      "year": 2024
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "28.8% (2024 est.)",
     "parsed": {
      "value": 28.8,
@@ -1533,8 +1533,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "1.1% of GDP (2024 est.)",
     "parsed": {
      "value": 1.1,
@@ -1542,7 +1542,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "1.1% of GDP (2023 est.)",
     "parsed": {
      "value": 1.1,
@@ -1550,7 +1550,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "1% of GDP (2022 est.)",
     "parsed": {
      "value": 1,
@@ -1560,7 +1560,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$182.658 billion (2023 est.)",
     "parsed": {
@@ -1579,8 +1579,8 @@
    },
    "note": "note: central government revenues and expenditures (excluding grants and social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2022": {
+  "public_debt": {
+   "public_debt_2022": {
     "text": "45.34% of GDP (2022 est.)",
     "parsed": {
      "value": 45.34,
@@ -1590,7 +1590,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "11.6% (of GDP) (2022 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1599,14 +1599,14 @@
     "year": 2022
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$8.47 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$2.042 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$13.215 billion (2022 est.)",
     "parsed": {
      "value": 13215000000,
@@ -1616,8 +1616,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$300.868 billion (2024 est.)",
     "parsed": {
      "value": 300868000000,
@@ -1625,7 +1625,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$291.287 billion (2023 est.)",
     "parsed": {
      "value": 291287000000,
@@ -1633,7 +1633,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$315.746 billion (2022 est.)",
     "parsed": {
      "value": 315746000000,
@@ -1643,16 +1643,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 24%, USA 9%, India 8%, Japan 8%, Singapore 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "coal, palm oil, iron alloys, lignite, garments (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$279.419 billion (2024 est.)",
     "parsed": {
      "value": 279419000000,
@@ -1660,7 +1660,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$262.694 billion (2023 est.)",
     "parsed": {
      "value": 262694000000.00003,
@@ -1668,7 +1668,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$273.031 billion (2022 est.)",
     "parsed": {
      "value": 273031000000,
@@ -1678,16 +1678,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 29%, Singapore 8%, Japan 7%, USA 5%, Malaysia 5% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, crude petroleum, plastics, vehicle parts/accessories, integrated circuits (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$155.708 billion (2024 est.)",
     "parsed": {
      "value": 155708000000,
@@ -1695,7 +1695,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$146.359 billion (2023 est.)",
     "parsed": {
      "value": 146359000000,
@@ -1703,7 +1703,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$137.222 billion (2022 est.)",
     "parsed": {
      "value": 137222000000.00002,
@@ -1713,8 +1713,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$225.273 billion (2023 est.)",
     "parsed": {
      "value": 225273000000,
@@ -1724,39 +1724,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Indonesian rupiah (IDR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "15,855.448 (2024 est.)",
     "parsed": {
      "value": 15855.448,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "15,236.885 (2023 est.)",
     "parsed": {
      "value": 15236.885,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "14,849.854 (2022 est.)",
     "parsed": {
      "value": 14849.854,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "14,308.144 (2021 est.)",
     "parsed": {
      "value": 14308.144,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "14,582.203 (2020 est.)",
     "parsed": {
      "value": 14582.203,
@@ -1765,9 +1765,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1775,14 +1775,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "98.2%",
     "parsed": {
      "value": 98.2,
@@ -1790,8 +1790,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "70.826 million kW (2023 est.)",
     "parsed": {
      "value": 70826000,
@@ -1815,7 +1815,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "27.477 billion kWh (2023 est.)",
     "parsed": {
      "value": 27477000000,
@@ -1824,8 +1824,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "82% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 82,
@@ -1865,7 +1865,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "6.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 6.9,
@@ -1874,7 +1874,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "783.453 million metric tons (2023 est.)",
     "parsed": {
@@ -1907,7 +1907,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "35.055 billion metric tons (2023 est.)",
     "parsed": {
      "value": 35055000000,
@@ -1916,8 +1916,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "865,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 865000,
@@ -1925,7 +1925,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "1.645 million bbl/day (2023 est.)",
     "parsed": {
      "value": 1645000,
@@ -1933,7 +1933,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "2.48 billion barrels (2021 est.)",
     "parsed": {
      "value": 2480000000,
@@ -1942,7 +1942,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "58.691 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1975,7 +1975,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "1.408 trillion cubic meters (2021 est.)",
     "parsed": {
      "value": 1408000000000,
@@ -1984,8 +1984,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "37.39 million Btu/person (2023 est.)",
     "parsed": {
      "value": 37390000,
@@ -1995,16 +1995,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "9.16 million (2023 est.)",
     "parsed": {
      "value": 9160000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "3 (2023 est.)",
     "parsed": {
      "value": 3,
@@ -2012,15 +2012,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "347 million (2024 est.)",
     "parsed": {
      "value": 347000000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "123 (2024 est.)",
     "parsed": {
      "value": 123,
@@ -2028,14 +2028,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "mix of about a dozen national TV networks, including 1 public broadcaster and the rest private; more than 100 local TV stations; widespread use of satellite and cable TV systems; public radio broadcaster operates 6 national networks, as well as regional and local stations; more than 700 radio stations, with over 650 privately operated (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".id"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "69% (2023 est.)",
     "parsed": {
      "value": 69,
@@ -2044,7 +2044,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "13.5 million (2023 est.)",
     "parsed": {
@@ -2052,7 +2052,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "5 (2023 est.)",
     "parsed": {
      "value": 5,
@@ -2061,25 +2061,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "PK"
   },
-  "Airports": {
+  "airports": {
    "text": "556 (2025)",
    "parsed": {
     "value": 556,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "53 (2025)",
    "parsed": {
     "value": 53,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "8,159 km (2014)",
     "parsed": {
@@ -2088,7 +2088,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "8,159 km (2014) 1.067-m gauge (565 km electrified)",
     "parsed": {
      "value": 8159,
@@ -2098,7 +2098,7 @@
    },
    "note": "note: 4,816 km operational"
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "11,422 (2023)",
     "parsed": {
@@ -2106,12 +2106,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 160, container ship 219, general cargo 2,347, oil tanker 714, other 7,982"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "123 (2024)",
     "parsed": {
      "value": 123,
@@ -2136,30 +2136,30 @@
      "value": 18
     }
    },
-   "very small": {
+   "very_small": {
     "text": "96",
     "parsed": {
      "value": 96
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "79",
     "parsed": {
      "value": 79
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Belawan, Cilacap, Dumai, Jakarta, Kasim Terminal, Merak Mas Terminal, Palembang, Surabaya, Ujung Pandang"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Indonesian National Armed Forces (Tentara Nasional Indonesia, TNI): Army (TNI-Angkatan Darat, TNI-AD), Navy (TNI-Angkatan Laut, TNI-AL; includes Marine Corps (Korps Marinir or KorMar)), Air Force (TNI-Angkatan Udara, TNI-AU)\n\nIndonesian National Police (aka The State Police of the Republic of Indonesia or POLRI)\n\nMinistry of Transportation: Indonesia Sea and Coast Guard (Kesatuan Penjagaan Laut dan Pantai Republik Indonesia, KPLP); Coordinating Ministry for Political, Legal, and Security Affairs: Maritime Security Agency of the Republic of Indonesia (Badan Keamanan Laut Republik Indonesia, Bakamla) (2025)",
    "note": "note 1: the National Police are an independent organization reporting directly to the president of Indonesia\n\nnote 2: the KPLP ensures the safety of shipping inside the Indonesian Maritime Zone; the Bakamla conducts security and safety patrols in the territorial waters of Indonesia"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.8% of GDP (2024 est.)",
     "parsed": {
      "value": 0.8,
@@ -2167,7 +2167,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.8% of GDP (2023 est.)",
     "parsed": {
      "value": 0.8,
@@ -2175,7 +2175,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.8% of GDP (2022 est.)",
     "parsed": {
      "value": 0.8,
@@ -2183,7 +2183,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "0.8% of GDP (2021 est.)",
     "parsed": {
      "value": 0.8,
@@ -2191,7 +2191,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "0.8% of GDP (2020 est.)",
     "parsed": {
      "value": 0.8,
@@ -2200,38 +2200,38 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 400,000 active Armed Forces, including about 300,000 Army (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military's inventory is a mix of older and new weapons platforms from China, Russia, Europe, the US, and other countries; in recent years, major suppliers have included China, France, Germany, the Netherlands, South Korea, and the US; the TNI has been engaged in a modernization program for more than a decade; Indonesia has a growing defense industry fueled by technology transfers and cooperation agreements with several countries; it has jointly produced aircraft and naval vessels (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 years of age for voluntary service for men and women; upper age limits vary by military service, position, specialty; compulsory service authorized but not utilized (2025)",
    "parsed": {
     "value": 18,
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "250 (plus about 170 police) Central African Republic (MINUSCA); 1,025 Democratic Republic of the Congo (MONUSCO); 1,225 Lebanon (UNIFIL) (2025)",
    "parsed": {
     "value": 250,
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the military is responsible for external defense, combatting separatism, and responding to national emergencies and natural disasters; in certain conditions it may provide operational support to police, such as for counterterrorism operations, maintaining public order, and addressing communal conflicts\n\nkey operational priorities include an insurgency on Papua and the security of Indonesia's vast maritime domain; the West Papua Liberation Army, the military wing of the Free Papua Organization, has been fighting a low-level insurgency in Papua since Indonesia annexed the former Dutch colony in the 1960s; maritime issues include piracy, transnational crime, illegal fishing, and incursions by People's Republic of China (PRC) vessels; Indonesia is not a formal claimant in the South China Sea, although some of its waters lie within the PRC's “nine-dash line” maritime claims, resulting in some stand offs in recent years; over the past decade, the Indonesian military has bolstered its presence on and around the strategically located Natuna Islands (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Indonesian Space Agency (INASA; formed 2022); National Research and Innovation Agency (BRIN; established 2021); Research Organization for Aeronautics and Space (ORPA; formed 2021) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "focuses largely on rocket development and satellite acquisition/operation; manufactures remote sensing (RS) satellites; has a sounding (research) rocket program to develop an orbital satellite launch vehicle (SLV); researching and developing a range of other space-related technologies related to satellite payloads, communications, RS, and astronomy; has relations with several foreign space agencies and industries, including those of France, Germany, India, Japan, Russia, South Korea, and the US; national space program includes building up the country's private space sector (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1964 - launched first sounding rocket (Kartika)\n\n1976 - first communications satellite (Palapa A1) built and launched by US\n\n2005 - re-started sounding rocket program with goal of producing a satellite launch vehicle (SLV)\n\n2007 - first remote sensing (RS) satellite (LAPAN-A1) built by Germany and launched by India\n\n2015 - first domestically produced RS satellite (LAPAN-A2) launched by India\n\n2023-2024 - two communications satellites (SATRIA-1 and Merah Putih 2) to provide high-speed internet access across the Indonesian archipelago built by European company and launched by US",
    "parsed": {
     "value": 1964,
@@ -2239,14 +2239,14 @@
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Islamic State of Iraq and ash-Sham (aka Jemaah Anshorut Daulah); Jemaah Islamiyah",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "11,964 (2024 est.)",
     "parsed": {
@@ -2254,14 +2254,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "95,521 (2024 est.)",
     "parsed": {
      "value": 95521,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "2,643 (2024 est.)",
     "parsed": {
      "value": 2643,

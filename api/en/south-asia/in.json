@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The Indus Valley civilization, one of the world's oldest, flourished during the 3rd and 2nd millennia B.C. and extended into northwestern India. Aryan tribes from the northwest infiltrated the Indian subcontinent about 1500 B.C.; their merger with the earlier Dravidian inhabitants created the classical Indian culture. The Maurya Empire of the 4th and 3rd centuries B.C. -- which reached its zenith under ASHOKA -- united much of South Asia. The Gupta dynasty (4th to 6th centuries A.D.) ushered in The Golden Age, which saw a flowering of Indian science, art, and culture. Islam spread across the subcontinent over a period of 700 years. In the 10th and 11th centuries, Turks and Afghans invaded India and established the Delhi Sultanate. In the early 16th century, the Emperor BABUR established the Mughal Dynasty, which ruled large sections of India for more than three centuries. European explorers began establishing footholds in India during the 16th century.\n\nBy the 19th century, Great Britain had become the dominant political power on the subcontinent, and India was seen as the \"Jewel in the Crown\" of the British Empire. The British Indian Army played a vital role in both World Wars. Years of nonviolent resistance to British rule, led by Mohandas GANDHI and Jawaharlal NEHRU, eventually resulted in Indian independence in 1947. Large-scale communal violence took place before and after the subcontinent partition into two separate states -- India and Pakistan. The neighboring countries have fought three wars since independence, the last of which was in 1971 and resulted in East Pakistan becoming the separate nation of Bangladesh. India's nuclear weapons tests in 1998 emboldened Pakistan to conduct its own tests that same year. In 2008, terrorists originating from Pakistan conducted a series of coordinated attacks in Mumbai, India's financial capital. India's economic growth after economic reforms in 1991, a massive youth population, and a strategic geographic location have contributed to the country's emergence as a regional and global power. However, India still faces pressing problems such as extensive poverty, widespread corruption, and environmental degradation, and its restrictive business climate challenges economic growth expectations."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southern Asia, bordering the Arabian Sea and the Bay of Bengal, between Burma and Pakistan"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "20 00 N, 77 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Asia"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "3,287,263 sq km",
     "parsed": {
      "value": 3287263,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly more than one-third the size of the US"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "13,888 km",
     "parsed": {
@@ -48,60 +48,60 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Bangladesh 4,142 km; Bhutan 659 km; Burma 1,468 km; China 2,659 km; Nepal 1,770 km; Pakistan 3,190 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "7,000 km",
    "parsed": {
     "value": 7000,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to the edge of the continental margin",
     "parsed": {
      "value": 200
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "varies from tropical monsoon in south to temperate in north"
   },
-  "Terrain": {
+  "terrain": {
    "text": "upland plain (Deccan Plateau) in south, flat to rolling plain along the Ganges, deserts in west, Himalayas in north"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Kanchenjunga 8,586 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Indian Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "160 m",
     "parsed": {
      "value": 160,
@@ -109,11 +109,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "coal (fourth-largest reserves in the world), antimony, iron ore, lead, manganese, mica, bauxite, rare earth elements, titanium ore, chromite, natural gas, diamonds, petroleum, limestone, arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "60.1% (2023 est.)",
     "parsed": {
      "value": 60.1,
@@ -121,13 +121,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 51.8% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 4.9% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 3.4% (2023 est.)"
    },
    "forest": {
@@ -147,7 +147,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "754,562 sq km (2022)",
    "parsed": {
     "value": 754562,
@@ -155,34 +155,34 @@
     "year": 2022
    }
   },
-  "Major lakes (area sq km)": {
-   "salt water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "salt_water_lake_s": {
     "text": "Chilika Lake - 1,170 sq km"
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Brahmaputra (shared with China [s] and Bangladesh [m]) - 3,969 km; Indus (shared with China [s] and Pakistan [m]) - 3,610 km; Ganges river source (shared with Bangladesh [m]) - 2,704 km; Godavari - 1,465 km; Sutlej (shared with China [s] and Pakistan [m]) - 1,372 km; Yamuna - 1,370 km; Narmada - 1,289 km; Chenab river source (shared with Pakistan [m]) - 1,086 km ; Ghaghara river mouth (shared with China [s] and Nepal) - 1,080 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Indian Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "indian_ocean_drainage": {
     "text": "Brahmaputra (651,335 sq km), Ganges (1,016,124 sq km), Indus (1,081,718 sq km), Irrawaddy (413,710 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Indus-Ganges-Brahmaputra Basin"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a very high population density exists throughout most of the country, with the notable exception of the deserts in the northwest and the mountain fringe in the north; the core of the population is in the north along the banks of the Ganges, with other river valleys and southern coastal areas also having large population concentrations"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "droughts; flash floods, as well as widespread and destructive flooding from monsoonal rains; severe thunderstorms; earthquakes \n\nvolcanism: Barren Island (354 m) in the Andaman Sea has been active in recent years"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "dominates South Asian subcontinent; near important Indian Ocean trade routes; Kanchenjunga, third tallest mountain in the world, lies on the border with Nepal"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "1,419,316,933 (2025 est.)",
     "parsed": {
@@ -203,7 +203,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Indian(s)"
    },
@@ -211,37 +211,37 @@
     "text": "Indian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Indo-Aryan 72%, Dravidian 25%, and other 3% (2000)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Hindi 43.6%, Bengali 8%, Marathi 6.9%, Telugu 6.7%, Tamil 5.7%, Gujarati 4.6%, Urdu 4.2%, Kannada 3.6%, Odia 3.1%, Malayalam 2.9%, Punjabi 2.7%, Assamese 1.3%, Maithili 1.1%, other 5.6%;  English is the subsidiary official language but is the most important one for national, political, and commercial communication (2011 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "विश्व फ़ैक्टबुक, आधारभूत जानकारी का एक अनिवार्य स्रोत (Hindi)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note 1: there are 22 other recognized languages -- Assamese, Bengali, Bodo, Dogri, Gujarati, Hindi, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Tamil, Telugu, Urdu \nnote 2: Hindustani is a popular variant of Hindi/Urdu spoken widely throughout northern India but is not an official language"
   },
-  "Religions": {
+  "religions": {
    "text": "Hindu 79.8%, Muslim 14.2%, Christian 2.3%, Sikh 1.7%, other and unspecified 2% (2011 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "24.5% (male 181,115,052/female 163,647,028)",
     "parsed": {
      "value": 24.5,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "68.7% (male 500,568,593/female 467,593,781)",
     "parsed": {
      "value": 68.7,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "6.8% (2024 est.) (male 44,101,180/female 52,102,662)",
     "parsed": {
      "value": 6.8,
@@ -250,29 +250,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "45 (2025 est.)",
     "parsed": {
      "value": 45,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "35 (2025 est.)",
     "parsed": {
      "value": 35,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "10 (2025 est.)",
     "parsed": {
      "value": 10,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "10 (2025 est.)",
     "parsed": {
      "value": 10,
@@ -280,7 +280,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "30.1 years (2025 est.)",
     "parsed": {
@@ -304,7 +304,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.72% (2025 est.)",
    "parsed": {
     "value": 0.72,
@@ -312,7 +312,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "15.91 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 15.91,
@@ -320,7 +320,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "8.7 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 8.7,
@@ -328,7 +328,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "0.03 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 0.03,
@@ -336,11 +336,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a very high population density exists throughout most of the country, with the notable exception of the deserts in the northwest and the mountain fringe in the north; the core of the population is in the north along the banks of the Ganges, with other river valleys and southern coastal areas also having large population concentrations"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "36.4% of total population (2023)",
     "parsed": {
      "value": 36.4,
@@ -348,7 +348,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.33% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.33,
@@ -356,7 +356,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "32.941 million NEW DELHI (capital), 21.297 million Mumbai, 15.333 million Kolkata, 13.608 million Bangalore, 11.776 million Chennai, 10.801 million Hyderabad (2023)",
    "parsed": {
     "value": 32941000.000000004,
@@ -364,36 +364,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.1 male(s)/female",
     "parsed": {
      "value": 1.1,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.11 male(s)/female",
     "parsed": {
      "value": 1.11,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.07 male(s)/female",
     "parsed": {
      "value": 1.07,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.85 male(s)/female",
     "parsed": {
      "value": 0.85,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.06 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.06,
@@ -402,7 +402,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "21.2 years (2019/21)",
    "note": "note: data represents median age at first birth among women 25-49",
    "parsed": {
@@ -411,7 +411,7 @@
     "year": 2019
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "80 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 80,
@@ -419,7 +419,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "30.5 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -443,8 +443,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "68.2 years (2024 est.)",
     "parsed": {
      "value": 68.2,
@@ -467,7 +467,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2 children born/woman (2025 est.)",
    "parsed": {
     "value": 2,
@@ -475,35 +475,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.95 (2025 est.)",
    "parsed": {
     "value": 0.95,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 95.8% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 91.9% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 93.3% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 4.2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 8.1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 6.7% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "3.3% of GDP (2021)",
     "parsed": {
      "value": 3.3,
@@ -511,7 +511,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "4.5% of national budget (2022 est.)",
     "parsed": {
      "value": 4.5,
@@ -520,7 +520,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.72 physicians/1,000 population (2020)",
    "parsed": {
     "value": 0.72,
@@ -528,7 +528,7 @@
     "year": 2020
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "1.6 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 1.6,
@@ -536,27 +536,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 99.4% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 83% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 88.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.6% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 17% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 11.1% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "3.9% (2016)",
    "parsed": {
     "value": 3.9,
@@ -564,7 +564,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "3.09 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -597,7 +597,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -606,7 +606,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "21.8% (2025 est.)",
     "parsed": {
@@ -632,7 +632,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "31.5% (2020 est.)",
    "parsed": {
     "value": 31.5,
@@ -640,7 +640,7 @@
     "year": 2020
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "72.3% (2020 est.)",
    "parsed": {
     "value": 72.3,
@@ -648,8 +648,8 @@
     "year": 2020
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "4.8% (2021)",
     "parsed": {
      "value": 4.8,
@@ -657,7 +657,7 @@
      "year": 2021
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "23.3% (2021)",
     "parsed": {
      "value": 23.3,
@@ -665,7 +665,7 @@
      "year": 2021
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "2.6% (2021)",
     "parsed": {
      "value": 2.6,
@@ -674,8 +674,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.1% of GDP (2022 est.)",
     "parsed": {
      "value": 4.1,
@@ -683,7 +683,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "14.2% national budget (2022 est.)",
     "parsed": {
      "value": 14.2,
@@ -692,8 +692,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "81.7% (2023 est.)",
     "parsed": {
      "value": 81.7,
@@ -718,7 +718,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "13 years (2024 est.)",
     "parsed": {
@@ -745,23 +745,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "deforestation; soil erosion; overgrazing; desertification; air pollution from industrial effluents and vehicle emissions; water pollution from raw sewage and agricultural pesticides; tap water not potable; growing population overstraining natural resources; biodiversity loss"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Antarctic-Environmental Protection, Antarctic-Marine Living Resources, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "varies from tropical monsoon in south to temperate in north"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "60.1% (2023 est.)",
     "parsed": {
      "value": 60.1,
@@ -769,13 +769,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 51.8% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 4.9% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 3.4% (2023 est.)"
    },
    "forest": {
@@ -795,8 +795,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "36.4% of total population (2023)",
     "parsed": {
      "value": 36.4,
@@ -804,7 +804,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.33% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.33,
@@ -812,8 +812,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "2.821 billion metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2821000000,
@@ -821,7 +821,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "2.054 billion metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2053999999.9999998,
@@ -829,7 +829,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "642.909 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 642909000,
@@ -837,7 +837,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "124.226 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 124226000,
@@ -846,7 +846,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "55.6 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 55.6,
@@ -854,7 +854,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "8,217.3 kt (2022-2024 est.)",
     "parsed": {
@@ -884,8 +884,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "189.75 million tons (2024 est.)",
     "parsed": {
      "value": 189750000,
@@ -893,7 +893,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "17.8% (2022 est.)",
     "parsed": {
      "value": 17.8,
@@ -902,7 +902,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "56 billion cubic meters (2022 est.)",
     "parsed": {
@@ -928,7 +928,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "1.911 trillion cubic meters (2022 est.)",
    "parsed": {
     "value": 1911000000000,
@@ -937,42 +937,42 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of India"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "India"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republic of India (English)/ Bharatiya Ganarajya (Hindi)"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "India (English)/ Bharat (Hindi)"
    },
    "etymology": {
     "text": "the English name derives from the Indus River; the Indian name, Bharat, may derive from the Bharatas tribe mentioned in the Sanskrit Vedas (Hindu religious texts); the name is also associated with Emperor Bharata, the legendary conqueror of India"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "federal parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "New Delhi"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "28 36 N, 77 12 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+5.5 (10.5 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name is of unknown origin; one theory says it may come from the Hindi word dehli (threshold), because of the city's location between the Indus and the Ganges Rivers"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "28 states and 8 union territories*; Andaman and Nicobar Islands*, Andhra Pradesh, Arunachal Pradesh, Assam, Bihar, Chandigarh*, Chhattisgarh, Dadra and Nagar Haveli and Daman and Diu*, Delhi*, Goa, Gujarat, Haryana, Himachal Pradesh, Jammu and Kashmir*, Jharkhand, Karnataka, Kerala, Ladakh*, Lakshadweep*, Madhya Pradesh, Maharashtra, Manipur, Meghalaya, Mizoram, Nagaland, Odisha, Puducherry*, Punjab, Rajasthan, Sikkim, Tamil Nadu, Telangana, Tripura, Uttar Pradesh, Uttarakhand, West Bengal",
    "note": "note: the official name of Delhi is National Capital Territory of Delhi, even though it is considered a union territory",
    "parsed": {
@@ -980,31 +980,31 @@
     "unit": "states and 8 union territories*"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law system based on the English model; separate personal law codes apply to Muslims, Christians, and Hindus; judicial review of legislative acts"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1935 (pre-independence); latest draft completed 4 November 1949, adopted 26 November 1949, effective 26 January 1950"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by either the Council of States or the House of the People; passage requires majority participation of the total membership in each house and at least two-thirds majority of voting members of each house, followed by assent of the president of India; proposed amendments to the constitutional amendment procedures also must be ratified by at least one half of the India state legislatures before presidential assent"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of India"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -1012,147 +1012,147 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Droupadi MURMU (since 25 July 2022)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Narendra MODI (since 26 May 2014)"
    },
    "cabinet": {
     "text": "Union Council of Ministers recommended by the prime minister, appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president indirectly elected for a 5-year term (no term limits) by an electoral college consisting of elected members of both houses of Parliament"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "18 July 2022"
    },
-   "election results": {
+   "election_results": {
     "text": "2022: Droupadi MURMU elected president; percent of electoral college vote - Droupadi MURMU (BJP) 64%, Yashwant SINHA (AITC) 35.9%; Jagdeep DHANKHAR elected vice president; percent of electoral college vote - Jagdeep DHANKHAR (BJP) 74.4%, Margaret ALVA (INC) 25.6%",
     "parsed": {
      "value": 2022,
      "unit": ": Droupadi MURMU elected president"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "July 2027"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Sansad)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    },
    "note": "note: in September 2023, both Rajya Sabha and Lok Sabha passed a bill that reserves one third of the House seats for women; implementation could begin for the House election in 2029"
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of the People (Lok Sabha)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "545 (543 directly elected; 2 appointed)",
     "parsed": {
      "value": 545
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4/19/2024 to 6/1/2024",
     "parsed": {
      "value": 4,
      "unit": "/19/2024 to 6/1/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Bharatiya Janata Party (BJP) (240); Indian National Congress (INC) (99); Samajwadi Party (SP) (37); All India Trinamool Congress (AITC) (29); Other (138)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "13.8%",
     "parsed": {
      "value": 13.8,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2029"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Council of States (Rajya Sabha)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "245 (233 indirectly elected; 12 appointed)",
     "parsed": {
      "value": 245
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "partial renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "6 years",
     "parsed": {
      "value": 6,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "1/12/2024 to 6/30/2024",
     "parsed": {
      "value": 1,
      "unit": "/12/2024 to 6/30/2024"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "16.7%",
     "parsed": {
      "value": 16.7,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "January 2026"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of 28 judges, including the chief justice)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices appointed by the president to serve until age 65"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "High Courts; District Courts; Labour Court"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Aam Aadmi Party or AAP\nAll India Trinamool Congress or AITC\nBahujan Samaj Party or BSP\nBharatiya Janata Party or BJP\nBiju Janata Dal or BJD\nCommunist Party of India-Marxist or CPI(M)\nDravida Munnetra Khazhagam\nIndian National Congress or INC\nNationalist Congress Party or NCP\nRashtriya Janata Dal or RJD\nSamajwadi Party or SP\nShiromani Akali Dal or SAD\nShiv Sena or SS\nTelegana Rashtra Samithi or TRS\nTelugu Desam Party or TDP\nYSR Congress or YSRCP or YCP"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Vinay Mohan KWATRA (since 18 September 2024)"
    },
    "chancery": {
@@ -1165,24 +1165,24 @@
    "telephone": {
     "text": "[1] (202) 939-7000"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 265-4351"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "hoc.washington@mea.gov.in\n\nhttps://www.indianembassyusa.gov.in/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Atlanta, Chicago, Houston, New York, San Francisco, Seattle"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador-designate Sergio GOR (since 11 October 2025)"
    },
    "embassy": {
     "text": "Shantipath, Chanakyapuri, New Delhi - 110021"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "9000 New Delhi Place, Washington DC  20521-9000",
     "parsed": {
      "value": 9000,
@@ -1192,64 +1192,64 @@
    "telephone": {
     "text": "[91] (11) 2419-8000"
    },
-   "FAX": {
+   "fax": {
     "text": "[91] (11) 2419-0017"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "acsnd@state.gov\n\nhttps://in.usembassy.gov/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Chennai (Madras), Hyderabad, Kolkata (Calcutta), Mumbai (Bombay)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB, AfDB (nonregional member), Arctic Council (observer), ARF, ASEAN (dialogue partner), BIMSTEC, BIS, BRICS, C, CD, CERN (observer), CICA, CP, EAS, FAO, FATF, G-15, G-20, G-24, G-5, G-77, IAEA, IBRD, ICAO, ICC (national committees), ICRM, IDA, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), LAS (observer), MIGA, MINURSO, MONUSCO, NAM, OAS (observer), OECD, OPCW, Pacific Alliance (observer), PCA, PIF (partner), Quad, SAARC, SACEP, SCO (observer), UN, UNCTAD, UNDOF, UNESCO, UNHCR, UNHRC, UNIDO, UNIFIL, UNISFA, UNITAR, UNMISS, UNOCI, UNOOSA, UNSOM, UNWTO, UPU, Wassenaar Arrangement, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "15 August 1947 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Republic Day, 26 January (1950)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal horizontal bands of saffron (top), white, and green, with a blue chakra (24-spoked wheel) centered in the white band\n\nmeaning: saffron stands for courage, sacrifice, and the spirit of renunciation; white for purity and truth; green for faith and fertility; the chakra symbolizes the wheel of life in movement and death in stagnation",
    "note": "note: similar to the flag of Niger, which has a small orange disk centered in the white band"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "the Lion Capital of Ashoka, which depicts four Asiatic lions standing back-to-back and mounted on a circular abacus (official); Bengal tiger and lotus flower (traditional)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "saffron, white, green"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Jana-Gana-Mana\" (Thou Art the Ruler of the Minds of All People)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Rabindranath TAGORE"
    },
    "history": {
     "text": "adopted 1950; Rabindranath TAGORE, a Nobel laureate, also wrote Bangladesh's national anthem"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "44 (36 cultural, 7 natural, 1 mixed)",
     "parsed": {
      "value": 44
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Taj Mahal (c); Agra Fort (c); Elphanta Caves (c); Hill Forts of Rajasthan (c); Sundarbans National Park (n); Rock Shelters of Bhimbetka (c); Champaner-Pavagadh Archaeological Park (c); Jaipur (c); Mahabodhi Temple Complex at Bodh Gaya (c); Manas Wildlife Sanctuary (n); Nanda Devi and Valley of Flowers National Parks (n); Khangchendzonga National Park (m); Group of Monuments at Mahabalipuram (c); Sun Temple, Konârak (c); Kaziranga National Park (n); Churches and Convents of Goa (c); Great Living Chola Temples (c); Group of Monuments at Pattadakal (c); Buddhist Monuments at Sanchi (c); Humayun's Tomb, Delhi (c); Qutb Minar and its Monuments, Delhi (c); Great Himalayan National Park Conservation Area (n); Rani-ki-Vav (the Queen’s Stepwell) at Patan, Gujarat (c); Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar (c); Historic City of Ahmadabad (c); Victorian Gothic and Art Deco Ensembles of Mumbai (c); Jaipur City, Rajasthan (c); Kakatiya Rudreshwara (Ramappa) Temple, Telangana (c); Moidams – the Mound-Burial System of the Ahom Dynasty (c); Maratha Military Landscapes of India (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "largest South Asian economy; strong, sustained GDP growth led by technology and service sectors, foreign investment, and improved regulatory framework; high poverty rate and income inequality; initiatives on infrastructure development, digitization, manufacturing, and financial access"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$14.244 trillion (2024 est.)",
     "parsed": {
      "value": 14244000000000,
@@ -1257,7 +1257,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$13.377 trillion (2023 est.)",
     "parsed": {
      "value": 13377000000000,
@@ -1265,7 +1265,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$12.251 trillion (2022 est.)",
     "parsed": {
      "value": 12251000000000,
@@ -1275,8 +1275,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "6.5% (2024 est.)",
     "parsed": {
      "value": 6.5,
@@ -1284,7 +1284,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "9.2% (2023 est.)",
     "parsed": {
      "value": 9.2,
@@ -1292,7 +1292,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "7.6% (2022 est.)",
     "parsed": {
      "value": 7.6,
@@ -1302,8 +1302,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$9,800 (2024 est.)",
     "parsed": {
      "value": 9800,
@@ -1311,7 +1311,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$9,300 (2023 est.)",
     "parsed": {
      "value": 9300,
@@ -1319,7 +1319,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$8,600 (2022 est.)",
     "parsed": {
      "value": 8600,
@@ -1329,7 +1329,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$3.913 trillion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1338,8 +1338,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "5% (2024 est.)",
     "parsed": {
      "value": 5,
@@ -1347,7 +1347,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "5.6% (2023 est.)",
     "parsed": {
      "value": 5.6,
@@ -1355,7 +1355,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "6.7% (2022 est.)",
     "parsed": {
      "value": 6.7,
@@ -1365,7 +1365,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "16.4% (2024 est.)",
     "parsed": {
@@ -1392,8 +1392,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "61.5% (2024 est.)",
     "parsed": {
      "value": 61.5,
@@ -1401,7 +1401,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "10.1% (2024 est.)",
     "parsed": {
      "value": 10.1,
@@ -1409,7 +1409,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "29.6% (2024 est.)",
     "parsed": {
      "value": 29.6,
@@ -1417,7 +1417,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "3% (2024 est.)",
     "parsed": {
      "value": 3,
@@ -1425,7 +1425,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "21.2% (2024 est.)",
     "parsed": {
      "value": 21.2,
@@ -1433,7 +1433,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-23.5% (2024 est.)",
     "parsed": {
      "value": -23.5,
@@ -1443,14 +1443,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "sugarcane, rice, milk, wheat, bison milk, potatoes, vegetables, maize, bananas, onions (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "textiles, chemicals, food processing, steel, transportation equipment, cement, mining, petroleum, machinery, software, pharmaceuticals"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "5.6% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1459,7 +1459,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "607.691 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1467,8 +1467,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "4.3% (2024 est.)",
     "parsed": {
      "value": 4.3,
@@ -1476,7 +1476,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "4.2% (2023 est.)",
     "parsed": {
      "value": 4.2,
@@ -1484,7 +1484,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "4.9% (2022 est.)",
     "parsed": {
      "value": 4.9,
@@ -1494,7 +1494,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "16% (2024 est.)",
     "parsed": {
@@ -1521,8 +1521,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2022": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
     "text": "25.5 (2022 est.)",
     "parsed": {
      "value": 25.5,
@@ -1531,8 +1531,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "29.9% of household expenditures (2023 est.)",
     "parsed": {
      "value": 29.9,
@@ -1540,7 +1540,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "2% of household expenditures (2023 est.)",
     "parsed": {
      "value": 2,
@@ -1549,8 +1549,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "4.5% (2022 est.)",
     "parsed": {
      "value": 4.5,
@@ -1558,7 +1558,7 @@
      "year": 2022
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "22.1% (2022 est.)",
     "parsed": {
      "value": 22.1,
@@ -1568,8 +1568,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "3.5% of GDP (2024 est.)",
     "parsed": {
      "value": 3.5,
@@ -1577,7 +1577,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "3.3% of GDP (2023 est.)",
     "parsed": {
      "value": 3.3,
@@ -1585,7 +1585,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "3.3% of GDP (2022 est.)",
     "parsed": {
      "value": 3.3,
@@ -1595,7 +1595,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$311.824 billion (2022 est.)",
     "parsed": {
@@ -1614,8 +1614,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2018": {
+  "public_debt": {
+   "public_debt_2018": {
     "text": "46.5% of GDP (2018 est.)",
     "parsed": {
      "value": 46.5,
@@ -1625,7 +1625,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "6.7% (of GDP) (2022 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1634,20 +1634,20 @@
     "year": 2022
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$32.428 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$31.962 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$79.051 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$822.046 billion (2024 est.)",
     "parsed": {
      "value": 822046000000,
@@ -1655,7 +1655,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$773.177 billion (2023 est.)",
     "parsed": {
      "value": 773177000000,
@@ -1663,7 +1663,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$767.643 billion (2022 est.)",
     "parsed": {
      "value": 767643000000,
@@ -1673,16 +1673,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 19%, UAE 7%, China 4%, Germany 3%, UK 3% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "refined petroleum, packaged medicine, diamonds, broadcasting equipment, garments (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$923.081 billion (2024 est.)",
     "parsed": {
      "value": 923081000000,
@@ -1690,7 +1690,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$859.507 billion (2023 est.)",
     "parsed": {
      "value": 859507000000,
@@ -1698,7 +1698,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$902.304 billion (2022 est.)",
     "parsed": {
      "value": 902304000000,
@@ -1708,16 +1708,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 19%, Russia 10%, USA 6%, UAE 6%, Saudi Arabia 5% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "crude petroleum, gold, coal, natural gas, integrated circuits (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$643.043 billion (2024 est.)",
     "parsed": {
      "value": 643043000000,
@@ -1725,7 +1725,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$627.793 billion (2023 est.)",
     "parsed": {
      "value": 627793000000,
@@ -1733,7 +1733,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$567.298 billion (2022 est.)",
     "parsed": {
      "value": 567298000000,
@@ -1743,8 +1743,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$212.728 billion (2023 est.)",
     "parsed": {
      "value": 212728000000,
@@ -1754,39 +1754,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Indian rupees (INR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "83.669 (2024 est.)",
     "parsed": {
      "value": 83.669,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "82.599 (2023 est.)",
     "parsed": {
      "value": 82.599,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "78.604 (2022 est.)",
     "parsed": {
      "value": 78.604,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "73.918 (2021 est.)",
     "parsed": {
      "value": 73.918,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "74.1 (2020 est.)",
     "parsed": {
      "value": 74.1,
@@ -1795,9 +1795,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "99.2% (2022 est.)",
     "parsed": {
      "value": 99.2,
@@ -1805,14 +1805,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "99.3%",
     "parsed": {
      "value": 99.3,
@@ -1820,8 +1820,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "499.136 million kW (2023 est.)",
     "parsed": {
      "value": 499136000,
@@ -1853,7 +1853,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "303.066 billion kWh (2023 est.)",
     "parsed": {
      "value": 303066000000,
@@ -1862,8 +1862,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "75.5% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 75.5,
@@ -1903,7 +1903,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "1.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 1.9,
@@ -1912,22 +1912,22 @@
     }
    }
   },
-  "Nuclear energy": {
-   "Number of operational nuclear reactors": {
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
     "text": "20 (2025)",
     "parsed": {
      "value": 20,
      "year": 2025
     }
    },
-   "Number of nuclear reactors under construction": {
+   "number_of_nuclear_reactors_under_construction": {
     "text": "7 (2025)",
     "parsed": {
      "value": 7,
      "year": 2025
     }
    },
-   "Net capacity of operational nuclear reactors": {
+   "net_capacity_of_operational_nuclear_reactors": {
     "text": "6.92GW (2025 est.)",
     "parsed": {
      "value": 6.92,
@@ -1935,7 +1935,7 @@
      "year": 2025
     }
    },
-   "Percent of total electricity production": {
+   "percent_of_total_electricity_production": {
     "text": "3.1% (2023 est.)",
     "parsed": {
      "value": 3.1,
@@ -1944,7 +1944,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "1.02 billion metric tons (2023 est.)",
     "parsed": {
@@ -1977,7 +1977,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "127.727 billion metric tons (2023 est.)",
     "parsed": {
      "value": 127727000000,
@@ -1986,8 +1986,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "822,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 822000,
@@ -1995,7 +1995,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "5.271 million bbl/day (2023 est.)",
     "parsed": {
      "value": 5271000,
@@ -2003,7 +2003,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "4.605 billion barrels (2021 est.)",
     "parsed": {
      "value": 4605000000,
@@ -2012,7 +2012,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "35.168 billion cubic meters (2023 est.)",
     "parsed": {
@@ -2045,7 +2045,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "1.381 trillion cubic meters (2021 est.)",
     "parsed": {
      "value": 1381000000000,
@@ -2054,8 +2054,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "25.179 million Btu/person (2023 est.)",
     "parsed": {
      "value": 25179000,
@@ -2065,16 +2065,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "27.455 million (2022 est.)",
     "parsed": {
      "value": 27455000,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "2 (2023 est.)",
     "parsed": {
      "value": 2,
@@ -2082,15 +2082,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "1.15 billion (2024 est.)",
     "parsed": {
      "value": 1150000000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "79 (2024 est.)",
     "parsed": {
      "value": 79,
@@ -2098,14 +2098,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "Doordarshan, India's public TV network, has a monopoly on terrestrial broadcasting and operates about 20 national, regional, and local services; a large number of privately owned TV stations are distributed by cable and satellite service providers; cable and satellite TV offer over 850 TV channels; government controls AM radio, with All India Radio operating domestic and external networks; news broadcasts via radio are limited to the All India Radio Network; since 2000, privately owned FM stations have been permitted and have increased rapidly (2020)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".in"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "56% (2022 est.)",
     "parsed": {
      "value": 56,
@@ -2114,7 +2114,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "39.3 million (2023 est.)",
     "parsed": {
@@ -2122,7 +2122,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "2 (2022 est.)",
     "parsed": {
      "value": 2,
@@ -2131,25 +2131,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "VT"
   },
-  "Airports": {
+  "airports": {
    "text": "315 (2025)",
    "parsed": {
     "value": 315,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "289 (2025)",
    "parsed": {
     "value": 289,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "65,554 km (2014)",
     "parsed": {
@@ -2158,7 +2158,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "1,604 km (2014) 1.000-m gauge",
     "parsed": {
      "value": 1604,
@@ -2166,7 +2166,7 @@
      "year": 2014
     }
    },
-   "broad gauge": {
+   "broad_gauge": {
     "text": "63,950 km (2014) (39, 329 km electrified)",
     "parsed": {
      "value": 63950,
@@ -2175,7 +2175,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "1,859 (2023)",
     "parsed": {
@@ -2183,12 +2183,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 66, container ship 22, general cargo 607, oil tanker 144, other 1020"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "56 (2024)",
     "parsed": {
      "value": 56,
@@ -2213,36 +2213,36 @@
      "value": 13
     }
    },
-   "very small": {
+   "very_small": {
     "text": "30",
     "parsed": {
      "value": 30
     }
    },
-   "size unknown": {
+   "size_unknown": {
     "text": "5",
     "parsed": {
      "value": 5
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "18",
     "parsed": {
      "value": 18
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Calcutta, Chennai (Madras), Jawaharlal Nehru Port (Nhava Shiva), Kattupalli Port, Kochi (Cochin), Mumbai (Bombay), New Mangalore, Vishakhapatnam"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Indian Armed Forces (IAF): Army, Navy, Air Force, Coast Guard\n\nMinistry of Home Affairs: Central Police Organization, Central Armed Police Forces (includes Assam Rifles, Border Security Force, Central Industrial Security Force, Central Reserve Police Force, Indo-Tibetan Border Police, National Security Guards, Sashastra Seema Bal) (2025)",
    "note": "note 1: the Border Security Force (BSF) is responsible for the Indo-Pakistan and Indo-Bangladesh borders; the Sashastra Seema Bal (SSB or Armed Border Force) guards the Indo-Nepal and Indo-Bhutan borders\n\nnote 2: the Central Reserve Police Force (CRPF) includes a Rapid Reaction Force (RAF) for riot control and the Commando Battalion for Resolute Action (COBRA) for counter-insurgency operations \n\nnote 3: the Assam Rifles are under the administrative control of the Ministry of Home Affairs, while operational control falls under the Ministry of Defense (specifically the Indian Army)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "2% of GDP (2024 est.)",
     "parsed": {
      "value": 2,
@@ -2250,7 +2250,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "2.3% of GDP (2023 est.)",
     "parsed": {
      "value": 2.3,
@@ -2258,7 +2258,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "2.1% of GDP (2022 est.)",
     "parsed": {
      "value": 2.1,
@@ -2266,7 +2266,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "2.2% of GDP (2021 est.)",
     "parsed": {
      "value": 2.2,
@@ -2274,7 +2274,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "2.5% of GDP (2020 est.)",
     "parsed": {
      "value": 2.5,
@@ -2283,17 +2283,17 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "information varies; approximately 1.5 million active Indian Armed Forces, including about 1.25 million in the Army (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military's inventory consists of Russian- and Soviet-origin equipment along with a smaller mix of Western and domestically produced arms; Russia continues to be the leading provider of arms to India, although in recent years India has increased acquisitions from other suppliers, including France, Israel, the UK, and the US; India's defense industry is capable of producing a range of air, land, missile, and naval weapons systems for both domestic use and export; it also produces weapons systems under license (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "ages vary by branch of service and positions, but generally 17-27 years of age for voluntary military service for men and women; no conscription (2025)",
    "note": "note 1: in 2022, the Indian Government began recruiting men aged 17.5-21 annually to serve on 4-year contracts; at the end of their tenure, 25% would be retained for longer terms of service, while the remainder would be forced to leave the military, although some of those leaving would be eligible to serve in the Coast Guard, the Merchant Navy, civilian positions in the Ministry of Defense, and in the paramilitary forces of the Ministry of Home Affairs\n\nnote 2: the Indian military accepts citizens of Nepal and Bhutan; descendants of refugees from Tibet who arrived before 1962 and have resided permanently in India; peoples of Indian origin from nations such as Burma, the Democratic Republic of the Congo, Ethiopia, Kenya, Malawi, Pakistan, Sri Lanka, Tanzania, Uganda, and Vietnam with the intention of permanently settling in India; eligible candidates from “friendly foreign nations” may apply to the Armed Forces Medical Services \n\nnote 3: the British began to recruit Nepalese citizens (Gurkhas) into the East India Company Army during the Anglo-Nepalese War (1814-1816), and the Gurkhas subsequently were brought into the British Indian Army; following the partition of India in 1947, an agreement between Nepal, India, and Great Britain allowed for the transfer of the 10 regiments from the British Indian Army to the separate British and Indian armies; six regiments of Gurkhas (aka Gorkhas in India) regiments went to the new Indian Army; a seventh regiment was later added"
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "1,100 Democratic Republic of the Congo (MONUSCO); 200 Golan Heights (UNDOF); 900 Lebanon (UNIFIL); 2,400 South Sudan (UNMISS); 600 Sudan (UNISFA) (2025)",
    "note": "note: India has over 6,000 total military and police personnel deployed on UN missions",
    "parsed": {
@@ -2302,22 +2302,22 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Indian military's primary mission is external/territorial defense while secondary missions include regional power projection, UN peacekeeping deployments, humanitarian operations, and support to internal security forces; it participates in multinational exercises and is one of the world's largest contributors to UN peacekeeping operations\n\nthe military's chief external focuses are China and Pakistan; the short 1962 Sino-India War left in place one of the World’s longest disputed international borders--known as the Line of Actual Control (LAC)--resulting in occasional standoffs between Indian and Chinese security forces, including lethal clashes in 1975 and 2020; naval competition and influence in the Indian Ocean is also an area of interest\n\nIndia has fought four wars and several skirmishes with Pakistan; three of the wars have been over the disputed region of Jammu and Kashmir, the status of which has been unsettled since the UK's 1947 withdrawal and the partition and independence of India and Pakistan; a fragile cease-fire in Kashmir was reached in 2003, revised in 2018, and reaffirmed in 2021, although the militarized Line of Control which serves as the border remains contested, and India has accused Pakistan of backing armed separatists and terrorist organizations in Jammu and Kashmir where Indian military and security forces have conducted counterinsurgency operations since the 1980s; in the Spring of 2025, India held Pakistan responsible for a terrorist attack in India-controlled Kashmir and retaliated, sparking a brief cross-border conflict involving aircraft, artillery, drone, and missile strikes\n\nthe Kashmir dispute also includes the Siachen Glacier, located in the Karakoram Mountain Range, which was seized by India in 1984 with Pakistan attempting to retake the area several times between 1985 and 1995; despite the 2003 cease-fire, both sides continue to maintain a permanent military presence there with outposts at altitudes above 20,000 feet (over 6,000 meters) where most casualties are due to extreme weather and the hazards of operating in the high mountain terrain of the world’s highest conflict, including avalanches, exposure, and altitude sickness (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Indian Space Research Organization (ISRO; originally established in 1962 as the Indian National Committee for Space Research (INCOSPAR); renamed ISRO in 1969); Defense Space Agency (DSA; established 2019) (2025)",
    "note": "note: the ISRO is subordinate to the Department of Space (DOS; established 1972)"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "Satish Dhawan Space Center (aka Sriharikota Range; located in Andhra Pradesh); Vikram Sarabhai Space Center (Kerala) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has one of the world’s largest space programs; designs, builds, launches, operates, and tracks the full spectrum of satellites, including communications, navigation, remote sensing (RS), and scientific/technology; designs, builds, and launches rockets, space/satellite launch vehicles (SLVs), and lunar/interplanetary probes; launches satellites for foreign partners; researching and developing additional technologies and capabilities; developing astronaut program and human flight capabilities (with assistance from Russia and the US); has space-related agreements with the ESA and more than 50 countries, including China, France, Germany, Japan, Russia, and the US; participates in international projects such as the Square Kilometer Array radio telescope; the Department of Space administers two government-controlled space industry corporations; has a growing private space sector (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1963 - first sounding (research) rocket launched\n\n1975 - first domestically made scientific satellite (Aryabhata) launched by Soviet Union\n\n1979 - first experimental remote sensing (RS) satellite (Bhaskara-I) launched by Soviet Union\n\n1980 - first successful launch of satellite (Rohini) on Indian satellite launch vehicle (SLV)\n\n1984 - first Indian in space on a Soviet rocket\n\n1988 - first operational RS satellite (IRS-1A) launched by Soviet Union\n\n1994 - first successful launch of Polar Satellite Launch Vehicle (PSLV), India’s premier SLV\n\n2008 - first lunar orbiter/probe (Chandrayaan-1) launched, reached lunar orbit, and sent a probe to the surface of the Moon\n\n2014 - first interplanetary probe (Mangalyaan) reached orbit around Mars\n\n2018 - Indian Regional Navigation Satellite System (INRSS) became operational\n\n2019 - launched lunar orbiter/probe (Chandrayaan-2) with lander and rover (lander lost when it crash-landed on Moon’s surface)\n\n2023 - successfully landed uncrewed lander/rover mission (Chandrayaan-3) on Moon's surface\n\n2024 - launched satellite (XPoSat) to study black holes and placed solar observatory spacecraft (Aditya-L1) in orbital position to study the Sun\n\n2025 - first docking of two orbiting satellites and sent its first astronaut to the International Space Station",
    "parsed": {
     "value": 1963,
@@ -2325,14 +2325,14 @@
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "al-Qa’ida; al-Qa’ida in the Indian Subcontinent (AQIS); Harakat ul-Mujahidin; Harakat ul-Jihad-i-Islami (HUJI); Hizbul Mujahideen; Indian Mujahedeen; Islamic State of Iraq and ash-Sham (ISIS) – India (ISI); Jaish-e-Mohammed (JeM); Lashkar-e Tayyiba (LeT); Islamic Revolutionary Guard Corps (IRGC)/Qods Force; The Resistance Front (TRF)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "250,006 (2024 est.)",
     "parsed": {
@@ -2340,14 +2340,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "642,610 (2024 est.)",
     "parsed": {
      "value": 642610,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "23,262 (2024 est.)",
     "parsed": {
      "value": 23262,
@@ -2355,8 +2355,8 @@
     }
    }
   },
-  "Illicit drugs": {
-   "USG identification": {
+  "illicit_drugs": {
+   "usg_identification": {
     "text": "major illicit drug-producing and/or drug-transit country\n\nmajor precursor-chemical producer (2025)"
    }
   }

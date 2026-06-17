@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The huge delta region at the confluence of the Ganges and Brahmaputra River systems -- now referred to as Bangladesh -- was a loosely incorporated outpost of various empires for much of the first millennium A.D. Muslim conversions and settlement in the region began in the 10th century, primarily from Arab and Persian traders and preachers. Europeans established trading posts in the area in the 16th century. Eventually the area known as Bengal, which is primarily Hindu in the western section and mostly Muslim in the eastern half, became part of British India. After the partition of India in 1947, the Muslim-majority area became East Pakistan. Calls for greater autonomy and animosity between the eastern and western areas of Pakistan led to a Bengali independence movement. That movement, led by the Awami League (AL) and supported by India, won the independence war for Bangladesh in 1971. \n\nThe military overthrew the post-independence AL government in 1975, the first of a series of military coups that resulted in a military-backed government and the subsequent creation of the Bangladesh Nationalist Party (BNP) that took power in 1979. That government also ended in a coup in 1981, followed by military-backed rule until democratic elections were held in 1991. The BNP and AL alternated in power from 1991 to 2008, with the exception of a military-backed, emergency caretaker regime in 2007. The country returned to fully democratic rule in 2008 with the election of the AL and Prime Minister Sheikh HASINA. With the help of international development assistance, Bangladesh is on track to graduate from the UN’s Least Developed Countries (LDC) list in 2026. \n\nThe economy has grown at an annual average of about 6.25% for the last two decades. Poverty declined from 11.8 percent in 2010 to 5.0 percent in 2022, based on the international poverty line of $2.15 a day (using 2017 Purchasing Power Parity exchange rate). The country made a rapid recovery from the COVID-19 pandemic, but still faces economic challenges."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southern Asia, bordering the Bay of Bengal, between Burma and India"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "24 00 N, 90 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Asia"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "148,460 sq km",
     "parsed": {
      "value": 148460,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than Pennsylvania and New Jersey combined; slightly smaller than Iowa"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "4,413 km",
     "parsed": {
@@ -48,57 +48,57 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Burma 271 km; India 4,142 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "580 km",
    "parsed": {
     "value": 580,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "18 nm",
     "parsed": {
      "value": 18,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "to the outer limits of the continental margin"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; mild winter (October to March); hot, humid summer (March to June); humid, warm rainy monsoon (June to October)"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly flat alluvial plain; hilly in southeast"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Mowdok Taung 1,060 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Bay of Bengal 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "85 m",
     "parsed": {
      "value": 85,
@@ -106,11 +106,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "natural gas, arable land, timber, coal"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "72.3% (2023 est.)",
     "parsed": {
      "value": 72.3,
@@ -118,13 +118,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 60.6% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 7.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 4.6% (2023 est.)"
    },
    "forest": {
@@ -144,7 +144,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "83,690 sq km (2022)",
    "parsed": {
     "value": 83690,
@@ -152,26 +152,26 @@
     "year": 2022
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Brahmaputra river mouth (shared with China [s] and India) - 3,969 km; Ganges river mouth (shared with India [s]) - 2,704 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Indian Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "indian_ocean_drainage": {
     "text": "Brahmaputra (651,335 sq km), Ganges (1,016,124 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Indus-Ganges-Brahmaputra Basin"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "droughts; cyclones; much of the country routinely inundated during the summer monsoon season"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "most of the country is situated on deltas of large rivers flowing from the Himalayas: the Ganges unites with the Jamuna (main channel of the Brahmaputra) and later joins the Meghna to eventually empty into the Bay of Bengal"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "174,370,536 (2025 est.)",
     "parsed": {
@@ -192,7 +192,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Bangladeshi(s)"
    },
@@ -200,37 +200,37 @@
     "text": "Bangladeshi"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Bengali at least 99%, other indigenous ethnic groups 1% (2022 est.)",
    "note": "note: Bangladesh's government recognizes 27 indigenous ethnic groups under the 2010 Cultural Institution for Small Anthropological Groups Act; other sources estimate there are about 75 ethnic groups"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Bangla 98.8% (official, also known as Bengali), other 1.2% (2011 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "বিশ্ব ফ্যাক্টবুক, মৌলিক তথ্যের অপরিহার্য উৎস (Bangla)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim 91%, Hindu 8%, other 1% (2022 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "25.1% (male 21,540,493/female 20,800,712)",
     "parsed": {
      "value": 25.1,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "67.1% (male 55,071,592/female 58,180,322)",
     "parsed": {
      "value": 67.1,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "7.8% (2024 est.) (male 6,096,167/female 7,007,898)",
     "parsed": {
      "value": 7.8,
@@ -239,29 +239,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "54.6 (2025 est.)",
     "parsed": {
      "value": 54.6,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "43.5 (2025 est.)",
     "parsed": {
      "value": 43.5,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "11.1 (2025 est.)",
     "parsed": {
      "value": 11.1,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "9 (2025 est.)",
     "parsed": {
      "value": 9,
@@ -269,7 +269,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "27.8 years (2025 est.)",
     "parsed": {
@@ -293,7 +293,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.91% (2025 est.)",
    "parsed": {
     "value": 0.91,
@@ -301,7 +301,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "19.45 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 19.45,
@@ -309,7 +309,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.05 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.05,
@@ -317,7 +317,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-4.28 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -4.28,
@@ -325,8 +325,8 @@
     "year": 2025
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "40.5% of total population (2023)",
     "parsed": {
      "value": 40.5,
@@ -334,7 +334,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.88% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.88,
@@ -342,7 +342,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "23.210 million DHAKA (capital), 5.380 million Chittagong, 955,000 Khulna, 962,000 Rajshahi, 964,000 Sylhet, 906,000 Bogra (2023)",
    "parsed": {
     "value": 23210000,
@@ -350,36 +350,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.95 male(s)/female",
     "parsed": {
      "value": 0.95,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.87 male(s)/female",
     "parsed": {
      "value": 0.87,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.96 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.96,
@@ -388,7 +388,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "18.6 years (2017/18 est.)",
    "note": "note: data represents median age at first birth among women 20-49",
    "parsed": {
@@ -397,7 +397,7 @@
     "year": 2017
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "115 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 115,
@@ -405,7 +405,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "22 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -429,8 +429,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "75.2 years (2024 est.)",
     "parsed": {
      "value": 75.2,
@@ -453,7 +453,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.25 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.25,
@@ -461,35 +461,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.1 (2025 est.)",
    "parsed": {
     "value": 1.1,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 98.3% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 98.5% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 98.4% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.7% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 1.5% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 1.6% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "2.4% of GDP (2021)",
     "parsed": {
      "value": 2.4,
@@ -497,7 +497,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "1.2% of national budget (2022 est.)",
     "parsed": {
      "value": 1.2,
@@ -506,7 +506,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.72 physicians/1,000 population (2023)",
    "parsed": {
     "value": 0.72,
@@ -514,7 +514,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "0.9 beds/1,000 population (2019 est.)",
    "parsed": {
     "value": 0.9,
@@ -522,27 +522,27 @@
     "year": 2019
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 90.3% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 81.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 84.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 9.7% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 18.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 15.1% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "3.6% (2016)",
    "parsed": {
     "value": 3.6,
@@ -550,7 +550,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -583,7 +583,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -592,7 +592,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "29.7% (2025 est.)",
     "parsed": {
@@ -618,7 +618,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "21.7% (2022 est.)",
    "parsed": {
     "value": 21.7,
@@ -626,7 +626,7 @@
     "year": 2022
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "80.6% (2022 est.)",
    "parsed": {
     "value": 80.6,
@@ -634,8 +634,8 @@
     "year": 2022
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "15.5% (2019)",
     "parsed": {
      "value": 15.5,
@@ -643,7 +643,7 @@
      "year": 2019
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "51.4% (2019)",
     "parsed": {
      "value": 51.4,
@@ -652,8 +652,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "2% of GDP (2024 est.)",
     "parsed": {
      "value": 2,
@@ -661,7 +661,7 @@
      "year": 2024
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "11.9% national budget (2025 est.)",
     "parsed": {
      "value": 11.9,
@@ -670,8 +670,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "79% (2022 est.)",
     "parsed": {
      "value": 79,
@@ -696,7 +696,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "11 years (2023 est.)",
     "parsed": {
@@ -723,23 +723,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "flooding; water pollution, especially of fishing areas, from the use of commercial pesticides; groundwater pollution from naturally occurring arsenic; falling water tables in the northern and central parts of the country; soil degradation and erosion; deforestation; destruction of wetlands; severe overpopulation with noise pollution"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; mild winter (October to March); hot, humid summer (March to June); humid, warm rainy monsoon (June to October)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "72.3% (2023 est.)",
     "parsed": {
      "value": 72.3,
@@ -747,13 +747,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 60.6% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 7.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 4.6% (2023 est.)"
    },
    "forest": {
@@ -773,8 +773,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "40.5% of total population (2023)",
     "parsed": {
      "value": 40.5,
@@ -782,7 +782,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.88% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.88,
@@ -790,8 +790,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "125.956 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 125956000,
@@ -799,7 +799,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "26.967 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 26967000,
@@ -807,7 +807,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "42.083 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 42083000,
@@ -815,7 +815,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "56.906 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 56906000,
@@ -824,7 +824,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "42.5 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 42.5,
@@ -832,7 +832,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "544 kt (2022-2024 est.)",
     "parsed": {
@@ -862,8 +862,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "14.778 million tons (2024 est.)",
     "parsed": {
      "value": 14778000,
@@ -871,7 +871,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "15.7% (2022 est.)",
     "parsed": {
      "value": 15.7,
@@ -880,7 +880,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "3.6 billion cubic meters (2022 est.)",
     "parsed": {
@@ -906,7 +906,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "1.227 trillion cubic meters (2022 est.)",
    "parsed": {
     "value": 1227000000000,
@@ -915,18 +915,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "People's Republic of Bangladesh"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Bangladesh"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Gana Prajatantri Bangladesh"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Bangladesh"
    },
    "former": {
@@ -936,55 +936,55 @@
     "text": "the name is a compound of the Bengali words Bangla (Bengali) and desh (country)"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Dhaka"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "23 43 N, 90 24 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+6 (11 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the origins of the name are unclear, but it may be derived from either the dhak tree or Dhakeshwari, a goddess with a shrine in the city"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "8 divisions; Barishal, Chattogram, Dhaka, Khulna, Mymensingh, Rajshahi, Rangpur, Sylhet",
    "parsed": {
     "value": 8,
     "unit": "divisions"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law, incorporating elements of English common law; since independence, statutory law has been the primary form of legislation; Islamic law applies to Muslims in family and inheritance laws, with Hindu personal law applying to Hindus and Buddhists"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1935, 1956, 1962 (pre-independence); latest enacted 4 November 1972, effective 16 December 1972, suspended March 1982, restored November 1986"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the House of the Nation; approval requires at least two-thirds majority vote of the House membership and assent of the president of the republic"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Bangladesh"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes, but limited to select countries"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -992,33 +992,33 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Mohammad SHAHABUDDIN Chuppi (since 24 April 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Interim Prime Minister Muhammad YUNUS (since 8 August 2024)"
    },
    "cabinet": {
     "text": "Cabinet selected by the prime minister, appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president indirectly elected by the National Parliament for a 5-year term (eligible for a second term); the president appoints as prime minister the majority party leader in the National Parliament"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "13 February 2023"
    },
-   "election results": {
+   "election_results": {
     "text": "President Mohammad SHAHABUDDIN Chuppi (AL) elected unopposed by the National Parliament; Sheikh HASINA reappointed prime minister for a fifth term following the 7 January 2024 parliamentary election but fled the country on 5 August 2024 following mass protests against her government in July and August 2024; Mohammad YUNIS was appointed as interim Prime Minister on 8 August 2024"
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2028",
     "parsed": {
      "value": 2028
@@ -1026,28 +1026,28 @@
    },
    "note": "note: On August 5, 2024, former prime minister Sheikh HASINA fled the country as protesters stormed her official residence, and army chief General Waker-Uz-Zaman announced that an interim government would be formed to run Bangladesh; the President dissolved Parliament on 6 August and swore in Nobel laureate Muhammad YUNUS as interim prime minister on 8 August"
   },
-  "Legislative branch": {
-   "expected date of next election": {
+  "legislative_branch": {
+   "expected_date_of_next_election": {
     "text": "February 2026"
    },
    "note": "note: the Parliament (House of the Nation) was dissolved on 6 August 2024 by President Mohammad SHAHABUDDIN Chuppi following the resignation of Prime Minister Sheikh HASINA Wazed on 5 August 2024; new national elections will be held in February 2026"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of Bangladesh (organized into the Appellate Division with 7 justices and the High Court Division with 99 justices)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "chief justice and justices appointed by the president; justices serve until retirement at age 67"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "civil courts include: Assistant Judge's Court; Joint District Judge's Court; Additional District Judge's Court; District Judge's Court; criminal courts include: Court of Sessions; Court of Metropolitan Sessions; Metropolitan Magistrate Courts; Magistrate Court; special courts/tribunals"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Awami League or AL\nBangladesh Jamaat-i-Islami or JIB\nBangladesh Nationalist Party or BNP\nIslami Andolan Bangladesh\nJatiya Party or JP (Ershad faction)\nJatiya Party or JP (Manju faction)\nNational Socialist Party (Jatiya Samajtantrik Dal) or JSD\nWorkers Party or WP"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Tareq Md Ariful ISLAM (since 5 September 2025)"
    },
    "chancery": {
@@ -1060,24 +1060,24 @@
    "telephone": {
     "text": "[1] (202) 244-0183"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 244-2771"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "mission.washington@mofa.gov.bd\n\nEmbassy of the People’s Republic of Bangladesh, Washington, DC (mofa.gov.bd)"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Los Angeles, Miami, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador-designate Brent CHRISTENSEN (since 12 January 2026)"
    },
    "embassy": {
     "text": "Madani Avenue, Baridhara, Dhaka - 1212"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "6120 Dhaka Place, Washington DC  20521-6120",
     "parsed": {
      "value": 6120,
@@ -1087,64 +1087,64 @@
    "telephone": {
     "text": "[880] (2) 5566-2000"
    },
-   "FAX": {
+   "fax": {
     "text": "[880] (2) 5566-2907"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "DhakaACS@state.gov\n\nhttps://bd.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB, ARF, BIMSTEC, C, CD, CICA (observer), CP, D-8, FAO, G-77, IAEA, IBRD, ICAO, ICC (national committees), ICRM, IDA, IDB, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, MINURSO, MINUSCA, MONUSCO, NAM, OIC, OPCW, PCA, SAARC, SACEP, UN, UNAMID, UNCTAD, UNESCO, UNHCR, UNIDO, UNISFA, UNIFIL, UNMISS, UNOOSA, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "16 December 1971 (from Pakistan)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 26 March (1971); Victory Day, 16 December (1971)",
    "note": "note: 26 March 1971 is the date of the Awami League's declaration of an independent Bangladesh, and 16 December (Victory Day) memorializes the military victory over Pakistan and the official creation of the state of Bangladesh"
   },
-  "Flag": {
+  "flag": {
    "text": "description: green field with a large red disk shifted slightly to the left\n\nmeaning: the red disk represents the rising sun and the sacrifice to achieve independence; the green field symbolizes the lush vegetation of Bangladesh"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Bengal tiger, water lily"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "green, red"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "the water lily is the national flower and symbolizes promise, aesthetics, and elegance; the water under the lily, the rice sheaves on the sides, and the jute leaves at the top represent the Bangladeshi landscape and economy; the four stars represent the aims and ambition of the nation"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Amar Shonar Bangla\" (My Golden Bengal)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Rabindranath TAGORE"
    },
    "history": {
     "text": "adopted 1971; Rabindranath TAGORE, a Nobel laureate, also wrote India's national anthem"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "3 (2 cultural, 1 natural)",
     "parsed": {
      "value": 3
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Bagerhat Historic Mosque (c); Ruins of the Buddhist Vihara at Paharpur (c); Sundarbans (n)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "one of the fastest growing emerging market economies; strong economic rebound following COVID-19; significant poverty reduction; exports dominated by textile industry; weakened exports and remittances resulted in declining foreign exchange reserves and 2022 IMF loan request"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$1.473 trillion (2024 est.)",
     "parsed": {
      "value": 1473000000000,
@@ -1152,7 +1152,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$1.413 trillion (2023 est.)",
     "parsed": {
      "value": 1413000000000,
@@ -1160,7 +1160,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$1.336 trillion (2022 est.)",
     "parsed": {
      "value": 1336000000000,
@@ -1170,8 +1170,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "4.2% (2024 est.)",
     "parsed": {
      "value": 4.2,
@@ -1179,7 +1179,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "5.8% (2023 est.)",
     "parsed": {
      "value": 5.8,
@@ -1187,7 +1187,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "7.1% (2022 est.)",
     "parsed": {
      "value": 7.1,
@@ -1197,8 +1197,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$8,500 (2024 est.)",
     "parsed": {
      "value": 8500,
@@ -1206,7 +1206,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$8,200 (2023 est.)",
     "parsed": {
      "value": 8200,
@@ -1214,7 +1214,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$7,900 (2022 est.)",
     "parsed": {
      "value": 7900,
@@ -1224,7 +1224,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$450.119 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1233,8 +1233,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "10.5% (2024 est.)",
     "parsed": {
      "value": 10.5,
@@ -1242,7 +1242,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "9.9% (2023 est.)",
     "parsed": {
      "value": 9.9,
@@ -1250,7 +1250,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "7.7% (2022 est.)",
     "parsed": {
      "value": 7.7,
@@ -1260,7 +1260,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "11.2% (2024 est.)",
     "parsed": {
@@ -1287,8 +1287,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "70.1% (2024 est.)",
     "parsed": {
      "value": 70.1,
@@ -1296,7 +1296,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "5.9% (2024 est.)",
     "parsed": {
      "value": 5.9,
@@ -1304,7 +1304,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "30.7% (2024 est.)",
     "parsed": {
      "value": 30.7,
@@ -1312,7 +1312,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2024 est.)",
     "parsed": {
      "value": 0,
@@ -1320,7 +1320,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "10.5% (2024 est.)",
     "parsed": {
      "value": 10.5,
@@ -1328,7 +1328,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-16.3% (2024 est.)",
     "parsed": {
      "value": -16.3,
@@ -1338,14 +1338,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "rice, milk, potatoes, maize, sugarcane, onions, jute, vegetables, mangoes/guavas, tropical fruits (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "cotton, textiles and clothing, jute, tea, paper, cement, fertilizer, sugar, light engineering"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "3.5% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1354,7 +1354,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "77.355 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1362,8 +1362,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "4.7% (2024 est.)",
     "parsed": {
      "value": 4.7,
@@ -1371,7 +1371,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "4.5% (2023 est.)",
     "parsed": {
      "value": 4.5,
@@ -1379,7 +1379,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "4.6% (2022 est.)",
     "parsed": {
      "value": 4.6,
@@ -1389,7 +1389,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "11.5% (2024 est.)",
     "parsed": {
@@ -1416,7 +1416,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "18.7% (2022 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1425,8 +1425,8 @@
     "year": 2022
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2022": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
     "text": "33.4 (2022 est.)",
     "parsed": {
      "value": 33.4,
@@ -1435,8 +1435,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "52.8% of household expenditures (2023 est.)",
     "parsed": {
      "value": 52.8,
@@ -1444,7 +1444,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "2.1% of household expenditures (2023 est.)",
     "parsed": {
      "value": 2.1,
@@ -1453,8 +1453,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3.5% (2022 est.)",
     "parsed": {
      "value": 3.5,
@@ -1462,7 +1462,7 @@
      "year": 2022
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "27.4% (2022 est.)",
     "parsed": {
      "value": 27.4,
@@ -1472,8 +1472,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "6% of GDP (2024 est.)",
     "parsed": {
      "value": 6,
@@ -1481,7 +1481,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "5.1% of GDP (2023 est.)",
     "parsed": {
      "value": 5.1,
@@ -1489,7 +1489,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "4.7% of GDP (2022 est.)",
     "parsed": {
      "value": 4.7,
@@ -1499,7 +1499,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$39.849 billion (2021 est.)",
     "parsed": {
@@ -1518,8 +1518,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "33.3% of GDP (2016 est.)",
     "parsed": {
      "value": 33.3,
@@ -1528,7 +1528,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "7.6% (of GDP) (2021 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1537,8 +1537,8 @@
     "year": 2021
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$1.87 billion (2024 est.)",
     "parsed": {
      "value": 1870000000,
@@ -1546,7 +1546,7 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$4.388 billion (2023 est.)",
     "parsed": {
      "value": 4388000000,
@@ -1554,13 +1554,13 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$14.438 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$53.848 billion (2024 est.)",
     "parsed": {
      "value": 53848000000,
@@ -1568,7 +1568,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$58.885 billion (2023 est.)",
     "parsed": {
      "value": 58885000000,
@@ -1576,7 +1576,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$60.066 billion (2022 est.)",
     "parsed": {
      "value": 60066000000,
@@ -1586,16 +1586,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 16%, Germany 15%, UK 8%, Spain 7%, Poland 6% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "garments, footwear, fabric, textiles, trunks and cases (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$74.96 billion (2024 est.)",
     "parsed": {
      "value": 74960000000,
@@ -1603,7 +1603,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$73.172 billion (2023 est.)",
     "parsed": {
      "value": 73172000000,
@@ -1611,7 +1611,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$93.635 billion (2022 est.)",
     "parsed": {
      "value": 93635000000,
@@ -1621,16 +1621,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 34%, India 17%, Indonesia 5%, Singapore 5%, Malaysia 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, cotton fabric, natural gas, cotton, fabric (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$21.395 billion (2024 est.)",
     "parsed": {
      "value": 21395000000,
@@ -1638,7 +1638,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$21.86 billion (2023 est.)",
     "parsed": {
      "value": 21860000000,
@@ -1646,7 +1646,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$33.747 billion (2022 est.)",
     "parsed": {
      "value": 33747000000,
@@ -1656,8 +1656,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$58.02 billion (2023 est.)",
     "parsed": {
      "value": 58020000000,
@@ -1667,39 +1667,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "taka (BDT) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "115.604 (2024 est.)",
     "parsed": {
      "value": 115.604,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "106.309 (2023 est.)",
     "parsed": {
      "value": 106.309,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "91.745 (2022 est.)",
     "parsed": {
      "value": 91.745,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "85.084 (2021 est.)",
     "parsed": {
      "value": 85.084,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "84.871 (2020 est.)",
     "parsed": {
      "value": 84.871,
@@ -1708,9 +1708,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "99.4% (2022 est.)",
     "parsed": {
      "value": 99.4,
@@ -1718,14 +1718,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "99.3%",
     "parsed": {
      "value": 99.3,
@@ -1733,8 +1733,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "22.699 million kW (2023 est.)",
     "parsed": {
      "value": 22699000,
@@ -1758,7 +1758,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "8.279 billion kWh (2023 est.)",
     "parsed": {
      "value": 8279000000,
@@ -1767,8 +1767,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "98.4% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 98.4,
@@ -1793,8 +1793,8 @@
     }
    }
   },
-  "Nuclear energy": {
-   "Number of nuclear reactors under construction": {
+  "nuclear_energy": {
+   "number_of_nuclear_reactors_under_construction": {
     "text": "2 (2025)",
     "parsed": {
      "value": 2,
@@ -1802,7 +1802,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "767,000 metric tons (2023 est.)",
     "parsed": {
@@ -1827,7 +1827,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "3.26 billion metric tons (2023 est.)",
     "parsed": {
      "value": 3260000000,
@@ -1836,8 +1836,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "13,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 13000,
@@ -1845,7 +1845,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "263,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 263000,
@@ -1853,7 +1853,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "28 million barrels (2021 est.)",
     "parsed": {
      "value": 28000000,
@@ -1862,7 +1862,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "22.334 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1887,7 +1887,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "126.293 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 126293000000,
@@ -1896,8 +1896,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "11.472 million Btu/person (2023 est.)",
     "parsed": {
      "value": 11472000,
@@ -1907,28 +1907,28 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "285,000 (2024 est.)",
     "parsed": {
      "value": 285000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2024 est.) less than 1"
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "188 million (2024 est.)",
     "parsed": {
      "value": 188000000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "108 (2024 est.)",
     "parsed": {
      "value": 108,
@@ -1936,14 +1936,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-owned Bangladesh Television (BTV) broadcasts nationally; some channels operate via satellite; the government also owns a medium-wave radio channel and some private FM radio news channels; of the 41 approved TV stations, 26 are currently being used to broadcast, and 23 operate under private management via cable distribution"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".bd"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "45% (2023 est.)",
     "parsed": {
      "value": 45,
@@ -1952,7 +1952,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "12.9 million (2023 est.)",
     "parsed": {
@@ -1960,7 +1960,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "8 (2023 est.)",
     "parsed": {
      "value": 8,
@@ -1969,25 +1969,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "S2"
   },
-  "Airports": {
+  "airports": {
    "text": "17 (2025)",
    "parsed": {
     "value": 17,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "36 (2025)",
    "parsed": {
     "value": 36,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "2,460 km (2014)",
     "parsed": {
@@ -1996,7 +1996,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "1,801 km (2014) 1.000-m gauge",
     "parsed": {
      "value": 1801,
@@ -2004,7 +2004,7 @@
      "year": 2014
     }
    },
-   "broad gauge": {
+   "broad_gauge": {
     "text": "659 km (2014) 1.676-m gauge",
     "parsed": {
      "value": 659,
@@ -2013,7 +2013,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "558 (2023)",
     "parsed": {
@@ -2021,12 +2021,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 68, container ship 10, general cargo 170, oil tanker 162, other 148"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "2 (2024)",
     "parsed": {
      "value": 2,
@@ -2051,30 +2051,30 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Chittagong, Mongla"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Armed Forces of Bangladesh (aka Bangladesh Defense Force): Bangladesh Army, Bangladesh Navy, Bangladesh Air Force\n\nMinistry of Home Affairs: Bangladesh Police, Border Guard Bangladesh (BGB), Bangladesh Coast Guard, Rapid Action Battalion (RAB), Ansars, Village Defense Party (VDP) (2025)",
    "note": "note 1: the Armed Forces of Bangladesh are jointly administered by the Ministry of Defense (MOD) and the Armed Forces Division (AFD), both under the Prime Minister's Office; the AFD has ministerial status and parallel functions with MOD\n\nnote 2: the RAB, Ansars, and VDP are paramilitary organizations for internal security; the RAB is a joint task force comprised of Police, Army, Navy, Air Force, and Border Guards personnel seconded to the RAB; its mandate includes internal security, intelligence gathering related to criminal activities, and government-directed investigations"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.9% of GDP (2024 est.)",
     "parsed": {
      "value": 0.9,
@@ -2082,7 +2082,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1% of GDP (2023 est.)",
     "parsed": {
      "value": 1,
@@ -2090,7 +2090,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.1% of GDP (2022 est.)",
     "parsed": {
      "value": 1.1,
@@ -2098,7 +2098,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.2% of GDP (2021 est.)",
     "parsed": {
      "value": 1.2,
@@ -2106,7 +2106,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.3% of GDP (2020 est.)",
     "parsed": {
      "value": 1.3,
@@ -2115,44 +2115,44 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "information varies; approximately 170,000 active Armed Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "much of the military's inventory is comprised of Chinese- and Russian-origin equipment, but in recent years suppliers have expanded to include Germany, Turkey, the UK, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "varies by service, but generally 17-23 for voluntary military service; length of service also varies (2025)"
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "approximately 1,400 Central African Republic (MINUSCA); 1,700 Democratic Republic of the Congo (MONUSCO; plus about 200 police); 120 Lebanon (UNIFIL); 1,600 South Sudan (UNMISS); 500 Sudan (UNISFA) (2024)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the military’s primary responsibility is external defense but it also has a domestic security role; following widespread domestic protests in September 2024, the Army was given law enforcement powers, including making arrests, conducting searches, and dispersing unlawful assemblies; the military has traditionally been a significant player in the country's politics and has commercial business interests in such areas as banking, food, hotels, manufacturing, real estate, and shipbuilding, and manages government infrastructure and construction projects\n\nthe military has a long history of participating in UN peacekeeping missions, which has provided operational experience and a source of funding; it runs an international institute for the training of peacekeepers; the military also conducts multinational and bilateral exercises with foreign partners, particularly India (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Bangladesh Space Research and Remote Sensing Organization (SPARRSO; established as a statutory body in 1991 and designated as the country's national focal point for space-related activities in 1995) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a modest space program focused on designing, building, and operating satellites, particularly those with remote sensing (RS) capabilities; SPARSSO's mandate is to use space and RS technology in areas such as agriculture, education, environmental studies, fisheries, forestry, geology, land use, mapping, meteorology, and oceanography; has a government-owned company for acquiring and operating satellites (Bangladesh Satellite Company Limited, established in 2017); works with several foreign space agencies and commercial entities, including those of France, Japan, Russia, and the US; member of several international space organizations, such as the Asia-Pacific Space Cooperation Organization (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "2017 - first educational/scientific nanosatellite (BRAC-Onnesha) acquired from Japan and launched by US\n\n2018 - first communications satellite (Bangabandhu-1) built by a French company and launched by US\n\n2025 - signed US-led Artemis Accords for the safe and responsible exploration of space",
    "parsed": {
     "value": 2017
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Harakat ul-Jihad-i-Islami/Bangladesh (HUJI-B); Islamic State of Iraq and ash-Sham (ISIS) in Bangladesh (ISB); al-Qa'ida; al-Qa'ida in the Indian Subcontinent (AQIS)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "1,005,637 (2024 est.)",
     "parsed": {
@@ -2160,14 +2160,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "756,743 (2024 est.)",
     "parsed": {
      "value": 756743,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "1,005,520 (2024 est.)",
     "parsed": {
      "value": 1005520,

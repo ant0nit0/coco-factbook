@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The Trucial States of the Persian Gulf coast granted the UK control of their defense and foreign affairs in 19th-century treaties. In 1971, six of these states -- Abu Dhabi, 'Ajman, Al Fujayrah, Ash Shariqah, Dubayy, and Umm al Qaywayn -- merged to form the United Arab Emirates (UAE). Ra's al Khaymah joined in 1972. \n\nThe UAE's per-capita GDP is on par with those of leading West European nations. For more than three decades, oil and global finance drove the UAE's economy. In 2008-09, the confluence of falling oil prices, collapsing real estate prices, and the international banking crisis hit the UAE especially hard. The UAE did not experience the \"Arab Spring\" unrest seen elsewhere in the Middle East in 2010-11, partly because of the government's multi-year, $1.6-billion infrastructure investment plan for the poorer northern emirates, and its aggressive pursuit of advocates for political reform. \n\nThe UAE in recent years has played a growing role in regional affairs. In addition to donating billions of dollars in economic aid to help stabilize Egypt, the UAE was one of the first countries to join the Defeat ISIS coalition, and to participate as a key partner in a Saudi-led military campaign in Yemen. In 2020, the UAE and Bahrain signed a peace agreement (the Abraham Accords) with Israel -- brokered by the US -- in Washington, D.C. The UAE and Bahrain thus became the third and fourth Middle Eastern countries, along with Egypt and Jordan, to recognize Israel."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Middle East, bordering the Gulf of Oman and the Persian Gulf, between Oman and Saudi Arabia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "24 00 N, 54 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Middle East"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "83,600 sq km",
     "parsed": {
      "value": 83600,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than South Carolina; slightly smaller than Maine"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "1,066 km",
     "parsed": {
@@ -48,60 +48,60 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Oman 609 km; Saudi Arabia 457 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "1,318 km",
    "parsed": {
     "value": 1318,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to the edge of the continental margin",
     "parsed": {
      "value": 200
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "desert; cooler in eastern mountains"
   },
-  "Terrain": {
+  "terrain": {
    "text": "flat, barren coastal plain merging into rolling sand dunes of vast desert; mountains in east"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Jabal Bil 'Ays 1,905 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Persian Gulf 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "149 m",
     "parsed": {
      "value": 149,
@@ -109,11 +109,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "petroleum, natural gas"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "5.5% (2023 est.)",
     "parsed": {
      "value": 5.5,
@@ -121,13 +121,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.6% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 4.2% (2023 est.)"
    },
    "forest": {
@@ -147,7 +147,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "940 sq km (2022)",
    "parsed": {
     "value": 940,
@@ -155,18 +155,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population is heavily concentrated to the northeast on the Musandam Peninsula; the three largest emirates -- Abu Dhabi, Dubai, and Sharjah -- are home to nearly 85% of the population"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "frequent sand and dust storms"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "strategic location along southern approaches to Strait of Hormuz, a transit point for crude oil; Abu Zaby (Abu Dhabi) and Dubayy (Dubai) together account for over 90% of UAE's area and two-thirds of the population"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "10,093,593 (2025 est.)",
     "parsed": {
@@ -187,7 +187,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Emirati(s)"
    },
@@ -195,38 +195,38 @@
     "text": "Emirati"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Emirati 11.6%, South Asian 59.4% (includes Indian 38.2%, Bangladeshi 9.5%, Pakistani 9.4%, other 2.3%), Egyptian 10.2%, Filipino 6.1%, other 12.8% (2015 est.)",
    "note": "note: data represent the total population; as of 2019, immigrants make up about 87.9% of the total population, according to UN data"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Arabic (official), English, Hindi, Malayalam, Urdu, Pashto, Tagalog, Persian"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "كتاب حقائق العالم، المصدر الذي لا يمكن الاستغناء عنه للمعلومات الأساسية (Arabic)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim 74.5% (official) (Sunni 63.3%, Shia 6.7%, other 4.4%), Christian 12.9%, Hindu 6.2%, Buddhist 3.2%, agnostic 1.3%, other 1.9% (2020 est.)",
    "note": "note: data represent the total population; as of 2020, immigrants make up about 88.1% of the total population, according to UN data"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "16.4% (male 842,577/female 802,302)",
     "parsed": {
      "value": 16.4,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "81.4% (male 5,812,470/female 2,353,750)",
     "parsed": {
      "value": 81.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "2.2% (2024 est.) (male 169,084/female 52,030)",
     "parsed": {
      "value": 2.2,
@@ -235,29 +235,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "23.4 (2025 est.)",
     "parsed": {
      "value": 23.4,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "20.4 (2025 est.)",
     "parsed": {
      "value": 20.4,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "3 (2025 est.)",
     "parsed": {
      "value": 3,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "33.4 (2025 est.)",
     "parsed": {
      "value": 33.4,
@@ -265,7 +265,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "35.8 years (2025 est.)",
     "parsed": {
@@ -289,7 +289,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.62% (2025 est.)",
    "parsed": {
     "value": 0.62,
@@ -297,7 +297,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "10.65 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 10.65,
@@ -305,7 +305,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "1.73 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 1.73,
@@ -313,7 +313,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-2.67 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -2.67,
@@ -321,11 +321,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population is heavily concentrated to the northeast on the Musandam Peninsula; the three largest emirates -- Abu Dhabi, Dubai, and Sharjah -- are home to nearly 85% of the population"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "87.8% of total population (2023)",
     "parsed": {
      "value": 87.8,
@@ -333,7 +333,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.5% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.5,
@@ -341,7 +341,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "3.008 million Dubai, 1.831 million Sharjah, 1.567 million ABU DHABI (capital) (2023)",
    "parsed": {
     "value": 3008000,
@@ -349,36 +349,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "2.47 male(s)/female",
     "parsed": {
      "value": 2.47,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "3.25 male(s)/female",
     "parsed": {
      "value": 3.25,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "2.13 male(s)/female (2024 est.)",
     "parsed": {
      "value": 2.13,
@@ -387,7 +387,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "3 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 3,
@@ -395,7 +395,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "4.9 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -419,8 +419,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "79.9 years (2024 est.)",
     "parsed": {
      "value": 79.9,
@@ -443,7 +443,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.6 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.6,
@@ -451,35 +451,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.78 (2025 est.)",
    "parsed": {
     "value": 0.78,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "5.3% of GDP (2021)",
     "parsed": {
      "value": 5.3,
@@ -487,7 +487,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "12.1% of national budget (2022 est.)",
     "parsed": {
      "value": 12.1,
@@ -496,7 +496,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "2.99 physicians/1,000 population (2023)",
    "parsed": {
     "value": 2.99,
@@ -504,7 +504,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 2,
@@ -512,27 +512,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 99.8% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.9% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.8% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.2% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "31.7% (2016)",
    "parsed": {
     "value": 31.7,
@@ -540,7 +540,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "2.03 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -573,7 +573,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.02 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.02,
@@ -582,7 +582,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "10.7% (2025 est.)",
     "parsed": {
@@ -608,7 +608,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "67.4% (2018 est.)",
    "parsed": {
     "value": 67.4,
@@ -616,8 +616,8 @@
     "year": 2018
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "3.9% of GDP (2021 est.)",
     "parsed": {
      "value": 3.9,
@@ -625,7 +625,7 @@
      "year": 2021
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "14.8% national budget (2021 est.)",
     "parsed": {
      "value": 14.8,
@@ -634,8 +634,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "98.8% (2024 est.)",
     "parsed": {
      "value": 98.8,
@@ -660,7 +660,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "16 years (2023 est.)",
     "parsed": {
@@ -687,23 +687,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution; water scarcity; lack of natural freshwater resources; land degradation and desertification; waste generation, beach pollution from oil spills"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Marine Dumping-London Convention, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Law of the Sea"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "desert; cooler in eastern mountains"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "5.5% (2023 est.)",
     "parsed": {
      "value": 5.5,
@@ -711,13 +711,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.6% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 4.2% (2023 est.)"
    },
    "forest": {
@@ -737,8 +737,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "87.8% of total population (2023)",
     "parsed": {
      "value": 87.8,
@@ -746,7 +746,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.5% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.5,
@@ -754,8 +754,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "271.703 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 271703000,
@@ -763,7 +763,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "12.788 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 12788000,
@@ -771,7 +771,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "126.038 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 126038000,
@@ -779,7 +779,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "132.876 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 132876000,
@@ -788,7 +788,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "38.9 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 38.9,
@@ -796,7 +796,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "1,573.7 kt (2022-2024 est.)",
     "parsed": {
@@ -826,8 +826,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "5.618 million tons (2024 est.)",
     "parsed": {
      "value": 5618000,
@@ -835,7 +835,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "24.5% (2022 est.)",
     "parsed": {
      "value": 24.5,
@@ -844,7 +844,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "2.297 billion cubic meters (2022)",
     "parsed": {
@@ -870,7 +870,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "150 million cubic meters (2022 est.)",
    "parsed": {
     "value": 150000000,
@@ -879,18 +879,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "United Arab Emirates"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "none"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Al Imarat al Arabiyah al Muttahidah"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "none"
    },
    "former": {
@@ -903,55 +903,55 @@
     "text": "self-descriptive country name; the name Arabia can be traced back at least as far as the ancient Egyptians, who referred to the region as \"Ar Rabi;\" \"emirates\" derives from amir, the Arabic word for \"commander,\" \"lord,\" or \"prince;\" the former name, Trucial States, refers to a maritime truce from 1820 between the British and the Arab sheikhdoms"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "federation of monarchies"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Abu Dhabi"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "24 28 N, 54 22 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+4 (9 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "in Arabic, abu means \"father,\" and dhabi refers to a personal name, Dhabi or Zabi, that comes from the word zab, or \"gazelle\""
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "7 emirates (imarat, singular - imarah); Abu Zaby (Abu Dhabi), 'Ajman, Al Fujayrah, Ash Shariqah (Sharjah), Dubayy (Dubai), Ra's al Khaymah, Umm al Qaywayn",
    "parsed": {
     "value": 7,
     "unit": "emirates"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of Islamic (sharia) law and civil law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1971 (provisional); latest drafted in 1979, became permanent May 1996"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the Supreme Council and submitted to the Federal National Council; passage requires at least a two-thirds majority vote of Federal National Council members present and approval of the Supreme Council president"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "the father must be a citizen of the United Arab Emirates; if the father is unknown, the mother must be a citizen"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "30 years",
     "parsed": {
      "value": 30,
@@ -959,33 +959,33 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "limited",
    "note": "note: rulers of the seven emirates each select a proportion of voters for the Federal National Council (FNC) that accounts for about 12 percent of Emirati citizens"
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President MUHAMMAD BIN ZAYID Al Nuhayyan (since 14 May 2022)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister and Co-Vice President MUHAMMAD BIN RASHID Al Maktum (since 5 January 2006)"
    },
    "cabinet": {
     "text": "Council of Ministers announced by the prime minister and approved by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president and vice president indirectly elected by the Federal Supreme Council -- composed of the rulers of the 7 emirates -- for a 5-year term (no term limits);  prime minister appointed by the president"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "unscheduled election held on 14 May 2022, after the death of President KHALIFA bin Zayid Al-Nuhayyan"
    },
-   "election results": {
+   "election_results": {
     "text": "2022: MUHAMMAD BIN ZAYID Al-Nuhayyan elected president; Federal Supreme Council vote - NA",
     "parsed": {
      "value": 2022
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2027",
     "parsed": {
      "value": 2027
@@ -993,67 +993,67 @@
    },
    "note": "note: the Federal Supreme Council (FSC) is composed of the 7 emirate rulers and is the highest constitutional authority in the UAE; the FSC establishes general policies and sanctions federal legislation; meets 4 times a year; Abu Zaby (Abu Dhabi) and Dubayy (Dubai) rulers have effective veto power"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Federal National Council (Majlis Watani Itihadi)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "40 (20 indirectly elected; 20 appointed)",
     "parsed": {
      "value": 40
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "other systems"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "10/7/2023",
     "parsed": {
      "value": 10,
      "unit": "/7/2023"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "50%",
     "parsed": {
      "value": 50,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2027"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Federal Supreme Court (consists of the court president and 4 judges; jurisdiction limited to federal cases)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judges appointed by the federal president after approval from the Federal Supreme Council, the highest executive and legislative authority consisting of the 7 emirate rulers; judges serve until retirement age or the expiration of their appointment terms"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Federal Court of Cassation (determines the constitutionality of laws); the emirates of Abu Dhabi, Dubai, and Ra's al Khaymah have parallel court systems; the other 4 emirates have incorporated their courts into the federal system"
    },
    "note": "note: the Abu Dhabi Global Market Courts and the Dubai International Financial Center Courts, the country’s two largest financial free zones, adjudicate civil and commercial disputes"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "note: political parties are banned; all candidates run as independents"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Yousif AL OTAIBA (since 28 July 2008)"
    },
    "chancery": {
@@ -1066,24 +1066,24 @@
    "telephone": {
     "text": "[1] (202) 243-2400"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 243-2408"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info@uaeembassy-usa.org\n\nhttps://www.uae-embassy.org/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Houston, Los Angeles, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Eric GAUDIOSI (since August 2025)"
    },
    "embassy": {
     "text": "Embassies District, Plot 38, Sector W59-02, Street No. 4, Abu Dhabi"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "6010 Abu Dhabi Place, Washington DC 20521-6010",
     "parsed": {
      "value": 6010,
@@ -1093,63 +1093,63 @@
    "telephone": {
     "text": "[971] (2) 414-2200"
    },
-   "FAX": {
+   "fax": {
     "text": "[971] (2) 414-2241"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "abudhabiacs@state.gov\n\nhttps://ae.usembassy.gov/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Dubai"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ABEDA, AfDB (nonregional member), AFESD, AMF, BIS, BRICS, CAEU, CICA, FAO, G-77, GCC, IAEA, IBRD, ICAO, ICC (national committees), ICRM, IDA, IDB, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IPU, ISO, ITSO, ITU, LAS, MIGA, NAM, OAPEC, OIC, OIF (observer), OPCW, OPEC, PCA, UN, UNCTAD, UNESCO, UNHRC, UNIDO, UNOOSA, UNRWA, UNWTO, UPU, WCO, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "2 December 1971 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day (National Day), 2 December (1971)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal horizontal bands of green (top), white, and black, with a wider vertical red band on the left side\n\nmeaning: the flag incorporates all four pan-Arab colors, which in this case represent fertility (green), neutrality (white), oil (black), and unity (red); red is a traditional color that was part of all the emirates' flags before their unification"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "golden falcon"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "green, white, black, red"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Nashid al-watani al-imarati\" (National Anthem of the UAE)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "AREF Al Sheikh Abdullah Al Hassan/Mohamad Abdel WAHAB"
    },
    "history": {
     "text": "music adopted 1971, lyrics adopted 1986; Mohamad Abdel WAHAB also composed the music for Tunisia's and Libya's anthem"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "2 ( both cultural)",
     "parsed": {
      "value": 2
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Cultural Sites of Al Ain (Hafit, Hili, Bidaa Bint Saud, and Oases Areas); Faya Palaeolandscape (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, oil-driven Middle Eastern economy; fastest GDP growth of Gulf states; diversification through tourism, construction, and services; strong foreign direct investment orientation; continued government investment and business-friendly reforms"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$745.994 billion (2024 est.)",
     "parsed": {
      "value": 745994000000,
@@ -1157,7 +1157,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$718.95 billion (2023 est.)",
     "parsed": {
      "value": 718950000000,
@@ -1165,7 +1165,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$693.842 billion (2022 est.)",
     "parsed": {
      "value": 693842000000,
@@ -1175,8 +1175,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "3.8% (2024 est.)",
     "parsed": {
      "value": 3.8,
@@ -1184,7 +1184,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.6% (2023 est.)",
     "parsed": {
      "value": 3.6,
@@ -1192,7 +1192,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "7.5% (2022 est.)",
     "parsed": {
      "value": 7.5,
@@ -1202,8 +1202,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$68,600 (2024 est.)",
     "parsed": {
      "value": 68600,
@@ -1211,7 +1211,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$68,600 (2023 est.)",
     "parsed": {
      "value": 68600,
@@ -1219,7 +1219,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$68,900 (2022 est.)",
     "parsed": {
      "value": 68900,
@@ -1229,7 +1229,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$537.079 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1238,8 +1238,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "1.7% (2024 est.)",
     "parsed": {
      "value": 1.7,
@@ -1247,7 +1247,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "1.6% (2023 est.)",
     "parsed": {
      "value": 1.6,
@@ -1255,7 +1255,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "5.3% (2022 est.)",
     "parsed": {
      "value": 5.3,
@@ -1265,7 +1265,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "0.7% (2023 est.)",
     "parsed": {
@@ -1292,8 +1292,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "45.6% (2023 est.)",
     "parsed": {
      "value": 45.6,
@@ -1301,7 +1301,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "12.4% (2023 est.)",
     "parsed": {
      "value": 12.4,
@@ -1309,7 +1309,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "27.1% (2023 est.)",
     "parsed": {
      "value": 27.1,
@@ -1317,7 +1317,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2023 est.)",
     "parsed": {
      "value": 0,
@@ -1325,7 +1325,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "108.6% (2023 est.)",
     "parsed": {
      "value": 108.6,
@@ -1333,7 +1333,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-93.7% (2023 est.)",
     "parsed": {
      "value": -93.7,
@@ -1343,14 +1343,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "dates, cucumbers/gherkins, camel milk, goat milk, tomatoes, chicken, goat meat, eggs, milk, camel meat (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "petroleum and petrochemicals; fishing, aluminum, cement, fertilizer, commercial ship repair, construction materials, handicrafts, textiles"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "0.8% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1359,7 +1359,7 @@
     "year": 2023
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "7.09 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1367,8 +1367,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "2.2% (2024 est.)",
     "parsed": {
      "value": 2.2,
@@ -1376,7 +1376,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "2.2% (2023 est.)",
     "parsed": {
      "value": 2.2,
@@ -1384,7 +1384,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "2.9% (2022 est.)",
     "parsed": {
      "value": 2.9,
@@ -1394,7 +1394,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "6.4% (2024 est.)",
     "parsed": {
@@ -1421,8 +1421,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2018": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2018": {
     "text": "26.4 (2018 est.)",
     "parsed": {
      "value": 26.4,
@@ -1431,8 +1431,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "12.2% of household expenditures (2023 est.)",
     "parsed": {
      "value": 12.2,
@@ -1440,7 +1440,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "0.3% of household expenditures (2023 est.)",
     "parsed": {
      "value": 0.3,
@@ -1449,8 +1449,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.8% (2018 est.)",
     "parsed": {
      "value": 2.8,
@@ -1458,7 +1458,7 @@
      "year": 2018
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "20.5% (2018 est.)",
     "parsed": {
      "value": 20.5,
@@ -1468,7 +1468,7 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$23.248 billion (2023 est.)",
     "parsed": {
@@ -1487,8 +1487,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2017": {
+  "public_debt": {
+   "public_debt_2017": {
     "text": "19.7% of GDP (2017 est.)",
     "parsed": {
      "value": 19.7,
@@ -1498,7 +1498,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "0.6% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1507,8 +1507,8 @@
     "year": 2023
    }
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$558.402 billion (2023 est.)",
     "parsed": {
      "value": 558402000000,
@@ -1516,7 +1516,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$521.897 billion (2022 est.)",
     "parsed": {
      "value": 521897000000.00006,
@@ -1524,7 +1524,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$425.156 billion (2021 est.)",
     "parsed": {
      "value": 425156000000,
@@ -1534,16 +1534,16 @@
    },
    "note": "note: GDP expenditure basis - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 11%, India 11%, Japan 10%, Iraq 6%, Thailand 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "crude petroleum, refined petroleum, gold, broadcasting equipment, natural gas (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$481.852 billion (2023 est.)",
     "parsed": {
      "value": 481852000000,
@@ -1551,7 +1551,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$427.992 billion (2022 est.)",
     "parsed": {
      "value": 427992000000,
@@ -1559,7 +1559,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$347.529 billion (2021 est.)",
     "parsed": {
      "value": 347529000000,
@@ -1569,16 +1569,16 @@
    },
    "note": "note: GDP expenditure basis - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 19%, India 7%, USA 6%, Turkey 4%, Japan 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "gold, broadcasting equipment, cars, refined petroleum, diamonds (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$237.931 billion (2024 est.)",
     "parsed": {
      "value": 237931000000,
@@ -1586,7 +1586,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$189.491 billion (2023 est.)",
     "parsed": {
      "value": 189491000000,
@@ -1594,7 +1594,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$138.433 billion (2022 est.)",
     "parsed": {
      "value": 138433000000,
@@ -1604,39 +1604,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Emirati dirhams (AED) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "3.672 (2024 est.)",
     "parsed": {
      "value": 3.672,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "3.672 (2023 est.)",
     "parsed": {
      "value": 3.672,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "3.672 (2022 est.)",
     "parsed": {
      "value": 3.672,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "3.672 (2021 est.)",
     "parsed": {
      "value": 3.672,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "3.672 (2020 est.)",
     "parsed": {
      "value": 3.672,
@@ -1645,9 +1645,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1656,8 +1656,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "44.462 million kW (2023 est.)",
     "parsed": {
      "value": 44462000,
@@ -1689,7 +1689,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "7.914 billion kWh (2023 est.)",
     "parsed": {
      "value": 7914000000,
@@ -1698,8 +1698,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "75.3% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 75.3,
@@ -1724,15 +1724,15 @@
     }
    }
   },
-  "Nuclear energy": {
-   "Number of operational nuclear reactors": {
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
     "text": "4 (2025)",
     "parsed": {
      "value": 4,
      "year": 2025
     }
    },
-   "Net capacity of operational nuclear reactors": {
+   "net_capacity_of_operational_nuclear_reactors": {
     "text": "5.35GW (2025 est.)",
     "parsed": {
      "value": 5.35,
@@ -1740,7 +1740,7 @@
      "year": 2025
     }
    },
-   "Percent of total electricity production": {
+   "percent_of_total_electricity_production": {
     "text": "19.7% (2023 est.)",
     "parsed": {
      "value": 19.7,
@@ -1749,7 +1749,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "5.411 million metric tons (2023 est.)",
     "parsed": {
@@ -1775,8 +1775,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "4.146 million bbl/day (2023 est.)",
     "parsed": {
      "value": 4146000,
@@ -1784,7 +1784,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "846,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 846000,
@@ -1792,7 +1792,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "97.8 billion barrels (2021 est.)",
     "parsed": {
      "value": 97800000000,
@@ -1801,7 +1801,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "55.8 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1834,7 +1834,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "6.091 trillion cubic meters (2021 est.)",
     "parsed": {
      "value": 6091000000000,
@@ -1843,8 +1843,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "450.432 million Btu/person (2023 est.)",
     "parsed": {
      "value": 450432000,
@@ -1854,16 +1854,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "2.259 million (2023 est.)",
     "parsed": {
      "value": 2259000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "21 (2023 est.)",
     "parsed": {
      "value": 21,
@@ -1871,15 +1871,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "22.4 million (2024 est.)",
     "parsed": {
      "value": 22400000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "203 (2024 est.)",
     "parsed": {
      "value": 203,
@@ -1887,14 +1887,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "most TV and radio stations state-owned, but many private organizations now operating in media free zones in Abu Dhabi and Dubai; widespread use of satellite dishes to access pan-Arab and other international broadcasts (2022)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".ae"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "100% (2023 est.)",
     "parsed": {
      "value": 100,
@@ -1903,7 +1903,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "3.95 million (2023 est.)",
     "parsed": {
@@ -1911,7 +1911,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "37 (2023 est.)",
     "parsed": {
      "value": 37,
@@ -1920,25 +1920,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "A6"
   },
-  "Airports": {
+  "airports": {
    "text": "42 (2025)",
    "parsed": {
     "value": 42,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "204 (2025)",
    "parsed": {
     "value": 204,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "655 (2023)",
     "parsed": {
@@ -1946,12 +1946,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 2, container ship 3, general cargo 122, oil tanker 16, other 512"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "20 (2024)",
     "parsed": {
      "value": 20,
@@ -1976,30 +1976,30 @@
      "value": 9
     }
    },
-   "very small": {
+   "very_small": {
     "text": "6",
     "parsed": {
      "value": 6
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "17",
     "parsed": {
      "value": 17
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Abu Zaby, Jabal Az Zannah/Ruways, Khawr Fakkan, Mina Jabal Ali, Zirkuh"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "United Arab Emirates Armed Forces: Land Forces (Army), Navy, Air Force, Presidential Guard (includes special operations forces), National Guard (includes Coast Guard) (2025)",
    "note": "note: each emirate maintains a local police force called a general directorate, which is officially a branch of the federal Ministry of Interior; all emirate-level general directorates of police enforce their respective emirate’s laws autonomously; they also enforce federal laws within their emirate in coordination with one another under the federal ministry; the State Security Directorate (SSD) in Abu Dhabi and Dubai State Security (DSS) have primary responsibility for counterterrorism law enforcement efforts; local, emirate-level police forces, especially the Abu Dhabi Police and Dubai Police, are the first responders in such cases and provide technical assistance to SSD and DSS"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "4% of GDP (2024 est.)",
     "parsed": {
      "value": 4,
@@ -2007,7 +2007,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "4.3% of GDP (2023 est.)",
     "parsed": {
      "value": 4.3,
@@ -2015,7 +2015,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "4% of GDP (2022 est.)",
     "parsed": {
      "value": 4,
@@ -2023,7 +2023,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "4.5% of GDP (2021 est.)",
     "parsed": {
      "value": 4.5,
@@ -2031,7 +2031,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "6.1% of GDP (2020 est.)",
     "parsed": {
      "value": 6.1,
@@ -2040,13 +2040,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 65,000 active Armed Forces (45,000 Land Forces; 3,000 Navy; 5,000 Air Force; 12,000 Presidential Guard) (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military is equipped with mostly modern imported armaments, and a smaller amount of domestically produced weapons; foreign suppliers have included China, France, Germany, Israel, Italy, Russia, South Africa, South Korea, Türkiye, and the US; the UAE's domestic defense industry produces or co-produces such items as armored vehicles, naval vessels, precision munitions, and unmanned aerial vehicles/drones for both internal use and export (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-40 for voluntary service; 18-30 years of age for compulsory national service for men with a 36-month service obligation for those without a secondary education and 11 months for secondary school graduates; women may volunteer for national service (11-month service obligation regardless of education) (2025)",
    "note": "note 1: compulsory service may be completed in the uniformed military, the Ministry of Interior, or other security institutions designated by the military leadership\n\nnote 2: the UAE military employs a considerable number of foreign personnel on contracted service",
    "parsed": {
@@ -2055,21 +2055,21 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "maintains a few hundred troops in Somalia and Yemen (2025)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the UAE Armed Forces (UAEAF) are responsible for defending the state, its resources, and territory, preserving internal security, and supporting the UAE's foreign policy objectives; key security concerns include regional stability and cross-border threats, such as piracy and terrorism; in recent years, the UAE has undertaken a military modernization program to go along with an assertive security policy which has included military involvements in Afghanistan, Libya, Somalia, Syria, and Yemen\n\nthe UAE has close security ties to France and the US; it hosts a multi-service French military base, which includes the French naval command for the Indian Ocean (ALINDIEN); the UAE has a defense cooperation agreement with the US and hosts thousands of US military troops, mostly air and naval personnel; it also has defense ties with a number of other countries, including Australia, China, Egypt, Israel, Jordan, Malaysia, South Korea, and the UK, as well as NATO and fellow members of the Gulf Cooperation Council, particularly Saudi Arabia\n\nthe UAEAF traces its origins to the establishment of the Trucial Oman Scouts in 1951, a joint UK-Abu Dhabi organization modeled after Jordan’s Arab Legion, which became the Abu Dhabi Defense Force in 1965; the modern UAEAF were formed in 1976 (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "UAE Space Agency (created in 2014); Mohammed bin Rashid Space Centre (MBRSC; established 2006) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has an ambitious and growing national space program; focused on satellite development, including communications, remote sensing, and navigation, as well as deep space exploration; is building expertise, infrastructure, technology, and research and development capabilities; has elected to use foreign partners to launch payloads from spaceports abroad; has looked to invest in foreign commercial space companies and develop global partnerships; has a foreign-assisted astronaut training program; seeking to establish UAE as an international hub for space education; founding member of the Arab Space Cooperation Group; works with major global and regional players, including China, Egypt, the ESA, France, Germany, India, Japan, Russia, South Korea, Turkey, the UK, and the US; sees its commercial space industry as a key to diversifying and developing the country’s non-oil economy; dozens of space companies operate in the UAE, including international and start-ups, plus several space-science research centers (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1997 - initiated a national space sector\n\n2009 - first remote sensing (RS) satellite (DubaiSat-1) developed jointly with South Korea and launched by Russia\n\n2017 - announced Mars 2117 project, which included building a “Mars Science City” as the first step to establishing a human settlement on Mars within 100 years\n\n2018 - first domestically produced RS satellite (KhalifaSat or DubaiSat-3) launched by Japan\n\n2019 - first UAE astronaut (trained by Russia and US) in space on the International Space Station\n\n2020 - signed US-led Artemis Accords for space and lunar exploration\n\n2021 - became first Arab country to successfully place a probe (al Amal or Hope) in Mars orbit; announced plans to launch a probe in 2028 to land on an asteroid between Mars and Jupiter\n\n2025 - domestically produced advanced RS/Earth imaging satellite (MBZ-SAT) launched by US",
    "parsed": {
     "value": 1997,
@@ -2077,8 +2077,8 @@
    }
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "7,634 (2024 est.)",
     "parsed": {
@@ -2087,8 +2087,8 @@
     }
    }
   },
-  "Illicit drugs": {
-   "USG identification": {
+  "illicit_drugs": {
+   "usg_identification": {
     "text": "major precursor-chemical producer (2025)"
    }
   }

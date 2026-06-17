@@ -58,6 +58,20 @@ DEFAULT_CODES_DART = (
 # they stay identical across locales — but they DO appear in keys.json.)
 STRUCTURAL_KEYS = {"text", "parsed"}
 
+_SNAKE_STRIP_RE = re.compile(r"[^a-z0-9]+")
+
+
+def snake_key(key):
+    """Normalise a field label into a stable snake_case identifier.
+
+    Lower-cases, and collapses any run of non-alphanumeric characters (spaces,
+    "-", punctuation) into a single underscore. e.g.
+    "People and Society" -> "people_and_society",
+    "GDP - per capita (PPP)" -> "gdp_per_capita_ppp".
+    """
+    return _SNAKE_STRIP_RE.sub("_", key.lower()).strip("_")
+
+
 SOURCE_LANG = "en"
 DEFAULT_TARGET_LANGS = ["fr", "es"]
 DEFAULT_LT_URL = "http://localhost:5000"
@@ -180,7 +194,16 @@ def transform_node(node, add_parsed):
     if isinstance(node, dict):
         out = {}
         for key, value in node.items():
-            out[key] = transform_node(value, add_parsed)
+            new_key = key if key in STRUCTURAL_KEYS else snake_key(key)
+            if new_key and new_key != "text" and new_key in out:
+                # Two distinct labels collapsed to the same snake_case key;
+                # disambiguate so no data is lost.
+                i = 2
+                while f"{new_key}_{i}" in out:
+                    i += 1
+                print(f"  ! snake_case collision: {key!r} -> {new_key}_{i}")
+                new_key = f"{new_key}_{i}"
+            out[new_key] = transform_node(value, add_parsed)
         text = out.get("text")
         if add_parsed and isinstance(text, str) and "parsed" not in out:
             parsed = parse_numeric(text)
@@ -193,7 +216,7 @@ def transform_node(node, add_parsed):
 def country_name(data, fallback):
     """Pull the conventional short name out of a profile, if present."""
     try:
-        name = data["Government"]["Country name"]["conventional short form"][
+        name = data["government"]["country_name"]["conventional_short_form"][
             "text"
         ]
         if isinstance(name, str) and name and name.lower() != "none":
@@ -252,38 +275,50 @@ def write_codes(dart_path):
     print(f"Wrote api/codes.json ({len(pairs)} ISO2 mappings)")
 
 
-def collect_keys(node, inside_structural=False):
-    """Yield every field-label key in a profile (skips structural subtrees)."""
-    if inside_structural:
-        return
-    if isinstance(node, list):
-        for item in node:
-            yield from collect_keys(item)
-    elif isinstance(node, dict):
+def merge_keys(node, tree):
+    """Merge the field-key hierarchy of `node` into `tree` (in place).
+
+    `node` is already-transformed (snake_case) profile data. Each label key
+    becomes a nested object mirroring the data structure; structural subtrees
+    (text/parsed) are skipped, so data leaves end up as empty objects.
+    """
+    if isinstance(node, dict):
         for key, value in node.items():
-            structural = key in STRUCTURAL_KEYS
-            if not structural:
-                yield key
-            yield from collect_keys(value, inside_structural=structural)
+            if key in STRUCTURAL_KEYS:
+                continue
+            merge_keys(value, tree.setdefault(key, {}))
+    elif isinstance(node, list):
+        for item in node:
+            merge_keys(item, tree)
+
+
+def sort_tree(tree):
+    """Return `tree` with every level's keys sorted, recursively."""
+    return {k: sort_tree(tree[k]) for k in sorted(tree)}
 
 
 def write_keys():
-    """Write api/keys.json: the sorted set of every key used across api/en.
+    """Write api/keys.json: the merged key hierarchy across all of api/en.
 
-    One entry per key — an overview of all available labels, used client-side
-    to translate field labels (which are kept in English in the data itself).
+    One entry per key, nested to mirror the data structure — an overview of
+    every available field label, used client-side to translate the labels
+    (which are kept identical, in snake_case, in the data itself).
     """
     en_root = API_DIR / SOURCE_LANG
     if not en_root.exists():
         return
-    keys = set()
+    tree = {}
     for f in sorted(en_root.rglob("*.json")):
         with open(f, encoding="utf-8") as fh:
-            keys.update(collect_keys(json.load(fh)))
-    keys = sorted(keys)
+            merge_keys(json.load(fh), tree)
+    tree = sort_tree(tree)
+
+    def count(t):
+        return len(t) + sum(count(v) for v in t.values())
+
     with open(API_DIR / "keys.json", "w", encoding="utf-8") as f:
-        json.dump(keys, f, ensure_ascii=False, indent=1)
-    print(f"Wrote api/keys.json ({len(keys)} unique keys)")
+        json.dump(tree, f, ensure_ascii=False, indent=1)
+    print(f"Wrote api/keys.json ({count(tree)} unique keys)")
 
 
 def write_index():

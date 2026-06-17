@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Once part of Spain's vast empire in the New World, Honduras became an independent nation in 1821. After two and a half decades of mostly military rule, a freely elected civilian government came to power in 1982. During the 1980s, Honduras proved a haven for anti-Sandinista contras fighting the Marxist Nicaraguan Government and an ally to Salvadoran Government forces fighting leftist guerrillas. Hurricane Mitch devastated the country in 1998, killing about 5,600 people and causing approximately $2 billion in damage. Since then, the economy has slowly rebounded, despite COVID-19 and severe storm-related setbacks in 2020 and 2021."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Central America, bordering the Caribbean Sea, between Guatemala and Nicaragua and bordering the Gulf of Fonseca (North Pacific Ocean), between El Salvador and Nicaragua"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "15 00 N, 86 30 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Central America and the Caribbean"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "112,090 sq km",
     "parsed": {
      "value": 112090,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than Tennessee"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "1,575 km",
     "parsed": {
@@ -48,57 +48,57 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Guatemala 244 km; El Salvador 391 km; Nicaragua 940 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "823 km (Caribbean Sea 669 km; Gulf of Fonseca 163 km)",
    "parsed": {
     "value": 823,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "natural extension of territory or to 200 nm"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "subtropical in lowlands, temperate in mountains"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly mountains in interior, narrow coastal plains"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Cerro Las Minas 2,870 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Caribbean Sea 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "684 m",
     "parsed": {
      "value": 684,
@@ -106,11 +106,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "timber, gold, silver, copper, lead, zinc, iron ore, antimony, coal, fish, hydropower"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "32% (2023 est.)",
     "parsed": {
      "value": 32,
@@ -118,13 +118,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 9.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 5.4% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 17.5% (2023 est.)"
    },
    "forest": {
@@ -144,7 +144,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "900 sq km (2012)",
    "parsed": {
     "value": 900,
@@ -152,23 +152,23 @@
     "year": 2012
    }
   },
-  "Major lakes (area sq km)": {
-   "salt water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "salt_water_lake_s": {
     "text": "Laguna de Caratasca - 1,110 sq km"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most residents live in the mountainous western half of the country; Honduras is the only Central American nation with an urban population that is distributed between two large centers, the capital of Tegucigalpa and the city of San Pedro Sula; the Rio Ulua valley in the north is the only densely populated lowland area"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "frequent, but generally mild, earthquakes; extremely susceptible to damaging hurricanes and floods along the Caribbean coast"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "has only a short Pacific coast but a long Caribbean shoreline, including the virtually uninhabited eastern Mosquito Coast"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "9,529,188 (2024 est.)",
     "parsed": {
@@ -189,7 +189,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Honduran(s)"
    },
@@ -197,36 +197,36 @@
     "text": "Honduran"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Mestizo (mixed Indigenous and European) 90%, Indigenous 7%, African descent 2%, White 1%"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Spanish (official), Amerindian dialects"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "La Libreta Informativa del Mundo, la fuente indispensable de información básica. (Spanish)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Evangelical 55%, Roman Catholic 33.4%, none 10.1%, unspecified 1.5% (2023 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "28.7% (male 1,378,026/female 1,353,238)",
     "parsed": {
      "value": 28.7,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "65.7% (male 2,980,393/female 3,282,159)",
     "parsed": {
      "value": 65.7,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "5.6% (2024 est.) (male 232,828/female 302,544)",
     "parsed": {
      "value": 5.6,
@@ -235,29 +235,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "52.2 (2024 est.)",
     "parsed": {
      "value": 52.2,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "43.6 (2024 est.)",
     "parsed": {
      "value": 43.6,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "8.5 (2024 est.)",
     "parsed": {
      "value": 8.5,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "11.7 (2024 est.)",
     "parsed": {
      "value": 11.7,
@@ -265,7 +265,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "26.1 years (2025 est.)",
     "parsed": {
@@ -289,7 +289,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.28% (2025 est.)",
    "parsed": {
     "value": 1.28,
@@ -297,7 +297,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "19.7 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 19.7,
@@ -305,7 +305,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "4.9 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.9,
@@ -313,7 +313,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-2.02 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -2.02,
@@ -321,11 +321,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most residents live in the mountainous western half of the country; Honduras is the only Central American nation with an urban population that is distributed between two large centers, the capital of Tegucigalpa and the city of San Pedro Sula; the Rio Ulua valley in the north is the only densely populated lowland area"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "60.2% of total population (2023)",
     "parsed": {
      "value": 60.2,
@@ -333,7 +333,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.48% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.48,
@@ -341,7 +341,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "1.568 million TEGUCIGALPA (capital), 982,000 San Pedro Sula (2023)",
    "parsed": {
     "value": 1568000,
@@ -349,36 +349,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.91 male(s)/female",
     "parsed": {
      "value": 0.91,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.77 male(s)/female",
     "parsed": {
      "value": 0.77,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.93 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.93,
@@ -387,7 +387,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "20.3 years (2011/12 est.)",
    "note": "note: data represents median age a first birth among women 25-49",
    "parsed": {
@@ -396,7 +396,7 @@
     "year": 2011
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "47 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 47,
@@ -404,7 +404,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "15.4 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -428,8 +428,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "73.1 years (2024 est.)",
     "parsed": {
      "value": 73.1,
@@ -452,7 +452,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.29 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.29,
@@ -460,35 +460,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.13 (2025 est.)",
    "parsed": {
     "value": 1.13,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99.2% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 90.8% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 95.8% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.8% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 9.2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 4.2% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "9.2% of GDP (2021)",
     "parsed": {
      "value": 9.2,
@@ -496,7 +496,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "14.2% of national budget (2022 est.)",
     "parsed": {
      "value": 14.2,
@@ -505,7 +505,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.49 physicians/1,000 population (2020)",
    "parsed": {
     "value": 0.49,
@@ -513,7 +513,7 @@
     "year": 2020
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "0.7 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 0.7,
@@ -521,27 +521,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 96.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 88.1% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 93.2% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 3.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 11.9% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 6.8% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "21.4% (2016)",
    "parsed": {
     "value": 21.4,
@@ -549,7 +549,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "2.73 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -582,7 +582,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -591,7 +591,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "11.9% (2025 est.)",
     "parsed": {
@@ -617,7 +617,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "7.1% (2019 est.)",
    "parsed": {
     "value": 7.1,
@@ -625,7 +625,7 @@
     "year": 2019
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "54.4% (2019 est.)",
    "parsed": {
     "value": 54.4,
@@ -633,8 +633,8 @@
     "year": 2019
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "9.2% (2019)",
     "parsed": {
      "value": 9.2,
@@ -642,7 +642,7 @@
      "year": 2019
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "34% (2019)",
     "parsed": {
      "value": 34,
@@ -650,7 +650,7 @@
      "year": 2019
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "10% (2019)",
     "parsed": {
      "value": 10,
@@ -659,8 +659,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.5% of GDP (2023 est.)",
     "parsed": {
      "value": 4.5,
@@ -668,7 +668,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "23.2% national budget (2018 est.)",
     "parsed": {
      "value": 23.2,
@@ -677,8 +677,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "88.2% (2024 est.)",
     "parsed": {
      "value": 88.2,
@@ -703,7 +703,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "10 years (2019 est.)",
     "parsed": {
@@ -730,23 +730,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "deforestation from logging and agricultural clearing; land degradation and soil erosion from overdevelopment and improper land use practices; mining activities polluting Lago de Yojoa (the country's largest source of fresh water) and other rivers and streams"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "subtropical in lowlands, temperate in mountains"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "32% (2023 est.)",
     "parsed": {
      "value": 32,
@@ -754,13 +754,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 9.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 5.4% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 17.5% (2023 est.)"
    },
    "forest": {
@@ -780,8 +780,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "60.2% of total population (2023)",
     "parsed": {
      "value": 60.2,
@@ -789,7 +789,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.48% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.48,
@@ -797,8 +797,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "10.534 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 10534000,
@@ -806,7 +806,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "324,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 324000,
@@ -814,7 +814,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "10.21 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 10210000,
@@ -823,7 +823,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "19.1 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 19.1,
@@ -831,8 +831,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "2.162 million tons (2024 est.)",
     "parsed": {
      "value": 2162000,
@@ -840,7 +840,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "10.3% (2022 est.)",
     "parsed": {
      "value": 10.3,
@@ -849,7 +849,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "315 million cubic meters (2022 est.)",
     "parsed": {
@@ -875,7 +875,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "92.164 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 92164000000,
@@ -884,35 +884,35 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Honduras"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Honduras"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "República de Honduras"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Honduras"
    },
    "etymology": {
     "text": "the name means \"depths\" in Spanish and refers to the deep anchorage in the northern Bay of Trujillo"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Tegucigalpa"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "14 06 N, 87 13 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-6 (1 hour behind Washington, DC during Standard Time)"
    },
    "etymology": {
@@ -920,38 +920,38 @@
    },
    "note": "note: the Honduran constitution states that Tegucigalpa and Comayaguela jointly constitute the capital of Honduras, but virtually all governmental institutions are on the Tegucigalpa side"
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "18 departments (departamentos, singular - departamento); Atlántida, Choluteca, Colon, Comayagua, Copan, Cortes, El Paraiso, Francisco Morazán, Gracias a Dios, Intibucá, Islas de la Bahia, La Paz, Lempira, Ocotepeque, Olancho, Santa Barbara, Valle, Yoro",
    "parsed": {
     "value": 18,
     "unit": "departments"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest approved 11 January 1982, effective 20 January 1982"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the National Congress with at least two-thirds majority vote of the membership; passage requires at least two-thirds majority vote of Congress in its next annual session; constitutional articles, such as the form of government, national sovereignty, the presidential term, and the procedure for amending the constitution, cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "yes"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "yes"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "1 to 3 years",
     "parsed": {
      "value": 1,
@@ -959,104 +959,104 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal and compulsory",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Iris Xiomara CASTRO de Zelaya (since 27 January 2022)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Iris Xiomara CASTRO de Zelaya (since 27 January 2022)"
    },
    "cabinet": {
     "text": "Cabinet appointed by president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by simple-majority popular vote for a 4-year term"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "30 November 2025"
    },
-   "election results": {
+   "election_results": {
     "text": "2025: Nasry Juan ASFURA Zablah elected president; percent of vote - Nasry Juan ASFURA Zablah (PNH) 40.3%, Salvador NASRALLA (PL) 39.5%, Rixi Ramona MONCADA Godoy (LIBRE) 19.2%; note - ASFURA will take office 27 January 2026\n\n2021: Iris Xiomara CASTRO de Zelaya elected president; percent of vote - Iris Xiomara CASTRO de Zelaya (LIBRE) 51.1%, Nasry Juan ASFURA Zablah (PNH) 36.9%, Yani Benjamin ROSENTHAL Hidalgo (PL) 10%, other 2%\n\n2017: Juan Orlando HERNANDEZ Alvarado reelected president; percent of vote - Juan Orlando HERNANDEZ Alvarado (PNH) 43%, Salvador NASRALLA (Alianza de Oposicion contra la Dictadura) 41.4%, Luis Orlando ZELAYA Medrano (PL) 14.7%, other 0.9%",
     "parsed": {
      "value": 2025
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "25 November 2029"
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "National Congress (Congreso Nacional)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "128 (all directly elected)",
     "parsed": {
      "value": 128
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/30/2025",
     "parsed": {
      "value": 11,
      "unit": "/30/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Liberty and Refoundation Party (LIBRE) (50); National Party (PN) (44); Liberal Party (PL) (22); Salvador de Honduras Party (PSH) (10); Other (2)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "27.3%",
     "parsed": {
      "value": 27.3,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2029"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of Justice or Corte Suprema de Justicia (15 principal judges, including the court president, and 6 alternates; court organized into civil, criminal, constitutional, and labor chambers)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "court president elected by his peers; judges elected by the National Congress from candidates proposed by the Nominating Board, a diverse 7-member group of judicial officials and other government and non-government officials nominated by each of their organizations; judges elected by Congress for renewable, 7-year terms"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "courts of appeal; courts of first instance; justices of the peace"
    },
    "note": "note: the Supreme Court has both judicial and constitutional jurisdiction"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Anti-Corruption Party or PAC\nChristian Democratic Party or DC\nDemocratic Liberation of Honduras or Liderh\nDemocratic Unification Party or UD\nThe Front or El Frente\nHonduran Patriotic Alliance or AP\nInnovation and Unity Party or PINU\nLiberal Party or PL\nLiberty and Refoundation Party or LIBRE\nNational Party of Honduras or PNH\nNew Route or NR\nOpposition Alliance against the Dictatorship or Alianza de Oposicion contra la Dictadura (electoral coalition)\nSavior Party of Honduras or PSH\nVamos or Let’s Go\nWe Are All Honduras (Todos Somos Honduras) or TSH"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d'Affaires Leonardo VALENZUELA NEDA (since 10 June 2025)"
    },
    "chancery": {
@@ -1065,24 +1065,24 @@
    "telephone": {
     "text": "[1] (202) 966-7702"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 966-9751"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info@wadchn.com\n\nhttps://hondurasembusa.org/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Atlanta, Boston, Charlotte (NC), Chicago, Dallas, Houston, Los Angeles, McAllen (TX), Miami, New Orleans, New York, San Francisco, Seattle"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Colleen Anne HOEY (since 23 June 2025)"
    },
    "embassy": {
     "text": "Avenida La Paz, Tegucigalpa M.D.C."
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "3480 Tegucigalpa Place, Washington DC  20521-3480",
     "parsed": {
      "value": 3480,
@@ -1092,61 +1092,61 @@
    "telephone": {
     "text": "[504] 2236-9320,"
    },
-   "FAX": {
+   "fax": {
     "text": "[504] 2236-9037"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "usahonduras@state.gov\n\nhttps://hn.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACS, BCIE, CACM, CD, CELAC, EITI (candidate country), FAO, G-11, G-77, IADB, IAEA, IBRD, ICAO, ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC (suspended), IOM, IPU, ISO (subscriber), ITSO, ITU, ITUC (NGOs), LAES, LAIA (observer), MIGA, MINURSO, MINUSTAH, NAM, OAS, OPANAL, OPCW, Pacific Alliance (observer), PCA, Petrocaribe, SICA, UN, UNCTAD, UNHRC, UNESCO, UNIDO, Union Latina, UNWTO, UPU, WCO (suspended), WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "15 September 1821 (from Spain)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 15 September (1821)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal horizontal bands of cerulean blue (top), white, and cerulean blue, with five five-pointed cerulean stars arranged in an \"X\" pattern and centered in the white band\n\nmeaning: the stars represent the members of the former Federal Republic of Central America: Costa Rica, El Salvador, Guatemala, Honduras, and Nicaragua; blue stands for the Pacific Ocean and the Caribbean Sea, and white for the land and the people's peace and prosperity",
    "note": "note: similar to the flag of El Salvador, which has a round emblem surrounded by the words REPUBLICA DE EL SALVADOR EN LA AMERICA CENTRAL; also similar to the flag of Nicaragua, which has a triangle with the words REPUBLICA DE NICARAGUA above and AMERICA CENTRAL below"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "scarlet macaw, white-tailed deer"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Himno Nacional de Honduras\" (National Anthem of Honduras)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Augusto Constancio COELLO/Carlos HARTLING"
    },
    "history": {
     "text": "adopted 1915; the anthem's seven verses chronicle Honduran history; on official occasions, only the chorus and last verse are sung"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "2 (1 cultural, 1 natural)",
     "parsed": {
      "value": 2
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Maya Site of Copan (c); Río Plátano Biosphere Reserve (n)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "second-fastest-growing Central American economy; COVID-19 and two hurricanes crippled activity; high poverty and inequality; declining-but-still-high violent crime disruption; systemic corruption; coffee and banana exporter; enormous remittances"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$71.297 billion (2024 est.)",
     "parsed": {
      "value": 71297000000,
@@ -1154,7 +1154,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$68.85 billion (2023 est.)",
     "parsed": {
      "value": 68850000000,
@@ -1162,7 +1162,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$66.473 billion (2022 est.)",
     "parsed": {
      "value": 66473000000,
@@ -1172,8 +1172,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "3.6% (2024 est.)",
     "parsed": {
      "value": 3.6,
@@ -1181,7 +1181,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.6% (2023 est.)",
     "parsed": {
      "value": 3.6,
@@ -1189,7 +1189,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "4.1% (2022 est.)",
     "parsed": {
      "value": 4.1,
@@ -1199,8 +1199,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$6,600 (2024 est.)",
     "parsed": {
      "value": 6600,
@@ -1208,7 +1208,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$6,500 (2023 est.)",
     "parsed": {
      "value": 6500,
@@ -1216,7 +1216,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$6,400 (2022 est.)",
     "parsed": {
      "value": 6400,
@@ -1226,7 +1226,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$37.094 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1235,8 +1235,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "4.6% (2024 est.)",
     "parsed": {
      "value": 4.6,
@@ -1244,7 +1244,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "6.7% (2023 est.)",
     "parsed": {
      "value": 6.7,
@@ -1252,7 +1252,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "9.1% (2022 est.)",
     "parsed": {
      "value": 9.1,
@@ -1262,7 +1262,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "11.2% (2024 est.)",
     "parsed": {
@@ -1289,8 +1289,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "86% (2024 est.)",
     "parsed": {
      "value": 86,
@@ -1298,7 +1298,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "15.5% (2024 est.)",
     "parsed": {
      "value": 15.5,
@@ -1306,7 +1306,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "23.9% (2024 est.)",
     "parsed": {
      "value": 23.9,
@@ -1314,7 +1314,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "-1.4% (2024 est.)",
     "parsed": {
      "value": -1.4,
@@ -1322,7 +1322,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "33.5% (2024 est.)",
     "parsed": {
      "value": 33.5,
@@ -1330,7 +1330,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-57.6% (2024 est.)",
     "parsed": {
      "value": -57.6,
@@ -1340,14 +1340,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "sugarcane, oil palm fruit, maize, milk, bananas, coffee, cantaloupes/melons, oranges, chicken, beans (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "sugar processing, coffee, woven and knit apparel, wood products, cigars"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "0.8% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1356,7 +1356,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "4.296 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1364,8 +1364,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "6.1% (2024 est.)",
     "parsed": {
      "value": 6.1,
@@ -1373,7 +1373,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "6.1% (2023 est.)",
     "parsed": {
      "value": 6.1,
@@ -1381,7 +1381,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "8.8% (2022 est.)",
     "parsed": {
      "value": 8.8,
@@ -1391,7 +1391,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "10.5% (2024 est.)",
     "parsed": {
@@ -1418,7 +1418,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "64.1% (2023 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1427,8 +1427,8 @@
     "year": 2023
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2023": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2023": {
     "text": "46.8 (2023 est.)",
     "parsed": {
      "value": 46.8,
@@ -1437,8 +1437,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "31.5% of household expenditures (2023 est.)",
     "parsed": {
      "value": 31.5,
@@ -1446,7 +1446,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "4.9% of household expenditures (2023 est.)",
     "parsed": {
      "value": 4.9,
@@ -1455,8 +1455,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "1.1% (2023 est.)",
     "parsed": {
      "value": 1.1,
@@ -1464,7 +1464,7 @@
      "year": 2023
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "33% (2023 est.)",
     "parsed": {
      "value": 33,
@@ -1474,8 +1474,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "25.7% of GDP (2024 est.)",
     "parsed": {
      "value": 25.7,
@@ -1483,7 +1483,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "26.1% of GDP (2023 est.)",
     "parsed": {
      "value": 26.1,
@@ -1491,7 +1491,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "27% of GDP (2022 est.)",
     "parsed": {
      "value": 27,
@@ -1501,7 +1501,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$5.333 billion (2020 est.)",
     "parsed": {
@@ -1520,8 +1520,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "38.5% of GDP (2016 est.)",
     "parsed": {
      "value": 38.5,
@@ -1530,7 +1530,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "15.1% (of GDP) (2020 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1539,20 +1539,20 @@
     "year": 2020
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$1.711 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$1.368 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$2.157 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$9.352 billion (2024 est.)",
     "parsed": {
      "value": 9352000000,
@@ -1560,7 +1560,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$9.805 billion (2023 est.)",
     "parsed": {
      "value": 9805000000,
@@ -1568,7 +1568,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$9.51 billion (2022 est.)",
     "parsed": {
      "value": 9510000000,
@@ -1578,16 +1578,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 49%, Nicaragua 8%, El Salvador 7%, Guatemala 5%, Mexico 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "garments, coffee, insulated wire, palm oil, shellfish (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$18.235 billion (2024 est.)",
     "parsed": {
      "value": 18235000000,
@@ -1595,7 +1595,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$17.926 billion (2023 est.)",
     "parsed": {
      "value": 17926000000,
@@ -1603,7 +1603,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$18.101 billion (2022 est.)",
     "parsed": {
      "value": 18101000000,
@@ -1613,16 +1613,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "USA 36%, China 14%, Guatemala 8%, Mexico 6%, El Salvador 6% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, cotton yarn, garments, trucks, packaged medicine (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$8.036 billion (2024 est.)",
     "parsed": {
      "value": 8036000000,
@@ -1630,7 +1630,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$7.543 billion (2023 est.)",
     "parsed": {
      "value": 7543000000,
@@ -1638,7 +1638,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$8.41 billion (2022 est.)",
     "parsed": {
      "value": 8410000000,
@@ -1648,8 +1648,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$7.785 billion (2023 est.)",
     "parsed": {
      "value": 7785000000,
@@ -1659,39 +1659,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "lempiras (HNL) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "24.799 (2024 est.)",
     "parsed": {
      "value": 24.799,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "24.602 (2023 est.)",
     "parsed": {
      "value": 24.602,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "24.486 (2022 est.)",
     "parsed": {
      "value": 24.486,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "24.017 (2021 est.)",
     "parsed": {
      "value": 24.017,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "24.582 (2020 est.)",
     "parsed": {
      "value": 24.582,
@@ -1700,9 +1700,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "94.4% (2022 est.)",
     "parsed": {
      "value": 94.4,
@@ -1710,14 +1710,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "86.8%",
     "parsed": {
      "value": 86.8,
@@ -1725,8 +1725,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "3.334 million kW (2023 est.)",
     "parsed": {
      "value": 3334000,
@@ -1758,7 +1758,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "3.617 billion kWh (2023 est.)",
     "parsed": {
      "value": 3617000000,
@@ -1767,8 +1767,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "38.4% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 38.4,
@@ -1808,7 +1808,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "10.7% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 10.7,
@@ -1817,7 +1817,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "144,000 metric tons (2023 est.)",
     "parsed": {
@@ -1835,8 +1835,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "20 bbl/day (2023 est.)",
     "parsed": {
      "value": 20,
@@ -1844,7 +1844,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "71,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 71000,
@@ -1853,8 +1853,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "16.642 million Btu/person (2023 est.)",
     "parsed": {
      "value": 16642000,
@@ -1864,16 +1864,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "444,000 (2023 est.)",
     "parsed": {
      "value": 444000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "4 (2023 est.)",
     "parsed": {
      "value": 4,
@@ -1881,15 +1881,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "7.92 million (2023 est.)",
     "parsed": {
      "value": 7920000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "76 (2022 est.)",
     "parsed": {
      "value": 76,
@@ -1897,14 +1897,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "multiple privately owned terrestrial TV networks, supplemented by multiple cable TV networks; Radio Honduras is the state-owned radio network; roughly 300 privately owned radio stations (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".hn"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "58% (2023 est.)",
     "parsed": {
      "value": 58,
@@ -1913,7 +1913,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "476,000 (2023 est.)",
     "parsed": {
@@ -1921,7 +1921,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "4 (2023 est.)",
     "parsed": {
      "value": 4,
@@ -1930,25 +1930,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "HR"
   },
-  "Airports": {
+  "airports": {
    "text": "129 (2025)",
    "parsed": {
     "value": 129,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "6 (2025)",
    "parsed": {
     "value": 6,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "699 km (2014)",
     "parsed": {
@@ -1957,7 +1957,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "164 km (2014) 1.067-m gauge",
     "parsed": {
      "value": 164,
@@ -1967,7 +1967,7 @@
    },
    "note": "115 km 1.057-mm gauge\n420 km 0.914-mm gauge"
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "489 (2023)",
     "parsed": {
@@ -1975,12 +1975,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 233, oil tanker 82, other 174"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "8 (2024)",
     "parsed": {
      "value": 8,
@@ -2005,30 +2005,30 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "7",
     "parsed": {
      "value": 7
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "3",
     "parsed": {
      "value": 3
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Coxen Hole, La Ceiba, Puerto Castilla, Puerto Cortes, Puerto de Hencan, Puerto Este, Tela, Trujillo"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Honduran Armed Forces (Fuerzas Armadas de Honduras, FFAA): Army (Ejercito), Honduran Naval Force (Fuerza Naval Hondurena, FNH; includes marines), Honduran Air Force (Fuerza Aerea Hondurena, FAH), Honduran Military Police of Public Order (Policía Militar del Orden Público or PMOP) (2025)",
    "note": "note 1: the National Police of Honduras (Policía Nacional de Honduras, PNH) are under the Secretariat of Security and responsible for internal security; some larger cities have police forces that operate independently of the national police and report to municipal authorities \n\nnote 2: the PMOP supports the PNH against narcotics trafficking and organized crime; it is subordinate to the Secretariat of Defense/FFAA, but conducts operations sanctioned by civilian security officials as well as by military leaders \n\nnote 3: the National Interinstitutional Security Force is an interagency command that coordinates the overlapping responsibilities of the HNP, PMOP, and other security organizations such as the National Intelligence Directorate and the Public Ministry (public prosecutor), but exercises coordination, command, and control responsibilities only during interagency operations involving those forces"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "1.5% of GDP (2024 est.)",
     "parsed": {
      "value": 1.5,
@@ -2036,7 +2036,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.5% of GDP (2023 est.)",
     "parsed": {
      "value": 1.5,
@@ -2044,7 +2044,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.4% of GDP (2022 est.)",
     "parsed": {
      "value": 1.4,
@@ -2052,7 +2052,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.5% of GDP (2021 est.)",
     "parsed": {
      "value": 1.5,
@@ -2060,7 +2060,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.6% of GDP (2020 est.)",
     "parsed": {
      "value": 1.6,
@@ -2069,30 +2069,30 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 15,000 active Honduran Armed Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the FFAA's inventory is comprised of a mix of older or secondhand and limited amounts of more modern equipment; its main supplier is the US; other suppliers include Colombia, Israel, the Netherlands, and the UK (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-22 years of age for voluntary military service for men and women; 24–36 month service obligation; no conscription (2026)",
    "parsed": {
     "value": 18,
     "year": 2026
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Honduran Armed Forces (FFAA) are responsible for maintaining the country’s territory, defending its sovereignty, providing emergency/humanitarian assistance, and supporting the National Police (PNH); the FFAA’s primary focus is internal and border security, and since 2011 a considerable portion of it has been deployed to support the PNH in combating narcotics trafficking and organized crime; military support to domestic security included the creation of the Military Police of Public Order (PMOP) in 2013 to provide security in areas controlled by street gangs to combat crime and make arrests; the FFAA, including the PMOP, cooperates with the militaries of El Salvador, Guatemala, and Nicaragua on border security\n\nthe FFAA has received military equipment, training, humanitarian, and technical assistance from the US military; the US military maintains a joint service task force co-located with the FFAA at Soto Cano Air Base (2025)"
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "La Mara Salvatrucha (MS-13)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "341 (2024 est.)",
     "parsed": {
@@ -2100,7 +2100,7 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "100,637 (2024 est.)",
     "parsed": {
      "value": 100637,
@@ -2108,8 +2108,8 @@
     }
    }
   },
-  "Illicit drugs": {
-   "USG identification": {
+  "illicit_drugs": {
+   "usg_identification": {
     "text": "major illicit drug-producing and/or drug-transit country\n\nmajor precursor-chemical producer (2025)"
    }
   }

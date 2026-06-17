@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Various small kingdoms ruled the area of Cote d'Ivoire between the 15th and 19th centuries, when European explorers arrived and then began to expand their presence. In 1844, France established a protectorate. During this period, many of these kingdoms and tribes fought to maintain their cultural identities -- some well into the 20th century. For example, the Sanwi kingdom -- originally founded in the 17th century -- tried to break away from Cote d’Ivoire and establish an independent state in 1969.  \n\nCote d’Ivoire achieved independence from France in 1960 but has maintained close ties. Foreign investment and the export and production of cocoa drove economic growth that led Cote d’Ivoire to become one of the most prosperous states in West Africa. Then in 1999, a military coup overthrew the government, and a year later, junta leader Robert GUEI held rigged elections and declared himself the winner. Popular protests forced him to step aside, and Laurent GBAGBO was elected. Ivoirian dissidents and members of the military launched a failed coup in 2002 that developed into a civil war. In 2003, a cease-fire resulted in rebels holding the north, the government holding the south, and peacekeeping forces occupying a buffer zone in the middle. In 2007, President GBAGBO and former rebel leader Guillaume SORO signed an agreement in which SORO joined GBAGBO's government as prime minister. The two agreed to reunite the country by dismantling the buffer zone, integrating rebel forces into the national armed forces, and holding elections. \n\nIn 2010, Alassane Dramane OUATTARA won the presidential election, but GBAGBO refused to hand over power, resulting in five months of violent conflict. Armed OUATTARA supporters and UN and French troops eventually forced GBAGBO to step down in 2011. OUATTARA won a second term in 2015 and a controversial third term in 2020 -- despite the two-term limit in the Ivoirian constitution -- in an election boycotted by the opposition. Through political compromise with OUATTARA, the opposition participated peacefully in 2021 legislative elections and won a substantial minority of seats. Also in 2021, the International Criminal Court in The Hague ruled on a final acquittal for GBAGBO, who was on trial for crimes against humanity, paving the way for GBAGBO’s return to Abidjan the same year. GBAGBO has publicly met with OUATTARA since his return as a demonstration of political reconciliation."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Western Africa, bordering the North Atlantic Ocean, between Ghana and Liberia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "8 00 N, 5 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "322,463 sq km",
     "parsed": {
      "value": 322463,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than New Mexico"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "3,458 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Burkina Faso 545 km; Ghana 720 km; Guinea 816 km; Liberia 778 km; Mali 599 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "515 km",
    "parsed": {
     "value": 515,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -82,20 +82,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical along coast, semiarid in far north; three seasons - warm and dry (November to March), hot and dry (March to May), hot and wet (June to October)"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly flat to undulating plains; mountains in northwest"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Monts Nimba 1,752 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Gulf of Guinea 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "250 m",
     "parsed": {
      "value": 250,
@@ -103,11 +103,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "petroleum, natural gas, diamonds, manganese, iron ore, cobalt, bauxite, copper, gold, nickel, tantalum, silica sand, clay, cocoa beans, coffee, palm oil, hydropower"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "86.5% (2023 est.)",
     "parsed": {
      "value": 86.5,
@@ -115,13 +115,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 15.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 29.9% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 41.5% (2023 est.)"
    },
    "forest": {
@@ -141,7 +141,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "730 sq km (2012)",
    "parsed": {
     "value": 730,
@@ -149,28 +149,28 @@
     "year": 2012
    }
   },
-  "Major lakes (area sq km)": {
-   "salt water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "salt_water_lake_s": {
     "text": "Lagune Aby - 780 sq km"
    }
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Niger (2,261,741 sq km), Volta (410,991 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the population is primarily located in the forested south, with the highest concentration of people residing in and around the cities on the Atlantic coast; most of the northern savanna remains sparsely populated, with higher concentrations located along transportation corridors, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "coast has heavy surf and no natural harbors; during the rainy season torrential flooding is possible"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "most of the inhabitants live along the sandy coastal region; apart from the capital area, the forested interior is sparsely populated"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "31,855,971 (2025 est.)",
     "parsed": {
@@ -191,7 +191,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Ivoirian(s)"
    },
@@ -199,37 +199,37 @@
     "text": "Ivoirian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Akan 38%, Voltaique or Gur 22%, Northern Mande 22%, Kru 9.1%, Southern Mande 8.6%, other 0.3% (2021 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "French (official), 60 native dialects of which Dioula is the most widely spoken"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "The World Factbook, une source indispensable d'informations de base. (French)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim 42.9%, Catholic 17.2%, Evangelical 11.8%, Methodist 1.7%, other Christian 3.2%, animist 3.6%, other religion 0.5%, none 19.1% (2014 est.)",
    "note": "note: the majority of foreign migrant workers are Muslim (72.7%) and Christian (17.7%)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "36.1% (male 5,437,108/female 5,390,782)",
     "parsed": {
      "value": 36.1,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "60.9% (male 9,200,957/female 9,060,748)",
     "parsed": {
      "value": 60.9,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "3% (2024 est.) (male 401,967/female 490,196)",
     "parsed": {
      "value": 3,
@@ -238,29 +238,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "72.2 (2025 est.)",
     "parsed": {
      "value": 72.2,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "67.5 (2025 est.)",
     "parsed": {
      "value": 67.5,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "4.7 (2025 est.)",
     "parsed": {
      "value": 4.7,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "21.2 (2025 est.)",
     "parsed": {
      "value": 21.2,
@@ -268,7 +268,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "20 years (2025 est.)",
     "parsed": {
@@ -292,7 +292,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "2.33% (2025 est.)",
    "parsed": {
     "value": 2.33,
@@ -300,7 +300,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "29.87 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 29.87,
@@ -308,7 +308,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.93 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.93,
@@ -316,7 +316,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "0.39 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 0.39,
@@ -324,11 +324,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the population is primarily located in the forested south, with the highest concentration of people residing in and around the cities on the Atlantic coast; most of the northern savanna remains sparsely populated, with higher concentrations located along transportation corridors, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "53.1% of total population (2023)",
     "parsed": {
      "value": 53.1,
@@ -336,7 +336,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.38% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.38,
@@ -344,7 +344,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "231,000 YAMOUSSOUKRO (capital) (2018), 5.686 million ABIDJAN (seat of government) (2023)",
    "parsed": {
     "value": 231000,
@@ -352,36 +352,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.01 male(s)/female",
     "parsed": {
      "value": 1.01,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.82 male(s)/female",
     "parsed": {
      "value": 0.82,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.01 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.01,
@@ -390,7 +390,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "19.6 years (2011/12 est.)",
    "note": "note: data represents median age at first birth among women 20-49",
    "parsed": {
@@ -399,7 +399,7 @@
     "year": 2011
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "359 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 359,
@@ -407,7 +407,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "52.3 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -431,8 +431,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "63.2 years (2024 est.)",
     "parsed": {
      "value": 63.2,
@@ -455,7 +455,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "3.85 children born/woman (2025 est.)",
    "parsed": {
     "value": 3.85,
@@ -463,35 +463,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.9 (2025 est.)",
    "parsed": {
     "value": 1.9,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 86.2% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 58% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 72.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 13.8% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 42% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 27.1% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "3.1% of GDP (2021)",
     "parsed": {
      "value": 3.1,
@@ -499,7 +499,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "6.2% of national budget (2022 est.)",
     "parsed": {
      "value": 6.2,
@@ -508,7 +508,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.17 physicians/1,000 population (2023)",
    "parsed": {
     "value": 0.17,
@@ -516,27 +516,27 @@
     "year": 2023
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 84.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 41.5% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 64.2% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 15.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 58.5% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 35.8% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "10.3% (2016)",
    "parsed": {
     "value": 10.3,
@@ -544,7 +544,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "1.7 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -577,7 +577,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.04 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.04,
@@ -586,7 +586,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "7.8% (2025 est.)",
     "parsed": {
@@ -612,7 +612,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "13.6% (2021 est.)",
    "parsed": {
     "value": 13.6,
@@ -620,7 +620,7 @@
     "year": 2021
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "62.7% (2021 est.)",
    "parsed": {
     "value": 62.7,
@@ -628,8 +628,8 @@
     "year": 2021
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "7.4% (2021)",
     "parsed": {
      "value": 7.4,
@@ -637,7 +637,7 @@
      "year": 2021
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "25.8% (2021)",
     "parsed": {
      "value": 25.8,
@@ -645,7 +645,7 @@
      "year": 2021
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "1.9% (2021)",
     "parsed": {
      "value": 1.9,
@@ -654,8 +654,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "3.4% of GDP (2023 est.)",
     "parsed": {
      "value": 3.4,
@@ -663,7 +663,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "17.6% national budget (2024 est.)",
     "parsed": {
      "value": 17.6,
@@ -672,8 +672,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "50% (2021 est.)",
     "parsed": {
      "value": 50,
@@ -698,7 +698,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "11 years (2023 est.)",
     "parsed": {
@@ -725,23 +725,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "deforestation; water pollution from sewage and from industrial, mining, and agricultural effluents"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical along coast, semiarid in far north; three seasons - warm and dry (November to March), hot and dry (March to May), hot and wet (June to October)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "86.5% (2023 est.)",
     "parsed": {
      "value": 86.5,
@@ -749,13 +749,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 15.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 29.9% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 41.5% (2023 est.)"
    },
    "forest": {
@@ -775,8 +775,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "53.1% of total population (2023)",
     "parsed": {
      "value": 53.1,
@@ -784,7 +784,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.38% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.38,
@@ -792,8 +792,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "16.28 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 16280000.000000002,
@@ -801,7 +801,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "11.641 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 11641000,
@@ -809,7 +809,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "4.639 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 4639000,
@@ -818,7 +818,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "36 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 36,
@@ -826,7 +826,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "187.7 kt (2022-2024 est.)",
     "parsed": {
@@ -856,8 +856,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "4.441 million tons (2024 est.)",
     "parsed": {
      "value": 4441000,
@@ -865,7 +865,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "13.3% (2022 est.)",
     "parsed": {
      "value": 13.3,
@@ -874,7 +874,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "320 million cubic meters (2022 est.)",
     "parsed": {
@@ -900,7 +900,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "84.14 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 84140000000,
@@ -909,18 +909,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Côte d'Ivoire"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Côte d'Ivoire"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "République de Côte d'Ivoire"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Cote d'Ivoire"
    },
    "former": {
@@ -931,55 +931,55 @@
    },
    "note": "note: pronounced coat-div-whar"
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Yamoussoukro (legislative capital), Abidjan (administrative and economic capital); note - the US Embassy is in Abidjan"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "6 49 N, 5 16 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC 0 (5 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "formerly a village named N'Gokro, Yamoussoukro is named after Queen YAMOUSSOU, who ruled during the early 20th century; Abidjan's name may have come from a misunderstanding when a French explorer asked a group of women the name of the village -- thinking it was a question about what they were doing, they replied \"t'chan m’bi djan,\" which in the Ebrie language means \"I return from cutting leaves,\" so the explorer recorded the name of the locale as Abidjan"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "12 districts and 2 autonomous districts*; Abidjan*, Bas-Sassandra, Comoe, Denguele, Goh-Djiboua, Lacs, Lagunes, Montagnes, Sassandra-Marahoue, Savanes, Vallée du Bandama, Woroba, Yamoussoukro*, Zanzan",
    "parsed": {
     "value": 12,
     "unit": "districts and 2 autonomous districts*"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system based on the French civil code; Constitutional Chamber of the Supreme Court reviews legislation"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1960, 2000; latest draft completed 24 September 2016, approved by the National Assembly 11 October 2016, approved by referendum 30 October 2016, promulgated 8 November 2016"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the president of the republic or by Parliament; consideration of drafts or proposals requires an absolute majority vote by the parliamentary membership; passage of amendments affecting presidential elections, presidential term of office and vacancies, and amendment procedures requires approval by absolute majority in a referendum; passage of other proposals by the president requires at least four-fifths majority vote by Parliament; constitutional articles on the sovereignty of the state and its republican and secular form of government cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Cote d'Ivoire"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -987,148 +987,148 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Alassane Dramane OUATTARA (since 25 October 2025)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Robert BREUGRE MAMBE (since 17 October 2023)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a single renewable 5-year term; vice president elected on same ballot as president; prime minister appointed by the president"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "October 2030"
    },
-   "election results": {
+   "election_results": {
     "text": "2025: Alassane OUATTARA reelected president; percent of vote - Alassane OUATTARA (RDR) 91.2%, Jean Louis BILLON (DC) 3.1%, Simone Gbagbo (MCG) 2.4%, Ahoua Don MELLO (Ind.) 2.0%, other 1.3% \n\n2020: Alassane OUATTARA reelected president; percent of vote - Alassane OUATTARA (RDR) 94.3%, Kouadio Konan BERTIN (PDCI-RDA) 2.0%, other 3.7%",
     "parsed": {
      "value": 2025,
      "unit": ": Alassane OUATTARA reelected president"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2030"
    },
    "note": "note: because President OUATTARA promulgated the new constitution in 2016, he has claimed that the clock is reset on term limits, allowing him to run for up to two additional terms"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Parlement)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    },
    "note": ""
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "National Assembly (Assemblée nationale)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "255 (all directly elected)",
     "parsed": {
      "value": 255
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/6/2021 to 6/12/2021",
     "parsed": {
      "value": 3,
      "unit": "/6/2021 to 6/12/2021"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Rally of Houphouetists for Democracy and Peace (RHDP) (139); Democratic Party of Côte d'Ivoire-African Democratic Rally (PDCI-RDA)-Together for Democracy and Sovereignty (EDS) (49); Democratic Party of Côte d'Ivoire-African Democratic Rally (PDCI-RDA) (23); Independents (26); Other (18)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "13.4%",
     "parsed": {
      "value": 13.4,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "December 2025"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate (Sénat)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "99 (66 indirectly elected; 33 appointed)",
     "parsed": {
      "value": 99
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "9/16/2023",
     "parsed": {
      "value": 9,
      "unit": "/16/2023"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "24.5%",
     "parsed": {
      "value": 24.5,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "September 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court or Cour Supreme (organized into Judicial, Audit, Constitutional, and Administrative Chambers; consists of the court president, 3 vice presidents for the Judicial, Audit, and Administrative chambers, and 9 associate justices or magistrates)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judges nominated by the Superior Council of the Magistrature, a 7-member body consisting of the national president (chairman), 3 \"bench\" judges, and 3 public prosecutors; judges appointed for life"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Courts of Appeal (organized into civil, criminal, and social chambers); first instance courts; peace courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "African Peoples' Party-Cote d'Ivoire or PPA-CI \nDemocratic Party of Cote d'Ivoire or PDCI \nIvorian Popular Front or FPI \nLiberty and Democracy for the Republic or LIDER \nMovement of the Future Forces or MFA \nPan-African Congress for People's Justice and Equality or COJEP \nRally of Houphouetists for Democracy and Peace or RHDP \nRally of the Republicans or RDR\nTogether for Democracy and Sovereignty or EDS \nTogether to Build (UDPCI, FPI,and allies) \nUnion for Cote d'Ivoire or UPCI \nUnion for Democracy and Peace in Cote d'Ivoire or UDPCI"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Ibrahima TOURE (since 13 January 2022)"
    },
    "chancery": {
@@ -1141,21 +1141,21 @@
    "telephone": {
     "text": "[1] (202) 797-0300"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 204-3967"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info@ambacidc.org\n\nAmbassade de Cote D’ivoire aux USA (ambaciusa.org)"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Jessica Davis BA (since 2 March 2023)"
    },
    "embassy": {
     "text": "B.P. 730 Abidjan Cidex 03"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2010 Abidjan Place, Washington DC  20521-2010",
     "parsed": {
      "value": 2010,
@@ -1165,61 +1165,61 @@
    "telephone": {
     "text": "[225] 27-22-49-40-00"
    },
-   "FAX": {
+   "fax": {
     "text": "[225] 27-22-49-43-23"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "AbjAmCit@state.gov\n\nhttps://ci.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, AU, ECOWAS, EITI (compliant country), Entente, FAO, FZ, G-24, G-77, IAEA, IBRD, ICAO, ICC, ICCt, ICRM, IDA, IDB, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, MINUSCA, MONUSCO, NAM, OIC, OIF, OPCW, UN, UNCTAD, UNESCO, UNHCR, UNHRC, UNIDO, UNMISS, Union Latina, UNWTO, UPU, WADB (regional), WAEMU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "7 August 1960 (from France)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 7 August (1960)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal vertical bands of orange (left side), white, and green\n\nmeaning: orange stands for the savannah and fertility, white for peace and unity, green for the forests of the south and the hope for a bright future; design based on France's flag",
    "note": "note: similar to the flag of Ireland, which is wider and has the colors reversed -- green (left side), white, and orange; also similar to the flag of Italy, which is green (left side), white, and red"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "elephant"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "orange, white, green"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"L'Abidjanaise\" (Song of Abidjan)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Mathieu EKRA, Joachim BONY, and Pierre Marie COTY/Pierre Marie COTY and Pierre Michel PANGO"
    },
    "history": {
     "text": "adopted 1960; named after the former capital city of Abidjan"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "5 (2 cultural, 3 natural)",
     "parsed": {
      "value": 5
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Comoé National Park (n); Historic Grand-Bassam (c); Mount Nimba Strict Nature Reserve (n); Sudanese-style Mosques (c); Taï National Park (n)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "one of West Africa’s most influential, stable, and rapidly developing economies; poverty declines in urban but increases in rural areas; strong construction sector and increasingly diverse economic portfolio; increasing but manageable public debt; large labor force in agriculture"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$215.018 billion (2024 est.)",
     "parsed": {
      "value": 215018000000,
@@ -1227,7 +1227,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$202.943 billion (2023 est.)",
     "parsed": {
      "value": 202943000000,
@@ -1235,7 +1235,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$190.645 billion (2022 est.)",
     "parsed": {
      "value": 190645000000,
@@ -1245,8 +1245,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "6% (2024 est.)",
     "parsed": {
      "value": 6,
@@ -1254,7 +1254,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "6.5% (2023 est.)",
     "parsed": {
      "value": 6.5,
@@ -1262,7 +1262,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "6.4% (2022 est.)",
     "parsed": {
      "value": 6.4,
@@ -1272,8 +1272,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$6,700 (2024 est.)",
     "parsed": {
      "value": 6700,
@@ -1281,7 +1281,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$6,500 (2023 est.)",
     "parsed": {
      "value": 6500,
@@ -1289,7 +1289,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$6,300 (2022 est.)",
     "parsed": {
      "value": 6300,
@@ -1299,7 +1299,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$86.538 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1308,8 +1308,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "3.5% (2024 est.)",
     "parsed": {
      "value": 3.5,
@@ -1317,7 +1317,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "4.4% (2023 est.)",
     "parsed": {
      "value": 4.4,
@@ -1325,7 +1325,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "5.3% (2022 est.)",
     "parsed": {
      "value": 5.3,
@@ -1335,7 +1335,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "17.9% (2024 est.)",
     "parsed": {
@@ -1362,8 +1362,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "66% (2024 est.)",
     "parsed": {
      "value": 66,
@@ -1371,7 +1371,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "9% (2024 est.)",
     "parsed": {
      "value": 9,
@@ -1379,7 +1379,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "24.5% (2024 est.)",
     "parsed": {
      "value": 24.5,
@@ -1387,7 +1387,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2024 est.)",
     "parsed": {
      "value": 0,
@@ -1395,7 +1395,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "27.6% (2024 est.)",
     "parsed": {
      "value": 27.6,
@@ -1403,7 +1403,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-27.1% (2024 est.)",
     "parsed": {
      "value": -27.1,
@@ -1413,14 +1413,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "yams, cassava, oil palm fruit, cocoa beans, sugarcane, plantains, rice, rubber, maize, cashews (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "foodstuffs, beverages; wood products, oil refining, gold mining, truck and bus assembly, textiles, fertilizer, building materials, electricity"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "2.8% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1429,7 +1429,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "12.595 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1437,8 +1437,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "2.3% (2024 est.)",
     "parsed": {
      "value": 2.3,
@@ -1446,7 +1446,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "2.3% (2023 est.)",
     "parsed": {
      "value": 2.3,
@@ -1454,7 +1454,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "2.4% (2022 est.)",
     "parsed": {
      "value": 2.4,
@@ -1464,7 +1464,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "3.9% (2024 est.)",
     "parsed": {
@@ -1491,7 +1491,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "37.5% (2021 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1500,8 +1500,8 @@
     "year": 2021
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2021": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
     "text": "35.3 (2021 est.)",
     "parsed": {
      "value": 35.3,
@@ -1510,8 +1510,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "37.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 37.7,
@@ -1519,7 +1519,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "3.2% of household expenditures (2023 est.)",
     "parsed": {
      "value": 3.2,
@@ -1528,8 +1528,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3.1% (2021 est.)",
     "parsed": {
      "value": 3.1,
@@ -1537,7 +1537,7 @@
      "year": 2021
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "27.8% (2021 est.)",
     "parsed": {
      "value": 27.8,
@@ -1547,8 +1547,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "1.3% of GDP (2023 est.)",
     "parsed": {
      "value": 1.3,
@@ -1556,7 +1556,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "1.5% of GDP (2022 est.)",
     "parsed": {
      "value": 1.5,
@@ -1564,7 +1564,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "0.6% of GDP (2021 est.)",
     "parsed": {
      "value": 0.6,
@@ -1574,7 +1574,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$12.351 billion (2023 est.)",
     "parsed": {
@@ -1593,8 +1593,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "47% of GDP (2016 est.)",
     "parsed": {
      "value": 47,
@@ -1603,7 +1603,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "13.2% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1612,20 +1612,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2022": {
+  "current_account_balance": {
+   "current_account_balance_2022": {
     "text": "-$5.394 billion (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$2.874 billion (2021 est.)"
    },
-   "Current account balance 2020": {
+   "current_account_balance_2020": {
     "text": "-$1.974 billion (2020 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2022": {
+  "exports": {
+   "exports_2022": {
     "text": "$17.211 billion (2022 est.)",
     "parsed": {
      "value": 17211000000,
@@ -1633,7 +1633,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$16.23 billion (2021 est.)",
     "parsed": {
      "value": 16230000000,
@@ -1641,7 +1641,7 @@
      "year": 2021
     }
    },
-   "Exports 2020": {
+   "exports_2020": {
     "text": "$13.232 billion (2020 est.)",
     "parsed": {
      "value": 13232000000,
@@ -1651,16 +1651,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Switzerland 17%, Netherlands 9%, Mali 7%, USA 5%, Malaysia 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "gold, cocoa beans, rubber, refined petroleum, coconuts/brazil nuts/cashews (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2022": {
+  "imports": {
+   "imports_2022": {
     "text": "$19.948 billion (2022 est.)",
     "parsed": {
      "value": 19948000000,
@@ -1668,7 +1668,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$16.191 billion (2021 est.)",
     "parsed": {
      "value": 16190999999.999998,
@@ -1676,7 +1676,7 @@
      "year": 2021
     }
    },
-   "Imports 2020": {
+   "imports_2020": {
     "text": "$12.66 billion (2020 est.)",
     "parsed": {
      "value": 12660000000,
@@ -1686,16 +1686,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 16%, Nigeria 12%, France 6%, India 5%, USA 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "crude petroleum, ships, refined petroleum, fish, rice (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$26.576 billion (2023 est.)",
     "parsed": {
      "value": 26576000000,
@@ -1705,39 +1705,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Communaute Financiere Africaine francs (XOF) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "606.345 (2024 est.)",
     "parsed": {
      "value": 606.345,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "606.57 (2023 est.)",
     "parsed": {
      "value": 606.57,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "623.76 (2022 est.)",
     "parsed": {
      "value": 623.76,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "554.531 (2021 est.)",
     "parsed": {
      "value": 554.531,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "575.586 (2020 est.)",
     "parsed": {
      "value": 575.586,
@@ -1746,9 +1746,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "70.4% (2022 est.)",
     "parsed": {
      "value": 70.4,
@@ -1756,14 +1756,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "95%",
     "parsed": {
      "value": 95,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "45.3%",
     "parsed": {
      "value": 45.3,
@@ -1771,8 +1771,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "2.315 million kW (2023 est.)",
     "parsed": {
      "value": 2315000,
@@ -1804,7 +1804,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "1.638 billion kWh (2023 est.)",
     "parsed": {
      "value": 1638000000,
@@ -1813,8 +1813,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "68.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 68.9,
@@ -1838,7 +1838,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.8% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.8,
@@ -1847,8 +1847,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "29,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 29000,
@@ -1856,7 +1856,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "87,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 87000,
@@ -1864,7 +1864,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "100 million barrels (2021 est.)",
     "parsed": {
      "value": 100000000,
@@ -1873,7 +1873,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "2.474 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1890,7 +1890,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "28.317 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 28317000000,
@@ -1899,8 +1899,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "8.489 million Btu/person (2023 est.)",
     "parsed": {
      "value": 8489000,
@@ -1910,28 +1910,28 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "245,000 (2024 est.)",
     "parsed": {
      "value": 245000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2024 est.) less than 1"
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "58.7 million (2024 est.)",
     "parsed": {
      "value": 58700000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "184 (2024 est.)",
     "parsed": {
      "value": 184,
@@ -1939,14 +1939,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-controlled Radiodiffusion Télévision Ivoirienne (RTI) is made up of 2 radio stations (Radio Cote d'Ivoire and Fréquence2) and 2 TV stations (RTI1 and RTI2) with nationwide coverage, broadcasting mainly in French; 178 proximity radio stations, 16 religious radio stations, 5 commercial radio stations, and 5 international radio stations; government now runs radio station UNOCIFM, previously owned by the UN Operation in Cote d'Ivoire; in 2016, 4 media companies were granted licenses: Live TV, Optimum Media Cote d'Ivoire, the Audiovisual Company of Cote d'Ivoire (Sedaci), and Sorano-CI (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".ci"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "41% (2023 est.)",
     "parsed": {
      "value": 41,
@@ -1955,7 +1955,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "425,000 (2023 est.)",
     "parsed": {
@@ -1963,7 +1963,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "1 (2023 est.)",
     "parsed": {
      "value": 1,
@@ -1972,25 +1972,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "TU"
   },
-  "Airports": {
+  "airports": {
    "text": "29 (2025)",
    "parsed": {
     "value": 29,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "660 km (2008)",
     "parsed": {
@@ -1999,7 +1999,7 @@
      "year": 2008
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "660 km (2008) 1.000-m gauge",
     "parsed": {
      "value": 660,
@@ -2009,7 +2009,7 @@
    },
    "note": "note: an additional 622 km of this railroad extends into Burkina Faso"
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "25 (2023)",
     "parsed": {
@@ -2017,12 +2017,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "oil tanker 2, other 23"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "5 (2024)",
     "parsed": {
      "value": 5,
@@ -2047,30 +2047,30 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "4",
     "parsed": {
      "value": 4
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "5",
     "parsed": {
      "value": 5
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Abidjan, Baobab Marine Terminal, Espoir Marine Terminal, Port Bouet, San Pedro"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Armed Forces of Cote d'Ivoire (Forces Armees de Cote d'Ivoire, FACI; aka Republican Forces of Ivory Coast, FRCI): Army, National Navy, Air Force, Special Forces; National Gendarmerie \n\nMinistry of Security and Civil Protection: National Police (2025)",
    "note": "note: the National Gendarmerie is a paramilitary force under the Ministry of Defense that is responsible for ensuring public safety, maintaining order, enforcing laws, and protecting institutions, people, and property; it is organized into mobile and territorial components; the Mobile Gendarmerie is responsible for maintaining and restoring order and is considered the backbone of the country’s domestic security; the Territorial Gendarmerie is responsible for the administrative, judicial, and military police; the Gendarmerie also has separate specialized units for security, intervention (counterterrorism, hostage rescue, etc), VIP protection, and surveillance"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.8% of GDP (2024 est.)",
     "parsed": {
      "value": 0.8,
@@ -2078,7 +2078,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.9% of GDP (2023 est.)",
     "parsed": {
      "value": 0.9,
@@ -2086,7 +2086,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.9% of GDP (2022 est.)",
     "parsed": {
      "value": 0.9,
@@ -2094,7 +2094,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.1% of GDP (2021 est.)",
     "parsed": {
      "value": 1.1,
@@ -2102,7 +2102,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.1% of GDP (2020 est.)",
     "parsed": {
      "value": 1.1,
@@ -2111,14 +2111,14 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 25-30,000 active FACI, including Gendarmerie personnel (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the inventory of the FACI consists mostly of older or secondhand armaments, typically of French or Soviet-era origin; in recent years, it has received small quantities of newer and secondhand equipment from a variety of suppliers, including Bulgaria, China, France, Israel, South Africa, and the US (2025)",
    "note": "note: Cote d'Ivoire was under a partial UN arms embargo from 2004 to 2016"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-26 (up to 35 for healthcare professionals) years of age for voluntary military service for men and women; conscription is authorized but reportedly not enforced (2025)",
    "parsed": {
     "value": 18,
@@ -2126,7 +2126,7 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "180 Central African Republic (MINUSCA) (2025)",
    "parsed": {
     "value": 180,
@@ -2134,33 +2134,33 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the military (FACI) is responsible for external defense but also has a considerable internal role supporting the National Gendarmerie and other internal security forces; key areas of focus for the FACI are the country's porous international borders and the threat posed by Islamic militants associated with the al-Qa’ida in the Islamic Maghreb (AQIM) terrorist group operating across the border in Burkina Faso and Mali; AQIM militants conducted attacks in the country in 2016 and 2020; Côte d’Ivoire since 2016 has stepped up border security and completed building a joint counter-terrorism training center with France near Abidjan in 2020; Cote d'Ivoire has long maintained a close security relationship with France \n\nthe FACI has mutinied several times since the late 1990s, most recently in 2017, and has had a large role in the country’s political turmoil; it was established in 1960 from home defense units the French colonial government began standing up in 1950 (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "National Office for Technical Studies and Development (Bureau d'Études Techniques et de Développement or BNETD); Côte d’Ivoire Geographic and Digital Information Center (CIGN) (2025)",
    "note": "note: in mid-2025, Côte d’Ivoire announced that it would establish the Space Agency of Côte d’Ivoire (ASCI) in 2026 under the Minister of Higher Education and Scientific Research"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a small, nascent program focused on satellite technology and geospatial information systems, as well as exploitation for resource management, environmental challenges, agricultural sector support, and national security; member of the African Space Agency and cooperates bilaterally with member states such as Tanzania (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "2023 - hosted an Africa-wide space industry conference; announced plans to acquire and launch first small remote sensing satellite (Yam-Sat- CI 01) \n\n2024 - began joint project with Tanzania to build a technology-demonstrator cube satellite (TanSat-1)",
    "parsed": {
     "value": 2023
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "al-Qa'ida in the Islamic Maghreb (AQIM); Jama’at Nusrat al Islam wal Muslimeen (JNIM)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "69,176 (2024 est.)",
     "parsed": {
@@ -2168,7 +2168,7 @@
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "930,978 (2024 est.)",
     "parsed": {
      "value": 930978,

@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Present-day Djibouti was the site of the medieval Ifat and Adal Sultanates. In the late 19th century, the Afar sultans signed treaties with the French that allowed the latter to establish the colony of French Somaliland in 1862. The French signed additional treaties with the ethnic Somali in 1885. \n\nTension between the ethnic Afar and Somali populations increased over time, as the ethnic Somalis perceived that the French unfairly favored the Afar and gave them disproportionate influence in local governance. In 1958, the French held a referendum that provided residents of French Somaliland the option to either continue their association with France or to join neighboring Somalia as it established its independence. Ethnic Somali protested the vote, because French colonial leaders did not recognize many Somali as residents, which gave the Afar outsized influence in the decision to uphold ties with France. After a second referendum in 1967, the French changed the territory’s name to the French Territory of the Afars and the Issas, in part to underscore their relationship with the ethnic Afar and downplay the significance of the ethnic Somalis. A final referendum in 1977 established Djibouti as an independent nation and granted ethnic Somalis Djiboutian nationality, formally resetting the balance of power between the majority ethnic Somalis and minority ethnic Afar residents. Upon independence, the country was named after its capital city of Djibouti. Hassan Gouled APTIDON, an ethnic Somali leader, installed an authoritarian one-party state and served as president until 1999. Unrest between the Afar minority and Somali majority culminated in a civil war during the 1990s that ended in 2001 with a peace accord between Afar rebels and the Somali Issa-dominated government. In 1999, Djibouti's first multiparty presidential election resulted in the election of Ismail Omar GUELLEH as president; he was reelected to a second term in 2005 and extended his tenure in office via a constitutional amendment, which allowed him to serve his third and fourth terms, and to begin a fifth term in 2021. \n\nDjibouti occupies a strategic geographic location at the intersection of the Red Sea and the Gulf of Aden. Its ports handle 95% of Ethiopia’s trade. Djibouti’s ports also service transshipments between Europe, the Middle East, and Asia. The government has longstanding ties to France, which maintains a military presence in the country, as do the US, Japan, Italy, Germany, Spain, and China."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Eastern Africa, bordering the Gulf of Aden and the Red Sea, between Eritrea and Somalia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "11 30 N, 43 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "23,200 sq km",
     "parsed": {
      "value": 23200,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than New Jersey"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "528 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Eritrea 125 km; Ethiopia 342 km; Somalia 61 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "314 km",
    "parsed": {
     "value": 314,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -82,20 +82,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "desert; torrid, dry"
   },
-  "Terrain": {
+  "terrain": {
    "text": "coastal plain and plateau separated by central mountains"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Moussa Ali 2,021 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Lac Assal -155 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "430 m",
     "parsed": {
      "value": 430,
@@ -103,11 +103,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "potential geothermal power, gold, clay, granite, limestone, marble, salt, diatomite, gypsum, pumice, petroleum"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "73.5% (2023 est.)",
     "parsed": {
      "value": 73.5,
@@ -115,13 +115,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 73.3% (2023 est.)"
    },
    "forest": {
@@ -141,7 +141,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "10 sq km (2012)",
    "parsed": {
     "value": 10,
@@ -149,23 +149,23 @@
     "year": 2012
    }
   },
-  "Major lakes (area sq km)": {
-   "salt water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "salt_water_lake_s": {
     "text": "Abhe Bad/Abhe Bid Hayk (shared with Ethiopia) - 780 sq km"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most densely populated areas are in the east; the largest city is Djibouti, and the other cities in the country are a fraction of its size, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "earthquakes; droughts; occasional cyclonic disturbances from the Indian Ocean bring heavy rains and flash floods \n\nvolcanism: experiences limited volcanic activity; Ardoukoba (298 m) last erupted in 1978; Manda-Inakir, located along the Ethiopian border, is also historically active"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "strategic location near world's busiest shipping lanes and close to Arabian oilfields; Lac Assal (Lake Assal) is the lowest point in Africa and the saltiest lake in the world"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "1,013,703 (2025 est.)",
     "parsed": {
@@ -186,7 +186,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Djiboutian(s)"
    },
@@ -194,31 +194,31 @@
     "text": "Djiboutian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Somali 60%, Afar 35%, other 5% (mostly Yemeni Arab, also French, Ethiopian, and Italian)"
   },
-  "Languages": {
+  "languages": {
    "text": "French (official), Arabic (official), Somali, Afar"
   },
-  "Religions": {
+  "religions": {
    "text": "Sunni Muslim 94% (nearly all Djiboutians), other 6% (mainly foreign-born residents - Shia Muslim, Christian, Hindu, Jewish, Baha'i, and atheist)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "28.4% (male 141,829/female 140,696)",
     "parsed": {
      "value": 28.4,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "67.4% (male 290,654/female 379,778)",
     "parsed": {
      "value": 67.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "4.2% (2024 est.) (male 18,313/female 23,704)",
     "parsed": {
      "value": 4.2,
@@ -227,29 +227,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "48.1 (2025 est.)",
     "parsed": {
      "value": 48.1,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "41.7 (2025 est.)",
     "parsed": {
      "value": 41.7,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "6.4 (2025 est.)",
     "parsed": {
      "value": 6.4,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "15.7 (2025 est.)",
     "parsed": {
      "value": 15.7,
@@ -257,7 +257,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "26.7 years (2025 est.)",
     "parsed": {
@@ -281,7 +281,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.84% (2025 est.)",
    "parsed": {
     "value": 1.84,
@@ -289,7 +289,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "21.46 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 21.46,
@@ -297,7 +297,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "7 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 7,
@@ -305,7 +305,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "3.94 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 3.94,
@@ -313,11 +313,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most densely populated areas are in the east; the largest city is Djibouti, and the other cities in the country are a fraction of its size, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "78.6% of total population (2023)",
     "parsed": {
      "value": 78.6,
@@ -325,7 +325,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.56% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.56,
@@ -333,7 +333,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "600,000 DJIBOUTI (capital) (2023)",
    "parsed": {
     "value": 600000,
@@ -341,36 +341,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.01 male(s)/female",
     "parsed": {
      "value": 1.01,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.77 male(s)/female",
     "parsed": {
      "value": 0.77,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.77 male(s)/female",
     "parsed": {
      "value": 0.77,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.83 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.83,
@@ -379,7 +379,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "162 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 162,
@@ -387,7 +387,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "44.3 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -411,8 +411,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "65.9 years (2024 est.)",
     "parsed": {
      "value": 65.9,
@@ -435,7 +435,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.09 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.09,
@@ -443,35 +443,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.03 (2025 est.)",
    "parsed": {
     "value": 1.03,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 84.1% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 47.3% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 76.2% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 15.9% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 52.7% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 23.8% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "2.9% of GDP (2021)",
     "parsed": {
      "value": 2.9,
@@ -479,7 +479,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "5.2% of national budget (2022 est.)",
     "parsed": {
      "value": 5.2,
@@ -488,7 +488,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.21 physicians/1,000 population (2022)",
    "parsed": {
     "value": 0.21,
@@ -496,7 +496,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "1.4 beds/1,000 population (2018 est.)",
    "parsed": {
     "value": 1.4,
@@ -504,27 +504,27 @@
     "year": 2018
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 87.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 24.2% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 74% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 12.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 75.8% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 26% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "13.5% (2016)",
    "parsed": {
     "value": 13.5,
@@ -532,7 +532,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "0.21 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -565,7 +565,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -574,7 +574,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "17.7% (2023 est.)",
    "parsed": {
     "value": 17.7,
@@ -582,7 +582,7 @@
     "year": 2023
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "46.5% (2017 est.)",
    "parsed": {
     "value": 46.5,
@@ -590,8 +590,8 @@
     "year": 2017
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "1.4% (2019)",
     "parsed": {
      "value": 1.4,
@@ -599,7 +599,7 @@
      "year": 2019
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "6.5% (2019)",
     "parsed": {
      "value": 6.5,
@@ -608,8 +608,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "3.8% of GDP (2018 est.)",
     "parsed": {
      "value": 3.8,
@@ -617,7 +617,7 @@
      "year": 2018
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "14.5% national budget (2018 est.)",
     "parsed": {
      "value": 14.5,
@@ -627,23 +627,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "inadequate supplies of potable water; water pollution; limited arable land; deforestation (forests threatened by agriculture and the use of wood for fuel); desertification; endangered species"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "desert; torrid, dry"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "73.5% (2023 est.)",
     "parsed": {
      "value": 73.5,
@@ -651,13 +651,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 73.3% (2023 est.)"
    },
    "forest": {
@@ -677,8 +677,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "78.6% of total population (2023)",
     "parsed": {
      "value": 78.6,
@@ -686,7 +686,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.56% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.56,
@@ -694,8 +694,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "685,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 685000,
@@ -703,7 +703,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "45,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 45000,
@@ -711,7 +711,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "640,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 640000,
@@ -720,7 +720,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "21 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 21,
@@ -728,8 +728,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "115,000 tons (2024 est.)",
     "parsed": {
      "value": 115000,
@@ -737,7 +737,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "14.9% (2022 est.)",
     "parsed": {
      "value": 14.9,
@@ -746,7 +746,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "16 million cubic meters (2022 est.)",
     "parsed": {
@@ -772,7 +772,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "300 million cubic meters (2022 est.)",
    "parsed": {
     "value": 300000000,
@@ -781,18 +781,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Djibouti"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Djibouti"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "République de Djibouti (French)/ Jumhuriyat Jibuti (Arabic)"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Djibouti (French)/ Jibuti (Arabic)"
    },
    "former": {
@@ -802,55 +802,55 @@
     "text": "the country name derives from the capital city of Djibouti"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Djibouti"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "11 35 N, 43 09 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+3 (8 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name is said to derive from the Afar word gabouri, meaning \"plate,\" in reference to a palm-fiber plate used for ceremonial purposes"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "6 districts (cercles, singular - cercle); Ali Sabieh, Arta, Dikhil, Djibouti, Obock, Tadjourah",
    "parsed": {
     "value": 6,
     "unit": "districts"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system based primarily on the French civil code (as it existed in 1997), Islamic religious law (in matters of family law and successions), and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "approved by referendum 4 September 1992"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the president of the republic or by the National Assembly; Assembly consideration of proposals requires assent of at least one third of the membership; passage requires a simple majority vote by the Assembly and approval by simple majority vote in a referendum; the president can opt to bypass a referendum if adopted by at least two-thirds majority vote of the Assembly; constitutional articles on the sovereignty of Djibouti, its republican form of government, and its pluralist form of democracy cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "the mother must be a citizen of Djibouti"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "10 years",
     "parsed": {
      "value": 10,
@@ -858,103 +858,103 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Ismail Omar GUELLEH (since 8 May 1999)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Abdoulkader Kamil MOHAMED (since 1 April 2013)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term; prime minister appointed by the president"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "9 April 2021"
    },
-   "election results": {
+   "election_results": {
     "text": "2021: Ismail Omar GUELLEH reelected president for a fifth term; percent of vote - Ismail Omar GUELLEH (RPP) 97.4%, Zakaria Ismael FARAH (MDEND) 2.7%",
     "parsed": {
      "value": 2021
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2026"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "National Assembly (Assemblée nationale)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "65 (all directly elected)",
     "parsed": {
      "value": 65
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "mixed system"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "2/24/2023",
     "parsed": {
      "value": 2,
      "unit": "/24/2023"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Union for the Presidential Majority (UMP) (58); Union for Democracy and Justice (UDJ) (7)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "26.2%",
     "parsed": {
      "value": 26.2,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "February 2028"
    },
    "note": "note: most opposition parties boycotted the 2023 polls, stating the elections were \"not free, not transparent, and not democratic\""
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court or Cour Suprême (consists of NA magistrates); Constitutional Council (consists of 6 magistrates)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court magistrates appointed by the president with the advice of the Superior Council of the Magistracy (CSM), a 10-member body consisting of 4 judges, 3 members (non-parliamentarians and judges) appointed by the president, and 3 appointed by the National Assembly president or speaker; magistrates appointed for life with retirement at age 65; Constitutional Council magistrate appointments - 2 by the president of the republic, 2 by the president of the National Assembly, and 2 by the CSM; magistrates appointed for 8-year, non-renewable terms"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "High Court of Appeal; Courts of First Instance; customary courts; State Court (replaced sharia courts in 2003)"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Front for Restoration of Unity and Democracy (Front pour la Restauration de l'Unite Democratique) or FRUD\nNational Democratic Party or PND\nPeople's Rally for Progress or RPP\nPeoples Social Democratic Party or PPSD\nUnion for Democracy and Justice or UDJ\nUnion for the Presidential Majority coalition or UMP\nUnion of Reform Partisans or UPR"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Mohamed Siad DOUALEH (28 January 2016)"
    },
    "chancery": {
@@ -963,21 +963,21 @@
    "telephone": {
     "text": "[1] (202) 331-0270"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 331-0302"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info@djiboutiembassyus.org\n\nhttps://www.djiboutiembassyus.org/"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Cynthia KIERSCHT (since 17 October 2024)"
    },
    "embassy": {
     "text": "Lot 350-B Haramouss, B.P. 185"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2150 Djibouti Place, Washington DC  20521-2150",
     "parsed": {
      "value": 2150,
@@ -987,36 +987,36 @@
    "telephone": {
     "text": "[253] 21-45-30-00"
    },
-   "FAX": {
+   "fax": {
     "text": "[253] 21-45-31-29"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "DjiboutiACS@state.gov\n\nhttps://dj.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, AFESD, AMF, ATMIS, AU, CAEU (candidates), COMESA, FAO, G-77, IBRD, ICAO, ICCt, ICRM, IDA, IDB, IFAD, IFC, IFRCS, IGAD, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ITU, ITUC (NGOs), LAS, MIGA, MINURSO, NAM, OIC, OIF, OPCW, UN, UNCTAD, UNESCO, UNHCR, UNIDO, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "27 June 1977 (from France)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 27 June (1977)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two equal horizontal bands of light blue (top) and light green, with a white isosceles triangle based on the left side that has a five-pointed red star in the center\n\nmeaning: blue stands for sea, sky, and the Issa Somali people, green for earth and the Afar people, and white for peace; the red star stands for the struggle for independence and unity"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "red star"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "light blue, green, white, red"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Jabuuti\" (Djibouti)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Aden ELMI/Abdi ROBLEH"
    },
    "history": {
@@ -1024,12 +1024,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "food import-dependent Horn of Africa economy driven by various national military bases and port-based trade; fairly resilient from COVID-19 disruptions; major re-exporter; increasing Ethiopian and Chinese trade relations; investing in infrastructure"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$7.995 billion (2024 est.)",
     "parsed": {
      "value": 7995000000,
@@ -1037,7 +1037,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$7.546 billion (2023 est.)",
     "parsed": {
      "value": 7546000000,
@@ -1045,7 +1045,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$7.028 billion (2022 est.)",
     "parsed": {
      "value": 7028000000,
@@ -1055,8 +1055,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "6% (2024 est.)",
     "parsed": {
      "value": 6,
@@ -1064,7 +1064,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "7.4% (2023 est.)",
     "parsed": {
      "value": 7.4,
@@ -1072,7 +1072,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "5.2% (2022 est.)",
     "parsed": {
      "value": 5.2,
@@ -1082,8 +1082,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$6,800 (2024 est.)",
     "parsed": {
      "value": 6800,
@@ -1091,7 +1091,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$6,500 (2023 est.)",
     "parsed": {
      "value": 6500,
@@ -1099,7 +1099,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$6,200 (2022 est.)",
     "parsed": {
      "value": 6200,
@@ -1109,7 +1109,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$4.086 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1118,8 +1118,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2.1% (2024 est.)",
     "parsed": {
      "value": 2.1,
@@ -1127,7 +1127,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "1.5% (2023 est.)",
     "parsed": {
      "value": 1.5,
@@ -1135,7 +1135,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "5.2% (2022 est.)",
     "parsed": {
      "value": 5.2,
@@ -1145,7 +1145,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "2.6% (2024 est.)",
     "parsed": {
@@ -1172,8 +1172,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "73% (2024 est.)",
     "parsed": {
      "value": 73,
@@ -1181,7 +1181,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "18.8% (2024 est.)",
     "parsed": {
      "value": 18.8,
@@ -1189,7 +1189,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "26.3% (2024 est.)",
     "parsed": {
      "value": 26.3,
@@ -1197,7 +1197,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "-30.1% (2024 est.)",
     "parsed": {
      "value": -30.1,
@@ -1205,7 +1205,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "160.8% (2024 est.)",
     "parsed": {
      "value": 160.8,
@@ -1213,7 +1213,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-148.3% (2024 est.)",
     "parsed": {
      "value": -148.3,
@@ -1223,14 +1223,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "vegetables, beans, milk, beef, camel milk, lemons/limes, goat meat, lamb/mutton, tomatoes, beef offal (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "construction, agricultural processing, shipping"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "9.7% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1239,7 +1239,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "265,200 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1247,8 +1247,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "25.9% (2024 est.)",
     "parsed": {
      "value": 25.9,
@@ -1256,7 +1256,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "26.2% (2023 est.)",
     "parsed": {
      "value": 26.2,
@@ -1264,7 +1264,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "26.4% (2022 est.)",
     "parsed": {
      "value": 26.4,
@@ -1274,7 +1274,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "76.3% (2024 est.)",
     "parsed": {
@@ -1301,7 +1301,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "21.1% (2017 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1310,8 +1310,8 @@
     "year": 2017
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2017": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2017": {
     "text": "41.6 (2017 est.)",
     "parsed": {
      "value": 41.6,
@@ -1320,8 +1320,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "1.9% (2017 est.)",
     "parsed": {
      "value": 1.9,
@@ -1329,7 +1329,7 @@
      "year": 2017
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "32.3% (2017 est.)",
     "parsed": {
      "value": 32.3,
@@ -1339,8 +1339,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "1.4% of GDP (2024 est.)",
     "parsed": {
      "value": 1.4,
@@ -1348,7 +1348,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "1.5% of GDP (2023 est.)",
     "parsed": {
      "value": 1.5,
@@ -1356,7 +1356,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "1.6% of GDP (2022 est.)",
     "parsed": {
      "value": 1.6,
@@ -1366,7 +1366,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$725 million (2019 est.)",
     "parsed": {
@@ -1384,8 +1384,8 @@
     }
    }
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "33.7% of GDP (2016 est.)",
     "parsed": {
      "value": 33.7,
@@ -1394,8 +1394,8 @@
     }
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$610.124 million (2024 est.)",
     "parsed": {
      "value": 610124000,
@@ -1403,7 +1403,7 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$721.349 million (2023 est.)",
     "parsed": {
      "value": 721349000,
@@ -1411,7 +1411,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$656.207 million (2022 est.)",
     "parsed": {
      "value": 656207000,
@@ -1421,8 +1421,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$5.25 billion (2024 est.)",
     "parsed": {
      "value": 5250000000,
@@ -1430,7 +1430,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$5.877 billion (2023 est.)",
     "parsed": {
      "value": 5877000000,
@@ -1438,7 +1438,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$5.674 billion (2022 est.)",
     "parsed": {
      "value": 5674000000,
@@ -1448,16 +1448,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Ethiopia 77%, UAE 5%, China 3%, Singapore 2%, France 2% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "raw sugar, seed oils, cars, palm oil, rice (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$4.765 billion (2024 est.)",
     "parsed": {
      "value": 4765000000,
@@ -1465,7 +1465,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$5.269 billion (2023 est.)",
     "parsed": {
      "value": 5269000000,
@@ -1473,7 +1473,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$5.096 billion (2022 est.)",
     "parsed": {
      "value": 5096000000,
@@ -1483,16 +1483,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 32%, India 12%, UAE 10%, Turkey 6%, Morocco 5% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, palm oil, fertilizers, cars, seed oils (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$348.725 million (2024 est.)",
     "parsed": {
      "value": 348725000,
@@ -1500,7 +1500,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$502.034 million (2023 est.)",
     "parsed": {
      "value": 502034000,
@@ -1508,7 +1508,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$589.437 million (2022 est.)",
     "parsed": {
      "value": 589437000,
@@ -1518,8 +1518,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$2.531 billion (2023 est.)",
     "parsed": {
      "value": 2531000000,
@@ -1529,39 +1529,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Djiboutian francs (DJF) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "177.721 (2024 est.)",
     "parsed": {
      "value": 177.721,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "177.721 (2023 est.)",
     "parsed": {
      "value": 177.721,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "177.721 (2022 est.)",
     "parsed": {
      "value": 177.721,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "177.721 (2021 est.)",
     "parsed": {
      "value": 177.721,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "177.721 (2020 est.)",
     "parsed": {
      "value": 177.721,
@@ -1570,9 +1570,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "65% (2022 est.)",
     "parsed": {
      "value": 65,
@@ -1580,14 +1580,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "72.8%",
     "parsed": {
      "value": 72.8,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "36.6%",
     "parsed": {
      "value": 36.6,
@@ -1595,8 +1595,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "210,000 kW (2023 est.)",
     "parsed": {
      "value": 210000,
@@ -1620,7 +1620,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "128.74 million kWh (2023 est.)",
     "parsed": {
      "value": 128740000.00000001,
@@ -1629,8 +1629,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "65.3% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 65.3,
@@ -1655,7 +1655,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "exports": {
     "text": "8 metric tons (2023 est.)",
     "parsed": {
@@ -1673,8 +1673,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "5,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 5000,
@@ -1683,8 +1683,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "10.428 million Btu/person (2023 est.)",
     "parsed": {
      "value": 10428000,
@@ -1694,16 +1694,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "28,700 (2023 est.)",
     "parsed": {
      "value": 28700,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "3 (2023 est.)",
     "parsed": {
      "value": 3,
@@ -1711,15 +1711,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "559,000 (2023 est.)",
     "parsed": {
      "value": 559000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "49 (2023 est.)",
     "parsed": {
      "value": 49,
@@ -1727,14 +1727,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-owned Radiodiffusion-Télévision de Djibouti operates the sole terrestrial TV station, as well as the 2 domestic radio networks; no private TV or radio stations; transmissions of several international broadcasters are available (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".dj"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "65% (2023 est.)",
     "parsed": {
      "value": 65,
@@ -1743,7 +1743,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "17,000 (2023 est.)",
     "parsed": {
@@ -1751,7 +1751,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "1 (2023 est.)",
     "parsed": {
      "value": 1,
@@ -1760,25 +1760,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "J2"
   },
-  "Airports": {
+  "airports": {
    "text": "10 (2025)",
    "parsed": {
     "value": 10,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "6 (2025)",
    "parsed": {
     "value": 6,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "97 km (2017) (Djibouti segment of the 756 km Addis Ababa-Djibouti railway)",
     "parsed": {
@@ -1787,7 +1787,7 @@
      "year": 2017
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "97 km (2017) 1.435-m gauge",
     "parsed": {
      "value": 97,
@@ -1796,7 +1796,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "40 (2023)",
     "parsed": {
@@ -1804,12 +1804,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 1, container ship 1, general cargo 4, oil tanker 13, other 21"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "2 (2024)",
     "parsed": {
      "value": 2,
@@ -1834,30 +1834,30 @@
      "value": 2
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Djibouti, Doraleh"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Djibouti Armed Forces (Forces Armées Djiboutiennes or FAD): Djiboutian (or National) Army, Djiboutian Navy (includes Djiboutian Coast Guard), Djiboutian Air Force; Djiboutian National Gendarmerie\n\nMinistry of Interior: National Police (Police Nationale) (2025)",
    "note": "note 1: the National Gendarmerie is a security force with military status under the FAD and the Ministry of Defense, but also has responsibilities to the Ministry of Interior; the Gendarmerie's duties include providing security outside of Djibouti City and protecting critical infrastructure within the city, such as the international airport\n\nnote 2: the National Police are responsible for security within Djibouti City and have primary control over immigration and customs procedures for all land border-crossing points"
   },
-  "Military expenditures": {
-   "Military Expenditures 2019": {
+  "military_expenditures": {
+   "military_expenditures_2019": {
     "text": "3.5% of GDP (2019 est.)",
     "parsed": {
      "value": 3.5,
@@ -1865,7 +1865,7 @@
      "year": 2019
     }
    },
-   "Military Expenditures 2018": {
+   "military_expenditures_2018": {
     "text": "3.5% of GDP (2018 est.)",
     "parsed": {
      "value": 3.5,
@@ -1873,7 +1873,7 @@
      "year": 2018
     }
    },
-   "Military Expenditures 2017": {
+   "military_expenditures_2017": {
     "text": "3.3% of GDP (2017 est.)",
     "parsed": {
      "value": 3.3,
@@ -1881,7 +1881,7 @@
      "year": 2017
     }
    },
-   "Military Expenditures 2016": {
+   "military_expenditures_2016": {
     "text": "2.7% of GDP (2016 est.)",
     "parsed": {
      "value": 2.7,
@@ -1889,7 +1889,7 @@
      "year": 2016
     }
    },
-   "Military Expenditures 2015": {
+   "military_expenditures_2015": {
     "text": "2.5% of GDP (2015 est.)",
     "parsed": {
      "value": 2.5,
@@ -1898,34 +1898,34 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "estimated 10-12,000 active Armed Forces, including Gendarmerie (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the FAD's inventory is a mix of mostly older or secondhand equipment from a variety of suppliers, including China, France, Italy, Japan, the Netherlands, Russia/former Soviet Union, South Africa, Türkiye, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-26 years of age for voluntary military service (2025)",
    "parsed": {
     "value": 18,
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "approximately 1,500 Somalia (AUSSOM) (2025)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "Djibouti's military forces are largely focused on border, coastal, and internal security duties, such as counterterrorism; as recently as February 2025, Djiboutian forces have conducted operations near its border with Ethiopia against members of the Armed Front for the Restoration of Unity and Democracy (FRUD A), which Djibouti considers a terrorist group\n \nChina, France, Italy, Japan, and the US maintain bases in Djibouti for regional military missions, including counterterrorism, counter-piracy, crisis response, and security assistance; other countries, such as Germany and Spain, have smaller military contingents; the EU and NATO also maintain a presence in Djibouti to support multinational naval counter-piracy operations and maritime training efforts (2025)"
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "al-Shabaab",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "32,636 (2024 est.)",
     "parsed": {
@@ -1934,8 +1934,8 @@
     }
    }
   },
-  "Trafficking in persons": {
-   "tier rating": {
+  "trafficking_in_persons": {
+   "tier_rating": {
     "text": "Tier 2 Watch List — Djibouti does not fully meet the minimum standards for the elimination of trafficking but is making significant efforts to do so, therefore Djibouti was upgraded to Tier 2 Watch List; for more details, go to: https://www.state.gov/reports/2025-trafficking-in-persons-report/djibouti/"
    }
   }

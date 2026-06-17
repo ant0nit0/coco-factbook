@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "This uninhabited volcanic island in Antarctica is almost entirely covered by glaciers, making it difficult to approach. Bouvet Island is recognized as the most remote island on Earth because it is furthest from any other point of land (1,639 km from Antarctica). The island was named after the French naval officer who discovered it in 1739, although no country laid claim to it until 1825, when the British flag was raised. A few expeditions visited the island in the late 19th century. In 1929, the UK waived its claim in favor of Norway, which had occupied the island two years previously. In 1971, Norway designated Bouvet Island and the adjacent territorial waters as a nature reserve. Since 1977, Norway has run an automated meteorological station and studied foraging strategies and distribution of fur seals and penguins on the island. In 2006, an earthquake weakened the station's foundation, causing it to be blown out to sea in a winter storm. Norway erected a new research station in 2014 that can hold six people for periods of two to four months."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "island in the South Atlantic Ocean, southwest of the Cape of Good Hope (South Africa)"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "54 26 S, 3 24 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Antarctic Region"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "49 sq km",
     "parsed": {
      "value": 49,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about 0.3 times the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,15 +49,15 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "29.6 km",
    "parsed": {
     "value": 29.6,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "4 nm",
     "parsed": {
      "value": 4,
@@ -65,25 +65,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "antarctic"
   },
-  "Terrain": {
+  "terrain": {
    "text": "volcanic; coast is mostly inaccessible"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Olavtoppen (Olav Peak) 780 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "South Atlantic Ocean 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "none"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2018 est.)",
     "parsed": {
      "value": 0,
@@ -91,13 +91,13 @@
      "year": 2018
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0% (2018 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2018 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2018 est.)"
    },
    "forest": {
@@ -117,27 +117,27 @@
     }
    }
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "occasional volcanism, rock slides; harsh climate, surrounded by pack ice in winter"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "almost entirely covered by glacial ice (93%); declared a nature reserve by Norway; the distance from Bouvet Island to Norway is 12,776 km, which is almost one-third the circumference of the earth"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "uninhabited"
    },
    "note": "note: a small, seasonal research station is located in the northwest corner of Bouvet Island"
   }
  },
- "Environment": {
-  "Climate": {
+ "environment": {
+  "climate": {
    "text": "antarctic"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2018 est.)",
     "parsed": {
      "value": 0,
@@ -145,13 +145,13 @@
      "year": 2018
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0% (2018 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2018 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2018 est.)"
    },
    "forest": {
@@ -172,12 +172,12 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Bouvet Island"
    },
    "etymology": {
@@ -185,22 +185,22 @@
    },
    "note": "note: pronounced boo-vay i-land"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "territory of Norway; administered by the Polar Department of the Ministry of Justice and Oslo Police"
   },
-  "Legal system": {
+  "legal_system": {
    "text": "the laws of Norway apply"
   },
-  "Flag": {
+  "flag": {
    "text": "the flag of Norway is used"
   }
  },
- "Economy": {},
- "Communications": {
-  "Internet country code": {
+ "economy": {},
+ "communications": {
+  "internet_country_code": {
    "text": ".bv"
   }
  },
- "Transportation": {},
- "Transnational Issues": {}
+ "transportation": {},
+ "transnational_issues": {}
 }

@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Madagascar was one of the last major habitable landmasses on earth to be settled by humans. While there is some evidence of human presence on the island in the millennia B.C., large-scale settlement began between A.D. 350 and 550 with settlers from present-day Indonesia. The island attracted Arab and Persian traders as early as the 7th century, and migrants from Africa arrived around A.D. 1000. Madagascar was a pirate stronghold during the late 17th and early 18th centuries and served as a slave trading center into the 19th century. From the 16th to the late 19th century, a native Merina Kingdom dominated much of Madagascar. The French conquered the island in 1896 and made it a colony; independence was regained in 1960. \n\nFree presidential and National Assembly elections were held in 1992-93, ending 17 years of single-party rule. In 1997, in the second presidential race, Didier RATSIRAKA, the leader during the 1970s and 1980s, returned to the presidency. The 2001 presidential election was contested between the followers of RATSIRAKA and Marc RAVALOMANANA, nearly causing half the country to secede. In 2002, the High Constitutional Court announced RAVALOMANANA the winner. He won a second term in 2006 but, following protests in 2009, handed over power to the military, which then conferred the presidency on the mayor of Antananarivo, Andry RAJOELINA, in what amounted to a coup d'etat. After a lengthy mediation process, Madagascar held UN-supported presidential and parliamentary elections in 2013. Former de facto finance minister Hery RAJAONARIMAMPIANINA won in a runoff and was inaugurated in 2014. In 2019, RAJOELINA was declared the winner against RAVALOMANANA. In 2023, RAJOELINA won another term in an election that most of the opposition boycotted, including RAJAONARIMAMPIANINA and RAVALOMANANA, who claimed it was rigged in favor of RAJOELINA. International observers, however, saw no evidence of systemic fraud, leading the international community to accept the election results."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southern Africa, island in the Indian Ocean, east of Mozambique"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "20 00 S, 47 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "587,041 sq km",
     "parsed": {
      "value": 587041,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "almost four times the size of Georgia; slightly less than twice the size of Arizona"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,36 +49,36 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "4,828 km",
    "parsed": {
     "value": 4828,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or 100 nm from the 2,500-m isobath",
     "parsed": {
      "value": 200,
@@ -86,20 +86,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical along coast, temperate inland, arid in south"
   },
-  "Terrain": {
+  "terrain": {
    "text": "narrow coastal plain, high plateau and mountains in center"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Maromokotro 2,876 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Indian Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "615 m",
     "parsed": {
      "value": 615,
@@ -107,11 +107,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "graphite, chromite, coal, bauxite, rare earth elements, salt, quartz, tar sands, semiprecious stones, mica, fish, hydropower"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "70.3% (2023 est.)",
     "parsed": {
      "value": 70.3,
@@ -119,13 +119,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 5.2% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 64.1% (2023 est.)"
    },
    "forest": {
@@ -145,7 +145,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "10,860 sq km (2012)",
    "parsed": {
     "value": 10860,
@@ -153,18 +153,18 @@
     "year": 2012
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of population lives on the eastern half of the island; significant clustering is found in the central highlands and eastern coastline, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "periodic cyclones; drought; and locust infestation \n\nvolcanism: Madagascar's volcanoes have not erupted in recorded history"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "world's fourth-largest island; strategic location along Mozambique Channel; despite Madagascar’s close proximity to the African continent, ocean currents isolate the island, resulting in high rates of endemic plant and animal species; approximately 90% of the flora and fauna on the island are found nowhere else"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "31,345,040 (2025 est.)",
     "parsed": {
@@ -185,7 +185,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Malagasy (singular and plural)"
    },
@@ -193,32 +193,32 @@
     "text": "Malagasy"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Malayo-Indonesian (Merina and related Betsileo), Cotiers (mixed African, Malayo-Indonesian, and Arab ancestry - Betsimisaraka, Tsimihety, Antaisaka, Sakalava), French, Indian, Creole, Comoran"
   },
-  "Languages": {
+  "languages": {
    "text": "Malagasy (official) 99.9%, French (official) 23.6%, English 8.2%, other 0.6% (2018 est.)",
    "note": "note: shares sum to more than 100% because some respondents gave more than one answer on the census"
   },
-  "Religions": {
+  "religions": {
    "text": "Church of Jesus Christ in Madagascar/Malagasy Lutheran Church/Anglican Church 34%, Roman Catholic 32.3%, other Christian 8.1%, traditional/Animist 1.7%, Muslim 1.4%, other 0.6%, none 21.9% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "37% (male 5,507,847/female 5,400,551)",
     "parsed": {
      "value": 37,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "59.1% (male 8,720,012/female 8,673,880)",
     "parsed": {
      "value": 59.1,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "3.9% (2024 est.) (male 532,642/female 617,782)",
     "parsed": {
      "value": 3.9,
@@ -227,29 +227,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "73.4 (2025 est.)",
     "parsed": {
      "value": 73.4,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "66.9 (2025 est.)",
     "parsed": {
      "value": 66.9,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "6.5 (2025 est.)",
     "parsed": {
      "value": 6.5,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "15.3 (2025 est.)",
     "parsed": {
      "value": 15.3,
@@ -257,7 +257,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "20.5 years (2025 est.)",
     "parsed": {
@@ -281,7 +281,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "2.15% (2025 est.)",
    "parsed": {
     "value": 2.15,
@@ -289,7 +289,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "27.54 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 27.54,
@@ -297,7 +297,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "5.95 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 5.95,
@@ -305,7 +305,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.08 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.08,
@@ -313,11 +313,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of population lives on the eastern half of the island; significant clustering is found in the central highlands and eastern coastline, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "40.6% of total population (2023)",
     "parsed": {
      "value": 40.6,
@@ -325,7 +325,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "4.26% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 4.26,
@@ -333,7 +333,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "3.872 million ANTANANARIVO (capital) (2023)",
    "parsed": {
     "value": 3872000,
@@ -341,36 +341,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.01 male(s)/female",
     "parsed": {
      "value": 1.01,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.86 male(s)/female",
     "parsed": {
      "value": 0.86,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.01 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.01,
@@ -379,7 +379,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "19.5 years (2021 est.)",
    "note": "note: data represents median age at first birth among women 25-29",
    "parsed": {
@@ -388,7 +388,7 @@
     "year": 2021
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "445 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 445,
@@ -396,7 +396,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "38.4 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -420,8 +420,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "68.8 years (2024 est.)",
     "parsed": {
      "value": 68.8,
@@ -444,7 +444,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "3.47 children born/woman (2025 est.)",
    "parsed": {
     "value": 3.47,
@@ -452,35 +452,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.71 (2025 est.)",
    "parsed": {
     "value": 1.71,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 79.8% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 36% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 53.5% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 20.2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 64% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 46.5% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "3.5% of GDP (2021)",
     "parsed": {
      "value": 3.5,
@@ -488,7 +488,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "5.7% of national budget (2022 est.)",
     "parsed": {
      "value": 5.7,
@@ -497,7 +497,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.17 physicians/1,000 population (2022)",
    "parsed": {
     "value": 0.17,
@@ -505,27 +505,27 @@
     "year": 2022
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 53.9% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 25.2% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 36.7% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 46.1% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 74.8% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 63.3% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "5.3% (2016)",
    "parsed": {
     "value": 5.3,
@@ -533,7 +533,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "0.89 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -566,7 +566,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -575,7 +575,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "24.1% (2025 est.)",
     "parsed": {
@@ -601,7 +601,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "22.6% (2021 est.)",
    "parsed": {
     "value": 22.6,
@@ -609,7 +609,7 @@
     "year": 2021
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "62.3% (2021 est.)",
    "parsed": {
     "value": 62.3,
@@ -617,8 +617,8 @@
     "year": 2021
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "12.7% (2021)",
     "parsed": {
      "value": 12.7,
@@ -626,7 +626,7 @@
      "year": 2021
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "38.8% (2021)",
     "parsed": {
      "value": 38.8,
@@ -634,7 +634,7 @@
      "year": 2021
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "11.2% (2021)",
     "parsed": {
      "value": 11.2,
@@ -643,8 +643,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "3% of GDP (2023 est.)",
     "parsed": {
      "value": 3,
@@ -652,7 +652,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "18% national budget (2019 est.)",
     "parsed": {
      "value": 18,
@@ -661,8 +661,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "74.7% (2021 est.)",
     "parsed": {
      "value": 74.7,
@@ -687,7 +687,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "9 years (2019 est.)",
     "parsed": {
@@ -714,23 +714,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "erosion and soil degradation from deforestation and overgrazing; desertification; agricultural fires; water pollution from raw sewage and other organic wastes; wildlife preservation"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Protocol, Marine Life Conservation, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical along coast, temperate inland, arid in south"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "70.3% (2023 est.)",
     "parsed": {
      "value": 70.3,
@@ -738,13 +738,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 5.2% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 64.1% (2023 est.)"
    },
    "forest": {
@@ -764,8 +764,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "40.6% of total population (2023)",
     "parsed": {
      "value": 40.6,
@@ -773,7 +773,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "4.26% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 4.26,
@@ -781,8 +781,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "3.936 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3936000,
@@ -790,7 +790,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "1.057 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 1057000,
@@ -798,7 +798,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "2.879 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2879000,
@@ -807,7 +807,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "16.7 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 16.7,
@@ -815,8 +815,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "3.769 million tons (2024 est.)",
     "parsed": {
      "value": 3769000,
@@ -824,7 +824,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "9.2% (2022 est.)",
     "parsed": {
      "value": 9.2,
@@ -833,7 +833,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "395 million cubic meters (2022 est.)",
     "parsed": {
@@ -859,7 +859,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "337 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 337000000000,
@@ -868,18 +868,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Madagascar"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Madagascar"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "République de Madagascar/Repoblikan'i Madagasikara"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Madagascar/Madagasikara"
    },
    "former": {
@@ -889,195 +889,195 @@
     "text": "a variant of the name was first used by 13th-century Venetian explorer Marco POLO when he confused the island with the Somali port of Mogadishu; the transliteration was later adopted as the official name"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "semi-presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Antananarivo"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "18 55 S, 47 31 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+3 (8 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name means \"City of the Thousand,\" from the Malagasy an- (a prefix denoting a place name), tanana (town), and arivo (thousand); in the 17th century, King ADRIANJAKA named the original fortress after the 1,000 soldiers stationed there"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "6 provinces (faritany); Antananarivo, Antsiranana, Fianarantsoa, Mahajanga, Toamasina, Toliara",
    "parsed": {
     "value": 6,
     "unit": "provinces"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system based on the old French civil code and customary law in matters of marriage, family, and obligation"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1992; latest passed by referendum 17 November 2010, promulgated 11 December 2010"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the president of the republic in consultation with the cabinet or supported by a least two thirds of both the Senate and National Assembly membership; passage requires at least three-fourths approval of both the Senate and National Assembly and approval in a referendum; constitutional articles, including the form and powers of government, the sovereignty of the state, and the autonomy of Madagascar’s collectivities, cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "the father must be a citizen of Madagascar; in the case of a child born out of wedlock, the mother must be a citizen"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "unknown"
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "Michael RANDRIANIRINA (Col.)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Herintsalama RAJAONARIVELO (since 22 October 2025)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (eligible for a second term); prime minister nominated by the National Assembly, appointed by the president"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "16 November 2023"
    },
-   "election results": {
+   "election_results": {
     "text": "2023: Andry RAJOELINA reelected president in first round; percent of vote - Andry RAJOELINA (TGV) 59.0%, Siteny Thierry RANDRIANASOLONIAIKO 14.4%, Marc RAVALOMANANA (TIM) 12.1%, other 14.5%",
     "parsed": {
      "value": 2023
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2028"
    },
    "note": "note: on 14 October 2025 Col. Michael Randrianirina, commander of an elite unit of the country’s armed forces, announced the formation of a transitional government made up of civilians, which would rule for two years; the constitution, the country’s top court, and the electoral commission were suspended, and a referendum will be held to formulate a new constitution; the lower house of Parliament was not suspended and impeached former-President Andry RAJOELINA"
   },
-  "Legislative branch": {
-   "legislative structure": {
+  "legislative_branch": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "National Assembly (Antenimierampirenena)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "163 (all directly elected)",
     "parsed": {
      "value": 163
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "mixed system"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "12/11/2020",
     "parsed": {
      "value": 12,
      "unit": "/11/2020"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Isika Rehetra Miaraka Amin’i Andry Rajoelina (IRMAR) (84); Firaisankina (22); Independents (50); Other (7)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "14.1%",
     "parsed": {
      "value": 14.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "May 2029"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate (Antenimierandoholona)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "18 (12 indirectly elected; 6 appointed)",
     "parsed": {
      "value": 18
     }
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "5/29/2024",
     "parsed": {
      "value": 5,
      "unit": "/29/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "IRMAR (10); MALAGASY MIARA-MIAINGA (2)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "11.1%",
     "parsed": {
      "value": 11.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "31 December 2026"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court or Cour Suprême (consists of 11 members; addresses judicial administration issues only); High Constitutional Court or Haute Cour Constitutionnelle (consists of 9 members); High Court of Justice (consists of 11 members; addresses cases brought against the president of Madagascar and senior officials for high treason, grave violations of the Constitution, or breach of duties incompatible with the exercise of the presidential mandate)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court heads elected by the president and judiciary officials to serve 3-year, single renewable terms; High Constitutional Court members appointed - 3 each by the president, by both legislative bodies, and by the Council of Magistrates; members serve single, 7-year terms; High Court of Justice members include: first president of the Supreme Court; 2 presidents from the Court of Cassation; 2 presidents from the Court of Appeal; 2 deputies  from the National Assembly; 2 senators from the Senate; 2 members from the High Council for the Defense of Democracy and the State of law"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Courts of Appeal; Court of Cassation; Courts of First Instance; military courts; traditional courts (dina); Trade Court"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Group of Young Malagasy Patriots (Groupe des Jeunes Malgaches Patriotes) or GJMP\nI Love Madagascar (Tiako I Madagasikara) or TIM\nIsika Rehetra Miaraka amin'i Andry Rajoelina coalition or IRD\nMalagasy Aware (Malagasy Tonga Saina) or MTS\nMalagasy Tia Tanindrazana or MATITA or ANGADY\nMovement for Democracy in Madagascar (Mouvement pour la Démocratie à Madagascar) or MDM\nRally for Democratic Socialism (Rassemblement pour Socialisme Démocratique - Nouveau) or RPSD Vaovao\nYoung Malagasies Determined (Tanora Malagasy Vonona) or TGV"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Lantosoa RAKOTOMALALA (since 13 January 2025)"
    },
    "chancery": {
@@ -1090,21 +1090,21 @@
    "telephone": {
     "text": "[1] (202) 265-5525"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 265-3034"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "madagascar.embassy.dc@gmail.com\n\nhttps://us-madagascar-embassy.org/"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Claire PIERANGELO (since 2 May 2022)"
    },
    "embassy": {
     "text": "Lot 207A, Andranoro, Antehiroka, 105 Antananarivo - Madagascar"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2040 Antananarivo Place, Washington DC 20521-2040",
     "parsed": {
      "value": 2040,
@@ -1114,60 +1114,60 @@
    "telephone": {
     "text": "[261] 33-44-320-00"
    },
-   "FAX": {
+   "fax": {
     "text": "[261] 33-44-320-35"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "antanACS@state.gov\n\nhttps://mg.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, AU, CD, COMESA, EITI (candidate country), FAO, G-77, IAEA, IBRD, ICAO, ICC (NGOs), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, InOC, Interpol, IOC, IOM, IPU, ISO (correspondent), ITSO, ITU, ITUC (NGOs), MIGA, NAM, OIF, OPCW, PCA, SADC, UN, UNCTAD, UNESCO, UNHCR, UNIDO, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "26 June 1960 (from France)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 26 June (1960)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two equal horizontal bands of red (top) and green, with a vertical white band on the left side\n\nmeaning: red stands for sovereignty, green for hope, and white for purity"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "traveller's palm (ravenala), zebu"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, green, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Ry Tanindraza nay malala o\" (O Our Beloved Fatherland)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Pasteur RAHAJASON/Norbert RAHARISOA"
    },
    "history": {
     "text": "adopted 1959"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "3 (1 cultural, 2 natural)",
     "parsed": {
      "value": 3
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Tsingy de Bemaraha Strict Nature Reserve (n); Ambohimanga Royal Hill (c); Atsinanana Rainforests  (n)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "low-income East African island economy; natural resource rich; extreme poverty; return of political stability has helped growth; sharp tax revenue drop due to COVID-19; leading vanilla producer; environmentally fragile"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$52.968 billion (2024 est.)",
     "parsed": {
      "value": 52968000000,
@@ -1175,7 +1175,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$50.833 billion (2023 est.)",
     "parsed": {
      "value": 50833000000,
@@ -1183,7 +1183,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$48.782 billion (2022 est.)",
     "parsed": {
      "value": 48782000000,
@@ -1193,8 +1193,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "4.2% (2024 est.)",
     "parsed": {
      "value": 4.2,
@@ -1202,7 +1202,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "4.2% (2023 est.)",
     "parsed": {
      "value": 4.2,
@@ -1210,7 +1210,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "4.2% (2022 est.)",
     "parsed": {
      "value": 4.2,
@@ -1220,8 +1220,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$1,700 (2024 est.)",
     "parsed": {
      "value": 1700,
@@ -1229,7 +1229,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$1,600 (2023 est.)",
     "parsed": {
      "value": 1600,
@@ -1237,7 +1237,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$1,600 (2022 est.)",
     "parsed": {
      "value": 1600,
@@ -1247,7 +1247,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$17.421 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1256,8 +1256,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2023": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "9.9% (2023 est.)",
     "parsed": {
      "value": 9.9,
@@ -1265,7 +1265,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "8.2% (2022 est.)",
     "parsed": {
      "value": 8.2,
@@ -1273,7 +1273,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "5.8% (2021 est.)",
     "parsed": {
      "value": 5.8,
@@ -1283,7 +1283,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "22.5% (2024 est.)",
     "parsed": {
@@ -1310,8 +1310,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "69.8% (2024 est.)",
     "parsed": {
      "value": 69.8,
@@ -1319,7 +1319,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "15.3% (2024 est.)",
     "parsed": {
      "value": 15.3,
@@ -1327,7 +1327,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "22.6% (2024 est.)",
     "parsed": {
      "value": 22.6,
@@ -1335,7 +1335,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2024 est.)",
     "parsed": {
      "value": 0,
@@ -1343,7 +1343,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "23.6% (2024 est.)",
     "parsed": {
      "value": 23.6,
@@ -1351,7 +1351,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-31.3% (2024 est.)",
     "parsed": {
      "value": -31.3,
@@ -1361,14 +1361,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "rice, sugarcane, cassava, sweet potatoes, milk, bananas, vegetables, mangoes/guavas, maize, potatoes (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "meat processing, seafood, soap, beer, leather, sugar, textiles, glassware, cement, automobile assembly plant, paper, petroleum, tourism, mining"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "3.7% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1377,7 +1377,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "16.519 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1385,8 +1385,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "3.1% (2024 est.)",
     "parsed": {
      "value": 3.1,
@@ -1394,7 +1394,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "3.1% (2023 est.)",
     "parsed": {
      "value": 3.1,
@@ -1402,7 +1402,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3.2% (2022 est.)",
     "parsed": {
      "value": 3.2,
@@ -1412,7 +1412,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "5.4% (2024 est.)",
     "parsed": {
@@ -1439,8 +1439,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "2.4% of GDP (2023 est.)",
     "parsed": {
      "value": 2.4,
@@ -1448,7 +1448,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "2.5% of GDP (2022 est.)",
     "parsed": {
      "value": 2.5,
@@ -1456,7 +1456,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "3.1% of GDP (2021 est.)",
     "parsed": {
      "value": 3.1,
@@ -1466,7 +1466,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$2.066 billion (2023 est.)",
     "parsed": {
@@ -1485,8 +1485,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "38.4% of GDP (2016 est.)",
     "parsed": {
      "value": 38.4,
@@ -1495,7 +1495,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "9.6% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1504,20 +1504,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2022": {
+  "current_account_balance": {
+   "current_account_balance_2022": {
     "text": "-$829.376 million (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$721.953 million (2021 est.)"
    },
-   "Current account balance 2020": {
+   "current_account_balance_2020": {
     "text": "-$623.653 million (2020 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2022": {
+  "exports": {
+   "exports_2022": {
     "text": "$4.689 billion (2022 est.)",
     "parsed": {
      "value": 4689000000,
@@ -1525,7 +1525,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$3.362 billion (2021 est.)",
     "parsed": {
      "value": 3362000000,
@@ -1533,7 +1533,7 @@
      "year": 2021
     }
    },
-   "Exports 2020": {
+   "exports_2020": {
     "text": "$2.589 billion (2020 est.)",
     "parsed": {
      "value": 2589000000,
@@ -1543,16 +1543,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 16%, France 15%, Japan 8%, China 6%, S. Korea 6% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "garments, nickel, vanilla, cloves, gold (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2022": {
+  "imports": {
+   "imports_2022": {
     "text": "$6.041 billion (2022 est.)",
     "parsed": {
      "value": 6041000000,
@@ -1560,7 +1560,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$4.769 billion (2021 est.)",
     "parsed": {
      "value": 4769000000,
@@ -1568,7 +1568,7 @@
      "year": 2021
     }
    },
-   "Imports 2020": {
+   "imports_2020": {
     "text": "$3.718 billion (2020 est.)",
     "parsed": {
      "value": 3718000000,
@@ -1578,16 +1578,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 19%, Oman 13%, France 10%, India 8%, South Africa 5% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, rice, fabric, cotton fabric, wheat (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$2.785 billion (2024 est.)",
     "parsed": {
      "value": 2785000000,
@@ -1595,7 +1595,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$2.632 billion (2023 est.)",
     "parsed": {
      "value": 2632000000,
@@ -1603,7 +1603,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$2.16 billion (2022 est.)",
     "parsed": {
      "value": 2160000000,
@@ -1613,8 +1613,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$3.548 billion (2023 est.)",
     "parsed": {
      "value": 3548000000,
@@ -1624,39 +1624,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Malagasy ariary (MGA) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "4,525.425 (2024 est.)",
     "parsed": {
      "value": 4525.425,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "4,429.579 (2023 est.)",
     "parsed": {
      "value": 4429.579,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "4,096.116 (2022 est.)",
     "parsed": {
      "value": 4096.116,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "3,829.978 (2021 est.)",
     "parsed": {
      "value": 3829.978,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "3,787.754 (2020 est.)",
     "parsed": {
      "value": 3787.754,
@@ -1665,9 +1665,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "36.1% (2022 est.)",
     "parsed": {
      "value": 36.1,
@@ -1675,14 +1675,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "71.6%",
     "parsed": {
      "value": 71.6,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "10.9%",
     "parsed": {
      "value": 10.9,
@@ -1690,8 +1690,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "759,000 kW (2023 est.)",
     "parsed": {
      "value": 759000,
@@ -1707,7 +1707,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "139 million kWh (2023 est.)",
     "parsed": {
      "value": 139000000,
@@ -1716,8 +1716,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "64.8% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 64.8,
@@ -1741,7 +1741,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.9,
@@ -1750,7 +1750,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "472,000 metric tons (2023 est.)",
     "parsed": {
@@ -1767,7 +1767,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "150 million metric tons (2023 est.)",
     "parsed": {
      "value": 150000000,
@@ -1776,8 +1776,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "20,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 20000,
@@ -1786,8 +1786,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "1.816 million Btu/person (2023 est.)",
     "parsed": {
      "value": 1816000,
@@ -1797,28 +1797,28 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "3,000 (2023 est.)",
     "parsed": {
      "value": 3000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2023 est.) less than 1"
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "23.5 million (2023 est.)",
     "parsed": {
      "value": 23500000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "76 (2023 est.)",
     "parsed": {
      "value": 76,
@@ -1826,14 +1826,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-owned Radio Nationale Malagasy (RNM) and Television Malagasy (TVM) have an extensive national network reach; privately owned radio and TV broadcasters in cities and major towns; state-run radio dominates in rural areas; relays of 2 international broadcasters are available in Antananarivo (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".mg"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "20% (2023 est.)",
     "parsed": {
      "value": 20,
@@ -1842,7 +1842,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "34,000 (2023 est.)",
     "parsed": {
@@ -1850,27 +1850,27 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2023 est.) less than 1"
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "5R",
    "parsed": {
     "value": 5,
     "unit": "R"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "93 (2025)",
    "parsed": {
     "value": 93,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "836 km (2018)",
     "parsed": {
@@ -1879,7 +1879,7 @@
      "year": 2018
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "836 km (2018) 1.000-m gauge",
     "parsed": {
      "value": 836,
@@ -1888,7 +1888,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "29 (2023)",
     "parsed": {
@@ -1896,12 +1896,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 16, oil tanker 2, other 11"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "13 (2024)",
     "parsed": {
      "value": 13,
@@ -1926,30 +1926,30 @@
      "value": 2
     }
    },
-   "very small": {
+   "very_small": {
     "text": "11",
     "parsed": {
      "value": 11
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "5",
     "parsed": {
      "value": 5
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Andoany, Antsiranana, Antsohim Bondrona, Iharana, Mahajanga, Maintirano, Manakara, Mananjary, Maroantsetra, Morondava, Toamasina, Tolanaro, Toliara"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Madagascar Armed Forces (aka Armed forces of the Republic of Madagascar); Malagasy Army, Naval Forces (or National Navy), Air Force; Malagasy National Gendarmerie (2025)",
    "note": "note: the National Gendarmerie is under the Ministry of Defense but separate from the PAF and is responsible for maintaining law and order in rural areas at the village level, protecting government facilities, and operating a maritime police contingent; the National Police under the Ministry of Security is responsible for maintaining law and order in urban areas"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.7% of GDP (2024 est.)",
     "parsed": {
      "value": 0.7,
@@ -1957,7 +1957,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.7% of GDP (2023 est.)",
     "parsed": {
      "value": 0.7,
@@ -1965,7 +1965,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.7% of GDP (2022 est.)",
     "parsed": {
      "value": 0.7,
@@ -1973,7 +1973,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "0.7% of GDP (2021 est.)",
     "parsed": {
      "value": 0.7,
@@ -1981,7 +1981,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "0.7% of GDP (2020 est.)",
     "parsed": {
      "value": 0.7,
@@ -1990,25 +1990,25 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "estimated 13,000 Armed Forces; estimated 10,000 Gendarmerie (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military's inventory consists mostly of older or secondhand armaments originating from countries such as France, South Africa, the former Soviet Union, the UAE, the UK, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 years of age for voluntary military service for men and women; service obligation 18 months; conscription available in times of national emergency or war (2025)",
    "parsed": {
     "value": 18,
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the military’s responsibilities include ensuring sovereignty and territorial integrity and protecting Madagascar’s maritime domain, particularly against piracy, drug trafficking, and smuggling; it also assists the Gendarmerie with maintaining law and order in rural areas, largely in areas affected by banditry, cattle rustling, and criminal groups; the military has a history of influence in domestic politics and seized control of the government in October 2025; security relationships have included France, India, and Russia; Madagascar's small Navy has traditionally looked to India for assistance with maritime security (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "1,256 (2024 est.)",
     "parsed": {
@@ -2016,7 +2016,7 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "9,868 (2024 est.)",
     "parsed": {
      "value": 9868,

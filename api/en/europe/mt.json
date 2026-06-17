@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "With a civilization that dates back thousands of years, Malta boasts some of the oldest megalithic sites in the world. Situated in the center of the Mediterranean, Malta’s islands have long served as a strategic military asset, with the islands at various times falling under the control of the Phoenicians, Carthaginians, Greeks, Romans, Byzantines, Moors, Normans, Sicilians, Spanish, Knights of St. John, and French. Most recently a British colony (since 1814), Malta gained its independence in 1964 and declared itself a republic 10 years later. While under British rule, the island staunchly supported the UK through both world wars. Since the mid-1980s, the island has transformed itself into a freight transshipment point, a financial center, and a tourist destination, as its key industries moved toward more service-oriented activities. Malta became an EU member in 2004 and joined the eurozone in 2008."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southern Europe, islands in the Mediterranean Sea, south of Sicily (Italy)"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "35 50 N, 14 35 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "316 sq km",
     "parsed": {
      "value": 316,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly less than twice the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,36 +49,36 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "196.8 km (excludes 56 km for the island of Gozo)",
    "parsed": {
     "value": 196.8,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200-m depth or to the depth of exploitation",
     "parsed": {
      "value": 200,
      "unit": "-m depth or to the depth of exploitation"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "25 nm",
     "parsed": {
      "value": 25,
@@ -86,25 +86,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "Mediterranean; mild, rainy winters; hot, dry summers"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly low, rocky, flat to dissected plains; many coastal cliffs"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Ta'Dmejrek on Dingli Cliffs 253 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Mediterranean Sea 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "limestone, salt, arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "25.9% (2023 est.)",
     "parsed": {
      "value": 25.9,
@@ -112,13 +112,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 22.8% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 3.2% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2022 est.)"
    },
    "forest": {
@@ -138,7 +138,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "39 sq km (2022)",
    "parsed": {
     "value": 39,
@@ -146,18 +146,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population lives on the eastern half of Malta, the largest of the three inhabited islands"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "occasional droughts"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "the country is an archipelago, with only the three largest islands (Malta, Ghawdex or Gozo, and Kemmuna or Comino) inhabited; numerous bays provide good harbors"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "521,828 (2025 est.)",
     "parsed": {
@@ -178,7 +178,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Maltese (singular and plural)"
    },
@@ -186,31 +186,31 @@
     "text": "Maltese"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Maltese (descendants of ancient Carthaginians and Phoenicians with strong elements of Italian and other Mediterranean stock)"
   },
-  "Languages": {
+  "languages": {
    "text": "Maltese (official) 90.1%, English (official) 6%, multilingual 3%, other 0.9% (2005 est.)"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic (official) more than 90% (2006 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "14.5% (male 35,034/female 33,181)",
     "parsed": {
      "value": 14.5,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "62.4% (male 151,836/female 141,248)",
     "parsed": {
      "value": 62.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "23.1% (2024 est.) (male 50,153/female 58,278)",
     "parsed": {
      "value": 23.1,
@@ -219,29 +219,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "54.1 (2025 est.)",
     "parsed": {
      "value": 54.1,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "21.2 (2025 est.)",
     "parsed": {
      "value": 21.2,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "32.9 (2025 est.)",
     "parsed": {
      "value": 32.9,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "3 (2025 est.)",
     "parsed": {
      "value": 3,
@@ -249,7 +249,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "42.1 years (2025 est.)",
     "parsed": {
@@ -273,7 +273,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.65% (2025 est.)",
    "parsed": {
     "value": 0.65,
@@ -281,7 +281,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "7.67 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.67,
@@ -289,7 +289,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "8.65 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 8.65,
@@ -297,7 +297,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "7.5 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.5,
@@ -305,11 +305,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population lives on the eastern half of Malta, the largest of the three inhabited islands"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "94.9% of total population (2023)",
     "parsed": {
      "value": 94.9,
@@ -317,7 +317,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.28% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.28,
@@ -325,7 +325,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "213,000 VALLETTA (capital) (2018)",
    "parsed": {
     "value": 213000,
@@ -333,36 +333,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.07 male(s)/female",
     "parsed": {
      "value": 1.07,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.86 male(s)/female",
     "parsed": {
      "value": 0.86,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.02 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.02,
@@ -371,7 +371,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "29.3 years (2020 est.)",
    "note": "note: data refers to the average of the different childbearing ages of first-order births",
    "parsed": {
@@ -380,7 +380,7 @@
     "year": 2020
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "8 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 8,
@@ -388,7 +388,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "4.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -412,8 +412,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "83.6 years (2024 est.)",
     "parsed": {
      "value": 83.6,
@@ -436,7 +436,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.18 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.18,
@@ -444,35 +444,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.57 (2025 est.)",
    "parsed": {
     "value": 0.57,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "10.6% of GDP (2021)",
     "parsed": {
      "value": 10.6,
@@ -480,7 +480,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "16.2% of national budget (2022 est.)",
     "parsed": {
      "value": 16.2,
@@ -489,7 +489,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "7.86 physicians/1,000 population (2022)",
    "parsed": {
     "value": 7.86,
@@ -497,7 +497,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "4.4 beds/1,000 population (2020 est.)",
    "parsed": {
     "value": 4.4,
@@ -505,27 +505,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "28.9% (2016)",
    "parsed": {
     "value": 28.9,
@@ -533,7 +533,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "8.07 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -566,7 +566,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.42 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.42,
@@ -575,7 +575,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "22.1% (2025 est.)",
     "parsed": {
@@ -601,7 +601,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "0.7% (2022 est.)",
    "parsed": {
     "value": 0.7,
@@ -609,7 +609,7 @@
     "year": 2022
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "52% (2021 est.)",
    "parsed": {
     "value": 52,
@@ -617,8 +617,8 @@
     "year": 2021
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.7% of GDP (2022 est.)",
     "parsed": {
      "value": 4.7,
@@ -626,7 +626,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "12.5% national budget (2022 est.)",
     "parsed": {
      "value": 12.5,
@@ -635,7 +635,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "16 years (2023 est.)",
     "parsed": {
@@ -662,23 +662,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "limited natural freshwater resources; deforestation; wildlife preservation"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Air Pollution, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "Mediterranean; mild, rainy winters; hot, dry summers"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "25.9% (2023 est.)",
     "parsed": {
      "value": 25.9,
@@ -686,13 +686,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 22.8% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 3.2% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2022 est.)"
    },
    "forest": {
@@ -712,8 +712,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "94.9% of total population (2023)",
     "parsed": {
      "value": 94.9,
@@ -721,7 +721,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.28% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.28,
@@ -729,8 +729,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "8.965 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 8965000,
@@ -738,7 +738,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "8.113 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 8113000,
@@ -746,7 +746,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "852,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 852000,
@@ -755,7 +755,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "13.1 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 13.1,
@@ -763,8 +763,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "348,800 tons (2024 est.)",
     "parsed": {
      "value": 348800,
@@ -772,7 +772,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "10.5% (2022 est.)",
     "parsed": {
      "value": 10.5,
@@ -781,7 +781,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "39.497 million cubic meters (2022)",
     "parsed": {
@@ -807,7 +807,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "50.5 million cubic meters (2022 est.)",
    "parsed": {
     "value": 50500000,
@@ -816,76 +816,76 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Malta"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Malta"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Repubblika ta' Malta"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Malta"
    },
    "etymology": {
     "text": "the origin is unclear; the name may come from the ancient term mel, meaning \"high\" and probably referring to the island's rocks; the ancient Greeks called the island \"Melite,\" possibly from the Greek word meli, meaning \"honey\" and referring to the island's honey production"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Valletta"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "35 53 N, 14 30 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
     "text": "named in honor of Jean Parizot de la VALETTE, the Grand Master of the Order of Saint John (crusader knights), who founded the city in 1566"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "68 localities (Il-lokalita); Attard, Balzan, Birgu, Birkirkara, Birzebbuga, Bormla, Dingli, Fgura, Floriana, Fontana, Ghajnsielem, Gharb, Gharghur, Ghasri, Ghaxaq, Gudja, Gzira, Hamrun, Iklin, Imdina, Imgarr, Imqabba, Imsida, Imtarfa, Isla, Kalkara, Kercem, Kirkop, Lija, Luqa, Marsa, Marsaskala, Marsaxlokk, Mellieha, Mosta, Munxar, Nadur, Naxxar, Paola, Pembroke, Pieta, Qala, Qormi, Qrendi, Rabat, Rabat (Ghawdex), Safi, San Giljan/Saint Julian, San Gwann/Saint John, San Lawrenz/Saint Lawrence, Sannat, San Pawl il-Bahar/Saint Paul's Bay, Santa Lucija/Saint Lucia, Santa Venera/Saint Venera, Siggiewi, Sliema, Swieqi, Tarxien, Ta' Xbiex, Valletta, Xaghra, Xewkija, Xghajra, Zabbar, Zebbug, Zebbug (Ghawdex), Zejtun, Zurrieq",
    "parsed": {
     "value": 68,
     "unit": "localities"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of English common law and civil law based on the Roman and Napoleonic civil codes; subject to European Union law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "many previous; latest adopted 21 September 1964"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposals (Acts of Parliament) require at least two-thirds majority vote by the House of Representatives; passage of Acts requires majority vote by referendum, followed by final majority vote by the House and assent of the president of the republic"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Malta"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -893,103 +893,103 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age (16 in local council elections); universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Myriam Spiteri DEBONO (since 4 April 2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Robert ABELA (since 13 January 2020)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president on the advice of the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president indirectly elected by the House of Representatives for a single 5-year term; following legislative elections, the president usually appoints the leader of the majority party or majority coalition as prime minister for a 5-year term; deputy prime minister appointed by the president on the advice of the prime minister"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "27 March 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024:  Myriam Spiteri DEBONO (PL) elected president; House of Representatives vote - unanimous\n\n2019: George VELLA (PL) elected president; House of Representatives vote - unanimous",
     "parsed": {
      "value": 2024,
      "unit": ":  Myriam Spiteri DEBONO"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "by March 2029"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "House of Representatives (Il-Kamra Tad-Deputati)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "65 (all directly elected)",
     "parsed": {
      "value": 65
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/26/2022",
     "parsed": {
      "value": 3,
      "unit": "/26/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Labour Party (LP) (44); Nationalist Party (PN) (35)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "29.1%",
     "parsed": {
      "value": 29.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "March 2027"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Court of Appeal (consists of either 1 or 3 judges); Constitutional Court (consists of 3 judges); Court of Criminal Appeal (consists of either 1 or 3 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Court of Appeal and Constitutional Court judges appointed by the president, usually on the advice of the prime minister; judges of both courts serve until age 65"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Civil Court (divided into the General Jurisdiction Section, Family Section, and Voluntary Section); Criminal Court; Court of Magistrates; Gozo Courts (for the islands of Gozo and Comino)"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "AD+PD or ADPD (formed from the merger of Democratic Alternative or AD and Democratic Party (Partit Demokratiku) or PD)\nLabor Party (Partit Laburista) or PL \nNationalist Party (Partit Nazzjonalista) or PN"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Godfrey C. XUEREB (since 19 April 2023)"
    },
    "chancery": {
@@ -1002,21 +1002,21 @@
    "telephone": {
     "text": "[1] (771) 213-4050"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 530-9753​"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "maltaembassy.washington@gov.mt\n\nThe Embassy (gov.mt)"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Somers FARKAS (since 26 November 2025)"
    },
    "embassy": {
     "text": "Ta' Qali National Park, Attard, ATD 4000"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "5800 Valletta Place, Washington DC  20521-5800",
     "parsed": {
      "value": 5800,
@@ -1026,60 +1026,60 @@
    "telephone": {
     "text": "[356] 2561-4000"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ACSMalta@state.gov\n\nhttps://mt.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "Australia Group, C, CD, CE, EAPC, EBRD, ECB, EIB, EMU, EU, FAO, IAEA, IBRD, ICAO, ICC (NGOs), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, NATO (partner), NSG, OAS (observer), OPCW, OSCE, PCA, PFP, Schengen Convention, UN, UNCTAD, UNESCO, UNIDO, Union Latina (observer), UNWTO, UPU, Wassenaar Arrangement, WCO, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "21 September 1964 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 21 September (1964); Republic Day, 13 December (1974)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two equal vertical bands of white (left side) and red; in the upper-left corner is the George Cross, edged in red\n\nhistory: according to legend, the colors come from the red-and-white checkered banner of Count Roger of Sicily, who removed a bicolored corner and granted it to Malta in 1091, but the colors more likely come from the Knights of Saint John, who ruled Malta from 1530 to 1798; in 1942, Britain's King George VI awarded the George Cross to the islanders for their exceptional bravery and gallantry in World War II, and the George Cross bordered in red was added to the flag after independence in 1964"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Maltese eight-pointed cross"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "Adopted in 1988, Malta’s coat of arms has a shield displaying the national flag, with olive and palm branches on each side symbolizing peace. On top of the shield is a golden crown in the shape of a fortification with five turrets, representing Malta's forts. The white ribbon below the shield displays the name Repubblika ta' Malta (Republic of Malta)."
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"L-Innu Malti\" (The Hymn of Malta)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Dun Karm PSAILA/Robert SAMMUT"
    },
    "history": {
     "text": "adopted 1945; written in the form of a prayer to bind together the political parties and the country"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "3 (all cultural)",
     "parsed": {
      "value": 3
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "City of Valletta; Ħal Saflieni Hypogeum; Megalithic Temples of Malta"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, EU-member European economy; diversified portfolio; euro user; dependent on food and energy imports; strong tourism, trade, and manufacturing sectors; high North African immigration; large welfare system; educated workforce"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$34.731 billion (2024 est.)",
     "parsed": {
      "value": 34731000000,
@@ -1087,7 +1087,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$32.774 billion (2023 est.)",
     "parsed": {
      "value": 32774000000,
@@ -1095,7 +1095,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$30.689 billion (2022 est.)",
     "parsed": {
      "value": 30689000000,
@@ -1105,8 +1105,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "6% (2024 est.)",
     "parsed": {
      "value": 6,
@@ -1114,7 +1114,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "6.8% (2023 est.)",
     "parsed": {
      "value": 6.8,
@@ -1122,7 +1122,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "4.3% (2022 est.)",
     "parsed": {
      "value": 4.3,
@@ -1132,8 +1132,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$60,500 (2024 est.)",
     "parsed": {
      "value": 60500,
@@ -1141,7 +1141,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$59,300 (2023 est.)",
     "parsed": {
      "value": 59300,
@@ -1149,7 +1149,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$57,800 (2022 est.)",
     "parsed": {
      "value": 57800,
@@ -1159,7 +1159,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$24.322 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1168,8 +1168,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "1.7% (2024 est.)",
     "parsed": {
      "value": 1.7,
@@ -1177,7 +1177,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "5.1% (2023 est.)",
     "parsed": {
      "value": 5.1,
@@ -1185,7 +1185,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "6.2% (2022 est.)",
     "parsed": {
      "value": 6.2,
@@ -1195,7 +1195,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "0.2% (2024 est.)",
     "parsed": {
@@ -1222,8 +1222,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "46.6% (2024 est.)",
     "parsed": {
      "value": 46.6,
@@ -1231,7 +1231,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "17.2% (2024 est.)",
     "parsed": {
      "value": 17.2,
@@ -1239,7 +1239,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "17.9% (2024 est.)",
     "parsed": {
      "value": 17.9,
@@ -1247,7 +1247,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.9% (2024 est.)",
     "parsed": {
      "value": 0.9,
@@ -1255,7 +1255,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "123.5% (2024 est.)",
     "parsed": {
      "value": 123.5,
@@ -1263,7 +1263,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-106.1% (2024 est.)",
     "parsed": {
      "value": -106.1,
@@ -1273,14 +1273,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "milk, tomatoes, onions, potatoes, chicken, cauliflower/broccoli, cabbages, pork, pumpkins/squash, watermelons (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, electronics, ship building and repair, construction, food and beverages, pharmaceuticals, footwear, clothing, tobacco, aviation services, financial services, information technology services"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "5.6% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1289,7 +1289,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "318,200 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1297,8 +1297,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "2.8% (2024 est.)",
     "parsed": {
      "value": 2.8,
@@ -1306,7 +1306,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "3.2% (2023 est.)",
     "parsed": {
      "value": 3.2,
@@ -1314,7 +1314,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3% (2022 est.)",
     "parsed": {
      "value": 3,
@@ -1324,7 +1324,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "7.8% (2024 est.)",
     "parsed": {
@@ -1351,7 +1351,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "16.7% (2021 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1360,8 +1360,8 @@
     "year": 2021
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2022": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
     "text": "34.6 (2022 est.)",
     "parsed": {
      "value": 34.6,
@@ -1370,8 +1370,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.7% (2022 est.)",
     "parsed": {
      "value": 2.7,
@@ -1379,7 +1379,7 @@
      "year": 2022
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "27.7% (2022 est.)",
     "parsed": {
      "value": 27.7,
@@ -1389,8 +1389,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "0.1% of GDP (2024 est.)",
     "parsed": {
      "value": 0.1,
@@ -1398,7 +1398,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "0.1% of GDP (2023 est.)",
     "parsed": {
      "value": 0.1,
@@ -1406,7 +1406,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.1% of GDP (2022 est.)",
     "parsed": {
      "value": 0.1,
@@ -1416,7 +1416,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$6.95 billion (2023 est.)",
     "parsed": {
@@ -1435,8 +1435,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2017": {
+  "public_debt": {
+   "public_debt_2017": {
     "text": "50.7% of GDP (2017 est.)",
     "parsed": {
      "value": 50.7,
@@ -1446,7 +1446,7 @@
    },
    "note": "note: Malta reports public debt at nominal value outstanding at the end of the year, according to guidelines set out in the Maastricht Treaty for general government gross debt; the data include the following categories of government liabilities (as defined in ESA95): currency and deposits (AF.2), securities other than shares excluding financial derivatives (AF.3, excluding AF.34), and loans (AF.4); general government comprises the central, state, and local governments, and social security funds"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "21.9% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1455,8 +1455,8 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$1.383 billion (2024 est.)",
     "parsed": {
      "value": 1383000000,
@@ -1464,7 +1464,7 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$1.425 billion (2023 est.)",
     "parsed": {
      "value": 1425000000,
@@ -1472,13 +1472,13 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$167.611 million (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$29.245 billion (2024 est.)",
     "parsed": {
      "value": 29245000000,
@@ -1486,7 +1486,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$26.647 billion (2023 est.)",
     "parsed": {
      "value": 26647000000,
@@ -1494,7 +1494,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$23.566 billion (2022 est.)",
     "parsed": {
      "value": 23566000000,
@@ -1504,16 +1504,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Nigeria 28%, Germany 10%, China 6%, Singapore 5%, Hong Kong 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "refined petroleum, integrated circuits, packaged medicine, ships, postage stamps/documents (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$24.505 billion (2024 est.)",
     "parsed": {
      "value": 24505000000,
@@ -1521,7 +1521,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$22.637 billion (2023 est.)",
     "parsed": {
      "value": 22637000000,
@@ -1529,7 +1529,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$21.406 billion (2022 est.)",
     "parsed": {
      "value": 21406000000,
@@ -1539,16 +1539,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Italy 18%, China 10%, Germany 8%, France 7%, Turkey 7% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "ships, refined petroleum, integrated circuits, aircraft, packaged medicine (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$1.418 billion (2024 est.)",
     "parsed": {
      "value": 1418000000,
@@ -1556,7 +1556,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$1.223 billion (2023 est.)",
     "parsed": {
      "value": 1223000000,
@@ -1564,7 +1564,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$1.199 billion (2022 est.)",
     "parsed": {
      "value": 1199000000,
@@ -1574,39 +1574,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "euros (EUR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.924 (2024 est.)",
     "parsed": {
      "value": 0.924,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.925 (2023 est.)",
     "parsed": {
      "value": 0.925,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.95 (2022 est.)",
     "parsed": {
      "value": 0.95,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.845 (2021 est.)",
     "parsed": {
      "value": 0.845,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.876 (2020 est.)",
     "parsed": {
      "value": 0.876,
@@ -1615,9 +1615,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1626,8 +1626,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "829,000 kW (2023 est.)",
     "parsed": {
      "value": 829000,
@@ -1659,7 +1659,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "199.086 million kWh (2023 est.)",
     "parsed": {
      "value": 199086000,
@@ -1668,8 +1668,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "86.4% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 86.4,
@@ -1685,7 +1685,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.4% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.4,
@@ -1694,7 +1694,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "8.4 metric tons (2021 est.)",
     "parsed": {
@@ -1712,8 +1712,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "50,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 50000,
@@ -1722,7 +1722,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "consumption": {
     "text": "444.715 million cubic meters (2023 est.)",
     "parsed": {
@@ -1740,8 +1740,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "234.698 million Btu/person (2023 est.)",
     "parsed": {
      "value": 234698000,
@@ -1751,16 +1751,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "259,000 (2023 est.)",
     "parsed": {
      "value": 259000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "49 (2023 est.)",
     "parsed": {
      "value": 49,
@@ -1768,15 +1768,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "767,000 (2024 est.)",
     "parsed": {
      "value": 767000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "142 (2024 est.)",
     "parsed": {
      "value": 142,
@@ -1784,7 +1784,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "2 publicly owned TV stations, Television Malta and an educational channel; several privately owned national television stations, 2 of which are owned by political parties; Italian and British broadcast programs are available; multi-channel cable and satellite TV services are available; publicly owned radio broadcaster operates 3 stations; roughly 20 commercial radio stations (2019)",
    "parsed": {
     "value": 2,
@@ -1792,11 +1792,11 @@
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".mt"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "92% (2023 est.)",
     "parsed": {
      "value": 92,
@@ -1805,7 +1805,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "236,000 (2023 est.)",
     "parsed": {
@@ -1813,7 +1813,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "44 (2023 est.)",
     "parsed": {
      "value": 44,
@@ -1822,29 +1822,29 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "9H",
    "parsed": {
     "value": 9,
     "unit": "H"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "1,957 (2023)",
     "parsed": {
@@ -1852,12 +1852,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 490, container ship 348, general cargo 152, oil tanker 354, other 613"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "2 (2024)",
     "parsed": {
      "value": 2,
@@ -1882,30 +1882,30 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Marsaxlokk, Valletta Harbors"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "the Armed Forces of Malta (AFM): Land Component (combat, combat support, and combat service support divided into three regiments), Maritime Squadron, Air Wing; Volunteer Reserve Force (2025)",
    "note": "note: the Malta Police Force maintains internal security; both the Police and the AFM report to the Ministry of Home Affairs, National Security, and Law Enforcement"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.5% of GDP (2024 est.)",
     "parsed": {
      "value": 0.5,
@@ -1913,7 +1913,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.5% of GDP (2023 est.)",
     "parsed": {
      "value": 0.5,
@@ -1921,7 +1921,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.7% of GDP (2022 est.)",
     "parsed": {
      "value": 0.7,
@@ -1929,7 +1929,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "0.5% of GDP (2021 est.)",
     "parsed": {
      "value": 0.5,
@@ -1937,7 +1937,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "0.6% of GDP (2020 est.)",
     "parsed": {
      "value": 0.6,
@@ -1946,25 +1946,25 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 2,000 active Armed Forces of Malta (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military has a small inventory of armaments from a mix of European countries, particularly Italy, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-30 years of age for men and women for voluntary military service; no conscription (2026)",
    "parsed": {
     "value": 18,
     "year": 2026
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Armed Forces of Malta (AFM) are responsible for external security but also have some domestic security responsibilities; the AFM’s primary roles include maintaining the country’s sovereignty and territorial integrity, monitoring and policing its territorial waters, participating in overseas peacekeeping and stability operations, and providing search and rescue and explosive ordnance disposal capabilities; secondary missions include assisting civil authorities during emergencies, supporting the police and other security services, and providing ceremonial and other public support duties\n\nMalta maintains a security policy of neutrality but contributes to EU, Organization for the Security and Cooperation (OSCE), and UN military missions and joined NATO’s Partnership for Peace program in 1995 (suspended in 1996, but reactivated in 2008); it also participates in various bilateral and multinational military exercises; Malta cooperates closely with Italy on defense matters; in 1973, Italy established a military mission in Malta to provide advice, training, and search and rescue assistance (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "9,284 (2024 est.)",
     "parsed": {
@@ -1972,7 +1972,7 @@
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "171 (2024 est.)",
     "parsed": {
      "value": 171,

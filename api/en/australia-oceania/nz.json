@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Polynesians settled New Zealand between the late 1200s and the mid-1300s. They called the land Aotearoa, which legend holds is the name of the canoe that Kupe, the first Polynesian in New Zealand, used to sail to the country; the name Aotearoa is now in widespread use as the local Maori name for the country. By the 1500s, competition for land and resources led to intermittent fighting between different Maori tribes as large game became extinct. Dutch explorer Abel TASMAN was the first European to see the islands in 1642 but left after an encounter with local Maori. British sea captain James COOK arrived in 1769, followed by whalers, sealers, and traders. The UK only nominally claimed New Zealand and included it as part of New South Wales in Australia. Concerns about increasing lawlessness led the UK to appoint its first British Resident in New Zealand in 1832, although the position had few legal powers. In 1835, some Maori tribes from the North Island declared independence. Fearing an impending French settlement and takeover, the majority of Maori chiefs signed the Treaty of Waitangi with the British in 1840. Land tenure issues stemming from the treaty are still being actively negotiated in New Zealand.\n\nThe UK declared New Zealand a separate colony in 1841 and granted limited self-government in 1852. Different traditions of authority and land use led to a series of wars between Europeans and various Maori tribes from the 1840s to the 1870s. Along with disease, these conflicts halved the Maori population. In the 1890s, New Zealand initially expressed interest in joining independence talks with Australia but ultimately opted against it and changed its status to an independent dominion in 1907. New Zealand provided more than 100,000 troops during each World War, many of whom fought as part of the Australia and New Zealand Army Corps (ANZAC). New Zealand reaffirmed its independence in 1947 and signed the Australia, New Zealand, and US (ANZUS) Treaty in 1951. \n\nBeginning in 1984, New Zealand began to adopt nuclear-free policies, contributing to a dispute with the US over naval ship visits that led the US to suspend its defense obligations to New Zealand in 1986, but bilateral relations and military ties have been revitalized since the 2010s with new security agreements. A key challenge for Auckland that has emerged over the past decade is balancing concerns over China’s growing influence in the Pacific region with its role as New Zealand's largest export destination. New Zealand has close ties with Australia based to a large extent on the two nations’ common origins as British colonies and their shared military history."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Oceania, islands in the South Pacific Ocean, southeast of Australia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "41 00 S, 174 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Oceania"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "268,838 sq km",
     "parsed": {
      "value": 268838,
@@ -38,10 +38,10 @@
    },
    "note": "note: includes Antipodes Islands, Auckland Islands, Bounty Islands, Campbell Island, Chatham Islands, and Kermadec Islands"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "almost twice the size of North Carolina; about the size of Colorado"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -50,56 +50,56 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "15,134 km",
    "parsed": {
     "value": 15134,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to the edge of the continental margin",
     "parsed": {
      "value": 200
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate with sharp regional contrasts"
   },
-  "Terrain": {
+  "terrain": {
    "text": "predominately mountainous with large coastal plains"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Aoraki/Mount Cook 3,724 m; note - the mountain's height was 3,764 m until 14 December 1991 when it lost about 10 m in an avalanche of rock and ice; erosion of the ice cap since then has brought the height down another 30 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Pacific Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "388 m",
     "parsed": {
      "value": 388,
@@ -107,11 +107,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "natural gas, iron ore, sand, coal, timber, hydropower, gold, limestone"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "36.9% (2023 est.)",
     "parsed": {
      "value": 36.9,
@@ -119,13 +119,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 2% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 34.6% (2023 est.)"
    },
    "forest": {
@@ -145,7 +145,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "7,000 sq km (2014)",
    "parsed": {
     "value": 7000,
@@ -153,23 +153,23 @@
     "year": 2014
    }
   },
-  "Major lakes (area sq km)": {
-   "fresh water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
     "text": "Lake Taupo - 610 sq km"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "over three quarters of New Zealanders, including the Maori, live on the North Island, primarily in urban areas"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "earthquakes are common, though usually not severe; volcanic activity \n\nvolcanism: significant volcanism on North Island; Ruapehu (2,797 m) has a history of large eruptions in the past century; Taranaki has the potential to produce dangerous avalanches and lahars; other historically active volcanoes include Okataina, Raoul Island, Tongariro, and White Island; see note 2 under \"Geography - note\""
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "note 1: consists of two main islands and a number of smaller islands; South Island, the larger main island, is the 12th-largest island in the world and is divided along its length by the Southern Alps; North Island is the 14th-largest island in the world and is not as mountainous, but it is marked by volcanism \n\nnote 2: New Zealand lies along the Ring of Fire, which is a belt bordering the Pacific Ocean that contains about 75% of the world's volcanoes and up to 90% of the world's earthquakes\n\nnote 3: almost 90% of the population lives in cities and over three-quarters on North Island; Wellington is the southernmost national capital in the world"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "5,161,211 (2024 est.)",
     "parsed": {
@@ -190,7 +190,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "New Zealander(s)"
    },
@@ -198,34 +198,34 @@
     "text": "New Zealand"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "European 64.1%, Maori 16.5%, Chinese 4.9%, Indian 4.7%, Samoan 3.9%, Tongan 1.8%, Cook Islands Maori 1.7%, English 1.5%, Filipino 1.5%, New Zealander 1%, other 13.7% (2018 est.)",
    "note": "note: based on the 2018 census of the usually resident population; percentages add up to more than 100% because respondents were able to identify more than one ethnic group"
   },
-  "Languages": {
+  "languages": {
    "text": "English (de facto official) 95.4%, Maori (de jure official) 4%, Samoan 2.2%, Northern Chinese 2%, Hindi 1.5%, French 1.2%, Yue 1.1%, New Zealand Sign Language (de jure official) 0.5%, other or not stated 17.2% (2018 est.)",
    "note": "note: shares sum to 124.1% due to multiple responses on the 2018 census"
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 37.3% (Catholic 10.1%, Anglican 6.8%, Presbyterian and Congregational 5.2%, Pentecostal 1.8%, Methodist 1.6%, Church of Jesus Christ 1.2%, other 10.7%), Hindu 2.7%, Maori 1.3%, Muslim, 1.3%, Buddhist 1.1%, other religion 1.6% (includes Judaism, Spiritualism and New Age religions, Baha'i, Asian religions other than Buddhism), no religion 48.6%, objected to answering 6.7% (2018 est.)",
    "note": "note: based on the 2018 census of the usually resident population; percentages add up to more than 100% because respondents were able to identify more than one religion"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "19% (male 503,120/female 475,490)",
     "parsed": {
      "value": 19,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "64.2% (male 1,674,407/female 1,638,276)",
     "parsed": {
      "value": 64.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "16.9% (2024 est.) (male 407,080/female 462,838)",
     "parsed": {
      "value": 16.9,
@@ -234,29 +234,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "55.8 (2024 est.)",
     "parsed": {
      "value": 55.8,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "29.5 (2024 est.)",
     "parsed": {
      "value": 29.5,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "26.3 (2024 est.)",
     "parsed": {
      "value": 26.3,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "3.8 (2024 est.)",
     "parsed": {
      "value": 3.8,
@@ -264,7 +264,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "38.1 years (2025 est.)",
     "parsed": {
@@ -288,7 +288,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.83% (2025 est.)",
    "parsed": {
     "value": 0.83,
@@ -296,7 +296,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "12.4 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 12.4,
@@ -304,7 +304,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.93 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.93,
@@ -312,7 +312,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "2.83 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 2.83,
@@ -320,11 +320,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "over three quarters of New Zealanders, including the Maori, live on the North Island, primarily in urban areas"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "87% of total population (2023)",
     "parsed": {
      "value": 87,
@@ -332,7 +332,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.92% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.92,
@@ -340,7 +340,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "1.673 million Auckland, 422,000 WELLINGTON (capital) (2023)",
    "parsed": {
     "value": 1673000,
@@ -348,36 +348,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.88 male(s)/female",
     "parsed": {
      "value": 0.88,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1,
@@ -386,14 +386,14 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "27.8 years",
    "parsed": {
     "value": 27.8,
     "unit": "years"
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "7 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 7,
@@ -401,7 +401,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "3.3 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -425,8 +425,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "82.9 years (2024 est.)",
     "parsed": {
      "value": 82.9,
@@ -449,7 +449,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.84 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.84,
@@ -457,35 +457,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.9 (2025 est.)",
    "parsed": {
     "value": 0.9,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "10% of GDP (2021)",
     "parsed": {
      "value": 10,
@@ -493,7 +493,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "19.8% of national budget (2022 est.)",
     "parsed": {
      "value": 19.8,
@@ -502,7 +502,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "3.61 physicians/1,000 population (2022)",
    "parsed": {
     "value": 3.61,
@@ -510,7 +510,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2.7 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 2.7,
@@ -518,27 +518,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "30.8% (2016)",
    "parsed": {
     "value": 30.8,
@@ -546,7 +546,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "9.17 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -579,7 +579,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "1.26 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 1.26,
@@ -588,7 +588,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "10% (2025 est.)",
     "parsed": {
@@ -614,7 +614,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "57.7% (2018 est.)",
    "parsed": {
     "value": 57.7,
@@ -622,8 +622,8 @@
     "year": 2018
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.3% of GDP (2023 est.)",
     "parsed": {
      "value": 5.3,
@@ -631,7 +631,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "12.7% national budget (2023 est.)",
     "parsed": {
      "value": 12.7,
@@ -640,7 +640,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "19 years (2023 est.)",
     "parsed": {
@@ -667,23 +667,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "water quality and availability; rapid urbanization; deforestation; soil erosion and degradation; native flora and fauna hard-hit by invasive species"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Antarctic-Environmental Protection, Antarctic-Marine Living Resources, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Antarctic Seals, Marine Life Conservation"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate with sharp regional contrasts"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "36.9% (2023 est.)",
     "parsed": {
      "value": 36.9,
@@ -691,13 +691,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 2% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 34.6% (2023 est.)"
    },
    "forest": {
@@ -717,8 +717,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "87% of total population (2023)",
     "parsed": {
      "value": 87,
@@ -726,7 +726,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.92% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.92,
@@ -734,8 +734,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "33.506 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 33506000,
@@ -743,7 +743,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "4.24 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 4240000,
@@ -751,7 +751,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "21.836 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 21836000,
@@ -759,7 +759,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "7.43 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 7430000,
@@ -768,7 +768,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "8.7 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 8.7,
@@ -776,7 +776,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "95.4 kt (2022-2024 est.)",
     "parsed": {
@@ -806,8 +806,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "3.405 million tons (2024 est.)",
     "parsed": {
      "value": 3405000,
@@ -815,7 +815,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "22% (2022 est.)",
     "parsed": {
      "value": 22,
@@ -824,7 +824,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "547 million cubic meters (2022)",
     "parsed": {
@@ -850,7 +850,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "327 billion cubic meters (2022)",
    "parsed": {
     "value": 327000000000,
@@ -859,12 +859,12 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "New Zealand"
    },
    "former": {
@@ -877,64 +877,64 @@
     "text": "the name is an anglicized form of the Dutch name Nieuw Zeeland, or \"New Sea Land,\" which was first used in 1643 in honor of the Dutch province of Zeeland"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Wellington"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "41 18 S, 174 47 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+12 (17 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in September; ends first Sunday in April"
    },
-   "time zone note": {
+   "time_zone_note": {
     "text": "New Zealand has two time zones: New Zealand standard time (UTC+12) and Chatham Islands time (45 minutes in advance of New Zealand standard time; UTC+12:45)"
    },
    "etymology": {
     "text": "named in 1840 after Arthur WELLESLEY, the first Duke of Wellington, who was famous for his victory at Waterloo in 1815 and was a benefactor of the New Zealand Company that settled North Island"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "16 regions and 1 territory*; Auckland, Bay of Plenty, Canterbury, Chatham Islands*, Gisborne, Hawke's Bay, Manawatu-Wanganui, Marlborough, Nelson, Northland, Otago, Southland, Taranaki, Tasman, Waikato, Wellington, West Coast",
    "parsed": {
     "value": 16,
     "unit": "regions and 1 territory*"
    }
   },
-  "Dependent areas": {
+  "dependent_areas": {
    "text": "Tokelau (1)"
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law system, based on English model, with special legislation and land courts for the Maori"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "New Zealand has no single constitution document; the Constitution Act 1986, effective 1 January 1987, includes only part of the uncodified constitution; others include a collection of statutes or \"acts of Parliament,\" the Treaty of Waitangi, Orders in Council, letters patent, court decisions, and unwritten conventions"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed as bill by Parliament or by referendum called either by the government or by citizens; passage of a bill as an act normally requires two separate readings with committee reviews in between to make changes and corrections, a third reading approved by the House of Representatives membership or by the majority of votes in a referendum, and assent of the governor-general; passage of amendments to reserved constitutional provisions affecting the term of Parliament, electoral districts, and voting restrictions requires approval by 75% of the House membership or the majority of votes in a referendum"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of New Zealand"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "3 years",
     "parsed": {
      "value": 3,
@@ -942,90 +942,90 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Governor-General Dame Cindy KIRO (since 21 October 2021)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Christopher LUXON (since 27 November 2023)"
    },
    "cabinet": {
     "text": "Executive Council appointed by the governor-general on the recommendation of the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; governor-general appointed by the monarch on the advice of the prime minister; following legislative elections, the governor-general appoints the leader of the majority party or majority coalition as prime minister; deputy prime minister also appointed by the governor-general"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "House of Representatives"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "120 (all directly elected)",
     "parsed": {
      "value": 120
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "mixed system"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "3 years",
     "parsed": {
      "value": 3,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "10/14/2023",
     "parsed": {
      "value": 10,
      "unit": "/14/2023"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "National Party (49); Labour Party (34); Green Party (14); ACT New Zealand (11); New Zealand First (8); Te Pāti Māori (4); Others (2)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "45.1%",
     "parsed": {
      "value": 45.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "September 2026"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of 5 justices, including the chief justice)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices appointed by the governor-general upon the recommendation of the attorney- general; justices appointed until compulsory retirement at age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Appeal; High Court; tribunals and authorities; district courts; specialized courts for issues related to employment, environment, family, Maori lands, youth, military; tribunals"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "ACT New Zealand \nGreen Party \nNew Zealand First Party or NZ First \nLabor Party \nNational Party \nTe Pāti Māori"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Rosemary BANKS (since 17 June 2024)"
    },
    "chancery": {
@@ -1038,18 +1038,18 @@
    "telephone": {
     "text": "[1] (202) 328-4800"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 667-5277"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "wshinfo@mfat.govt.nz\n\nhttps://www.mfat.govt.nz/en/countries-and-regions/americas/united-states-of-america/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Honolulu, Los Angeles, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires David GEHRENBECK (since January 2025); note - also accredited to Samoa"
    },
    "embassy": {
@@ -1059,7 +1059,7 @@
      "unit": "Fitzherbert Terrace"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "4370 Auckland Place, Washington DC  20521-4370",
     "parsed": {
      "value": 4370,
@@ -1069,43 +1069,43 @@
    "telephone": {
     "text": "[64] (4) 462-6000"
    },
-   "FAX": {
+   "fax": {
     "text": "[64] (4) 499-0490"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "AucklandACS@state.gov\n\nhttps://nz.usembassy.gov/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Auckland"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB, ANZUS, APEC, ARF, ASEAN (dialogue partner), Australia Group, BIS, C, CD, CP, EAS, EBRD, FAO, FATF, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IEA, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, NSG, OECD, OPCW, Pacific Alliance (observer), Paris Club (associate), PCA, PIF, SICA (observer), Sparteca, SPC, UN, UNCTAD, UNESCO, UNHCR, UNIDO, UNMISS, UNOOSA, UNTSO, UPU, Wassenaar Arrangement, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "26 September 1907 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Waitangi Day, 6 February (1840); Anzac Day, 25 April (1915)",
    "note": "note: the Treaty of Waitangi established British sovereignty over New Zealand, and the second holiday commemorates the landing of the Australian and New Zealand Army Corps in Gallipoli, Turkey, during World War I"
   },
-  "Flag": {
+  "flag": {
    "text": "description: blue with the UK flag in the upper-left quadrant, with four five-pointed red stars edged in white centered in the right half of the flag\n\nmeaning: the stars represent the Southern Cross constellation"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Southern Cross constellation (four five-pointed stars), kiwi (bird), silver fern"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "black, white, red (ochre)"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "the first quarter of the shield shows four stars that represent the Southern Cross constellation and three ships that symbolize New Zealand's sea trade; in the second quarter, a fleece represents the sheep farming industry; the wheat sheaf in the third quarter represents the agricultural industry; the crossed hammers in the fourth quarter represent mining; the Māori chieftain holds a taiaha (a Māori war weapon) and a European woman holds the New Zealand flag; St. Edward's crown, shown above the shield, symbolizes the British monarch"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
@@ -1113,24 +1113,24 @@
    },
    "note": "note: New Zealand is one of only two countries that has two national anthems of equal status (Denmark is the other)"
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "3 (2 natural, 1 mixed)",
     "parsed": {
      "value": 3
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Te Wahipounamu – South West New Zealand (n); Tongariro National Park (m); New Zealand Sub-Antarctic Islands (n)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, globally integrated Pacific island economy; strong agriculture, manufacturing, and tourism sectors; reliant on Chinese market for exports; recovery trajectory following deep post-pandemic recession; challenges of fiscal deficits, below-average productivity, cost of living, and drop in net migration"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$257.117 billion (2024 est.)",
     "parsed": {
      "value": 257117000000.00003,
@@ -1138,7 +1138,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$257.443 billion (2023 est.)",
     "parsed": {
      "value": 257442999999.99997,
@@ -1146,7 +1146,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$253.903 billion (2022 est.)",
     "parsed": {
      "value": 253903000000,
@@ -1156,8 +1156,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "-0.1% (2024 est.)",
     "parsed": {
      "value": -0.1,
@@ -1165,7 +1165,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "1.4% (2023 est.)",
     "parsed": {
      "value": 1.4,
@@ -1173,7 +1173,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "3.5% (2022 est.)",
     "parsed": {
      "value": 3.5,
@@ -1183,8 +1183,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$48,200 (2024 est.)",
     "parsed": {
      "value": 48200,
@@ -1192,7 +1192,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$49,100 (2023 est.)",
     "parsed": {
      "value": 49100,
@@ -1200,7 +1200,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$49,600 (2022 est.)",
     "parsed": {
      "value": 49600,
@@ -1210,7 +1210,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$260.236 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1219,8 +1219,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2.9% (2024 est.)",
     "parsed": {
      "value": 2.9,
@@ -1228,7 +1228,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "5.7% (2023 est.)",
     "parsed": {
      "value": 5.7,
@@ -1236,7 +1236,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "7.2% (2022 est.)",
     "parsed": {
      "value": 7.2,
@@ -1246,7 +1246,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "4.6% (2022 est.)",
     "parsed": {
@@ -1273,8 +1273,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "57.5% (2022 est.)",
     "parsed": {
      "value": 57.5,
@@ -1282,7 +1282,7 @@
      "year": 2022
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "20.9% (2022 est.)",
     "parsed": {
      "value": 20.9,
@@ -1290,7 +1290,7 @@
      "year": 2022
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "25.4% (2022 est.)",
     "parsed": {
      "value": 25.4,
@@ -1298,7 +1298,7 @@
      "year": 2022
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.9% (2022 est.)",
     "parsed": {
      "value": 0.9,
@@ -1306,7 +1306,7 @@
      "year": 2022
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "24% (2022 est.)",
     "parsed": {
      "value": 24,
@@ -1314,7 +1314,7 @@
      "year": 2022
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-29.4% (2022 est.)",
     "parsed": {
      "value": -29.4,
@@ -1324,14 +1324,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "milk, beef, kiwifruit, apples, grapes, lamb/mutton, potatoes, wheat, barley, chicken (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "agriculture, forestry, fishing, logs and wood articles, manufacturing, mining, construction, financial services, real estate services, tourism"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-1% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1340,7 +1340,7 @@
     "year": 2023
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "3.124 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1348,8 +1348,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "4.9% (2024 est.)",
     "parsed": {
      "value": 4.9,
@@ -1357,7 +1357,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "3.8% (2023 est.)",
     "parsed": {
      "value": 3.8,
@@ -1365,7 +1365,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3.3% (2022 est.)",
     "parsed": {
      "value": 3.3,
@@ -1375,7 +1375,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "14.3% (2024 est.)",
     "parsed": {
@@ -1402,8 +1402,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "12.8% of household expenditures (2023 est.)",
     "parsed": {
      "value": 12.8,
@@ -1411,7 +1411,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "4.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 4.7,
@@ -1420,8 +1420,8 @@
     }
    }
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "0.3% of GDP (2023 est.)",
     "parsed": {
      "value": 0.3,
@@ -1429,7 +1429,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.2% of GDP (2022 est.)",
     "parsed": {
      "value": 0.2,
@@ -1437,7 +1437,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "0.3% of GDP (2021 est.)",
     "parsed": {
      "value": 0.3,
@@ -1447,7 +1447,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$83.167 billion (2022 est.)",
     "parsed": {
@@ -1466,8 +1466,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2022": {
+  "public_debt": {
+   "public_debt_2022": {
     "text": "54% of GDP (2022 est.)",
     "parsed": {
      "value": 54,
@@ -1477,7 +1477,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "29.6% (of GDP) (2022 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1486,20 +1486,20 @@
     "year": 2022
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$15.978 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$17.065 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$21.627 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$61.799 billion (2024 est.)",
     "parsed": {
      "value": 61799000000,
@@ -1507,7 +1507,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$59.029 billion (2023 est.)",
     "parsed": {
      "value": 59029000000,
@@ -1515,7 +1515,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$57.485 billion (2022 est.)",
     "parsed": {
      "value": 57485000000,
@@ -1525,16 +1525,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 28%, USA 12%, Australia 12%, Japan 6%, S. Korea 3% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "milk, wood, beef, butter, sheep and goat meat (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$67.998 billion (2024 est.)",
     "parsed": {
      "value": 67998000000.00001,
@@ -1542,7 +1542,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$68.412 billion (2023 est.)",
     "parsed": {
      "value": 68412000000.00001,
@@ -1550,7 +1550,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$71.35 billion (2022 est.)",
     "parsed": {
      "value": 71350000000,
@@ -1560,16 +1560,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 20%, Australia 11%, USA 9%, S. Korea 7%, Japan 7% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, cars, gas turbines, broadcasting equipment, trucks (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$22.065 billion (2024 est.)",
     "parsed": {
      "value": 22065000000,
@@ -1577,7 +1577,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$15.487 billion (2023 est.)",
     "parsed": {
      "value": 15487000000,
@@ -1585,7 +1585,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$14.4 billion (2022 est.)",
     "parsed": {
      "value": 14400000000,
@@ -1595,39 +1595,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "New Zealand dollars (NZD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "1.652 (2024 est.)",
     "parsed": {
      "value": 1.652,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "1.628 (2023 est.)",
     "parsed": {
      "value": 1.628,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "1.577 (2022 est.)",
     "parsed": {
      "value": 1.577,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "1.414 (2021 est.)",
     "parsed": {
      "value": 1.414,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "1.542 (2020 est.)",
     "parsed": {
      "value": 1.542,
@@ -1636,9 +1636,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1647,8 +1647,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "10.643 million kW (2023 est.)",
     "parsed": {
      "value": 10643000,
@@ -1664,7 +1664,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "3.058 billion kWh (2023 est.)",
     "parsed": {
      "value": 3058000000,
@@ -1673,8 +1673,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "12.4% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 12.4,
@@ -1714,7 +1714,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "1.5% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 1.5,
@@ -1723,7 +1723,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "3.011 million metric tons (2023 est.)",
     "parsed": {
@@ -1756,7 +1756,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "6.75 billion metric tons (2023 est.)",
     "parsed": {
      "value": 6750000000,
@@ -1765,8 +1765,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "12,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 12000,
@@ -1774,7 +1774,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "154,000 bbl/day (2024 est.)",
     "parsed": {
      "value": 154000,
@@ -1782,7 +1782,7 @@
      "year": 2024
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "40.993 million barrels (2021 est.)",
     "parsed": {
      "value": 40993000,
@@ -1791,7 +1791,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "3.97 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1808,7 +1808,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "31.149 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 31149000000,
@@ -1817,8 +1817,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "121.647 million Btu/person (2023 est.)",
     "parsed": {
      "value": 121647000,
@@ -1828,16 +1828,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "660,000 (2023 est.)",
     "parsed": {
      "value": 660000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "13 (2023 est.)",
     "parsed": {
      "value": 13,
@@ -1845,15 +1845,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "6.56 million (2023 est.)",
     "parsed": {
      "value": 6560000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "115 (2022 est.)",
     "parsed": {
      "value": 115,
@@ -1861,14 +1861,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-owned Television New Zealand operates multiple TV networks; state-owned Radio New Zealand operates 3 radio networks and an external shortwave radio service to the South Pacific region; a small number of national commercial TV and radio stations and many regional commercial TV and radio stations are available; cable and satellite TV systems are available (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".nz"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "96% (2023 est.)",
     "parsed": {
      "value": 96,
@@ -1877,7 +1877,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "1.93 million (2023 est.)",
     "parsed": {
@@ -1885,7 +1885,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "37 (2023 est.)",
     "parsed": {
      "value": 37,
@@ -1894,25 +1894,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "ZK"
   },
-  "Airports": {
+  "airports": {
    "text": "206 (2025)",
    "parsed": {
     "value": 206,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "62 (2025)",
    "parsed": {
     "value": 62,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "4,128 km (2018)",
     "parsed": {
@@ -1921,7 +1921,7 @@
      "year": 2018
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "4,128 km (2018) 1.067-m gauge (506 km electrified)",
     "parsed": {
      "value": 4128,
@@ -1930,7 +1930,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "117 (2023)",
     "parsed": {
@@ -1938,12 +1938,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "container ship 2, general cargo 12, oil tanker 3, other 100"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "22 (2024)",
     "parsed": {
      "value": 22,
@@ -1968,30 +1968,30 @@
      "value": 10
     }
    },
-   "very small": {
+   "very_small": {
     "text": "9",
     "parsed": {
      "value": 9
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "14",
     "parsed": {
      "value": 14
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Auckland, Bluff Harbor, Gisborne, Manukau Harbor, Napier, Nelson, New Plymouth, Otago Harbor, Picton, Tauranga, Timaru, Wellington, Whangarei"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "New Zealand Defense Force (NZDF): New Zealand Army, Royal New Zealand Navy, Royal New Zealand Air Force (2025)",
    "note": "note: the New Zealand Police, under the Minister of Police, is the primary law enforcement body agency of New Zealand and responsible for internal security"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "1.2% of GDP (2024 est.)",
     "parsed": {
      "value": 1.2,
@@ -1999,7 +1999,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.3% of GDP (2023 est.)",
     "parsed": {
      "value": 1.3,
@@ -2007,7 +2007,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.3% of GDP (2022 est.)",
     "parsed": {
      "value": 1.3,
@@ -2015,7 +2015,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.3% of GDP (2021 est.)",
     "parsed": {
      "value": 1.3,
@@ -2023,7 +2023,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.5% of GDP (2020 est.)",
     "parsed": {
      "value": 1.5,
@@ -2032,14 +2032,14 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 8,800 active (Regular Force) New Zealand Defense Forces (4,300 Army; 2,100 Navy; 2,400 Air Force) (2025)",
    "note": "note: the total NZDF complement is about 15,300 including the Regular Force, Reserves, and civilians"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the NZDF's inventory is comprised of domestically produced and Western-supplied weapons and equipment, including from Australia, Canada, the UK, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "17 years of age for voluntary military service for men and women; soldiers cannot be deployed until the age of 18; no conscription (2025)",
    "note": "note: New Zealand opened up all military occupations to women in 2000; as of 2024, women accounted for about 20% of Regular Force personnel",
    "parsed": {
@@ -2047,38 +2047,38 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "small numbers of NZ military personnel are deployed on a variety of international missions in Africa, Antarctica, the Asia-Pacific region, and the Middle East (2025)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the NZDF is responsible for protecting New Zealand’s sovereignty, promoting its interests, safeguarding peace and security, and conducting peacekeeping, humanitarian, and other international missions\n\nNew Zealand is a member of the Five Powers Defense Arrangements (FPDA), a series of mutual assistance agreements reached in 1971 embracing Australia, Malaysia, New Zealand, Singapore, and the UK; the FPDA commits the members to consult with one another in the event or threat of an armed attack on any of the members and to mutually decide what measures should be taken, jointly or separately; there is no specific obligation to intervene militarily \n\nNew Zealand has been part of the Australia, New Zealand, and US Security (ANZUS) Treaty since 1951; however, the US suspended its ANZUS security obligations to New Zealand in 1986 after Auckland implemented a policy barring nuclear-armed and nuclear-powered warships from its ports; the US and New Zealand signed the Wellington Declaration in 2010, which reaffirmed close ties between the two countries, and in 2012 signed the Washington Declaration, which provided a framework for future security cooperation and defense dialogues; in 2016, a US naval ship conducted the first bilateral warship visit to New Zealand since the 1980s; New Zealand has Major Non-NATO Ally (MNNA) status with the US, a designation under US law that provides foreign partners with certain benefits in the areas of defense trade and security cooperation (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "New Zealand Space Agency (NZSA; established 2016 under the Ministry of Business, Innovation, and Employment) (2025)"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "Mahia Peninsula Launch Complex (Hawke's Bay) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a national space program focused largely on the development of a commercial space sector, particularly in the field of satellites and satellite launch vehicles (SLV); manufactures and launches commercial satellites and SLVs; researches and develops a range of other space-related technologies, including propulsion systems; participates in international programs and partners with a range of foreign space agencies and industries, including those of Australia, Canada, the EU, the ESA, individual European countries, South Africa, and the US; has a growing commercial space sector (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "2009 - launched a 2-stage suborbital sounding rocket (Atea-1)\n\n2018 - placed satellite in orbit on rocket built by a New Zealand-US commercial company and launched from a privately owned domestic launch site\n\n2019 - began operations of the Kiwi Space Radar, which is designed to track debris in low Earth orbit\n\n2021 - signed the US-led Artemis Accords for space and lunar exploration\n\n2024 - first domestically made science payload sent to International Space Station on US rocket",
    "parsed": {
     "value": 2009
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Islamic State of Iraq and ash-Sham (ISIS)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "5,622 (2024 est.)",
     "parsed": {
@@ -2086,14 +2086,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "26 (2024 est.)",
     "parsed": {
      "value": 26,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "29 (2024 est.)",
     "parsed": {
      "value": 29,

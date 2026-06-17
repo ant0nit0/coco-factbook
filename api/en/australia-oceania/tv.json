@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Voyagers from either Samoa or Tonga first populated Tuvalu in the first millennium A.D., and the islands provided a stepping-stone for various Polynesian communities that subsequently settled in Melanesia and Micronesia. Tuvalu eventually came under Samoan and Tongan spheres of influence, although proximity to Micronesia allowed some Micronesian communities to flourish in Tuvalu, in particular on Nui Atoll. In the late 1700s and early 1800s, a series of American, British, Dutch, and Russian ships visited the islands, which were named the Ellice Islands in 1819. \n\nThe UK declared a protectorate over islands in 1892 and merged them with the Micronesian Gilbert Islands. The Gilbert and Ellice Islands Protectorate became a colony in 1916. During World War II, the US set up military bases on a few islands, and in 1943, after Japan captured many of the northern Gilbert Islands, the UK transferred administration of the colony southward to Funafuti. After the war, Tarawa in the Gilbert Islands was once again made the colony’s capital, and the center of power was firmly in the Gilbert Islands, including the colony’s only secondary school. Amid growing tensions with the Gilbertese, Tuvaluans voted to secede from the colony in 1974, were granted self-rule in 1975, and gained independence in 1978 as Tuvalu. In 1979, the US relinquished its claims to the Tuvaluan islands in a treaty of friendship."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Oceania, island group consisting of nine coral atolls in the South Pacific Ocean, about half way from Hawaii to Australia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "8 00 S, 178 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Oceania"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "26 sq km",
     "parsed": {
      "value": 26,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,29 +49,29 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "24 km",
    "parsed": {
     "value": 24,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -79,20 +79,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; moderated by easterly trade winds (March to November); westerly gales and heavy rain (November to March)"
   },
-  "Terrain": {
+  "terrain": {
    "text": "low-lying and narrow coral atolls"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "unnamed location 5 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Pacific Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "2 m",
     "parsed": {
      "value": 2,
@@ -100,11 +100,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "fish, coconut (copra)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "60% (2023 est.)",
     "parsed": {
      "value": 60,
@@ -112,13 +112,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0% (2022 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 60% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2022 est.)"
    },
    "forest": {
@@ -138,7 +138,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0 sq km (2022)",
    "parsed": {
     "value": 0,
@@ -146,18 +146,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "over half of the population resides on the atoll of Funafuti"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "severe tropical storms are usually rare, but in 1997 there were three cyclones; low levels of islands make them sensitive to changes in sea level"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "one of the smallest and most remote countries on earth; six of the nine coral atolls -- Nanumea, Nui, Vaitupu, Nukufetau, Funafuti, and Nukulaelae -- have lagoons open to the ocean; Nanumaya and Niutao have landlocked lagoons; Niulakita does not have a lagoon"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "11,824 (2025 est.)",
     "parsed": {
@@ -178,7 +178,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Tuvaluan(s)"
    },
@@ -186,31 +186,31 @@
     "text": "Tuvaluan"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Tuvaluan 97%, Tuvaluan/I-Kiribati 1.6%, Tuvaluan/other 0.8%, other 0.6% (2017 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "Tuvaluan (official), English (official), Samoan, Kiribati (on the island of Nui)"
   },
-  "Religions": {
+  "religions": {
    "text": "Protestant 92.7% (Congregational Christian Church of Tuvalu 85.9%, Brethren 2.8%, Seventh Day Adventist 2.5%, Assemblies of God 1.5%), Baha'i 1.5%, Jehovah's Witness 1.5%, other 3.9%, none or refused 0.4% (2017 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "29.2% (male 1,754/female 1,672)",
     "parsed": {
      "value": 29.2,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "63.2% (male 3,736/female 3,675)",
     "parsed": {
      "value": 63.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "7.6% (2024 est.) (male 326/female 570)",
     "parsed": {
      "value": 7.6,
@@ -219,29 +219,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "59 (2025 est.)",
     "parsed": {
      "value": 59,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "46.4 (2025 est.)",
     "parsed": {
      "value": 46.4,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "12.6 (2025 est.)",
     "parsed": {
      "value": 12.6,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "7.9 (2025 est.)",
     "parsed": {
      "value": 7.9,
@@ -249,7 +249,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "28.1 years (2025 est.)",
     "parsed": {
@@ -273,7 +273,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.75% (2025 est.)",
    "parsed": {
     "value": 0.75,
@@ -281,7 +281,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "21.57 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 21.57,
@@ -289,7 +289,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "7.78 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.78,
@@ -297,7 +297,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-6.26 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -6.26,
@@ -305,11 +305,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "over half of the population resides on the atoll of Funafuti"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "66.2% of total population (2023)",
     "parsed": {
      "value": 66.2,
@@ -317,7 +317,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.08% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.08,
@@ -325,7 +325,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "7,000 FUNAFUTI (capital) (2018)",
    "parsed": {
     "value": 7000,
@@ -333,36 +333,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.57 male(s)/female",
     "parsed": {
      "value": 0.57,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.98 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.98,
@@ -371,7 +371,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "170 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 170,
@@ -379,7 +379,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "27.2 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -403,8 +403,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "69 years (2024 est.)",
     "parsed": {
      "value": 69,
@@ -427,7 +427,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.76 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.76,
@@ -435,35 +435,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.34 (2025 est.)",
    "parsed": {
     "value": 1.34,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.7% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.3% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.3% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.7% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "20% of GDP (2021)",
     "parsed": {
      "value": 20,
@@ -471,7 +471,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "11.2% of national budget (2022 est.)",
     "parsed": {
      "value": 11.2,
@@ -480,7 +480,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.35 physicians/1,000 population (2020)",
    "parsed": {
     "value": 1.35,
@@ -488,27 +488,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 96.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 93.9% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 95.8% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 3.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 6.1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 4.2% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "51.6% (2016)",
    "parsed": {
     "value": 51.6,
@@ -516,7 +516,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "0.93 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -549,7 +549,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -558,7 +558,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "32.4% (2025 est.)",
     "parsed": {
@@ -584,7 +584,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "2.9% (2019 est.)",
    "parsed": {
     "value": 2.9,
@@ -592,7 +592,7 @@
     "year": 2019
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "64.2% (2020 est.)",
    "parsed": {
     "value": 64.2,
@@ -600,8 +600,8 @@
     "year": 2020
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "0% (2020)",
     "parsed": {
      "value": 0,
@@ -609,7 +609,7 @@
      "year": 2020
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "1.8% (2020)",
     "parsed": {
      "value": 1.8,
@@ -617,7 +617,7 @@
      "year": 2020
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "1.7% (2020)",
     "parsed": {
      "value": 1.7,
@@ -626,8 +626,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "12.8% of GDP (2023 est.)",
     "parsed": {
      "value": 12.8,
@@ -635,7 +635,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "16.8% national budget (2025 est.)",
     "parsed": {
      "value": 16.8,
@@ -644,8 +644,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -671,23 +671,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "limited freshwater resources; beach erosion; deforestation; damage to coral reefs; rising sea levels"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Desertification, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Ship Pollution, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Comprehensive Nuclear Test Ban"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; moderated by easterly trade winds (March to November); westerly gales and heavy rain (November to March)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "60% (2023 est.)",
     "parsed": {
      "value": 60,
@@ -695,13 +695,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0% (2022 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 60% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2022 est.)"
    },
    "forest": {
@@ -721,8 +721,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "66.2% of total population (2023)",
     "parsed": {
      "value": 66.2,
@@ -730,7 +730,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.08% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.08,
@@ -738,7 +738,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "6.8 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 6.8,
@@ -746,8 +746,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "4,000 tons (2024 est.)",
     "parsed": {
      "value": 4000,
@@ -757,18 +757,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Tuvalu"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "none"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Tuvalu"
    },
    "former": {
@@ -778,17 +778,17 @@
     "text": "the name in the local language means \"group of eight\" or \"eight standing together,\" referring to eight of the country's nine islands; the remaining island, Nui, was left out of the original grouping because its inhabitants spoke a different language; the former name was given in honor of Canadian shipping company owner Alexander Ellice, who owned a ship that visited the islands in 1819"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Funafuti"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "8 31 S, 179 13 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+12 (17 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
@@ -796,131 +796,131 @@
    },
    "note": "note: the capital is an atoll of 29 islets; administrative offices are in Vaiaku Village on Fongafale Islet"
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "7 island councils and 1 town council*; Funafuti*, Nanumaga, Nanumea, Niutao, Nui, Nukufetau, Nukulaelae, Vaitupu",
    "parsed": {
     "value": 7,
     "unit": "island councils and 1 town council*"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of English common law and local customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1978 (at independence); latest effective 1 October 1986"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the House of Assembly; passage requires at least two-thirds majority vote by the Assembly membership in the final reading"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "yes"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "yes; for a child born abroad, at least one parent must be a citizen of Tuvalu"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "na"
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Governor General Tofiga Vaevalu FALANI (since 29 August 2021)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Feleti Penitala TEO (since 27 February 2024)"
    },
    "cabinet": {
     "text": "Cabinet members selected by the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; governor general appointed by the monarch on recommendation of the prime minister and the parliament; prime minister and deputy prime minister elected by and from members of House of Assembly following parliamentary elections"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: TEO was the only candidate nominated by the House of Assembly\n\n2019: Kausea NATANO elected prime minister by House of Assembly; House of Assembly vote - 10 to 6",
     "parsed": {
      "value": 2024
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Palamene)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "chamber name": {
+   "chamber_name": {
     "text": "Parliament of Tuvalu (Palamene o Tuvalu)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "16 (all directly elected)",
     "parsed": {
      "value": 16
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "1/26/2024",
     "parsed": {
      "value": 1,
      "unit": "/26/2024"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "0%",
     "parsed": {
      "value": 0,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "January 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Court of Appeal (consists of the chief justice and not less than 3 appeals judges); High Court (consists of the chief justice); appeals beyond the Court of Appeal are heard by the Judicial Committee of the Privy Council (in London)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Court of Appeal judges appointed by the governor general on the advice of the Cabinet; judge tenure based on terms of appointment; High Court chief justice appointed by the governor general on the advice of the Cabinet; chief justice serves for life; other judges appointed by the governor general on the advice of the Cabinet after consultation with chief justice; judge tenure set by terms of appointment"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "magistrates' courts; island courts; land courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "note: no political parties, but members of parliament usually align in informal groupings"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Tapugao FALEFOU (since 19 April 2023); note - also Permanent Representative to UN"
    },
    "chancery": {
@@ -933,42 +933,42 @@
    "telephone": {
     "text": "[1] (212) 490-0534"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (212) 808-4975"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "tuvalumission.un@gmail.com\n\ntuvalu.unmission@gov.tv\n\nhttps://www.un.int/tuvalu/about"
    },
    "note": "note: the Tuvalu Permanent Mission to the UN serves as the Embassy"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "the US does not have an embassy in Tuvalu; the US Ambassador to Fiji is accredited to Tuvalu"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, ADB, AOSIS, C, FAO, IBRD, IDA, IFAD, IFRCS (observer), ILO, IMF, IMO, IOC, ITU, OPCW, PIF, Sparteca, SPC, UN, UNCTAD, UNESCO, UNIDO, UPU, WHO, WIPO, WMO"
   },
-  "Independence": {
+  "independence": {
    "text": "1 October 1978 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 1 October (1978)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: light blue with the UK flag in the upper-left quadrant; the right half of the flag has nine five-pointed yellow stars  \n\nmeaning: the stars represent a map of the country, with each symbolizing an atoll in the ocean"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "maneapa (native meeting house)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "light blue, yellow"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
@@ -976,12 +976,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper middle-income Pacific island economy; extremely environmentally fragile; currency pegged to Australian dollar; large international aid recipient; subsistence agrarian sector; Te Kakeega sustainable development; domain name licensing incomes"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2023": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$57.055 million (2023 est.)",
     "parsed": {
      "value": 57055000,
@@ -989,7 +989,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$54.938 million (2022 est.)",
     "parsed": {
      "value": 54938000,
@@ -997,7 +997,7 @@
      "year": 2022
     }
    },
-   "Real GDP (purchasing power parity) 2021": {
+   "real_gdp_purchasing_power_parity_2021": {
     "text": "$54.568 million (2021 est.)",
     "parsed": {
      "value": 54568000,
@@ -1007,8 +1007,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2023": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.9% (2023 est.)",
     "parsed": {
      "value": 3.9,
@@ -1016,7 +1016,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "0.7% (2022 est.)",
     "parsed": {
      "value": 0.7,
@@ -1024,7 +1024,7 @@
      "year": 2022
     }
    },
-   "Real GDP growth rate 2021": {
+   "real_gdp_growth_rate_2021": {
     "text": "1.8% (2021 est.)",
     "parsed": {
      "value": 1.8,
@@ -1034,8 +1034,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2023": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2023": {
     "text": "$5,800 (2023 est.)",
     "parsed": {
      "value": 5800,
@@ -1043,7 +1043,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$5,500 (2022 est.)",
     "parsed": {
      "value": 5500,
@@ -1051,7 +1051,7 @@
      "year": 2022
     }
    },
-   "Real GDP per capita 2021": {
+   "real_gdp_per_capita_2021": {
     "text": "$5,400 (2021 est.)",
     "parsed": {
      "value": 5400,
@@ -1061,7 +1061,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$62.28 million (2023 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1070,8 +1070,8 @@
     "year": 2023
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "11.5% (2022 est.)",
     "parsed": {
      "value": 11.5,
@@ -1079,7 +1079,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "6.2% (2021 est.)",
     "parsed": {
      "value": 6.2,
@@ -1087,7 +1087,7 @@
      "year": 2021
     }
    },
-   "Inflation rate (consumer prices) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "1.9% (2020 est.)",
     "parsed": {
      "value": 1.9,
@@ -1097,7 +1097,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "15.9% (2015 est.)",
     "parsed": {
@@ -1124,15 +1124,15 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "coconuts, vegetables, tropical fruits, bananas, root vegetables, pork, chicken, eggs, pork fat, pork offal (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "fishing"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "4.2% of GDP (2023 est.)",
     "parsed": {
      "value": 4.2,
@@ -1140,7 +1140,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "4.2% of GDP (2022 est.)",
     "parsed": {
      "value": 4.2,
@@ -1148,7 +1148,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "4.9% of GDP (2021 est.)",
     "parsed": {
      "value": 4.9,
@@ -1158,7 +1158,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$87 million (2019 est.)",
     "parsed": {
@@ -1177,8 +1177,8 @@
    },
    "note": "note: revenue data include Official Development Assistance from Australia"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "47.2% of GDP (2016 est.)",
     "parsed": {
      "value": 47.2,
@@ -1187,8 +1187,8 @@
     }
    }
   },
-  "Current account balance": {
-   "Current account balance 2022": {
+  "current_account_balance": {
+   "current_account_balance_2022": {
     "text": "$2.713 million (2022 est.)",
     "parsed": {
      "value": 2713000,
@@ -1196,7 +1196,7 @@
      "year": 2022
     }
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "$14.533 million (2021 est.)",
     "parsed": {
      "value": 14533000,
@@ -1204,7 +1204,7 @@
      "year": 2021
     }
    },
-   "Current account balance 2020": {
+   "current_account_balance_2020": {
     "text": "$8.46 million (2020 est.)",
     "parsed": {
      "value": 8460000,
@@ -1214,8 +1214,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2022": {
+  "exports": {
+   "exports_2022": {
     "text": "$2.232 million (2022 est.)",
     "parsed": {
      "value": 2232000,
@@ -1223,7 +1223,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$2.745 million (2021 est.)",
     "parsed": {
      "value": 2745000,
@@ -1231,7 +1231,7 @@
      "year": 2021
     }
    },
-   "Exports 2020": {
+   "exports_2020": {
     "text": "$3.089 million (2020 est.)",
     "parsed": {
      "value": 3089000,
@@ -1241,16 +1241,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Thailand 88%, Japan 6%, Philippines 3%, Ireland 1%, USA 1% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "fish (2023)",
    "note": "note: top export commodities based on value in dollars over $500,000"
   },
-  "Imports": {
-   "Imports 2022": {
+  "imports": {
+   "imports_2022": {
     "text": "$57.388 million (2022 est.)",
     "parsed": {
      "value": 57388000,
@@ -1258,7 +1258,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$63.962 million (2021 est.)",
     "parsed": {
      "value": 63962000,
@@ -1266,7 +1266,7 @@
      "year": 2021
     }
    },
-   "Imports 2020": {
+   "imports_2020": {
     "text": "$56.947 million (2020 est.)",
     "parsed": {
      "value": 56947000,
@@ -1276,47 +1276,47 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 42%, Fiji 24%, Japan 11%, Australia 11%, NZ 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "ships, refined petroleum, iron structures, fish, hand tools (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Tuvaluan dollars or Australian dollars (AUD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "1.515 (2024 est.)",
     "parsed": {
      "value": 1.515,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "1.505 (2023 est.)",
     "parsed": {
      "value": 1.505,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "1.442 (2022 est.)",
     "parsed": {
      "value": 1.442,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "1.331 (2021 est.)",
     "parsed": {
      "value": 1.331,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "1.453 (2020 est.)",
     "parsed": {
      "value": 1.453,
@@ -1325,9 +1325,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1335,14 +1335,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "99.1%",
     "parsed": {
      "value": 99.1,
@@ -1351,16 +1351,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "2,000 (2021 est.)",
     "parsed": {
      "value": 2000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "21 (2022 est.)",
     "parsed": {
      "value": 21,
@@ -1368,15 +1368,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "9,880 (2022 est.)",
     "parsed": {
      "value": 9880,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "99 (2022 est.)",
     "parsed": {
      "value": 99,
@@ -1384,14 +1384,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "no TV stations; many households use satellite dishes to watch foreign TV; 1 state-owned radio station, Radio Tuvalu, includes relays from international broadcasters (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".tv"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "74% (2023 est.)",
     "parsed": {
      "value": 74,
@@ -1400,7 +1400,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "0 (2022 est.)",
     "parsed": {
@@ -1408,7 +1408,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "5 (2022 est.)",
     "parsed": {
      "value": 5,
@@ -1417,18 +1417,18 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "T2"
   },
-  "Airports": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "270 (2023)",
     "parsed": {
@@ -1436,12 +1436,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 21, container ship 3, general cargo 29, oil tanker 19, other 198"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
@@ -1466,30 +1466,30 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Funafuti Atoll"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "no regular military forces; Tuvalu Police Force"
   },
-  "Military - note": {
+  "military_note": {
    "text": "as part of the Falepili Union treaty between Australia and Tuvalu, which entered into force in August 2024, Australia committed to assist Tuvalu in response to a major natural disaster, health pandemic, or military aggression; Tuvalu pledged to mutually agree with Australia any partnership, arrangement, or engagement with any other State or entity on security and defense-related matters in Tuvalu\n\nTuvalu has a \"shiprider\" agreement with the US, which allows local maritime law enforcement officers to embark on US Coast Guard (USCG) and US Navy (USN) vessels, including to board and search vessels suspected of violating laws or regulations within Tuvalu's designated exclusive economic zone (EEZ) or on the high seas; \"shiprider\" agreements also enable USCG personnel and USN vessels with embarked USCG law enforcement personnel to work with host nations to protect critical regional resources (2025)"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

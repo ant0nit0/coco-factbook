@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Most Cambodians consider themselves to be Khmers, descendants of the Angkor Empire that extended over much of Southeast Asia and reached its zenith between the 10th and 13th centuries.  Attacks by the Thai and Cham (from present-day Vietnam) weakened the empire, ushering in a long period of decline. The king placed the country under French protection in 1863, and it became part of French Indochina in 1887. Following Japanese occupation in World War II, Cambodia gained full independence from France in 1953. In 1975, after a seven-year struggle, communist Khmer Rouge forces captured Phnom Penh and evacuated all cities and towns. At least 1.5 million Cambodians died from execution, forced hardships, or starvation during the Khmer Rouge regime under POL POT. A 1978 Vietnamese invasion drove the Khmer Rouge into the countryside, began a 10-year Vietnamese occupation, and touched off 13 years of internecine warfare in which a coalition of Khmer Rouge, Cambodian nationalists, and royalist insurgents, with assistance from China, fought the Vietnamese-backed People’s Republic of Kampuchea (PRK). \n\nThe 1991 Paris Agreements ended the country’s civil war and mandated democratic elections, which took place in 1993 and ushered in a period of multi-party democracy with a constitutional monarchy. King Norodom SIHANOUK was reinstated as head of state, and the Cambodian People's Party (CPP) and the royalist FUNCINPEC party formed a coalition government.  Nevertheless, the power-sharing arrangement proved fractious and fragile, and in 1997, a coup led by CPP leader and former PRK prime minister HUN SEN dissolved the coalition and sidelined FUNCINPEC. Despite further attempts at coalition governance, the CPP has since remained in power through elections criticized for lacking fairness, political and judicial corruption, media control, and influence over labor unions, all of which have been enforced with violence and intimidation. HUN SEN remained as prime minister until 2023, when he transferred power to his son, HUN MANET. HUN SEN has subsequently maintained considerable influence as the leader of the CPP and the Senate. The CPP has also placed limits on civil society, press freedom, and freedom of expression. Despite some economic growth and considerable investment from China over the past decade, Cambodia remains one of East Asia's poorest countries.\n\nThe remaining elements of the Khmer Rouge surrendered in 1999. A UN-backed special tribunal established in Cambodia in 1997 tried some of the surviving Khmer Rouge leaders for crimes against humanity and genocide. The tribunal concluded in 2022 with three convictions."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southeastern Asia, bordering the Gulf of Thailand, between Thailand, Vietnam, and Laos"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "13 00 N, 105 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Southeast Asia"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "181,035 sq km",
     "parsed": {
      "value": 181035,
@@ -37,14 +37,14 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "1.5 times the size of Pennsylvania; slightly smaller than Oklahoma",
    "parsed": {
     "value": 1.5,
     "unit": "times the size of Pennsylvania"
    }
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "2,530 km",
     "parsed": {
@@ -52,40 +52,40 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Laos 555 km; Thailand 817 km; Vietnam 1158 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "443 km",
    "parsed": {
     "value": 443,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -93,20 +93,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; rainy, monsoon season (May to November); dry season (December to April); little seasonal temperature variation"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly low, flat plains; mountains in southwest and north"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Phnum Aoral 1,810 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Gulf of Thailand 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "126 m",
     "parsed": {
      "value": 126,
@@ -114,11 +114,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "oil and gas, timber, gemstones, iron ore, manganese, phosphates, hydropower potential, arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "34.9% (2023 est.)",
     "parsed": {
      "value": 34.9,
@@ -126,13 +126,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 23.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 8.5% (2023 est.)"
    },
    "forest": {
@@ -152,7 +152,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "3,540 sq km (2012)",
    "parsed": {
     "value": 3540,
@@ -160,31 +160,31 @@
     "year": 2012
    }
   },
-  "Major lakes (area sq km)": {
-   "fresh water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
     "text": "Tonle Sap - 2,700-16,000 sq km"
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Mekong (shared with China [s], Burma, Thailand, Laos, and Vietnam [m]) - 4,350 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Pacific Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "pacific_ocean_drainage": {
     "text": "Mekong (805,604 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population concentrated in the southeast, particularly in and around the capital of Phnom Penh; further distribution is linked closely to the Tonle Sap and Mekong Rivers"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "monsoonal rains (June to November); flooding; occasional droughts"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "a land of paddies and forests dominated by the Mekong River and Tonle Sap (Southeast Asia's largest freshwater lake)"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "17,230,333 (2025 est.)",
     "parsed": {
@@ -205,7 +205,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Cambodian(s)"
    },
@@ -213,36 +213,36 @@
     "text": "Cambodian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Khmer 95.4%, Cham 2.4%, Chinese 1.5%, other 0.7% (2019-20 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Khmer (official) 95.8%, minority languages 2.9%, Chinese 0.6%, Vietnamese 0.5%, other 0.2% (2019 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "សៀវភៅហេតុការណនៅលើពិភពលោក។ ទីតាំងពត៏មានមូលដានគ្រឹះយាងសំខាន់។. (Khmer)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Buddhist (official) 97.1%, Muslim 2%, Christian 0.3%, other 0.5% (2019 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "28.9% (male 2,497,056/female 2,436,618)",
     "parsed": {
      "value": 28.9,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "65.8% (male 5,456,941/female 5,765,206)",
     "parsed": {
      "value": 65.8,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "5.3% (2024 est.) (male 323,591/female 584,257)",
     "parsed": {
      "value": 5.3,
@@ -251,29 +251,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "51.2 (2025 est.)",
     "parsed": {
      "value": 51.2,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "42.9 (2025 est.)",
     "parsed": {
      "value": 42.9,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "8.4 (2025 est.)",
     "parsed": {
      "value": 8.4,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "11.9 (2025 est.)",
     "parsed": {
      "value": 11.9,
@@ -281,7 +281,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "28.3 years (2025 est.)",
     "parsed": {
@@ -305,7 +305,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.95% (2025 est.)",
    "parsed": {
     "value": 0.95,
@@ -313,7 +313,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "17.74 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 17.74,
@@ -321,7 +321,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "5.62 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 5.62,
@@ -329,7 +329,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-2.62 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -2.62,
@@ -337,11 +337,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population concentrated in the southeast, particularly in and around the capital of Phnom Penh; further distribution is linked closely to the Tonle Sap and Mekong Rivers"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "25.6% of total population (2023)",
     "parsed": {
      "value": 25.6,
@@ -349,7 +349,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.06% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.06,
@@ -357,7 +357,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "2.281 million PHNOM PENH (capital) (2023)",
    "parsed": {
     "value": 2281000,
@@ -365,36 +365,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.95 male(s)/female",
     "parsed": {
      "value": 0.95,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.55 male(s)/female",
     "parsed": {
      "value": 0.55,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.94 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.94,
@@ -403,7 +403,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "23.3 years (2021-22 est.)",
    "note": "note: data represents median age at first birth among women 25-49",
    "parsed": {
@@ -411,7 +411,7 @@
     "unit": "years"
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "137 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 137,
@@ -419,7 +419,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "27.2 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -443,8 +443,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "71.4 years (2024 est.)",
     "parsed": {
      "value": 71.4,
@@ -467,7 +467,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.14 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.14,
@@ -475,35 +475,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.05 (2025 est.)",
    "parsed": {
     "value": 1.05,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 93.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 72.8% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 78% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 6.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 27.2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 22% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "7.5% of GDP (2021)",
     "parsed": {
      "value": 7.5,
@@ -511,7 +511,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "7% of national budget (2022 est.)",
     "parsed": {
      "value": 7,
@@ -520,7 +520,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.21 physicians/1,000 population (2019)",
    "parsed": {
     "value": 0.21,
@@ -528,7 +528,7 @@
     "year": 2019
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "0.7 beds/1,000 population (2018 est.)",
    "parsed": {
     "value": 0.7,
@@ -536,27 +536,27 @@
     "year": 2018
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 79.6% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 84.7% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 20.4% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 15.3% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "3.9% (2016)",
    "parsed": {
     "value": 3.9,
@@ -564,7 +564,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "4.56 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -597,7 +597,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -606,7 +606,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "14.5% (2025 est.)",
     "parsed": {
@@ -632,7 +632,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "16.3% (2021 est.)",
    "parsed": {
     "value": 16.3,
@@ -640,7 +640,7 @@
     "year": 2021
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "67.2% (2022 est.)",
    "parsed": {
     "value": 67.2,
@@ -648,8 +648,8 @@
     "year": 2022
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "1.9% (2022)",
     "parsed": {
      "value": 1.9,
@@ -657,7 +657,7 @@
      "year": 2022
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "17.9% (2022)",
     "parsed": {
      "value": 17.9,
@@ -665,7 +665,7 @@
      "year": 2022
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "3.3% (2022)",
     "parsed": {
      "value": 3.3,
@@ -674,8 +674,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "2.2% of GDP (2023 est.)",
     "parsed": {
      "value": 2.2,
@@ -683,7 +683,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "11.6% national budget (2025 est.)",
     "parsed": {
      "value": 11.6,
@@ -692,8 +692,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "71.9% (2021 est.)",
     "parsed": {
      "value": 71.9,
@@ -718,7 +718,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "11 years (2023 est.)",
     "parsed": {
@@ -745,23 +745,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "habitat and biodiversity loss from illegal logging and strip mining; destruction of mangrove swamps; soil erosion; limited access to potable water in rural areas; illegal fishing and overfishing; deforestation leading to sediment build-up in coastal ecosystems"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Marine Life Conservation, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Law of the Sea"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; rainy, monsoon season (May to November); dry season (December to April); little seasonal temperature variation"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "34.9% (2023 est.)",
     "parsed": {
      "value": 34.9,
@@ -769,13 +769,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 23.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 8.5% (2023 est.)"
    },
    "forest": {
@@ -795,8 +795,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "25.6% of total population (2023)",
     "parsed": {
      "value": 25.6,
@@ -804,7 +804,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.06% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.06,
@@ -812,8 +812,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "18.779 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 18779000,
@@ -821,7 +821,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "8.026 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 8026000,
@@ -829,7 +829,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "10.753 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 10753000,
@@ -838,7 +838,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "18.4 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 18.4,
@@ -846,8 +846,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "1.089 million tons (2024 est.)",
     "parsed": {
      "value": 1089000,
@@ -855,7 +855,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "12.4% (2022 est.)",
     "parsed": {
      "value": 12.4,
@@ -864,7 +864,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "98 million cubic meters (2022 est.)",
     "parsed": {
@@ -890,7 +890,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "476.1 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 476100000000,
@@ -899,18 +899,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Kingdom of Cambodia"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Cambodia"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Preahreacheanachakr Kampuchea (phonetic transliteration)"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Kampuchea"
    },
    "former": {
@@ -920,55 +920,55 @@
     "text": "the name is derived from Kambu, a legendary ancestor of the Cambodian people"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary constitutional monarchy"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Phnom Penh"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "11 33 N, 104 55 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+7 (12 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name means \"mountain of plenty,\" from the Cambodian words phnom (mountain or hill) and penh (full)"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "24 provinces (khett, singular and plural) and 1 municipality (krong, singular and plural) \n\nprovinces: Banteay Meanchey, Battambang, Kampong Cham, Kampong Chhnang, Kampong Speu, Kampong Thom, Kampot, Kandal, Kep, Koh Kong, Kratie, Mondolkiri, Oddar Meanchey, Pailin, Preah Sihanouk, Preah Vihear, Prey Veng, Pursat, Ratanakiri, Siem Reap, Stung Treng, Svay Rieng, Takeo, Tbong Khmum \n\nmunicipalities: Phnom Penh (Phnum Penh)",
    "parsed": {
     "value": 24,
     "unit": "provinces"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system (influenced by the UN Transitional Authority in Cambodia), customary law, Communist legal theory, and common law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1947; latest promulgated 21 September 1993"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the monarch, by the prime minister, or by the president of the National Assembly if supported by one fourth of the Assembly membership; passage requires two-thirds majority of the Assembly membership; constitutional articles on the multiparty democratic form of government and the monarchy cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Cambodia"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "7 years",
     "parsed": {
      "value": 7,
@@ -976,135 +976,135 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King Norodom SIHAMONI (since 29 October 2004)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister HUN MANET (since 22 August 2023)"
    },
    "cabinet": {
     "text": "Council of Ministers named by the prime minister and appointed by the monarch"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "monarch chosen by the 9-member Royal Council of the Throne from among all eligible males of royal descent; after legislative elections, a member of the majority party or majority coalition is named prime minister by the Chairman of the National Assembly and appointed by the monarch"
    },
    "note": "note:  MANET succeeded his father, HUN SEN, who had been prime minister since 1985"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "National Assembly (Radhsphea Ney Preah Recheanachakr Kampuchea)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "125 (all directly elected)",
     "parsed": {
      "value": 125
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "7/23/2023",
     "parsed": {
      "value": 7,
      "unit": "/23/2023"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Cambodian People's Party (CPP) (120); United National Front for an Independent, Neutral, Peaceful and Co-operative Cambodia (FUNCINPEC) (5)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "13.6%",
     "parsed": {
      "value": 13.6,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "July 2028"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "62 (60 indirectly elected; 2 appointed)",
     "parsed": {
      "value": 62
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "6 years",
     "parsed": {
      "value": 6,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "2/25/2024",
     "parsed": {
      "value": 2,
      "unit": "/25/2024"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "19.4%",
     "parsed": {
      "value": 19.4,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "February 2030"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Council (organized into 5- and 9-judge panels and includes a court chief and deputy chief); Constitutional Court (consists of 9 members)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court and Constitutional Council judge candidates recommended by the Supreme Council of Magistracy, a 17-member body chaired by the monarch and includes other high-level judicial officers; judges of both courts appointed by the monarch; Supreme Court judges appointed for life; Constitutional Council judges appointed for 9-year terms with one third of the court renewed every 3 years"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Appellate Court; provincial and municipal courts; Military Court"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Cambodian People's Party (CPP) \nUnited National Front for an Independent, Neutral, Peaceful and Co-operative Cambodia (FUNCINPEC)",
    "note": "note:  the Cambodian Government has disqualified the main opposition Candlelight Party"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Koy KUONG (since 11 June 2025)"
    },
    "chancery": {
@@ -1113,21 +1113,21 @@
    "telephone": {
     "text": "[1] (202) 726-7742"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 726-8381"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "camemb.usa@mfaic.gov.kh\n\nhttps://www.embassyofcambodiadc.org/"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Bridgette L. WALKER (since August 2024)"
    },
    "embassy": {
     "text": "#1, Street 96, Sangkat Wat Phnom, Khan Daun Penh, Phnom Penh"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "4540 Phnom Penh Place, Washington DC  20521-4540",
     "parsed": {
      "value": 4540,
@@ -1137,64 +1137,64 @@
    "telephone": {
     "text": "[855] (23) 728-000"
    },
-   "FAX": {
+   "fax": {
     "text": "[855] (23) 728-700"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ACSPhnomPenh@state.gov\n\nhttps://kh.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB, ARF, ASEAN, CICA, EAS, FAO, G-77, IAEA, IBRD, ICAO, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO (correspondent), ITU, MIGA, NAM, OIF, OPCW, PCA, UN, UNAMID, UNCTAD, UNESCO, UNIDO, UNIFIL, UNISFA, UNMISS, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "9 November 1953 (from France)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 9 November (1953)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three horizontal bands of blue (top), red (double-width), and blue; a three-towered, stylized white temple outlined in black is in the center of the red band, representing Angkor Wat\n\nmeaning: red and blue are traditional Cambodian colors",
    "note": "note: only national flag to prominently incorporate an identifiable building into its design; Afghanistan, San Marino, Portugal, and Spain show small generic buildings as part of their coats of arms on the flag"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Angkor Wat temple, kouprey (wild ox)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, blue"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "Cambodia’s coat of arms is also the Royal Arms of Cambodia; the lions symbolize strength, courage, and the divine protection of the monarchs; the lion on the left is a gajasingha (a lion with an elephant’s trunk), and the lion on the right is a rajasingha (royal lion); both hold five-tiered umbrellas representing the king and queen, and they stand on a blue ribbon that says “Preah Chao Krung Kampuche”' (King of the Kingdom of Cambodia); between the lions is a crown with the Unalome, the Buddhist and Hindu symbol for the spiritual path to enlightenment, under it and a ray of light on top"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Nokoreach\" (Royal Kingdom)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "CHUON NAT/F. PERRUCHOT and J. JEKYLL"
    },
    "history": {
     "text": "adopted 1941, restored 1993; the anthem, based on a Cambodian folk tune, was restored after the defeat of the Communist regime"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "5 (all cultural)",
     "parsed": {
      "value": 5
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Angkor; Temple of Preah Vihear; Sambor Prei Kuk; Koh Ker: Archaeological Site of Ancient Lingapora or Chok Gargyar; Cambodian Memorial Sites: From centres of repression to places of peace and reflection (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "one of the fastest growing Southeast Asian economies; rebounding tourism and clothing exports; substantial manufacturing and construction sectors; new trade agreements expanding agricultural markets; significant public debt; investing in new ports and roads"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$123.676 billion (2024 est.)",
     "parsed": {
      "value": 123676000000,
@@ -1202,7 +1202,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$116.658 billion (2023 est.)",
     "parsed": {
      "value": 116658000000,
@@ -1210,7 +1210,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$111.095 billion (2022 est.)",
     "parsed": {
      "value": 111095000000,
@@ -1220,8 +1220,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "6% (2024 est.)",
     "parsed": {
      "value": 6,
@@ -1229,7 +1229,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "5% (2023 est.)",
     "parsed": {
      "value": 5,
@@ -1237,7 +1237,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "5.1% (2022 est.)",
     "parsed": {
      "value": 5.1,
@@ -1247,8 +1247,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$7,000 (2024 est.)",
     "parsed": {
      "value": 7000,
@@ -1256,7 +1256,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$6,700 (2023 est.)",
     "parsed": {
      "value": 6700,
@@ -1264,7 +1264,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$6,500 (2022 est.)",
     "parsed": {
      "value": 6500,
@@ -1274,7 +1274,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$46.353 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1283,8 +1283,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2023": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "2.1% (2023 est.)",
     "parsed": {
      "value": 2.1,
@@ -1292,7 +1292,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "5.3% (2022 est.)",
     "parsed": {
      "value": 5.3,
@@ -1300,7 +1300,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "2.9% (2021 est.)",
     "parsed": {
      "value": 2.9,
@@ -1310,7 +1310,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "16.6% (2024 est.)",
     "parsed": {
@@ -1337,8 +1337,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "59.8% (2024 est.)",
     "parsed": {
      "value": 59.8,
@@ -1346,7 +1346,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "5.8% (2024 est.)",
     "parsed": {
      "value": 5.8,
@@ -1354,7 +1354,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "31.6% (2024 est.)",
     "parsed": {
      "value": 31.6,
@@ -1362,7 +1362,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.6% (2024 est.)",
     "parsed": {
      "value": 0.6,
@@ -1370,7 +1370,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "71.4% (2024 est.)",
     "parsed": {
      "value": 71.4,
@@ -1378,7 +1378,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-72.1% (2024 est.)",
     "parsed": {
      "value": -72.1,
@@ -1388,14 +1388,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "cassava, rice, maize, sugarcane, vegetables, oil palm fruit, rubber, bananas, jute, pork (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, garments, construction, rice milling, fishing, wood and wood products, rubber, cement, gem mining, textiles"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "9.5% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1404,7 +1404,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "9.904 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1412,8 +1412,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "0.3% (2024 est.)",
     "parsed": {
      "value": 0.3,
@@ -1421,7 +1421,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "0.3% (2023 est.)",
     "parsed": {
      "value": 0.3,
@@ -1429,7 +1429,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "0.3% (2022 est.)",
     "parsed": {
      "value": 0.3,
@@ -1439,7 +1439,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "0.8% (2024 est.)",
     "parsed": {
@@ -1466,8 +1466,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "40.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 40.7,
@@ -1475,7 +1475,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "1.9% of household expenditures (2023 est.)",
     "parsed": {
      "value": 1.9,
@@ -1484,8 +1484,8 @@
     }
    }
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "6.1% of GDP (2024 est.)",
     "parsed": {
      "value": 6.1,
@@ -1493,7 +1493,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "6.6% of GDP (2023 est.)",
     "parsed": {
      "value": 6.6,
@@ -1501,7 +1501,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "6.5% of GDP (2022 est.)",
     "parsed": {
      "value": 6.5,
@@ -1511,7 +1511,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$7.076 billion (2023 est.)",
     "parsed": {
@@ -1530,8 +1530,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2023": {
+  "public_debt": {
+   "public_debt_2023": {
     "text": "50.3% of GDP (2023 est.)",
     "parsed": {
      "value": 50.3,
@@ -1541,7 +1541,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "12.2% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1550,8 +1550,8 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$222.108 million (2024 est.)",
     "parsed": {
      "value": 222108000,
@@ -1559,7 +1559,7 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$552.346 million (2023 est.)",
     "parsed": {
      "value": 552346000,
@@ -1567,13 +1567,13 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$7.582 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$31.712 billion (2024 est.)",
     "parsed": {
      "value": 31712000000,
@@ -1581,7 +1581,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$27.753 billion (2023 est.)",
     "parsed": {
      "value": 27753000000,
@@ -1589,7 +1589,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$25.497 billion (2022 est.)",
     "parsed": {
      "value": 25497000000,
@@ -1599,16 +1599,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 36%, Germany 6%, China 6%, Japan 6%, Thailand 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "garments, semiconductors, trunks and cases, footwear, gold (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$34.329 billion (2024 est.)",
     "parsed": {
      "value": 34329000000,
@@ -1616,7 +1616,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$29.421 billion (2023 est.)",
     "parsed": {
      "value": 29421000000,
@@ -1624,7 +1624,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$34.759 billion (2022 est.)",
     "parsed": {
      "value": 34759000000,
@@ -1634,16 +1634,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 39%, Thailand 20%, Vietnam 12%, Singapore 6%, Indonesia 3% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, fabric, gold, plastic products, synthetic fabric (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$22.506 billion (2024 est.)",
     "parsed": {
      "value": 22506000000,
@@ -1651,7 +1651,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$19.984 billion (2023 est.)",
     "parsed": {
      "value": 19984000000,
@@ -1659,7 +1659,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$17.801 billion (2022 est.)",
     "parsed": {
      "value": 17801000000,
@@ -1669,8 +1669,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$8.019 billion (2023 est.)",
     "parsed": {
      "value": 8019000000,
@@ -1680,39 +1680,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "riels (KHR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "4,072.397 (2024 est.)",
     "parsed": {
      "value": 4072.397,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "4,110.653 (2023 est.)",
     "parsed": {
      "value": 4110.653,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "4,102.038 (2022 est.)",
     "parsed": {
      "value": 4102.038,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "4,098.723 (2021 est.)",
     "parsed": {
      "value": 4098.723,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "4,092.783 (2020 est.)",
     "parsed": {
      "value": 4092.783,
@@ -1721,9 +1721,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "92.3% (2022 est.)",
     "parsed": {
      "value": 92.3,
@@ -1731,14 +1731,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "99%",
     "parsed": {
      "value": 99,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "88%",
     "parsed": {
      "value": 88,
@@ -1746,8 +1746,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "3.673 million kW (2023 est.)",
     "parsed": {
      "value": 3673000,
@@ -1771,7 +1771,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "1.882 billion kWh (2023 est.)",
     "parsed": {
      "value": 1882000000,
@@ -1780,8 +1780,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "55.5% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 55.5,
@@ -1805,7 +1805,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.1,
@@ -1814,7 +1814,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "27,000 metric tons (2023 est.)",
     "parsed": {
@@ -1840,8 +1840,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "77,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 77000,
@@ -1850,8 +1850,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "15.664 million Btu/person (2023 est.)",
     "parsed": {
      "value": 15664000,
@@ -1861,28 +1861,28 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "29,100 (2024 est.)",
     "parsed": {
      "value": 29100,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2024 est.) less than 1"
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "20.5 million (2024 est.)",
     "parsed": {
      "value": 20500000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "116 (2024 est.)",
     "parsed": {
      "value": 116,
@@ -1890,14 +1890,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "mix of state-owned, joint public-private, and privately owned broadcast media; 27 TV stations, with most operating on multiple channels, including 1 state-operated station with multiple locations and 11 stations either jointly operated or privately owned, some with several locations; multi-channel cable and satellite systems; 84 radio stations, including 1 state-owned broadcaster with multiple stations and a mix of public and private broadcasters; one international broadcaster is available, as well as one TV station that is jointly run by China and the Ministry of Interior; several TV and radio operators broadcast online only (often via Facebook) (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".kh"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "61% (2023 est.)",
     "parsed": {
      "value": 61,
@@ -1906,7 +1906,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "510,000 (2022 est.) Slowly increase as focus is on mobile internet",
     "parsed": {
@@ -1914,7 +1914,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "3 (2022 est.)",
     "parsed": {
      "value": 3,
@@ -1923,25 +1923,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "XU"
   },
-  "Airports": {
+  "airports": {
    "text": "12 (2025)",
    "parsed": {
     "value": 12,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "642 km (2014)",
     "parsed": {
@@ -1950,7 +1950,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "642 km (2014) 1.000-m gauge",
     "parsed": {
      "value": 642,
@@ -1960,7 +1960,7 @@
    },
    "note": "note: under restoration"
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "195 (2023)",
     "parsed": {
@@ -1968,12 +1968,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "container ship 2, general cargo 123, oil tanker 18, other 52"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "2 (2024)",
     "parsed": {
      "value": 2,
@@ -1998,30 +1998,30 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Kampong Saom, Phsar Ream"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Royal Cambodian Armed Forces (RCAF): Royal Cambodian Army, Royal Khmer Navy, Royal Cambodian Air Force, Royal Gendarmerie (Military Police); National Committee for Maritime Security (2025)",
    "note": "note 1: the National Committee for Maritime Security performs coast guard functions and has representation from military and civilian agencies\n\nnote 2: the Cambodian National Police are under the Ministry of Interior"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "1.5% of GDP (2024 est.)",
     "parsed": {
      "value": 1.5,
@@ -2029,7 +2029,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.5% of GDP (2023 est.)",
     "parsed": {
      "value": 1.5,
@@ -2037,7 +2037,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "2.1% of GDP (2022 est.)",
     "parsed": {
      "value": 2.1,
@@ -2045,7 +2045,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "2.3% of GDP (2021 est.)",
     "parsed": {
      "value": 2.3,
@@ -2053,7 +2053,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "2.3% of GDP (2020 est.)",
     "parsed": {
      "value": 2.3,
@@ -2062,13 +2062,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "information varies; estimated 200,000 Armed Forces, including Gendarmerie (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the RCAF is armed largely with older Chinese and Russian/Soviet origin armaments; in recent years it has received limited amounts of more modern equipment from several suppliers, particularly China (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 is the legal minimum age for military service for men and women (2025)",
    "note": "note: in 2006, Cambodia's parliament approved a law requiring all Cambodians aged 18 to 30 to serve in the military for 18 months, although the law has never been enforced (service was to be voluntary for women); in 2025, the Cambodian Government announced that the 2006 conscription law would be enforced beginning in 2026 and have a 24-month service requirement",
    "parsed": {
@@ -2076,7 +2076,7 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "340 Central African Republic (MINUSCA); 180 Lebanon (UNIFIL)  (2025)",
    "parsed": {
     "value": 340,
@@ -2084,12 +2084,12 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the primary responsibilities of the Royal Cambodian Armed Forces (RCAF) are border, coastal, and internal security; key security partners include China and Vietnam; in July 2025, following months of rising tensions, the RCAF and the military forces of Thailand clashed in multiple locations along their disputed border; both sides blamed the other for provoking the five-day conflict, which included cross-border artillery shelling by both sides and air attacks by RTARF fighter aircraft and drones\n\nthe RCAF was re-established in 1993 under the first coalition government from the merger of the Cambodian Government’s military forces (Cambodian People’s Armed Forces) and the two non-communist resistance forces (Sihanoukist National Army, aka National Army for Khmer Independence, and the Khmer People's National Liberation Armed Forces); thousands of communist Khmer Rouge fighters began surrendering by 1994 under a government amnesty program and the last of the Khmer Rouge forces (National Army of Democratic Kampuchea) were demobilized or absorbed into the RCAF in 1999 (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "28 (2024 est.)",
     "parsed": {
@@ -2097,14 +2097,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "2,526 (2024 est.)",
     "parsed": {
      "value": 2526,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "75,000 (2024 est.)",
     "parsed": {
      "value": 75000,
@@ -2112,8 +2112,8 @@
     }
    }
   },
-  "Trafficking in persons": {
-   "tier rating": {
+  "trafficking_in_persons": {
+   "tier_rating": {
     "text": "Tier 3 — Cambodia does not fully meet the minimum standards for the elimination of trafficking and is not making significant efforts to do so, therefore, Cambodia remained on Tier 3; for more details, go to: https://www.state.gov/reports/2025-trafficking-in-persons-report/cambodia/"
    }
   }

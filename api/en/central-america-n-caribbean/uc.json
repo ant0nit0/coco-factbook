@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The original Arawak Indian settlers who arrived on Curaçao from South America in about A.D. 1000 were largely enslaved by the Spanish early in the 16th century and forcibly relocated to other colonies where labor was needed. The Dutch seized Curaçao from the Spanish in 1634. Once the center of the Caribbean slave trade, Curaçao was hard hit economically when the Dutch abolished slavery in 1863. Its prosperity (and that of neighboring Aruba) was restored in the early 20th century with the construction of the Isla Refineria to service the newly discovered Venezuelan oilfields. In 1954, Curaçao and several other Dutch Caribbean colonies were reorganized as the Netherlands Antilles, part of the Kingdom of the Netherlands. In referenda in 2005 and 2009, the citizens of Curaçao voted to become a self-governing country within the Kingdom of the Netherlands. The change in status became effective in 2010 with the dissolution of the Netherlands Antilles."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Caribbean, an island in the Caribbean Sea, 55 km off the coast of Venezuela"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "12 10 N, 69 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Central America and the Caribbean"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "444 sq km",
     "parsed": {
      "value": 444,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "more than twice the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,22 +49,22 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "364 km",
    "parsed": {
     "value": 364,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -72,25 +72,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical marine climate, ameliorated by northeast trade winds, results in mild temperatures; semiarid with average rainfall of 60 cm/year"
   },
-  "Terrain": {
+  "terrain": {
    "text": "generally low, hilly terrain"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Mt. Christoffel 372 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Caribbean Sea 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "calcium phosphates, protected harbors, hot springs"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2022 est.)",
     "parsed": {
      "value": 0,
@@ -98,7 +98,7 @@
      "year": 2022
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 10% (2018)"
    },
    "forest": {
@@ -118,21 +118,21 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "NA"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "largest concentration on the island is Willemstad; smaller settlements near the coast can be found throughout the island, particularly in the northwest"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "Curacao is south of the Caribbean hurricane belt and is rarely threatened"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "Curaçao is a part of the Windward Islands (southern) group in the Lesser Antilles"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "153,289 (2024 est.)",
     "parsed": {
@@ -153,7 +153,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Curacaoan"
    },
@@ -161,32 +161,32 @@
     "text": "Curacaoan; Dutch"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Curacaoan 75.4%, Dutch 6%, Dominican 3.6%, Colombian 3%, Bonairean, Sint Eustatian, Saban 1.5%, Haitian 1.2%, Surinamese 1.2%, Venezuelan 1.1%, Aruban 1.1%, other 5%, unspecified 0.9% (2011 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "Papiamento (official) (a creole language that is a mixture of Portuguese, Spanish, Dutch, English, and, to a lesser extent, French, as well as elements of African languages and the language of the Arawak) 80%, Dutch (official) 8.8%, Spanish 5.6%, English (official) 3.1%, other 2.3%, unspecified 0.3% (2011 est.)",
    "note": "note: data represent most spoken language in household"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 72.8%, Pentecostal 6.6%, Protestant 3.2%, Adventist 3%, Jehovah's Witness 2%, Evangelical 1.9%, other 3.8%, none 6%, unspecified 0.6% (2011 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "19.2% (male 15,069/female 14,337)",
     "parsed": {
      "value": 19.2,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "62.3% (male 47,258/female 48,217)",
     "parsed": {
      "value": 62.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "18.5% (2024 est.) (male 11,428/female 16,980)",
     "parsed": {
      "value": 18.5,
@@ -195,29 +195,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "60.6 (2024 est.)",
     "parsed": {
      "value": 60.6,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "30.8 (2024 est.)",
     "parsed": {
      "value": 30.8,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "29.8 (2024 est.)",
     "parsed": {
      "value": 29.8,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "3.4 (2024 est.)",
     "parsed": {
      "value": 3.4,
@@ -225,7 +225,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "38.1 years (2025 est.)",
     "parsed": {
@@ -249,7 +249,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.25% (2025 est.)",
    "parsed": {
     "value": 0.25,
@@ -257,7 +257,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "12.71 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 12.71,
@@ -265,7 +265,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "8.91 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 8.91,
@@ -273,7 +273,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-1.3 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -1.3,
@@ -281,11 +281,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "largest concentration on the island is Willemstad; smaller settlements near the coast can be found throughout the island, particularly in the northwest"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "89% of total population (2023)",
     "parsed": {
      "value": 89,
@@ -293,7 +293,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.57% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.57,
@@ -301,7 +301,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "144,000 WILLEMSTAD (capital) (2018)",
    "parsed": {
     "value": 144000,
@@ -309,36 +309,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.98 male(s)/female",
     "parsed": {
      "value": 0.98,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.67 male(s)/female",
     "parsed": {
      "value": 0.67,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.93 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.93,
@@ -347,7 +347,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "7.4 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -371,8 +371,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "79.9 years (2024 est.)",
     "parsed": {
      "value": 79.9,
@@ -395,7 +395,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.95 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.95,
@@ -403,14 +403,14 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.95 (2025 est.)",
    "parsed": {
     "value": 0.95,
     "year": 2025
    }
   },
-  "Education expenditure": {
+  "education_expenditure": {
    "text": "7.4% of GDP (2020 est.)",
    "parsed": {
     "value": 7.4,
@@ -419,15 +419,15 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "waste management, including pollution of marine areas from domestic sewage, inadequate sewage treatment facilities, industrial effluents, agricultural runoff, mismanagement of toxic substances, and ineffective regulations; damage from neglect and a lack of controls at major refinery"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical marine climate, ameliorated by northeast trade winds, results in mild temperatures; semiarid with average rainfall of 60 cm/year"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2022 est.)",
     "parsed": {
      "value": 0,
@@ -435,7 +435,7 @@
      "year": 2022
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 10% (2018)"
    },
    "forest": {
@@ -455,8 +455,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "89% of total population (2023)",
     "parsed": {
      "value": 89,
@@ -464,7 +464,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.57% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.57,
@@ -472,8 +472,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "24,700 tons (2024 est.)",
     "parsed": {
      "value": 24700,
@@ -483,18 +483,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Country of Curacao"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Curacao"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Land Curacao (Dutch)/ Pais Korsou (Papiamento)"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Curacao (Dutch)/ Korsou (Papiamento)"
    },
    "former": {
@@ -504,143 +504,143 @@
     "text": "the origin of the name is disputed; many historians now agree that the name derives from a similar-sounding word the original inhabitants used to describe themselves"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "one of four constituent countries of the Kingdom of the Netherlands; full autonomy in internal affairs granted in 2010; Dutch government responsible for defense and foreign affairs",
    "note": "note: the other three constituent countries in the Kingdom of the Netherlands are the Netherlands, Aruba, and Sint Maarten"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Willemstad"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "12 06 N, 68 55 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-4 (1 hour ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name means \"William's Town\" in Dutch; named after Prince WILLEM of Orange (1533-84), the first stadtholder of the United Provinces of the Netherlands"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "based on Dutch civil law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1947, 1955; latest adopted 5 September 2010, entered into force 10 October 2010 (regulates governance of Curacao but is subordinate to the Charter for the Kingdom of the Netherlands)"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see the Netherlands"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King WILLEM-ALEXANDER of the Netherlands (since 30 April 2013); represented by Governor Lucille A. GEORGE-WOUT (since 4 November 2013)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Gilmar PISAS (since 14 June 2021)"
    },
    "cabinet": {
     "text": "Cabinet sworn-in by the governor"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarch is hereditary; governor appointed by the monarch; following legislative elections, the legislature usually elects the leader of the majority party as prime minister"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "21 March 2025"
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2029",
     "parsed": {
      "value": 2029
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament of Curacao"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "21 (directly elected)",
     "parsed": {
      "value": 21
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/19/2021",
     "parsed": {
      "value": 3,
      "unit": "/19/2021"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "MFK (9); PAR (4); PNP (4); MAN (2); KEM (1); TPK (1)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "28.6%",
     "parsed": {
      "value": 28.6,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2025",
     "parsed": {
      "value": 2025
     }
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Joint Court of Justice of Aruba, Curacao, Sint Maarten, and of Bonaire, Sint Eustatius and Saba or \"Joint Court of Justice\" (sits as a 3-judge panel); final appeals heard by the Supreme Court in The Hague, Netherlands"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Joint Court judges appointed by the monarch for life"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "first instance courts, appeals court; specialized courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Korsou di Nos Tur or KdnT\nKorsou Esun Miho or KEM\nMovementu Futuro Korsou or MFK\nMovementu Progresivo or MP\nMovishon Antia Nobo or MAN\nPartido Antia Restruktura or PAR\nPartido Inovashon Nashonal or PIN\nPartido Nashonal di Pueblo or PNP\nPueblo Soberano or PS\nTrabou pa Kòrsou or TPK\nUn Korsou Hustu"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (represented by the Kingdom of the Netherlands)"
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Consul General Ramón “Chico” NEGRÓN (since 9 June 2025); note - also accredited to Aruba and Sint Maarten"
    },
    "embassy": {
     "text": "P.O. Box 158, J.B. Gorsiraweg 1"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "3160 Curacao Place, Washington DC  20521-3160",
     "parsed": {
      "value": 3160,
@@ -650,61 +650,61 @@
    "telephone": {
     "text": "[599] (9) 461-3066"
    },
-   "FAX": {
+   "fax": {
     "text": "[599] (9) 461-6489"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ACSCuracao@state.gov\n\nhttps://cw.usconsulate.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACS (associate), Caricom (observer), FATF, ILO, ITU, UNESCO (associate), UPU"
   },
-  "Independence": {
+  "independence": {
    "text": "none (part of the Kingdom of the Netherlands)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "King's Day (birthday of King WILLEM-ALEXANDER), 27 April (1967)",
    "note": "note: King's or Queen's Day are observed on the ruling monarch's birthday; celebrated on 26 April if 27 April is a Sunday"
   },
-  "Flag": {
+  "flag": {
    "text": "description: on a blue field, a horizontal yellow band divides the flag below the center; two five-pointed white stars -- the smaller above and to the left of the larger -- appear in the upper left\n\nmeaning: the blue stands for the sky and sea, and yellow for the sun; the stars symbolize Curacao and its uninhabited sister island of Klein Curacao (Little Curacao); the star points represent the five continents from which Curacao's inhabitants originate"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "laraha (citrus tree)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, yellow, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Himmo di Korsou\" (Anthem of Curacao)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Guillermo ROSARIO, Mae HENRIQUEZ, Enrique MULLER, Betty DORAN/Frater Candidus NOWENS, Errol \"El Toro\" COLINA"
    },
    "history": {
     "text": "adapted 1978; the lyrics, originally written in 1899, were rewritten in 1978 to remove colonial references"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (cultural); note - excerpted from the Netherlands entry",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Historic Willemstad"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income island economy; developed infrastructure; tourism and financial services-based economy; investing in information technology incentives; oil refineries service Venezuela and China"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2023": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$4.312 billion (2023 est.)",
     "parsed": {
      "value": 4312000000,
@@ -712,7 +712,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$4.138 billion (2022 est.)",
     "parsed": {
      "value": 4138000000,
@@ -720,7 +720,7 @@
      "year": 2022
     }
    },
-   "Real GDP (purchasing power parity) 2021": {
+   "real_gdp_purchasing_power_parity_2021": {
     "text": "$3.834 billion (2021 est.)",
     "parsed": {
      "value": 3834000000,
@@ -730,8 +730,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2023": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
     "text": "4.2% (2023 est.)",
     "parsed": {
      "value": 4.2,
@@ -739,7 +739,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "7.9% (2022 est.)",
     "parsed": {
      "value": 7.9,
@@ -747,7 +747,7 @@
      "year": 2022
     }
    },
-   "Real GDP growth rate 2021": {
+   "real_gdp_growth_rate_2021": {
     "text": "4.2% (2021 est.)",
     "parsed": {
      "value": 4.2,
@@ -757,8 +757,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2023": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2023": {
     "text": "$27,700 (2023 est.)",
     "parsed": {
      "value": 27700,
@@ -766,7 +766,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$27,600 (2022 est.)",
     "parsed": {
      "value": 27600,
@@ -774,7 +774,7 @@
      "year": 2022
     }
    },
-   "Real GDP per capita 2021": {
+   "real_gdp_per_capita_2021": {
     "text": "$25,200 (2021 est.)",
     "parsed": {
      "value": 25200,
@@ -784,7 +784,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$3.281 billion (2023 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -793,8 +793,8 @@
     "year": 2023
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2019": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2019": {
     "text": "2.6% (2019 est.)",
     "parsed": {
      "value": 2.6,
@@ -802,7 +802,7 @@
      "year": 2019
     }
    },
-   "Inflation rate (consumer prices) 2018": {
+   "inflation_rate_consumer_prices_2018": {
     "text": "2.6% (2018 est.)",
     "parsed": {
      "value": 2.6,
@@ -810,7 +810,7 @@
      "year": 2018
     }
    },
-   "Inflation rate (consumer prices) 2017": {
+   "inflation_rate_consumer_prices_2017": {
     "text": "1.6% (2017 est.)",
     "parsed": {
      "value": 1.6,
@@ -820,7 +820,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "0.3% (2023 est.)",
     "parsed": {
@@ -847,8 +847,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "73.2% (2018 est.)",
     "parsed": {
      "value": 73.2,
@@ -856,7 +856,7 @@
      "year": 2018
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "14.5% (2018 est.)",
     "parsed": {
      "value": 14.5,
@@ -864,7 +864,7 @@
      "year": 2018
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "34% (2018 est.)",
     "parsed": {
      "value": 34,
@@ -872,7 +872,7 @@
      "year": 2018
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "7.1% (2018 est.)",
     "parsed": {
      "value": 7.1,
@@ -880,7 +880,7 @@
      "year": 2018
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "63.2% (2018 est.)",
     "parsed": {
      "value": 63.2,
@@ -888,7 +888,7 @@
      "year": 2018
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-92% (2018 est.)",
     "parsed": {
      "value": -92,
@@ -898,14 +898,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "aloe, sorghum, peanuts, vegetables, tropical fruit"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, petroleum refining, petroleum transshipment, light manufacturing, financial and business services"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "5.4% of GDP (2023 est.)",
     "parsed": {
      "value": 5.4,
@@ -913,7 +913,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "5.2% of GDP (2022 est.)",
     "parsed": {
      "value": 5.2,
@@ -921,7 +921,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "5.2% of GDP (2021 est.)",
     "parsed": {
      "value": 5.2,
@@ -931,20 +931,20 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "-$654.688 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$822.667 million (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$508.758 million (2021 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$2.107 billion (2023 est.)",
     "parsed": {
      "value": 2107000000.0000002,
@@ -952,7 +952,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$2.046 billion (2022 est.)",
     "parsed": {
      "value": 2045999999.9999998,
@@ -960,7 +960,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$1.363 billion (2021 est.)",
     "parsed": {
      "value": 1363000000,
@@ -970,16 +970,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Armenia 57%, USA 15%, Guyana 5%, Dominican Republic 4%, Netherlands 2% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "diamonds, refined petroleum, crude petroleum, gold, petroleum coke (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$2.764 billion (2023 est.)",
     "parsed": {
      "value": 2764000000,
@@ -987,7 +987,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$2.891 billion (2022 est.)",
     "parsed": {
      "value": 2891000000,
@@ -995,7 +995,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$1.91 billion (2021 est.)",
     "parsed": {
      "value": 1910000000,
@@ -1005,47 +1005,47 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "USA 39%, Netherlands 24%, China 6%, Colombia 5%, Brazil 3% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, cars, garments, plastic products, packaged medicine (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Netherlands Antillean guilders (ANG) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "1.79 (2024 est.)",
     "parsed": {
      "value": 1.79,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "1.79 (2023 est.)",
     "parsed": {
      "value": 1.79,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "1.79 (2022 est.)",
     "parsed": {
      "value": 1.79,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "1.79 (2021 est.)",
     "parsed": {
      "value": 1.79,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "1.79 (2020 est.)",
     "parsed": {
      "value": 1.79,
@@ -1054,9 +1054,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1066,16 +1066,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "51,000 (2022 est.)",
     "parsed": {
      "value": 51000,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "27 (2022 est.)",
     "parsed": {
      "value": 27,
@@ -1083,15 +1083,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "173,926 (2023 est.)",
     "parsed": {
      "value": 173926,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "94 (2023 est.)",
     "parsed": {
      "value": 94,
@@ -1099,14 +1099,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "government-run TeleCuracao operates a TV station and a radio station; 2 other privately owned TV stations and several privately owned radio stations (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".cw"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "68% (2017 est.)",
     "parsed": {
      "value": 68,
@@ -1115,7 +1115,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "61,000 (2022 est.)",
     "parsed": {
@@ -1123,7 +1123,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "33 (2022 est.)",
     "parsed": {
      "value": 33,
@@ -1132,18 +1132,18 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "PJ"
   },
-  "Airports": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "57 (2023)",
     "parsed": {
@@ -1151,12 +1151,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 5, oil tanker 1, other 51"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "4 (2024)",
     "parsed": {
      "value": 4,
@@ -1181,30 +1181,30 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "3",
     "parsed": {
      "value": 3
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Bullenbaai, Caracasbaai, Sint Michelsbaai, Willemstad"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Curaçao Militia (CURMIL); Curaçao Volunteer Corps; Curacao Police Force (Korps Politie Curacao) (2025)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "defense is the responsibility of the Kingdom of the Netherlands; the Dutch Government controls foreign and defense policy; local security forces are supported by the Royal Netherlands Marechaussee (Gendarmerie), the Dutch Caribbean Police Force (Korps Politie Caribisch Nederland, KPCN), and the Dutch Caribbean Coast Guard (DCCG or Kustwacht Caribisch Gebied (KWCARIB)); there are two Dutch naval bases on Curaçao, and the Dutch Army maintains a small unit on a rotational basis (2025)"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

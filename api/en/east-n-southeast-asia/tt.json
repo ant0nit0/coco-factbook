@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The island of Timor was actively involved in Southeast Asian trading networks for centuries, and by the 14th century, it exported sandalwood, slaves, honey, and wax. The sandalwood trade attracted the Portuguese, who arrived in the early 16th century; by mid-century, they had colonized the island, which was previously ruled by local chieftains. In 1859, Portugal ceded the western portion of the island to the Dutch. Imperial Japan occupied Portuguese Timor from 1942 to 1945, but Portugal resumed colonial authority after the Japanese defeat in World War II. The eastern part of Timor declared itself independent from Portugal on 28 November 1975, but Indonesian forces invaded and occupied the area nine days later. It was incorporated into Indonesia in 1976 as the province of Timor Timur (East Timor or Timor Leste). Indonesia conducted an unsuccessful pacification campaign in the province over the next two decades, during which as many as 250,000 people died. \n\nIn a UN-supervised referendum in 1999, an overwhelming majority of the people of Timor-Leste voted for independence from Indonesia. However, anti-independence Timorese militias -- organized and supported by the Indonesian military -- began a large-scale, scorched-earth campaign of retribution, killing approximately 1,400 Timorese and displacing nearly 500,000. Most of the country's infrastructure was destroyed, including homes, irrigation systems, water supply systems, schools, and most of the electrical grid. Australian-led peacekeeping troops eventually deployed to the country and ended the violence. In 2002, Timor-Leste was internationally recognized as an independent state.\n\nIn 2006, Australia and the UN had to step in again to stabilize the country, which allowed presidential and parliamentary elections to be conducted in 2007 in a largely peaceful atmosphere. In 2008, rebels staged an unsuccessful attack against the president and prime minister. Since that attack, Timor-Leste has made considerable progress in building stability and democratic institutions, holding a series of successful parliamentary and presidential elections since 2012. Nonetheless, weak and unstable political coalitions have led to periodic episodes of stalemate and crisis. The UN continues to provide assistance on economic development and strengthening governing institutions. Currently, Timor-Leste is one of the world's poorest nations, with an economy that relies heavily on energy resources in the Timor Sea."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southeastern Asia, northwest of Australia in the Lesser Sunda Islands at the eastern end of the Indonesian archipelago; note - Timor-Leste includes the eastern half of the island of Timor, the Oecussi (Ambeno) region on the northwest portion of the island of Timor, and the islands of Pulau Atauro and Pulau Jaco"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "8 50 S, 125 55 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Southeast Asia"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "14,874 sq km",
     "parsed": {
      "value": 14874,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than Connecticut; almost half the size of Maryland"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "253 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Indonesia 253 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "706 km",
    "parsed": {
     "value": 706,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -82,25 +82,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot, humid; distinct rainy and dry seasons"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mountainous"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Foho Tatamailau 2,963 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Timor Sea, Savu Sea, and Banda Sea 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "gold, petroleum, natural gas, manganese, marble"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "23% (2023 est.)",
     "parsed": {
      "value": 23,
@@ -108,13 +108,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 7.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 5.4% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 10.1% (2023 est.)"
    },
    "forest": {
@@ -134,7 +134,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "350 sq km (2012)",
    "parsed": {
     "value": 350,
@@ -142,18 +142,18 @@
     "year": 2012
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population is concentrated in the western third of the country, particularly around Dili"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "floods and landslides are common; earthquakes; tsunamis; tropical cyclones"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "the island of Timor is part of the Malay Archipelago and is the largest and easternmost of the Lesser Sunda Islands; the district of Oecussi is an exclave separated from Timor-Leste proper by Indonesia; Timor-Leste is the only Asian country located completely in the Southern Hemisphere"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "1,404,785 (2025 est.)",
     "parsed": {
@@ -174,7 +174,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Timorese"
    },
@@ -182,32 +182,32 @@
     "text": "Timorese"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Austronesian (Malayo-Polynesian) (includes Tetun, Mambai, Tokodede, Galoli, Kemak, Baikeno), Melanesian-Papuan (includes Bunak, Fataluku, Bakasai), small Chinese minority"
   },
-  "Languages": {
+  "languages": {
    "text": "Tetun Prasa 30.6%, Mambai 16.6%, Makasai 10.5%, Tetun Terik 6.1%, Baikenu 5.9%, Kemak 5.8%, Bunak 5.5%, Tokodede 4%, Fataluku 3.5%, Waima'a 1.8%, Galoli 1.4%, Naueti 1.4%, Idate 1.2%, Midiki 1.2%, other 4.5% (2015 est.)",
    "note": "note: data represent population by mother tongue; Tetun and Portuguese are official languages; Indonesian and English are working languages; there are about 32 indigenous languages"
   },
-  "Religions": {
+  "religions": {
    "text": "Catholic 90.7%, other 7.1%, Protestant Evangelical 1.9%; less than 1%: Islam, Buddhist, Hindu (2022 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "38.7% (male 299,929/female 283,416)",
     "parsed": {
      "value": 38.7,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "56.8% (male 418,493/female 437,727)",
     "parsed": {
      "value": 56.8,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "4.5% (2024 est.) (male 32,243/female 35,101)",
     "parsed": {
      "value": 4.5,
@@ -216,29 +216,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "62 (2025 est.)",
     "parsed": {
      "value": 62,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "54.3 (2025 est.)",
     "parsed": {
      "value": 54.3,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "7.7 (2025 est.)",
     "parsed": {
      "value": 7.7,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "12.9 (2025 est.)",
     "parsed": {
      "value": 12.9,
@@ -246,7 +246,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "23 years (2025 est.)",
     "parsed": {
@@ -270,7 +270,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.28% (2025 est.)",
    "parsed": {
     "value": 1.28,
@@ -278,7 +278,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "23.39 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 23.39,
@@ -286,7 +286,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.86 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.86,
@@ -294,7 +294,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-3.73 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -3.73,
@@ -302,11 +302,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population is concentrated in the western third of the country, particularly around Dili"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "32.5% of total population (2023)",
     "parsed": {
      "value": 32.5,
@@ -314,7 +314,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.31% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.31,
@@ -322,7 +322,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "281,000 DILI (capital) (2018)",
    "parsed": {
     "value": 281000,
@@ -330,36 +330,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.07 male(s)/female",
     "parsed": {
      "value": 1.07,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.96 male(s)/female",
     "parsed": {
      "value": 0.96,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.92 male(s)/female",
     "parsed": {
      "value": 0.92,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.99 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.99,
@@ -368,7 +368,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "23 years (2016 est.)",
    "note": "note: data represents median age at first birth among women 25-49",
    "parsed": {
@@ -377,7 +377,7 @@
     "year": 2016
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "192 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 192,
@@ -385,7 +385,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "41.9 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -409,8 +409,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "70.5 years (2024 est.)",
     "parsed": {
      "value": 70.5,
@@ -433,7 +433,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.79 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.79,
@@ -441,35 +441,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.35 (2025 est.)",
    "parsed": {
     "value": 1.35,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 98.4% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 81.6% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 87% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.6% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 18.4% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 13% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "11.4% of GDP (2021)",
     "parsed": {
      "value": 11.4,
@@ -477,7 +477,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "8.9% of national budget (2022 est.)",
     "parsed": {
      "value": 8.9,
@@ -486,7 +486,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.75 physicians/1,000 population (2020)",
    "parsed": {
     "value": 0.75,
@@ -494,27 +494,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 94.1% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 64% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 73.7% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 5.9% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 36% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 26.3% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "3.8% (2016)",
    "parsed": {
     "value": 3.8,
@@ -522,7 +522,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "0.41 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -555,7 +555,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -564,7 +564,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "36.1% (2025 est.)",
     "parsed": {
@@ -590,7 +590,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "31.9% (2020 est.)",
    "parsed": {
     "value": 31.9,
@@ -598,7 +598,7 @@
     "year": 2020
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "56.4% (2022 est.)",
    "parsed": {
     "value": 56.4,
@@ -606,8 +606,8 @@
     "year": 2022
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "2.6% (2016)",
     "parsed": {
      "value": 2.6,
@@ -615,7 +615,7 @@
      "year": 2016
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "14.9% (2016)",
     "parsed": {
      "value": 14.9,
@@ -623,7 +623,7 @@
      "year": 2016
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "1.2% (2016)",
     "parsed": {
      "value": 1.2,
@@ -632,8 +632,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.2% of GDP (2023 est.)",
     "parsed": {
      "value": 5.2,
@@ -641,7 +641,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "4.3% national budget (2025 est.)",
     "parsed": {
      "value": 4.3,
@@ -650,8 +650,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "72.5% (2022 est.)",
     "parsed": {
      "value": 72.5,
@@ -676,27 +676,27 @@
     }
    }
   },
-  "People - note": {
+  "people_note": {
    "text": "one of only two predominantly Christian nations in Southeast Asia, the other being the Philippines"
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution and deterioration of air quality; water quality, scarcity, and access; land and soil degradation; forest depletion; deforestation and soil erosion from slash-and-burn agriculture; loss of biodiversity"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Desertification, Law of the Sea, Ozone Layer Protection"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Comprehensive Nuclear Test Ban"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot, humid; distinct rainy and dry seasons"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "23% (2023 est.)",
     "parsed": {
      "value": 23,
@@ -704,13 +704,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 7.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 5.4% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 10.1% (2023 est.)"
    },
    "forest": {
@@ -730,8 +730,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "32.5% of total population (2023)",
     "parsed": {
      "value": 32.5,
@@ -739,7 +739,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.31% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.31,
@@ -747,8 +747,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "660,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 660000,
@@ -756,7 +756,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "660,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 660000,
@@ -765,7 +765,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "20.4 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 20.4,
@@ -773,8 +773,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "63,900 tons (2024 est.)",
     "parsed": {
      "value": 63900,
@@ -782,7 +782,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "13.5% (2022 est.)",
     "parsed": {
      "value": 13.5,
@@ -791,7 +791,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "99 million cubic meters (2022 est.)",
     "parsed": {
@@ -817,7 +817,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "8.215 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 8215000000,
@@ -826,18 +826,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Democratic Republic of Timor-Leste"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Timor-Leste"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republika Demokratika Timor Lorosa'e (Tetum)/ Republica Democratica de Timor-Leste (Portuguese)"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Timor Lorosa'e (Tetum)/ Timor-Leste (Portuguese)"
    },
    "former": {
@@ -848,21 +848,21 @@
    },
    "note": "note: pronounced TEE-mor LESS-tay"
   },
-  "Government type": {
+  "government_type": {
    "text": "semi-presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Dili"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "8 35 S, 125 36 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+9 (14 hours ahead of Washington, DC, during Standard Time)"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "12 municipalities (municipios, singular - municipio) and 1 special adminstrative region* (regiao administrativa especial); Aileu, Ainaro, Baucau, Bobonaro (Maliana), Covalima (Suai), Dili, Ermera (Gleno), Lautem (Lospalos), Liquica, Manatuto, Manufahi (Same), Oe-Cusse Ambeno* (Pante Macassar), Viqueque",
    "note": "note: administrative divisions have the same names as their administrative centers; exceptions show the administrative center name in parentheses",
    "parsed": {
@@ -870,31 +870,31 @@
     "unit": "municipalities"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system based on the Portuguese model"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "drafted 2001, approved 22 March 2002, entered into force 20 May 2002"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by Parliament and parliamentary groups; consideration of amendments requires at least four-fifths majority approval by Parliament; passage requires two-thirds majority vote by Parliament and promulgation by the president of the republic; passage of amendments to the republican form of government and the flag requires approval in a referendum"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Timor-Leste"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "10 years",
     "parsed": {
      "value": 10,
@@ -902,103 +902,103 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "17 years of age; universal",
    "parsed": {
     "value": 17,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President José RAMOS-HORTA (since 20 May 2022)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Kay Rala Xanana GUSMAO (since 1 July 2023)"
    },
    "cabinet": {
     "text": "Council of Ministers; ministers proposed to the prime minister by the coalition in the Parliament and sworn in by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (eligible for a second term); following parliamentary elections, the president appoints the leader of the majority party or majority coalition as the prime minister"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "19 March 2022, with a runoff on 19 April 2022"
    },
-   "election results": {
+   "election_results": {
     "text": "2022: José RAMOS-HORTA elected president in second round - RAMOS-HORTA (CNRT) 62.1%, Francisco GUTERRES (FRETILIN) 37.9%\n\n2017: Francisco GUTERRES elected president; Francisco GUTERRES (FRETILIN) 57.1%, António da CONCEICAO (PD) 32.5%, other 10.4%",
     "parsed": {
      "value": 2022
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2027"
    },
    "note": "note: the president is commander in chief of the military and can veto legislation, dissolve parliament, and call national elections"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "National Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "65 (all directly elected)",
     "parsed": {
      "value": 65
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "5/21/2023",
     "parsed": {
      "value": 5,
      "unit": "/21/2023"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "National Congress for the Reconstruction of Timor-Leste (CNRT) (31); Revolutionary Front for an independent East Timor (FRETILIN) (19); Democratic Party (PD) (6); Kmanek Haburas Unidade Nasional Timor Oan (KHUNTO) (5); People's Liberation Party (PLP) (4)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "35.4%",
     "parsed": {
      "value": 35.4,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "May 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Court of Appeals (consists of the court president and NA judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "court president appointed by the president of the republic from among the other court judges to serve a 4-year term; other court judges appointed - 1 by the Parliament and the others by the Supreme Council for the Judiciary, a body chaired by the court president and that includes mostly presidential and parliamentary appointees; other judges serve for life"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Appeal; High Administrative, Tax, and Audit Court; district courts; magistrates' courts; military courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Democratic Party or PD \nNational Congress for Timorese Reconstruction or CNRT \nNational Unity of the Sons of Timor (Haburas Unidade Nasional Timor Oan or KHUNTO) \nPeople's Liberation Party or PLP \nRevolutionary Front of Independent Timor-Leste or FRETILIN"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador José Luis GUTERRES (since 17 June 2024)"
    },
    "chancery": {
@@ -1011,21 +1011,21 @@
    "telephone": {
     "text": "[1] (202) 966-3202"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 966-3205"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info@timorlesteembassy.org"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Bruce BEGNELL (since July 2025)"
    },
    "embassy": {
     "text": "Avenida de Portugal, Praia dos Coqueiros, Dili"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "8250 Dili Place, Washington, DC 20521-8250",
     "parsed": {
      "value": 8250,
@@ -1035,36 +1035,36 @@
    "telephone": {
     "text": "(670) 332-4684, (670) 330-2400"
    },
-   "FAX": {
+   "fax": {
     "text": "(670) 331-3206"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ConsDili@state.gov\n\nhttps://tl.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, ADB, AOSIS, ARF, ASEAN, CPLP, EITI (compliant country), FAO, G-77, IBRD, ICAO, ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ITU, MIGA, NAM, OPCW, PIF (observer), UN, UNCTAD, UNESCO, UNIDO, Union Latina, UNWTO, UPU, WCO, WHO, WMO"
   },
-  "Independence": {
+  "independence": {
    "text": "28 November 1975 (from Portugal); 20 May 2002 (from Indonesia)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Restoration of Independence Day, 20 May (2002); Proclamation of Independence Day, 28 November (1975)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: red with a black isosceles triangle (based on the left side) on a slightly longer yellow arrowhead that extends to the center of the flag; a white star is in the center of the black triangle\n\nmeaning: yellow stands for past colonialism, black for obscurantism that needs to be overcome, and red for the struggle for freedom; the white star represents peace and a guiding light"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Mount Ramelau"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, yellow, black, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Patria\" (Fatherland)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Fransisco Borja DA COSTA/Afonso DE ARAUJO"
    },
    "history": {
@@ -1072,12 +1072,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "lower middle-income Southeast Asian economy; government expenditures funded via oil fund drawdowns; endemic corruption undermines growth; foreign aid-dependent; wide-scale poverty, unemployment, and illiteracy"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$5.863 billion (2024 est.)",
     "parsed": {
      "value": 5863000000,
@@ -1085,7 +1085,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$5.995 billion (2023 est.)",
     "parsed": {
      "value": 5995000000,
@@ -1093,7 +1093,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$7.322 billion (2022 est.)",
     "parsed": {
      "value": 7322000000,
@@ -1103,8 +1103,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "-2.2% (2024 est.)",
     "parsed": {
      "value": -2.2,
@@ -1112,7 +1112,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "-18.1% (2023 est.)",
     "parsed": {
      "value": -18.1,
@@ -1120,7 +1120,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "-20.5% (2022 est.)",
     "parsed": {
      "value": -20.5,
@@ -1130,8 +1130,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$4,200 (2024 est.)",
     "parsed": {
      "value": 4200,
@@ -1139,7 +1139,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$4,300 (2023 est.)",
     "parsed": {
      "value": 4300,
@@ -1147,7 +1147,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$5,300 (2022 est.)",
     "parsed": {
      "value": 5300,
@@ -1157,7 +1157,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$1.881 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1166,8 +1166,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2.1% (2024 est.)",
     "parsed": {
      "value": 2.1,
@@ -1175,7 +1175,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "8.4% (2023 est.)",
     "parsed": {
      "value": 8.4,
@@ -1183,7 +1183,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "7% (2022 est.)",
     "parsed": {
      "value": 7,
@@ -1193,7 +1193,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "16.9% (2023 est.)",
     "parsed": {
@@ -1220,8 +1220,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "70% (2023 est.)",
     "parsed": {
      "value": 70,
@@ -1229,7 +1229,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "52.9% (2023 est.)",
     "parsed": {
      "value": 52.9,
@@ -1237,7 +1237,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "17.4% (2023 est.)",
     "parsed": {
      "value": 17.4,
@@ -1245,7 +1245,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "3.1% (2023 est.)",
     "parsed": {
      "value": 3.1,
@@ -1253,7 +1253,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "22.9% (2023 est.)",
     "parsed": {
      "value": 22.9,
@@ -1261,7 +1261,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-66.4% (2023 est.)",
     "parsed": {
      "value": -66.4,
@@ -1271,14 +1271,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "maize, rice, coconuts, root vegetables, vegetables, cassava, other meats, pork, beans, coffee (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "printing, soap manufacturing, handicrafts, woven cloth"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-57% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1287,7 +1287,7 @@
     "year": 2023
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "615,900 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1295,8 +1295,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "1.7% (2024 est.)",
     "parsed": {
      "value": 1.7,
@@ -1304,7 +1304,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "1.6% (2023 est.)",
     "parsed": {
      "value": 1.6,
@@ -1312,7 +1312,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "1.6% (2022 est.)",
     "parsed": {
      "value": 1.6,
@@ -1322,7 +1322,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "3.4% (2024 est.)",
     "parsed": {
@@ -1349,8 +1349,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "11.7% of GDP (2024 est.)",
     "parsed": {
      "value": 11.7,
@@ -1358,7 +1358,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "9.3% of GDP (2023 est.)",
     "parsed": {
      "value": 9.3,
@@ -1366,7 +1366,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "5.1% of GDP (2022 est.)",
     "parsed": {
      "value": 5.1,
@@ -1376,7 +1376,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$1.877 billion (2022 est.)",
     "parsed": {
@@ -1395,8 +1395,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "3.1% of GDP (2016 est.)",
     "parsed": {
      "value": 3.1,
@@ -1405,7 +1405,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "21.6% (of GDP) (2022 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1414,14 +1414,14 @@
     "year": 2022
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$529.738 million (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$177.336 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$408.059 million (2022 est.)",
     "parsed": {
      "value": 408059000,
@@ -1431,8 +1431,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$278.047 million (2024 est.)",
     "parsed": {
      "value": 278047000,
@@ -1440,7 +1440,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$701.808 million (2023 est.)",
     "parsed": {
      "value": 701808000,
@@ -1448,7 +1448,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$1.858 billion (2022 est.)",
     "parsed": {
      "value": 1858000000,
@@ -1458,16 +1458,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 46%, Singapore 25%, Japan 15%, Indonesia 5%, USA 3% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "crude petroleum, natural gas, coffee, scrap iron, telephones (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$1.197 billion (2024 est.)",
     "parsed": {
      "value": 1197000000,
@@ -1475,7 +1475,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$1.169 billion (2023 est.)",
     "parsed": {
      "value": 1169000000,
@@ -1483,7 +1483,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$1.286 billion (2022 est.)",
     "parsed": {
      "value": 1286000000,
@@ -1493,16 +1493,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Indonesia 34%, China 26%, Singapore 9%, Taiwan 5%, India 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, rice, cars, plastic products, trucks (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$736.967 million (2024 est.)",
     "parsed": {
      "value": 736967000,
@@ -1510,7 +1510,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$781.995 million (2023 est.)",
     "parsed": {
      "value": 781995000,
@@ -1518,7 +1518,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$830.81 million (2022 est.)",
     "parsed": {
      "value": 830810000,
@@ -1528,8 +1528,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$238.042 million (2023 est.)",
     "parsed": {
      "value": 238042000,
@@ -1539,13 +1539,13 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
+  "exchange_rates": {
    "text": "the US dollar is used"
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "99.7% (2022 est.)",
     "parsed": {
      "value": 99.7,
@@ -1553,14 +1553,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
@@ -1568,8 +1568,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "277,000 kW (2023 est.)",
     "parsed": {
      "value": 277000,
@@ -1585,7 +1585,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "99.481 million kWh (2023 est.)",
     "parsed": {
      "value": 99481000,
@@ -1594,8 +1594,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "99.8% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 99.8,
@@ -1612,7 +1612,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "imports": {
     "text": "122,000 metric tons (2023 est.)",
     "parsed": {
@@ -1622,8 +1622,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "5,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 5000,
@@ -1631,7 +1631,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "5,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 5000,
@@ -1640,7 +1640,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "521.034 million cubic meters (2023 est.)",
     "parsed": {
@@ -1658,8 +1658,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "6.825 million Btu/person (2023 est.)",
     "parsed": {
      "value": 6825000,
@@ -1669,28 +1669,28 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "2,000 (2023 est.)",
     "parsed": {
      "value": 2000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2023 est.) less than 1"
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "1.63 million (2024 est.)",
     "parsed": {
      "value": 1630000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "116 (2024 est.)",
     "parsed": {
      "value": 116,
@@ -1698,7 +1698,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "7 TV stations (3 nationwide satellite coverage; 2 terrestrial coverage, mostly in Dili; 2 cable) and 21 radio stations (3 nationwide coverage) (2019)",
    "parsed": {
     "value": 7,
@@ -1706,11 +1706,11 @@
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".tl"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "34% (2023 est.)",
     "parsed": {
      "value": 34,
@@ -1719,7 +1719,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "0 (2023 est.)",
     "parsed": {
@@ -1727,34 +1727,34 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2023 est.) less than 1"
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "4W",
    "parsed": {
     "value": 4,
     "unit": "W"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "11 (2025)",
    "parsed": {
     "value": 11,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "1 (2023)",
     "parsed": {
@@ -1762,12 +1762,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "other 1"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
@@ -1792,29 +1792,29 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Dili"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Timor-Leste Defense Force (Falintil-Forcas de Defesa de Timor-L'este, Falintil (F-FDTL)): Land Component, Air Force Component, Naval Component\n\nMinistry of Interior: National Police of Timor-Leste (Polícia Nacional de Timor-Leste, PNTL) (2025)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "2.5% of GDP (2024 est.)",
     "parsed": {
      "value": 2.5,
@@ -1822,7 +1822,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "2.5% of GDP (2023 est.)",
     "parsed": {
      "value": 2.5,
@@ -1830,7 +1830,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.4% of GDP (2022 est.)",
     "parsed": {
      "value": 1.4,
@@ -1838,7 +1838,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.2% of GDP (2021 est.)",
     "parsed": {
      "value": 1.2,
@@ -1846,7 +1846,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.8% of GDP (2020 est.)",
     "parsed": {
      "value": 1.8,
@@ -1855,22 +1855,22 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 2,000 Defense Forces  (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military is lightly armed with a limited inventory consisting mostly of donated equipment from countries such as Australia, China, Portugal, South Korea, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 years of age for voluntary military service for men and women; according to Timorese law on military service, all citizens 18-30 must contribute to the defense of independence, sovereignty, and territorial integrity of the country and render their contribution through defense and security institutions (2025)",
    "parsed": {
     "value": 18,
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Timor-Leste Defense Force (F-FDTL) has both external defense and internal security roles; it also engages in national development missions, international peacekeeping, and regional security cooperation; the F-FDTL has ties with a variety of partners, including Australia, Brazil, Canada, China, Indonesia, Malaysia, New Zealand, the Philippines, Portugal, the UN, and the US (2025)"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

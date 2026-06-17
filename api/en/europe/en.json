@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "After centuries of Danish, Swedish, German, and Russian rule, Estonia attained independence in 1918. Forcibly incorporated into the USSR in 1940 -- an action never recognized by the US and many other countries -- it regained its freedom in 1991 with the collapse of the Soviet Union. Since the last Russian troops left in 1994, Estonia has been free to promote economic and political ties with the West. It joined both NATO and the EU in 2004, formally joined the OECD in 2010, and adopted the euro as its official currency in 2011."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Eastern Europe, bordering the Baltic Sea and Gulf of Finland, between Latvia and Russia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "59 00 N, 26 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "45,228 sq km",
     "parsed": {
      "value": 45228,
@@ -38,10 +38,10 @@
    },
    "note": "note: includes 1,520 islands in the Baltic Sea"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about twice the size of New Jersey"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "657 km",
     "parsed": {
@@ -49,43 +49,43 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Latvia 333 km; Russia 324 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "3,794 km",
    "parsed": {
     "value": 3794,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "limits as agreed to by Estonia, Finland, Latvia, Sweden, and Russia"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "maritime; wet, moderate winters, cool summers"
   },
-  "Terrain": {
+  "terrain": {
    "text": "marshy, lowlands; flat in the north, hilly in the south"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Suur Munamagi 318 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Baltic Sea 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "61 m",
     "parsed": {
      "value": 61,
@@ -93,11 +93,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "oil shale, peat, rare earth elements, phosphorite, clay, limestone, sand, dolomite, arable land, sea mud"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "23.1% (2023 est.)",
     "parsed": {
      "value": 23.1,
@@ -105,13 +105,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 16.6% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 6.4% (2023 est.)"
    },
    "forest": {
@@ -131,7 +131,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "20 sq km (2016)",
    "parsed": {
     "value": 20,
@@ -139,23 +139,23 @@
     "year": 2016
    }
   },
-  "Major lakes (area sq km)": {
-   "fresh water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
     "text": "Lake Peipus - 4,300 sq km (shared with Russia); Lake Võrtsjärv - 270 sq km"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a fairly even distribution throughout most of the country, with urban areas attracting larger and denser populations"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "sometimes flooding occurs in the spring"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "the mainland terrain is flat, boggy, and partly wooded; over 1,500 islands lie offshore"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "1,340,478 (2025 est.)",
     "parsed": {
@@ -176,7 +176,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Estonian(s)"
    },
@@ -184,31 +184,31 @@
     "text": "Estonian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Estonian 69.1%, Russian 23.7%, Ukrainian 2.1%, other 4.6%, unspecified 0.5% (2021 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "Estonian (official) 67.2%, Russian 28.5%, other 3.7%, unspecified 0.6% (2021est.)"
   },
-  "Religions": {
+  "religions": {
    "text": "Orthodox 16.5%, Protestant 9.2% (Lutheran 7.7%, other Protestant 1.5%), other 3% (includes Roman Catholic, Muslim, Jehovah's Witness, Pentecostal, Buddhist, and Taara Believer), none 58.4%, unspecified 12.9% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "15.2% (male 92,980/female 88,753)",
     "parsed": {
      "value": 15.2,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "62.2% (male 373,989/female 368,113)",
     "parsed": {
      "value": 62.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "22.6% (2024 est.) (male 96,110/female 173,846)",
     "parsed": {
      "value": 22.6,
@@ -217,29 +217,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "57.5 (2025 est.)",
     "parsed": {
      "value": 57.5,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "24.8 (2025 est.)",
     "parsed": {
      "value": 24.8,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "32.7 (2025 est.)",
     "parsed": {
      "value": 32.7,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "3.1 (2025 est.)",
     "parsed": {
      "value": 3.1,
@@ -247,7 +247,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "42.9 years (2025 est.)",
     "parsed": {
@@ -271,7 +271,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "-0.47% (2025 est.)",
    "parsed": {
     "value": -0.47,
@@ -279,7 +279,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "7.86 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.86,
@@ -287,7 +287,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "12.57 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 12.57,
@@ -295,7 +295,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "0 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 0,
@@ -303,11 +303,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a fairly even distribution throughout most of the country, with urban areas attracting larger and denser populations"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "69.8% of total population (2023)",
     "parsed": {
      "value": 69.8,
@@ -315,7 +315,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "-0.03% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": -0.03,
@@ -323,7 +323,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "454,000 TALLINN (capital) (2023)",
    "parsed": {
     "value": 454000,
@@ -331,36 +331,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.55 male(s)/female",
     "parsed": {
      "value": 0.55,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.89 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.89,
@@ -369,7 +369,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "28.2 years (2020 est.)",
    "parsed": {
     "value": 28.2,
@@ -377,7 +377,7 @@
     "year": 2020
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "5 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 5,
@@ -385,7 +385,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "2 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -409,8 +409,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "78.4 years (2024 est.)",
     "parsed": {
      "value": 78.4,
@@ -433,7 +433,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.36 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.36,
@@ -441,35 +441,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.66 (2025 est.)",
    "parsed": {
     "value": 0.66,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.) NA"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.) NA"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "6.9% of GDP (2022)",
     "parsed": {
      "value": 6.9,
@@ -477,7 +477,7 @@
      "year": 2022
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "13.2% of national budget (2022 est.)",
     "parsed": {
      "value": 13.2,
@@ -486,7 +486,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "3.47 physicians/1,000 population (2022)",
    "parsed": {
     "value": 3.47,
@@ -494,7 +494,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "4.5 beds/1,000 population (2020 est.)",
    "parsed": {
     "value": 4.5,
@@ -502,27 +502,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 99.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.8% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.2% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "21.2% (2016)",
    "parsed": {
     "value": 21.2,
@@ -530,7 +530,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "11.65 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -563,7 +563,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "1.13 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 1.13,
@@ -572,7 +572,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "23.7% (2025 est.)",
     "parsed": {
@@ -598,7 +598,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "54.1% (2021 est.)",
    "parsed": {
     "value": 54.1,
@@ -606,8 +606,8 @@
     "year": 2021
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.2% of GDP (2022 est.)",
     "parsed": {
      "value": 5.2,
@@ -615,7 +615,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "13% national budget (2022 est.)",
     "parsed": {
      "value": 13,
@@ -624,7 +624,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "16 years (2023 est.)",
     "parsed": {
@@ -651,23 +651,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution from sulfur dioxide from oil-shale-burning power plants; coastal seawater pollution"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Air Pollution, Air Pollution-Heavy Metals, Air Pollution-Nitrogen Oxides, Air Pollution-Persistent Organic Pollutants, Air Pollution-Sulphur 85, Air Pollution-Volatile Organic Compounds, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Protocol, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "maritime; wet, moderate winters, cool summers"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "23.1% (2023 est.)",
     "parsed": {
      "value": 23.1,
@@ -675,13 +675,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 16.6% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 6.4% (2023 est.)"
    },
    "forest": {
@@ -701,8 +701,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "69.8% of total population (2023)",
     "parsed": {
      "value": 69.8,
@@ -710,7 +710,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "-0.03% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": -0.03,
@@ -718,8 +718,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "4.607 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 4607000,
@@ -727,7 +727,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "-19,814 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": -19814,
@@ -735,7 +735,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "3.977 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3977000,
@@ -743,7 +743,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "649,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 649000,
@@ -752,7 +752,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "6.6 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 6.6,
@@ -760,7 +760,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "11.9 kt (2022-2024 est.)",
     "parsed": {
@@ -790,8 +790,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "489,500 tons (2024 est.)",
     "parsed": {
      "value": 489500,
@@ -799,7 +799,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "39.1% (2022 est.)",
     "parsed": {
      "value": 39.1,
@@ -808,7 +808,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "64.998 million cubic meters (2022)",
     "parsed": {
@@ -834,7 +834,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "12.806 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 12806000000,
@@ -843,18 +843,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Estonia"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Estonia"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Eesti Vabariik"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Eesti"
    },
    "former": {
@@ -864,58 +864,58 @@
     "text": "derives from the name of the people who lived along the eastern Baltic Sea in the first centuries A.D., which came from the Baltic word aueist, meaning \"waterside dwellers\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Tallinn"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "59 26 N, 24 43 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+2 (7 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
     "text": "the name derives from the Old Estonian term tan-linn, meaning \"Danish fort,\" a reference to Danish King VALDEMAR II founding the city in 1219"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "15 urban municipalities (linnad, singular - linn), 64 rural municipalities (vallad, singular - vald)\n\nurban municipalities: Haapsalu, Keila, Kohtla-Jarve, Loksa, Maardu, Narva, Narva-Joesuu, Paide, Parnu, Rakvere, Sillamae, Tallinn, Tartu, Viljandi, Voru\n\nrural municipalities: Alutaguse, Anija, Antsla, Elva, Haademeeste, Haljala, Harku, Hiiumaa, Jarva, Joelahtme, Jogeva, Johvi, Kadrina, Kambja, Kanepi, Kastre, Kehtna, Kihnu, Kiili, Kohila, Kose, Kuusalu, Laane-Harju, Laane-Nigula, Laaneranna, Luganuse, Luunja, Marjamaa, Muhu, Mulgi, Mustvee, Noo, Otepaa, Peipsiaare, Pohja-Parnumaa, Pohja-Sakala, Poltsamaa, Polva, Raasiku, Rae, Rakvere, Räpina, Rapla, Rouge, Ruhnu, Saarde, Saaremaa, Saku, Saue, Setomaa, Tapa, Tartu, Toila, Tori, Torva, Turi, Vaike-Maarja, Valga, Viimsi, Viljandi, Vinni, Viru-Nigula, Vormsi, Voru",
    "parsed": {
     "value": 15,
     "unit": "urban municipalities"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest adopted 28 June 1992, entered into force 3 July 1992"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by at least one-fifth of Parliament members or by the president of the republic; passage requires three readings of the proposed amendment and a simple majority vote in two successive memberships of Parliament; passage of amendments to the \"General Provisions\" and \"Amendment of the Constitution\" chapters requires at least three-fifths majority vote by Parliament to conduct a referendum and majority vote in a referendum"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Estonia"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -923,110 +923,110 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal; age 16 for local elections",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Alar KARIS (since 11 October 2021)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Kristen MICHAL (since 23 July 2024)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the prime minister, approved by Parliament"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president indirectly elected by Parliament for a 5-year term (eligible for a second term); if a candidate does not secure two thirds of the votes after 3 rounds of balloting, then an electoral college consisting of Parliament members and local council members elects the president, choosing between the 2 candidates with the most votes; if a president is still not elected, the process begins again; prime minister nominated by the president and approved by Parliament"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "30-31 August 2021",
     "parsed": {
      "value": 30,
      "unit": "-31 August 2021"
     }
    },
-   "election results": {
+   "election_results": {
     "text": "2021: Alar KARIS (independent) elected president; won second round of voting in parliament with 72 of 101 votes\n\n2016: Kersti KALJULAID elected president; won sixth round of voting in parliament with 81 of 98 votes (17 ballots blank); KALJULAID sworn in on 10 October 2016 - first female head of state of Estonia",
     "parsed": {
      "value": 2021,
      "unit": ": Alar KARIS"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2026",
     "parsed": {
      "value": 2026
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "The Estonian Parliament (Riigikogu)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "101 (all directly elected)",
     "parsed": {
      "value": 101
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/5/2023",
     "parsed": {
      "value": 3,
      "unit": "/5/2023"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Reform Party (37); Conservative People's Party (EKRE) (17); Centre Party (16); Estonia 200 (Eesti 200) (14); Social Democratic Party (9); Pro Patria (Isamaa) (8)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "28.7%",
     "parsed": {
      "value": 28.7,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "March 2027"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of 19 justices, including the chief justice, and organized into civil, criminal, administrative, and constitutional review chambers)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "the chief justice is proposed by the president of the republic and appointed by the Riigikogu; other justices proposed by the chief justice and appointed by the Riigikogu; justices appointed for life"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "circuit (appellate) courts; administrative, county, city, and specialized courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Conservative People's Party of Estonia (Konservatiivne Rahvaerakond) or EKRE\nEstonia 200 or E200\nEstonia Centre Party of (Keskerakond) or EK\nEstonian Free Party or VAP\nEstonian Freedom Party - Farmers' Assembly or V-PK\nEstonian Greens or EER\nEstonian Nationalists and Conservatives or ERK \nEstonian Reform Party (Reformierakond) or RE\nFatherland or I\nLeft Alliance or VL\nSocial Democratic Party or SDE\nThe Right or PP\nTOGETHER organization points to sovereignty or KOOS"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Kristjan PRIKK (since 7 July 2021)"
    },
    "chancery": {
@@ -1039,24 +1039,24 @@
    "telephone": {
     "text": "[1] (202) 588-0101"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 588-0108"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "Embassy.Washington@mfa.ee\n\nhttps://washington.mfa.ee/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "New York, San Francisco"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Roman PIPKO (since 26 November 2025)"
    },
    "embassy": {
     "text": "Kentmanni 20, 15099 Tallinn"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "4530 Tallinn Place, Washington DC  20521-4530",
     "parsed": {
      "value": 4530,
@@ -1066,61 +1066,61 @@
    "telephone": {
     "text": "[372] 668-8100"
    },
-   "FAX": {
+   "fax": {
     "text": "[372] 668-8265"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "acstallinn@state.gov\n\nhttps://ee.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "Australia Group, BA, BIS, CBSS, CD, CE, EAPC, EBRD, ECB, EIB, EMU, ESA (cooperating state), EU, FAO, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IEA, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, NATO, NIB, NSG, OAS (observer), OECD, OIF (observer), OPCW, OSCE, PCA, Schengen Convention, UN, UNCTAD, UNESCO, UNHCR, UNTSO, UPU, Wassenaar Arrangement, WCO, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "24 February 1918 (from Soviet Russia); 20 August 1991 (declared from the Soviet Union); 6 September 1991 (recognized by the Soviet Union)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 24 February (1918)",
    "note": "note: 24 February 1918 was the date Estonia declared its independence from Soviet Russia and established its statehood; 20 August 1991 was the date it declared its independence from the Soviet Union and restored its statehood"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal horizontal bands of blue (top), black, and white\n\nmeaning: blue stands for faith, loyalty, and devotion, and also the sky, sea, and lakes; black for the country's soil and the Estonian people's past suffering; white for striving for enlightenment and virtue and also for birch bark, snow, and summer nights illuminated by the midnight sun"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "barn swallow, cornflower"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, black, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Mu isamaa, mu onn ja room\" (My Native Land, My Pride and Joy)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Johann Voldemar JANNSEN/Fredrik PACIUS"
    },
    "history": {
     "text": "adopted 1920, but banned between 1940 and 1990 under Soviet occupation; unofficially in use since 1869, it has the same melody as Finland's anthem, but with different lyrics"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "2 (both cultural)",
     "parsed": {
      "value": 2
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Historic Center (Old Town) of Tallinn; Struve Geodetic Arc"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, service-based EU and eurozone economy; rebound in exports playing a role in economic recovery; rising food prices contributing to inflation; decrease in labor force participation and rising unemployment rate; recovery depends on boosting private investment and productivity rates"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$57.001 billion (2024 est.)",
     "parsed": {
      "value": 57001000000,
@@ -1128,7 +1128,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$57.15 billion (2023 est.)",
     "parsed": {
      "value": 57150000000,
@@ -1136,7 +1136,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$58.931 billion (2022 est.)",
     "parsed": {
      "value": 58931000000,
@@ -1146,8 +1146,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "-0.3% (2024 est.)",
     "parsed": {
      "value": -0.3,
@@ -1155,7 +1155,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "-3% (2023 est.)",
     "parsed": {
      "value": -3,
@@ -1163,7 +1163,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "0.1% (2022 est.)",
     "parsed": {
      "value": 0.1,
@@ -1173,8 +1173,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$41,500 (2024 est.)",
     "parsed": {
      "value": 41500,
@@ -1182,7 +1182,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$41,700 (2023 est.)",
     "parsed": {
      "value": 41700,
@@ -1190,7 +1190,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$43,700 (2022 est.)",
     "parsed": {
      "value": 43700,
@@ -1200,7 +1200,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$42.765 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1209,8 +1209,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "3.5% (2024 est.)",
     "parsed": {
      "value": 3.5,
@@ -1218,7 +1218,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "9.2% (2023 est.)",
     "parsed": {
      "value": 9.2,
@@ -1226,7 +1226,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "19.4% (2022 est.)",
     "parsed": {
      "value": 19.4,
@@ -1236,7 +1236,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "1.9% (2024 est.)",
     "parsed": {
@@ -1263,8 +1263,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "52.3% (2023 est.)",
     "parsed": {
      "value": 52.3,
@@ -1272,7 +1272,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "20.6% (2023 est.)",
     "parsed": {
      "value": 20.6,
@@ -1280,7 +1280,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "27.9% (2023 est.)",
     "parsed": {
      "value": 27.9,
@@ -1288,7 +1288,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "-0.2% (2023 est.)",
     "parsed": {
      "value": -0.2,
@@ -1296,7 +1296,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "77.9% (2023 est.)",
     "parsed": {
      "value": 77.9,
@@ -1304,7 +1304,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-77% (2023 est.)",
     "parsed": {
      "value": -77,
@@ -1314,14 +1314,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "milk, wheat, barley, rapeseed, peas, oats, potatoes, rye, pork, triticale (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "food, engineering, electronics, wood and wood products, textiles; information technology, telecommunications"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-7% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1330,7 +1330,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "756,200 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1338,8 +1338,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "7.9% (2024 est.)",
     "parsed": {
      "value": 7.9,
@@ -1347,7 +1347,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "6.4% (2023 est.)",
     "parsed": {
      "value": 6.4,
@@ -1355,7 +1355,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "5.6% (2022 est.)",
     "parsed": {
      "value": 5.6,
@@ -1365,7 +1365,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "20.9% (2024 est.)",
     "parsed": {
@@ -1392,7 +1392,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "22.5% (2022 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1401,8 +1401,8 @@
     "year": 2022
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2022": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
     "text": "32.3 (2022 est.)",
     "parsed": {
      "value": 32.3,
@@ -1411,8 +1411,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "19.9% of household expenditures (2023 est.)",
     "parsed": {
      "value": 19.9,
@@ -1420,7 +1420,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "6.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 6.7,
@@ -1429,8 +1429,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.8% (2022 est.)",
     "parsed": {
      "value": 2.8,
@@ -1438,7 +1438,7 @@
      "year": 2022
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "24.4% (2022 est.)",
     "parsed": {
      "value": 24.4,
@@ -1448,8 +1448,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "1.2% of GDP (2024 est.)",
     "parsed": {
      "value": 1.2,
@@ -1457,7 +1457,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "1.2% of GDP (2023 est.)",
     "parsed": {
      "value": 1.2,
@@ -1465,7 +1465,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "1.2% of GDP (2022 est.)",
     "parsed": {
      "value": 1.2,
@@ -1475,7 +1475,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$15.784 billion (2023 est.)",
     "parsed": {
@@ -1494,8 +1494,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2023": {
+  "public_debt": {
+   "public_debt_2023": {
     "text": "28.3% of GDP (2023 est.)",
     "parsed": {
      "value": 28.3,
@@ -1505,7 +1505,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "21.4% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1514,20 +1514,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$489.659 million (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$722.668 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$1.496 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$32.637 billion (2024 est.)",
     "parsed": {
      "value": 32637000000,
@@ -1535,7 +1535,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$32.147 billion (2023 est.)",
     "parsed": {
      "value": 32147000000,
@@ -1543,7 +1543,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$33.178 billion (2022 est.)",
     "parsed": {
      "value": 33177999999.999996,
@@ -1553,16 +1553,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Finland 14%, Latvia 10%, Lithuania 9%, Sweden 7%, Russia 6% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "cars, wood, broadcasting equipment, refined petroleum, prefabricated buildings (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$32.375 billion (2024 est.)",
     "parsed": {
      "value": 32375000000,
@@ -1570,7 +1570,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$31.796 billion (2023 est.)",
     "parsed": {
      "value": 31796000000,
@@ -1578,7 +1578,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$33.655 billion (2022 est.)",
     "parsed": {
      "value": 33655000000,
@@ -1588,16 +1588,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Finland 11%, Germany 11%, China 10%, Lithuania 6%, Poland 6% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "cars, refined petroleum, broadcasting equipment, natural gas, packaged medicine (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$2.075 billion (2024 est.)",
     "parsed": {
      "value": 2075000000.0000002,
@@ -1605,7 +1605,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$2.593 billion (2023 est.)",
     "parsed": {
      "value": 2593000000,
@@ -1613,7 +1613,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$2.217 billion (2022 est.)",
     "parsed": {
      "value": 2217000000,
@@ -1623,39 +1623,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "euros (EUR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.924 (2024 est.)",
     "parsed": {
      "value": 0.924,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.925 (2023 est.)",
     "parsed": {
      "value": 0.925,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.95 (2022 est.)",
     "parsed": {
      "value": 0.95,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.845 (2021 est.)",
     "parsed": {
      "value": 0.845,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.876 (2020 est.)",
     "parsed": {
      "value": 0.876,
@@ -1664,9 +1664,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1675,8 +1675,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "3.225 million kW (2023 est.)",
     "parsed": {
      "value": 3225000,
@@ -1708,7 +1708,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "1.164 billion kWh (2023 est.)",
     "parsed": {
      "value": 1164000000,
@@ -1717,8 +1717,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "52.2% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 52.2,
@@ -1750,7 +1750,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "27.2% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 27.2,
@@ -1759,7 +1759,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "800 metric tons (2023 est.)",
     "parsed": {
@@ -1785,8 +1785,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "24,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 24000,
@@ -1794,7 +1794,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "27,000 bbl/day (2024 est.)",
     "parsed": {
      "value": 27000,
@@ -1803,7 +1803,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "consumption": {
     "text": "334.748 million cubic meters (2023 est.)",
     "parsed": {
@@ -1829,8 +1829,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "73.679 million Btu/person (2023 est.)",
     "parsed": {
      "value": 73679000,
@@ -1840,16 +1840,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "227,000 (2024 est.)",
     "parsed": {
      "value": 227000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "17 (2024 est.)",
     "parsed": {
      "value": 17,
@@ -1857,15 +1857,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "2.06 million (2024 est.)",
     "parsed": {
      "value": 2060000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "151 (2024 est.)",
     "parsed": {
      "value": 151,
@@ -1873,14 +1873,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "the publicly owned broadcaster, Eesti Rahvusringhaaling (ERR), operates 3 TV channels and 5 radio networks; growing number of private commercial radio stations broadcasting nationally, regionally, and locally; fully transitioned to digital television in 2010; national private TV channels expanding service, with a range of channels aimed at Russian-speaking viewers; in 2016, there were 42 on-demand services available in Estonia, including 19 pay TVOD and SVOD services; roughly 85% of households accessed digital television services"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".ee"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "93% (2023 est.)",
     "parsed": {
      "value": 93,
@@ -1889,7 +1889,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "516,000 (2023 est.)",
     "parsed": {
@@ -1897,7 +1897,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "38 (2023 est.)",
     "parsed": {
      "value": 38,
@@ -1906,25 +1906,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "ES"
   },
-  "Airports": {
+  "airports": {
    "text": "34 (2025)",
    "parsed": {
     "value": 34,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "10 (2025)",
    "parsed": {
     "value": 10,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "1,441 km (2020) 225 km electrified",
     "parsed": {
@@ -1934,7 +1934,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "72 (2023)",
     "parsed": {
@@ -1942,12 +1942,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 3, oil tanker 3, other 66"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "20 (2024)",
     "parsed": {
      "value": 20,
@@ -1972,30 +1972,30 @@
      "value": 4
     }
    },
-   "very small": {
+   "very_small": {
     "text": "11",
     "parsed": {
      "value": 11
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "5",
     "parsed": {
      "value": 5
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Muuga - Port of Tallin, Paldiski Lounasadam, Paljassaare, Sillamae, Vanasadam - Port of Tallinn"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Estonian Defense Forces: Land Forces, Navy, Air Force; Estonian Defense League \n\nMinistry of Interior: Police and Border Guard Board, Internal Security Service (2025)",
    "note": "note: the Estonian Defense League is a voluntary national defense organization that operates under the Estonian Ministry of Defense"
   },
-  "Military expenditures": {
-   "Military Expenditures 2025": {
+  "military_expenditures": {
+   "military_expenditures_2025": {
     "text": "3.4% of GDP (2025 est.)",
     "parsed": {
      "value": 3.4,
@@ -2003,7 +2003,7 @@
      "year": 2025
     }
    },
-   "Military Expenditures 2024": {
+   "military_expenditures_2024": {
     "text": "3.4% of GDP (2024 est.)",
     "parsed": {
      "value": 3.4,
@@ -2011,7 +2011,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "3% of GDP (2023 est.)",
     "parsed": {
      "value": 3,
@@ -2019,7 +2019,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "2.2% of GDP (2022 est.)",
     "parsed": {
      "value": 2.2,
@@ -2027,7 +2027,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "2% of GDP (2021 est.)",
     "parsed": {
      "value": 2,
@@ -2036,14 +2036,14 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 7,500 active-duty military personnel (2025)",
    "note": "note: the Estonian Defense Forces rely largely on reservists who have completed compulsory conscription in the previous 10 years to fill out its active duty and Territorial Defense units during a crisis; there are more than 40,000 trained reservists, and approximately 230,000 Estonians are enrolled in the mobilization registry"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the Estonian military has a mix of Soviet-era and more modern, Western-origin weapons and equipment; suppliers in recent years include France, Israel, South Korea, Sweden, Türkiye, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-27 for compulsory military or governmental service for men; conscript service requirement 8-11 months depending on education; non-commissioned officers, reserve officers, and specialists serve 11 months; women can volunteer, and as of 2018 could serve in any military branch (2025)",
    "note": "note 1: conscripts comprise approximately 3,000-3,300 of the Estonian military's active-duty personnel and serve in all branches, except for the Air Force; after conscript service, reservists are called up for training every 5 years; Estonia has had conscription since 1991\n\nnote 2: in 2024, women comprised about 8% of the full-time professional military force; the Defense League includes a Women's Voluntary Defense Organization",
    "parsed": {
@@ -2051,12 +2051,12 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "Estonia’s defense policy aims to guarantee the country’s independence and sovereignty, protect its territorial integrity, including waters and airspace, and preserve constitutional order; Estonia’s main defense goals are developing and maintaining a credible deterrent to outside aggression and ensuring the Estonian Defense Forces (EDF) can fulfill their commitments to NATO and interoperate with the armed forces of NATO and EU member states; the EDF’s primary external focus is Russia; since Russia’s full-scale invasion of Ukraine in 2022, Estonia has boosted defense spending, sent arms to Ukraine, and sought to boost the EDF’s capabilities in such areas as air defense, artillery, personnel readiness, and surveillance\n\nEstonia has been a member of NATO since 2004, is fully integrated within the NATO structure, and relies on its NATO partners for defense; since 2017, Estonia has hosted a UK-led multinational NATO ground force battlegroup as part of the Alliance’s Enhanced Forward Presence initiative; as the EDF Air Force does not have any combat aircraft, NATO has provided airspace protection for Estonia since 2004 through its Baltic Air Policing mission; NATO member countries that possess air combat capabilities voluntarily contribute to the mission on four-month rotations; NATO fighter aircraft have been hosted at Estonia’s Ämari Air Base since 2014; Estonia also hosts a NATO cyber security center; it cooperates closely with the EU on defense issues through the EU Common Security and Defense Policy and is a member of the UK-led Joint Expeditionary Force, a pool of high-readiness military forces from 10 Baltic and Scandinavian countries designed to respond to a wide range of contingencies in the North Atlantic, Baltic Sea, and High North regions; Estonia also has close defense ties with its Baltic neighbors and has bilateral military agreements with a number of European countries, as well as Canada and the US (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "42,439 (2024 est.)",
     "parsed": {
@@ -2064,7 +2064,7 @@
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "63,944 (2024 est.)",
     "parsed": {
      "value": 63944,

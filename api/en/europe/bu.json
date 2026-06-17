@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The Bulgars, a Central Asian Turkic tribe, merged with the local Slavic inhabitants in the late 7th century to form the first Bulgarian state. In succeeding centuries, Bulgaria struggled with the Byzantine Empire to assert its place in the Balkans, but by the end of the 14th century, the Ottoman Turks overran the country. Northern Bulgaria attained autonomy in 1878, and all of Bulgaria became independent from the Ottoman Empire in 1908. Having fought on the losing side in both World Wars, Bulgaria fell within the Soviet sphere of influence and became a People's Republic in 1946. Communist domination ended in 1990, when Bulgaria held its first multiparty election since World War II and began the contentious process of moving toward political democracy and a market economy while combating inflation, unemployment, corruption, and crime. The country joined NATO in 2004, the EU in 2007, and the Schengen Area for air and sea travel in 2024."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southeastern Europe, bordering the Black Sea, between Romania and Turkey"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "43 00 N, 25 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "110,879 sq km",
     "parsed": {
      "value": 110879,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "almost identical in size to Virginia; slightly larger than Tennessee"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "1,806 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Greece 472 km; Macedonia 162 km; Romania 605 km; Serbia 344 km; Turkey 223 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "354 km",
    "parsed": {
     "value": 354,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -82,20 +82,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; cold, damp winters; hot, dry summers"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly mountains with lowlands in north and southeast"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Musala 2,925 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Black Sea 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "472 m",
     "parsed": {
      "value": 472,
@@ -103,11 +103,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "bauxite, copper, lead, zinc, coal, timber, arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "46.1% (2023 est.)",
     "parsed": {
      "value": 46.1,
@@ -115,13 +115,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 32.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 12.7% (2023 est.)"
    },
    "forest": {
@@ -141,7 +141,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "929 sq km (2016)",
    "parsed": {
     "value": 929,
@@ -149,26 +149,26 @@
     "year": 2016
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Dunav (Danube) (shared with Germany [s], Austria, Slovakia, Hungary, Croatia, Serbia, Ukraine, Moldova, and Romania [m]) - 2,888 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "(Black Sea) Danube (795,656 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a fairly even distribution throughout most of the country, with urban areas attracting larger populations"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "earthquakes; landslides"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "strategic location near Turkish Straits; controls key land routes from Europe to Middle East and Asia"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "6,737,997 (2025 est.)",
     "parsed": {
@@ -189,7 +189,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Bulgarian(s)"
    },
@@ -197,37 +197,37 @@
     "text": "Bulgarian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Bulgarian 78.5%, Turkish 7.8%, Roma 4.1%, other 1.2%, unspecified 9.4% (2021 est.)",
    "note": "note: Romani populations are usually underestimated in official statistics and may represent 9–11% of Bulgaria's population"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Bulgarian (official) 77.3%, Turkish 7.9%, Romani 3.5%, other 1%, unspecified 10.4% (2021 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Светoвен Алманах, незаменимият източник за основна информация. (Bulgarian)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 64.7%, Muslim 9.8%, other 0.1%, none 4.7%, unspecified 20.7% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "13.8% (male 479,586/female 453,423)",
     "parsed": {
      "value": 13.8,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "65.2% (male 2,250,962/female 2,171,279)",
     "parsed": {
      "value": 65.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "21% (2024 est.) (male 572,943/female 854,466)",
     "parsed": {
      "value": 21,
@@ -236,29 +236,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "53.3 (2025 est.)",
     "parsed": {
      "value": 53.3,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "20.7 (2025 est.)",
     "parsed": {
      "value": 20.7,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "32.7 (2025 est.)",
     "parsed": {
      "value": 32.7,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "3.1 (2025 est.)",
     "parsed": {
      "value": 3.1,
@@ -266,7 +266,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "45.5 years (2025 est.)",
     "parsed": {
@@ -290,7 +290,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "-0.66% (2025 est.)",
    "parsed": {
     "value": -0.66,
@@ -298,7 +298,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "7.88 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.88,
@@ -306,7 +306,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "14.18 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 14.18,
@@ -314,7 +314,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.3 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.3,
@@ -322,11 +322,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a fairly even distribution throughout most of the country, with urban areas attracting larger populations"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "76.7% of total population (2023)",
     "parsed": {
      "value": 76.7,
@@ -334,7 +334,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "-0.28% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": -0.28,
@@ -342,7 +342,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "1.288 million SOFIA (capital) (2023)",
    "parsed": {
     "value": 1288000,
@@ -350,36 +350,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.67 male(s)/female",
     "parsed": {
      "value": 0.67,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.95 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.95,
@@ -388,7 +388,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "26.4 years (2020 est.)",
    "parsed": {
     "value": 26.4,
@@ -396,7 +396,7 @@
     "year": 2020
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "6 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 6,
@@ -404,7 +404,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "7.5 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -428,8 +428,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "76.1 years (2024 est.)",
     "parsed": {
      "value": 76.1,
@@ -452,7 +452,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.52 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.52,
@@ -460,35 +460,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.74 (2025 est.)",
    "parsed": {
     "value": 0.74,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 97.3% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.1% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 2.7% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.9% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "8.6% of GDP (2021)",
     "parsed": {
      "value": 8.6,
@@ -496,7 +496,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "11.6% of national budget (2022 est.)",
     "parsed": {
      "value": 11.6,
@@ -505,7 +505,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "4.33 physicians/1,000 population (2022)",
    "parsed": {
     "value": 4.33,
@@ -513,7 +513,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "7.8 beds/1,000 population (2020 est.)",
    "parsed": {
     "value": 7.8,
@@ -521,27 +521,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "25% (2016)",
    "parsed": {
     "value": 25,
@@ -549,7 +549,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "11.18 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -582,7 +582,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.06 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.06,
@@ -591,7 +591,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "33.1% (2025 est.)",
     "parsed": {
@@ -617,7 +617,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "1.6% (2014)",
    "parsed": {
     "value": 1.6,
@@ -625,7 +625,7 @@
     "year": 2014
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "56.6% (2023 est.)",
    "parsed": {
     "value": 56.6,
@@ -633,8 +633,8 @@
     "year": 2023
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.5% of GDP (2022 est.)",
     "parsed": {
      "value": 4.5,
@@ -642,7 +642,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "12% national budget (2022 est.)",
     "parsed": {
      "value": 12,
@@ -651,7 +651,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "15 years (2023 est.)",
     "parsed": {
@@ -678,23 +678,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution from industrial emissions; rivers polluted from raw sewage, heavy metals, detergents; deforestation; forest damage from air pollution and acid rain; soil contamination from heavy metals from metallurgical plants and industrial wastes"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Air Pollution, Air Pollution-Heavy Metals, Air Pollution-Multi-effect Protocol, Air Pollution-Nitrogen Oxides, Air Pollution-Persistent Organic Pollutants, Air Pollution-Sulphur 85, Air Pollution-Sulphur 94, Air Pollution-Volatile Organic Compounds, Antarctic-Environmental Protection, Antarctic-Marine Living Resources, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; cold, damp winters; hot, dry summers"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "46.1% (2023 est.)",
     "parsed": {
      "value": 46.1,
@@ -702,13 +702,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 32.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 12.7% (2023 est.)"
    },
    "forest": {
@@ -728,8 +728,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "76.7% of total population (2023)",
     "parsed": {
      "value": 76.7,
@@ -737,7 +737,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "-0.28% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": -0.28,
@@ -745,8 +745,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "33.465 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 33465000.000000004,
@@ -754,7 +754,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "14.486 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 14486000,
@@ -762,7 +762,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "13.958 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 13958000,
@@ -770,7 +770,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "5.021 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 5021000,
@@ -779,7 +779,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "18.6 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 18.6,
@@ -787,8 +787,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "2.859 million tons (2024 est.)",
     "parsed": {
      "value": 2859000,
@@ -796,7 +796,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "29.8% (2022 est.)",
     "parsed": {
      "value": 29.8,
@@ -805,7 +805,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "838 million cubic meters (2022)",
     "parsed": {
@@ -831,7 +831,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "21.3 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 21300000000,
@@ -840,18 +840,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Bulgaria"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Bulgaria"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republika Bulgaria"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Bulgaria"
    },
    "former": {
@@ -861,58 +861,58 @@
     "text": "named after the Bulgar tribes who settled the lower Balkan region in the 7th century A.D.; the tribal name may come from the Turkic word bulga, or \"mixed,\" referring to the blend of Turkic and Slavic ethnicities in the tribes"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Sofia"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "42 41 N, 23 19 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+2 (7 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
     "text": "named after the Church of Saint Sofia in the city, parts of which may date to the 4th century"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "28 provinces (oblasti, singular - oblast); Blagoevgrad, Burgas, Dobrich, Gabrovo, Haskovo, Kardzhali, Kyustendil, Lovech, Montana, Pazardzhik, Pernik, Pleven, Plovdiv, Razgrad, Ruse, Shumen, Silistra, Sliven, Smolyan, Sofia, Sofia-Grad (Sofia City), Stara Zagora, Targovishte, Varna, Veliko Tarnovo, Vidin, Vratsa, Yambol",
    "parsed": {
     "value": 28,
     "unit": "provinces"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest drafted between late 1990 and early 1991, adopted 13 July 1991"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the National Assembly or by the president of the republic; passage requires three-fourths majority vote of National Assembly members in three ballots; signed by the National Assembly chairperson; note - under special circumstances, a \"Grand National Assembly\" is elected with the authority to write a new constitution and amend certain articles of the constitution, including those affecting basic civil rights and national sovereignty; passage requires at least two-thirds majority vote in each of several readings"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Bulgaria"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -920,106 +920,106 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Rumen RADEV (since 22 January 2017)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Rosen ZHELYAZKOV (since 16 January 2025)"
    },
    "cabinet": {
     "text": "Council of Ministers nominated by the prime minister, elected by the National Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president and vice president elected on the same ballot by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (eligible for a second term); chairman of the Council of Ministers (prime minister) elected by the National Assembly; deputy prime ministers nominated by the prime minister, elected by the National Assembly"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "14 and 21 November 2021",
     "parsed": {
      "value": 14,
      "unit": "and 21 November 2021"
     }
    },
-   "election results": {
+   "election_results": {
     "text": "2021: Rumen RADEV reelected president in second round; percent of vote in the first round - Rumen RADEV (independent) 49.4%, Anastas GERDZHIKOV (independent) 22.8%, Mustafa KARADAYI (DPS) 11.6%, Kostadin KOSTADINOV (Revival) 3.9%, Lozan PANOV (independent) 3.7%, other 8.6%; percent of vote in the second round - Rumen RADEV 66.7%, Anastas GERDZHIKOV 31.8%, neither 1.5%\n\n2016: Rumen RADEV elected president in second round; percent of vote - Rumen RADEV (independent, supported by Bulgarian Socialist Party) 59.4%, Tsetska TSACHEVA (GERB) 36.2%, neither 4.5%",
     "parsed": {
      "value": 2021
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "fall 2026"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "National Assembly (Narodno sabranie)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "240 (all directly elected)",
     "parsed": {
      "value": 240
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "10/27/2024",
     "parsed": {
      "value": 10,
      "unit": "/27/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Citizens for European Development of Bulgaria Party (GERB) - Union of Democratic Forces (UDF) (66); We Continue the Change - Democratic Bulgaria (36); Revival (Vuzrazhdane) (33); Movement for Rights and Freedoms (DPS) - New Beginning (29); Bulgarian Socialist Party (BSP) - United Left (19); Alliance for Rights and Freedoms (APS) (19); There is Such a People (PP-ITN) (17); Other (21)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "25%",
     "parsed": {
      "value": 25,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of Cassation consists of a chairman and approximately 72 judges organized into penal, civil, and commercial colleges; Supreme Administrative Court is organized into 2 colleges with various panels of 5 judges each; Constitutional Court consists of 12 justices) and resides outside the judiciary"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court of Cassation and Supreme Administrative judges elected by the Supreme Judicial Council or SJC (consists of 25 members with extensive legal experience) and appointed by the president; judges can serve until mandatory retirement at age 65; Constitutional Court justices elected by the National Assembly and appointed by the president and the SJC; justices appointed for 9-year terms with renewal of 4 justices every 3 years"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "appeals courts; regional and district courts; administrative courts; courts martial"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "BSP for Bulgaria (electoral alliance of BSP, PKT, Ecoglasnost)\nBulgarian Rise or BV\nBulgarian Socialist Party or BSP\nCitizens for the European Development of Bulgaria or GERB (alliance with SDS) \nDemocratic Bulgaria or DB (electoral alliance of Yes! Bulgaria, DSB, and The Greens) \nDemocrats for a Strong Bulgaria or DSB\nEcoglasnost\nGreen Movement or The Greens \nMovement for Rights and Freedoms or DPS\nPolitical Club Thrace or PKT\nRevival\nStand Up.BG or IS.BG\nThere is Such a People or ITN\nUnion of Democratic Forces or SDS (alliance with GERB) \nYes! Bulgaria \nWe Continue the Change or PP \nWe Continue the Change and Democratic Bulgaria or PP-DB (electoral alliance of PP, DB, Yes! Bulgaria)"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Stefka YOVCHEVA (since 7 May 2025)"
    },
    "chancery": {
@@ -1028,18 +1028,18 @@
    "telephone": {
     "text": "[1] (202) 387 5770"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 234-7973"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "office@bulgaria-embassy.org\n\nhttps://www.bulgaria-embassy.org/en/homepage/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Chicago, Los Angeles, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d'Affaires H. Martin McDOWELL (since May 2025)"
    },
    "embassy": {
@@ -1049,7 +1049,7 @@
      "unit": "Kozyak Street"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "5740 Sofia Place, Washington, DC  20521-5740",
     "parsed": {
      "value": 5740,
@@ -1059,63 +1059,63 @@
    "telephone": {
     "text": "[359] (2) 937-5100"
    },
-   "FAX": {
+   "fax": {
     "text": "[359] (2) 937-5209"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "acs_sofia@state.gov\n\nhttps://bg.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "Australia Group, BIS, BSEC, CD, CE, CEI, CERN, EAPC, EBRD, ECB, EIB, EU, FAO, G- 9, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IFC, IFRCS, IHO (pending member), ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITU, ITUC (NGOs), MIGA, NATO, NSG, OAS (observer), OIF, OPCW, OSCE, PCA, SELEC, UN, UNCTAD, UNESCO, UNHCR, UNHRC, UNIDO, UNMIL, UNOOSA,  UNWTO, UPU, Wassenaar Arrangement, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO, ZC"
   },
-  "Independence": {
+  "independence": {
    "text": "3 March 1878 (as an autonomous principality within the Ottoman Empire); 22 September 1908 (complete independence from the Ottoman Empire)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Liberation Day, 3 March (1878)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal horizontal bands of white (top), green, and red\n\nmeaning: white stands for peace, love, and freedom; green for the country's agricultural wealth; red for the independence struggle and military courage\n\nhistory: originally adopted in 1879 as a modified version of the Russian tricolor flag, using green instead of blue; the communist coat of arms was added to the flag in various forms between 1948 and 1990, when it was removed after the communist government collapsed"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "lion"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "white, green, red"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "Bulgaria’s coat of arms in the national colors of white, green, and red was adopted in 1997; the three lions are a national symbol for strength, courage, and leadership that was used during the country’s liberation movement in the 1870s and the kingdom period in the early 20th century; above the shield is the crown of Bulgaria (originally the crown of the medieval Bulgarian tsars) with a gold cross on top; a white scroll over the oak branches bears the Bulgarian national motto, “United we stand strong”"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "“Mila Rodino” (Dear Homeland)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Tsvetan RADOSLAVOV"
    },
    "history": {
     "text": "adopted 1964; composed in 1885 by a student en route to fight in the Serbo-Bulgarian War"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "10 (7 cultural, 3 natural)",
     "parsed": {
      "value": 10
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Boyana Church (c); Madara Rider (c); Thracian Tomb of Kazanlak (c); Rock-Hewn Churches of Ivanovo (c); Rila Monastery (c); Ancient City of Nessebar (c); Thracian Tomb of Sveshtari (c); Srebarna Nature Reserve (n); Pirin National Park (n); Primeval Beech Forests of the Carpathians (n)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper-middle-income EU economy; currency pegged to the euro, with eurozone accession pending; declining energy prices helping lower inflation rate; EU structural funds contributing to investment recovery; skilled labor shortage driven by emigration and aging population"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$219.645 billion (2024 est.)",
     "parsed": {
      "value": 219645000000,
@@ -1123,7 +1123,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$213.64 billion (2023 est.)",
     "parsed": {
      "value": 213640000000,
@@ -1131,7 +1131,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$209.683 billion (2022 est.)",
     "parsed": {
      "value": 209683000000,
@@ -1141,8 +1141,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "2.8% (2024 est.)",
     "parsed": {
      "value": 2.8,
@@ -1150,7 +1150,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "1.9% (2023 est.)",
     "parsed": {
      "value": 1.9,
@@ -1158,7 +1158,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "4% (2022 est.)",
     "parsed": {
      "value": 4,
@@ -1168,8 +1168,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$34,100 (2024 est.)",
     "parsed": {
      "value": 34100,
@@ -1177,7 +1177,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$33,100 (2023 est.)",
     "parsed": {
      "value": 33100,
@@ -1185,7 +1185,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$32,400 (2022 est.)",
     "parsed": {
      "value": 32400,
@@ -1195,7 +1195,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$112.212 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1204,8 +1204,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2.4% (2024 est.)",
     "parsed": {
      "value": 2.4,
@@ -1213,7 +1213,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "9.4% (2023 est.)",
     "parsed": {
      "value": 9.4,
@@ -1221,7 +1221,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "15.3% (2022 est.)",
     "parsed": {
      "value": 15.3,
@@ -1231,7 +1231,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "2.1% (2024 est.)",
     "parsed": {
@@ -1258,8 +1258,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "57.6% (2024 est.)",
     "parsed": {
      "value": 57.6,
@@ -1267,7 +1267,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "19.7% (2024 est.)",
     "parsed": {
      "value": 19.7,
@@ -1275,7 +1275,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "17.9% (2024 est.)",
     "parsed": {
      "value": 17.9,
@@ -1283,7 +1283,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "2.5% (2024 est.)",
     "parsed": {
      "value": 2.5,
@@ -1291,7 +1291,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "55.8% (2024 est.)",
     "parsed": {
      "value": 55.8,
@@ -1299,7 +1299,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-53.5% (2024 est.)",
     "parsed": {
      "value": -53.5,
@@ -1309,14 +1309,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "wheat, maize, sunflower seeds, barley, milk, rapeseed, grapes, potatoes, triticale, tomatoes (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "electricity, gas, water; food, beverages, tobacco; machinery and equipment, automotive parts, base metals, chemical products, coke, refined petroleum, nuclear fuel; outsourcing centers"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "1.9% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1325,7 +1325,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "3.124 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1333,8 +1333,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "4.2% (2024 est.)",
     "parsed": {
      "value": 4.2,
@@ -1342,7 +1342,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "4.4% (2023 est.)",
     "parsed": {
      "value": 4.4,
@@ -1350,7 +1350,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "4.3% (2022 est.)",
     "parsed": {
      "value": 4.3,
@@ -1360,7 +1360,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "12.1% (2024 est.)",
     "parsed": {
@@ -1387,7 +1387,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "20.6% (2022 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1396,8 +1396,8 @@
     "year": 2022
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2022": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
     "text": "38.2 (2022 est.)",
     "parsed": {
      "value": 38.2,
@@ -1406,8 +1406,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "20.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 20.7,
@@ -1415,7 +1415,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "4.8% of household expenditures (2023 est.)",
     "parsed": {
      "value": 4.8,
@@ -1424,8 +1424,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.1% (2022 est.)",
     "parsed": {
      "value": 2.1,
@@ -1433,7 +1433,7 @@
      "year": 2022
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "30.1% (2022 est.)",
     "parsed": {
      "value": 30.1,
@@ -1443,8 +1443,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "2.4% of GDP (2024 est.)",
     "parsed": {
      "value": 2.4,
@@ -1452,7 +1452,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "2.2% of GDP (2023 est.)",
     "parsed": {
      "value": 2.2,
@@ -1460,7 +1460,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "2.3% of GDP (2022 est.)",
     "parsed": {
      "value": 2.3,
@@ -1470,7 +1470,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$35.615 billion (2023 est.)",
     "parsed": {
@@ -1489,8 +1489,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2023": {
+  "public_debt": {
+   "public_debt_2023": {
     "text": "30.1% of GDP (2023 est.)",
     "parsed": {
      "value": 30.1,
@@ -1500,7 +1500,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "20.5% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1509,20 +1509,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$2.014 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$894.86 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$2.43 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$62.661 billion (2024 est.)",
     "parsed": {
      "value": 62661000000,
@@ -1530,7 +1530,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$63.415 billion (2023 est.)",
     "parsed": {
      "value": 63415000000,
@@ -1538,7 +1538,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$63.246 billion (2022 est.)",
     "parsed": {
      "value": 63246000000,
@@ -1548,16 +1548,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Germany 14%, Romania 11%, Italy 8%, Greece 6%, Turkey 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "refined petroleum, garments, refined copper, wheat, natural gas (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$60.029 billion (2024 est.)",
     "parsed": {
      "value": 60029000000,
@@ -1565,7 +1565,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$59.158 billion (2023 est.)",
     "parsed": {
      "value": 59158000000,
@@ -1573,7 +1573,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$62.261 billion (2022 est.)",
     "parsed": {
      "value": 62261000000,
@@ -1583,16 +1583,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Germany 12%, Turkey 8%, Romania 8%, Russia 7%, Italy 6% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "crude petroleum, copper ore, cars, packaged medicine, electricity (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$43.698 billion (2024 est.)",
     "parsed": {
      "value": 43698000000,
@@ -1600,7 +1600,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$46.334 billion (2023 est.)",
     "parsed": {
      "value": 46334000000,
@@ -1608,7 +1608,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$40.989 billion (2022 est.)",
     "parsed": {
      "value": 40989000000,
@@ -1618,8 +1618,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2022": {
+  "debt_external": {
+   "debt_external_2022": {
     "text": "$14.277 billion (2022 est.)",
     "parsed": {
      "value": 14277000000,
@@ -1629,39 +1629,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "leva (BGN) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "1.808 (2024 est.)",
     "parsed": {
      "value": 1.808,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "1.809 (2023 est.)",
     "parsed": {
      "value": 1.809,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "1.86 (2022 est.)",
     "parsed": {
      "value": 1.86,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "1.654 (2021 est.)",
     "parsed": {
      "value": 1.654,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "1.716 (2020 est.)",
     "parsed": {
      "value": 1.716,
@@ -1670,9 +1670,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1680,14 +1680,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "99.6%",
     "parsed": {
      "value": 99.6,
@@ -1695,8 +1695,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "12.939 million kW (2023 est.)",
     "parsed": {
      "value": 12939000,
@@ -1728,7 +1728,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "1.972 billion kWh (2023 est.)",
     "parsed": {
      "value": 1972000000,
@@ -1737,8 +1737,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "35.2% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 35.2,
@@ -1778,7 +1778,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "4.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 4.1,
@@ -1787,15 +1787,15 @@
     }
    }
   },
-  "Nuclear energy": {
-   "Number of operational nuclear reactors": {
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
     "text": "2 (2025)",
     "parsed": {
      "value": 2,
      "year": 2025
     }
    },
-   "Net capacity of operational nuclear reactors": {
+   "net_capacity_of_operational_nuclear_reactors": {
     "text": "2.01GW (2025 est.)",
     "parsed": {
      "value": 2.01,
@@ -1803,7 +1803,7 @@
      "year": 2025
     }
    },
-   "Percent of total electricity production": {
+   "percent_of_total_electricity_production": {
     "text": "40.3% (2023 est.)",
     "parsed": {
      "value": 40.3,
@@ -1811,7 +1811,7 @@
      "year": 2023
     }
    },
-   "Number of nuclear reactors permanently shut down": {
+   "number_of_nuclear_reactors_permanently_shut_down": {
     "text": "4 (2025)",
     "parsed": {
      "value": 4,
@@ -1819,7 +1819,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "20.97 million metric tons (2023 est.)",
     "parsed": {
@@ -1852,7 +1852,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "2.174 billion metric tons (2023 est.)",
     "parsed": {
      "value": 2174000000,
@@ -1861,8 +1861,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "4,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 4000,
@@ -1870,7 +1870,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "101,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 101000,
@@ -1878,7 +1878,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "15 million barrels (2021 est.)",
     "parsed": {
      "value": 15000000,
@@ -1887,7 +1887,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "10.444 million cubic meters (2023 est.)",
     "parsed": {
@@ -1920,7 +1920,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "5.663 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 5663000000,
@@ -1929,8 +1929,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "102.171 million Btu/person (2023 est.)",
     "parsed": {
      "value": 102171000,
@@ -1940,16 +1940,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "552,000 (2024 est.)",
     "parsed": {
      "value": 552000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "8 (2024 est.)",
     "parsed": {
      "value": 8,
@@ -1957,15 +1957,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "7.98 million (2024 est.)",
     "parsed": {
      "value": 7980000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "118 (2024 est.)",
     "parsed": {
      "value": 118,
@@ -1973,17 +1973,17 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "4 national terrestrial TV stations with 1 state-owned and 3 privately owned; a vast array of TV stations are available from cable and satellite TV providers; state-owned national radio broadcasts over 3 networks; large number of private radio stations, especially in urban areas",
    "parsed": {
     "value": 4
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".bg"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "80% (2023 est.)",
     "parsed": {
      "value": 80,
@@ -1992,7 +1992,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "2.45 million (2023 est.)",
     "parsed": {
@@ -2000,7 +2000,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "36 (2023 est.)",
     "parsed": {
      "value": 36,
@@ -2009,25 +2009,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "LZ"
   },
-  "Airports": {
+  "airports": {
    "text": "107 (2025)",
    "parsed": {
     "value": 107,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "8 (2025)",
    "parsed": {
     "value": 8,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "4,029 km (2020) 2,871 km electrified",
     "parsed": {
@@ -2037,7 +2037,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "78 (2023)",
     "parsed": {
@@ -2045,12 +2045,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 2, general cargo 13, oil tanker 8, other 55"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "2 (2024)",
     "parsed": {
      "value": 2,
@@ -2075,30 +2075,30 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Burgas, Varna"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Bulgarian Armed Forces (aka Bulgarian Army): Land Forces, Air Force, Navy\n\nMinistry of Interior: General Directorate National Police (GDNP), General Directorate Border Police (GDBP), Special Unit for Combating Terrorism (SOBT) (2025)",
    "note": "note: the GDNP includes the Gendarmerie, a special police force with military status deployed to secure important facilities, buildings and infrastructure, respond to riots, and counter militant threats"
   },
-  "Military expenditures": {
-   "Military Expenditures 2025": {
+  "military_expenditures": {
+   "military_expenditures_2025": {
     "text": "2.1% of GDP (2025 est.)",
     "parsed": {
      "value": 2.1,
@@ -2106,7 +2106,7 @@
      "year": 2025
     }
    },
-   "Military Expenditures 2024": {
+   "military_expenditures_2024": {
     "text": "2% of GDP (2024 est.)",
     "parsed": {
      "value": 2,
@@ -2114,7 +2114,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.9% of GDP (2023 est.)",
     "parsed": {
      "value": 1.9,
@@ -2122,7 +2122,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.6% of GDP (2022 est.)",
     "parsed": {
      "value": 1.6,
@@ -2130,7 +2130,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.6% of GDP (2021 est.)",
     "parsed": {
      "value": 1.6,
@@ -2139,14 +2139,14 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 28,000 active duty Armed Forces  (2025)",
    "note": "note: in 2021, Bulgaria released a 10-year defense plan which called for an active military strength of 43,000"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military's inventory consists largely of Soviet-era armaments, although in recent years Bulgaria has procured some more modern Western weapons systems in an effort to modernize and achieve NATO interoperability (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 years of age for voluntary service for men and women (2025)",
    "note": "note: in 2020, Bulgaria announced a program to allow every citizen up to the age of 40 to join the armed forces for 6 months of military service in the voluntary reserve",
    "parsed": {
@@ -2154,7 +2154,7 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "160 Kosovo (NATO/KFOR) (2025)",
    "parsed": {
     "value": 160,
@@ -2162,18 +2162,18 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Bulgarian military is responsible for guaranteeing Bulgaria’s independence, sovereignty, and territorial integrity, providing support to international peace and security missions, and contributing to national security in peacetime, including such missions as responding to disasters or assisting with border security; the military trains regularly including in multinational exercises with regional partners and with NATO since Bulgaria joined the organization in 2004; it also participates in overseas peacekeeping and other security missions under the EU, NATO, and the UN; in 2022, Bulgaria established and began leading a NATO multinational battlegroup as part of an effort to boost NATO defenses in Eastern Europe following Russia’s invasion of Ukraine; in 2021, Bulgaria approved a 10-year defense development program, which included calls for equipment upgrades and procurements, boosts in manpower, organizational reforms, and greater focus on such areas as cyber defense, communications, logistics support, and research and development\n\nthe Bulgarian military has participated in several significant conflicts since its establishment in 1878, including the Serbo-Bulgarian War (1885), the First Balkan War (1912-13), the Second Balkan War (1913), World War I (1915-1918), and World War II (1941-45); during the Cold War it was one of the Warsaw Pact’s largest militaries with over 150,000 personnel and more than 200 Soviet-made combat aircraft (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Space Research and Technology Institute - Bulgarian Academy of Sciences (SRTI-BAS; formed in 1987 but originated from the Central Laboratory for Space Research and the Bulgarian Aerospace Agency, which was established in 1969) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a long history of space-related activities going back to the 1960s; develops, produces, and operates satellites; researches, develops, and produces other space technologies, including those related to astrophysics, remote sensing, data exploitation, optics, and electronics; has specialized in producing scientific instruments for space research; has more than 20 research institutes; Cooperating State of the ESA since 2015; works with a variety of foreign space agencies and commercial entities, including those of the ESA, EU, individual ESA and EU member states, India, Japan, Russia, and the US (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1960s-1990s - participated in the Soviet Interkosmos program, which included the first Bulgarian in space (1979), first domestically produced scientific satellite launched on a Soviet rocket (1981), and participation in the Soviet VEGA project (1985)\n\n2017 - first communications satellite (BulgariaSat-1) built and launched by US \n\n2019 - first domestically built data/educational cube satellite (EnduroSat-1) launched by US\n\n2023 - signed the US-led Artemis Accords outlining principles for cooperation in space exploration\n\n2025 - domestically produced, multispectral remote sensing satellite (Balkan-1) launched by US as part of EU's Copernicus Earth observation program",
    "parsed": {
     "value": 1960,
@@ -2181,14 +2181,14 @@
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Islamic State of Iraq and ash-Sham (ISIS); Islamic Revolutionary Guard Corps/Qods Force",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "114,728 (2024 est.)",
     "parsed": {
@@ -2196,7 +2196,7 @@
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "862 (2024 est.)",
     "parsed": {
      "value": 862,

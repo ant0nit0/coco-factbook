@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "First inhabited by Arawak and later by Carib Indians, the Virgin Islands were settled by the Dutch in 1648 and then annexed by the English in 1672. The islands were part of the British colony of the Leeward Islands (1872-1960); they were granted autonomy in 1967. The economy is closely tied to the larger and more populous US Virgin Islands to the west, and the US dollar is the legal currency. In 2017, Hurricane Irma devastated the island of Tortola. An estimated 80% of residential and business structures were destroyed or damaged, communications disrupted, and local roads rendered impassable."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Caribbean, between the Caribbean Sea and the North Atlantic Ocean, east of Puerto Rico"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "18 30 N, 64 30 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Central America and the Caribbean"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "151 sq km",
     "parsed": {
      "value": 151,
@@ -38,10 +38,10 @@
    },
    "note": "note: comprised of 16 inhabited and more than 20 uninhabited islands; includes the islands of Tortola, Anegada, Virgin Gorda, Jost van Dyke"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about 0.9 times the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -50,22 +50,22 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "80 km",
    "parsed": {
     "value": 80,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -73,25 +73,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "subtropical; humid; temperatures moderated by trade winds"
   },
-  "Terrain": {
+  "terrain": {
    "text": "coral islands relatively flat; volcanic islands steep, hilly"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Mount Sage 521 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Caribbean Sea 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "NEGL; pleasant climate, beaches foster tourism"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "46.7% (2023 est.)",
     "parsed": {
      "value": 46.7,
@@ -99,13 +99,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 6.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 6.7% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 33.3% (2023 est.)"
    },
    "forest": {
@@ -125,21 +125,21 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "NA"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a fairly even distribution throughout the inhabited islands, with the largest islands of Tortola, Anegada, Virgin Gorda, and Jost Van Dyke having the largest populations"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "hurricanes and tropical storms (July to October)"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "strong ties to nearby US Virgin Islands and Puerto Rico"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "40,102 (2024 est.)",
     "parsed": {
@@ -160,7 +160,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "British Virgin Islander(s)"
    },
@@ -168,31 +168,31 @@
     "text": "British Virgin Islander"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "African/Black 76.3%, Latino 5.5%, White 5.4%, mixed 5.3%, Indian 2.1%, East Indian 1.6%, other 3%, unspecified 0.8% (2010 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "English (official), Virgin Islands Creole"
   },
-  "Religions": {
+  "religions": {
    "text": "Protestant 70.2% (Methodist 17.6%, Church of God 10.4%, Anglican 9.5%, Seventh Day Adventist 9.0%, Pentecostal 8.2%, Baptist 7.4%, New Testament Church of God 6.9%, other Protestant 1.2%), Roman Catholic 8.9%, Jehovah's Witness 2.5%, Hindu 1.9%, other 6.2%, none 7.9%, unspecified 2.4% (2010 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "16.6% (male 3,298/female 3,351)",
     "parsed": {
      "value": 16.6,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "71.3% (male 13,455/female 15,152)",
     "parsed": {
      "value": 71.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "12.1% (2024 est.) (male 2,289/female 2,557)",
     "parsed": {
      "value": 12.1,
@@ -201,29 +201,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "40.2 (2024 est.)",
     "parsed": {
      "value": 40.2,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "23.2 (2024 est.)",
     "parsed": {
      "value": 23.2,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "16.9 (2024 est.)",
     "parsed": {
      "value": 16.9,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "5.9 (2024 est.)",
     "parsed": {
      "value": 5.9,
@@ -231,7 +231,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "38.8 years (2025 est.)",
     "parsed": {
@@ -255,7 +255,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.78% (2025 est.)",
    "parsed": {
     "value": 1.78,
@@ -263,7 +263,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "10.8 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 10.8,
@@ -271,7 +271,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "5.58 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 5.58,
@@ -279,7 +279,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "12.54 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 12.54,
@@ -287,11 +287,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a fairly even distribution throughout the inhabited islands, with the largest islands of Tortola, Anegada, Virgin Gorda, and Jost Van Dyke having the largest populations"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "49.7% of total population (2023)",
     "parsed": {
      "value": 49.7,
@@ -299,7 +299,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.73% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.73,
@@ -307,7 +307,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "15,000 ROAD TOWN (capital) (2018)",
    "parsed": {
     "value": 15000,
@@ -315,36 +315,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "0.98 male(s)/female",
     "parsed": {
      "value": 0.98,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.89 male(s)/female",
     "parsed": {
      "value": 0.89,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.9 male(s)/female",
     "parsed": {
      "value": 0.9,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.9 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.9,
@@ -353,7 +353,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "13 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -377,8 +377,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "80.1 years (2024 est.)",
     "parsed": {
      "value": 80.1,
@@ -401,7 +401,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.39 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.39,
@@ -409,23 +409,23 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.68 (2025 est.)",
    "parsed": {
     "value": 0.68,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: total": {
+  "drinking_water_source": {
+   "improved_total": {
     "text": "total: 99.9% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.1% of population (2022 est.)"
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "3.2% of GDP (2023 est.)",
     "parsed": {
      "value": 3.2,
@@ -433,7 +433,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "13.6% national budget (2025 est.)",
     "parsed": {
      "value": 13.6,
@@ -442,7 +442,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "11 years (2022 est.)",
     "parsed": {
@@ -469,15 +469,15 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "limited natural freshwater resources; water pollution from sewage and mining/industry waste; coral reef preservation"
   },
-  "Climate": {
+  "climate": {
    "text": "subtropical; humid; temperatures moderated by trade winds"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "46.7% (2023 est.)",
     "parsed": {
      "value": 46.7,
@@ -485,13 +485,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 6.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 6.7% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 33.3% (2023 est.)"
    },
    "forest": {
@@ -511,8 +511,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "49.7% of total population (2023)",
     "parsed": {
      "value": 49.7,
@@ -520,7 +520,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.73% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.73,
@@ -528,8 +528,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "188,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 188000,
@@ -537,7 +537,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "188,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 188000,
@@ -546,8 +546,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "21,100 tons (2024 est.)",
     "parsed": {
      "value": 21100,
@@ -557,12 +557,12 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "British Virgin Islands"
    },
    "abbreviation": {
@@ -572,147 +572,147 @@
     "text": "the islets, cays, and rocks surrounding the major islands reminded explorer Christopher COLUMBUS in 1493 of Saint Ursula and her 11,000 virgin followers (Santa Ursula y las Once Mil Virgenes), which over time was shortened to the Virgins (las Virgenes)"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "Overseas Territory of the UK with limited self-government; parliamentary democracy"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "overseas territory of the UK; internal self-governing"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Road Town"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "18 25 N, 64 37 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-4 (1 hour ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "name refers to the nautical term \"roadstead\" or \"roads,\" a body of water less sheltered than a harbor but where ships can still lie at anchor"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "English common law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest effective 15 June 2007 (The Virgin Islands Constitution Order 2007)"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "initiated by any elected member of the House of Assembly; passage requires simple majority vote by the elected members of the Assembly and assent by the governor on behalf of the monarch"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see United Kingdom"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Governor Daniel PRUCE (since 29 January 2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Premier Dr. Natalio WHEATLEY (since 5 May 2022)"
    },
    "cabinet": {
     "text": "Executive Council appointed by the governor from members of the House of Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; governor appointed by the monarch; following legislative elections, the governor usually appoints the leader of the majority party or majority coalition as premier"
    },
    "note": "note: on 5 May 2022, Premier Andrew FAHIE was removed from office by a no-confidence vote in the House of Assembly after his arrest on drug-trafficking and money-laundering charges; Premier Dr. Natalio WHEATLEY was sworn in as premier on 5 May 2022"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "House of Assembly"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "15 (directly elected and appointed)",
     "parsed": {
      "value": 15
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4/24/2023",
     "parsed": {
      "value": 4,
      "unit": "/24/2023"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "VIP (6); NDP (3); PVIM (3); PU (1)"
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2027",
     "parsed": {
      "value": 2027
     }
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "the Eastern Caribbean Supreme Court (ECSC) is the superior court of the Organization of Eastern Caribbean States; the ECSC is headquartered on St. Lucia and consists of the Court of Appeal -- headed by the chief justice and 4 judges -- and the High Court with 18 judges; the Court of Appeal travels to member states on a schedule to hear appeals from the High Court and subordinate courts"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Eastern Caribbean Supreme Court chief justice appointed by the British monarch; other justices and judges appointed by the Judicial and Legal Services Commission; Court of Appeal justices appointed for life with mandatory retirement at age 65; High Court judges appointed for life with mandatory retirement at age 62"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Magistrates' Courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "National Democratic Party or NDP\nProgressive Virgin Islands Movement or PVIM\nProgressives United or PU\nVirgin Islands Party or VIP"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (overseas territory of the UK)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (overseas territory of the UK)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACS (associate), Caricom (associate), CDB, Interpol (subbureau), IOC, OECS, UNESCO (associate), UPU"
   },
-  "Independence": {
+  "independence": {
    "text": "none (overseas territory of the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Territory Day, 1 July (1956)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: blue with the UK flag in the upper-left quadrant and the Virgin Islander coat of arms centered on the right half of the flag; the coat of arms depicts a woman between two columns of six oil lamps, above a scroll with the Latin word VIGILATE (Be Watchful)\n\nmeaning: Christopher COLUMBUS named the islands in 1493 in honor of Saint Ursula and her virgin followers, and the figure holding a lamp represents the saint, with the other lamps symbolizing her followers"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "zenaida dove, white cedar flower"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "yellow, green, red, white, blue"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
@@ -720,12 +720,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "British Caribbean island territorial economy; strong tourism and services industries; vulnerable to hurricanes; navigating public debt insolvency since 2008 Crisis; considered a tax haven; high electrification costs; major rum exporter"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$1.634 billion (2024 est.)",
     "parsed": {
      "value": 1634000000,
@@ -733,7 +733,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$1.579 billion (2023 est.)",
     "parsed": {
      "value": 1579000000,
@@ -741,7 +741,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$1.537 billion (2022 est.)",
     "parsed": {
      "value": 1537000000,
@@ -751,8 +751,8 @@
    },
    "note": "note: data in 2015 dollars"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$40,500 (2024 est.)",
     "parsed": {
      "value": 40500,
@@ -760,7 +760,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$38,600 (2023 est.)",
     "parsed": {
      "value": 38600,
@@ -768,7 +768,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$38,400 (2022 est.)",
     "parsed": {
      "value": 38400,
@@ -778,7 +778,7 @@
    },
    "note": "note: data in 2015 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$1.598 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -787,8 +787,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "8.5% (2022 est.)",
     "parsed": {
      "value": 8.5,
@@ -796,7 +796,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "2.8% (2021 est.)",
     "parsed": {
      "value": 2.8,
@@ -804,7 +804,7 @@
      "year": 2021
     }
    },
-   "Inflation rate (consumer prices) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "1.4% (2020 est.)",
     "parsed": {
      "value": 1.4,
@@ -814,13 +814,13 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "fruits, vegetables; livestock, poultry; fish"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, light industry, construction, rum, concrete block, offshore banking center"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$400 million (2017 est.)",
     "parsed": {
@@ -838,25 +838,25 @@
     }
    }
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Malta 33%, Guyana 22%, Greece 11%, Germany 7%, Indonesia 4% (2023)"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "ships, refined petroleum, aircraft, molasses, precious stones (2023)"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "USA 34%, Italy 10%, France 9%, China 8%, Luxembourg 5% (2023)"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "ships, refined petroleum, aircraft, railway cargo containers, jewelry (2023)"
   },
-  "Exchange rates": {
+  "exchange_rates": {
    "text": "the US dollar is used"
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -865,8 +865,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "63,000 kW (2023 est.)",
     "parsed": {
      "value": 63000,
@@ -882,7 +882,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "10.18 million kWh (2023 est.)",
     "parsed": {
      "value": 10180000,
@@ -891,8 +891,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "97.7% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 97.7,
@@ -917,7 +917,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "imports": {
     "text": "20 metric tons (2023 est.)",
     "parsed": {
@@ -927,8 +927,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "1,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 1000,
@@ -937,8 +937,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "66.998 million Btu/person (2023 est.)",
     "parsed": {
      "value": 66998000.00000001,
@@ -948,16 +948,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "23,000 (2021 est.)",
     "parsed": {
      "value": 23000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "17 (2022 est.)",
     "parsed": {
      "value": 17,
@@ -965,15 +965,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "35,595 (2022 est.)",
     "parsed": {
      "value": 35595,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "93 (2024 est.)",
     "parsed": {
      "value": 93,
@@ -981,18 +981,18 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "1 private TV station; multi-channel TV is available from cable and satellite subscription services; about a half-dozen private radio stations",
    "parsed": {
     "value": 1,
     "unit": "private TV station"
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".vg"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "78% (2017 est.)",
     "parsed": {
      "value": 78,
@@ -1001,7 +1001,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "7,000 (2022 est.)",
     "parsed": {
@@ -1009,7 +1009,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "18 (2022 est.)",
     "parsed": {
      "value": 18,
@@ -1018,25 +1018,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "VP-L"
   },
-  "Airports": {
+  "airports": {
    "text": "3 (2025)",
    "parsed": {
     "value": 3,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "29 (2023)",
     "parsed": {
@@ -1044,12 +1044,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 3, other 26"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
@@ -1074,30 +1074,30 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Road Harbor"
    }
   }
  },
- "Military and Security": {
-  "Military - note": {
+ "military_and_security": {
+  "military_note": {
    "text": "defense is the responsibility of the UK"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "41 (2024 est.)",
     "parsed": {

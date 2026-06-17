@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Settled by Norwegian and Celtic (Scottish and Irish) immigrants during the late 9th and 10th centuries A.D., Iceland boasts the world's oldest functioning legislative assembly, the Althingi, which was established in 930. Independent for over 300 years, Iceland was subsequently ruled by Norway and Denmark. Fallout from the Askja volcano of 1875 devastated the Icelandic economy and caused widespread famine. Over the next quarter-century, 20% of the island's population emigrated, mostly to Canada and the US. Denmark granted limited home rule in 1874 and complete independence in 1944. The second half of the 20th century saw substantial economic growth driven primarily by the fishing industry. The economy diversified greatly after the country joined the European Economic Area in 1994, but the global financial crisis hit Iceland especially hard in the years after 2008. The economy is now on an upward trajectory, primarily thanks to a tourism and construction boom. Literacy, longevity, and social cohesion are first-rate by world standards."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Northern Europe, island between the Greenland Sea and the North Atlantic Ocean, northwest of the United Kingdom"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "65 00 N, 18 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Arctic Region"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "103,000 sq km",
     "parsed": {
      "value": 103000,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than Pennsylvania; about the same size as Kentucky"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,49 +49,49 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "4,970 km",
    "parsed": {
     "value": 4970,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to the edge of the continental margin",
     "parsed": {
      "value": 200
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; moderated by North Atlantic Current; mild, windy winters; damp, cool summers"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly plateau interspersed with mountain peaks, icefields; coast deeply indented by bays and fiords"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Hvannadalshnukur (at Vatnajokull Glacier) 2,110 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "557 m",
     "parsed": {
      "value": 557,
@@ -99,11 +99,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "fish, hydropower, geothermal power, diatomite"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "16.2% (2023 est.)",
     "parsed": {
      "value": 16.2,
@@ -111,13 +111,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 1.2% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 15% (2023 est.)"
    },
    "forest": {
@@ -137,7 +137,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0.5 sq km (2022)",
    "parsed": {
     "value": 0.5,
@@ -145,18 +145,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "Iceland is almost entirely urban, with half of the population located in and around the capital of Reykjavik; smaller clusters are primarily found along the coast in the north and west"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "earthquakes and volcanic activity \n\nvolcanism: Iceland is situated on top of a hotspot and experiences severe volcanic activity; Eyjafjallajokull (1,666 m) erupted in 2010, sending ash high into the atmosphere and seriously disrupting European air traffic; scientists continue to monitor nearby Katla (1,512 m), which has a high probability of eruption; Grimsvoetn and Hekla are Iceland's most active volcanoes; other historically active volcanoes include Askja, Bardarbunga, Brennisteinsfjoll, Esjufjoll, Hengill, Krafla, Krisuvik, Kverkfjoll, Oraefajokull, Reykjanes, Torfajokull, and Vestmannaeyjar"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "strategic location between Greenland and Europe; westernmost European country; Reykjavik is the northernmost national capital in the world; more land covered by glaciers than in all of continental Europe"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "364,036 (2024 est.)",
     "parsed": {
@@ -177,7 +177,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Icelander(s)"
    },
@@ -185,32 +185,32 @@
     "text": "Icelandic"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Icelandic 78.7%, Polish 5.8%, Danish 1%, Ukrainian 1%, other 13.5% (2024 est.)",
    "note": "note: data represent population by country of birth"
   },
-  "Languages": {
+  "languages": {
    "text": "Icelandic, English, Polish, Nordic languages, German"
   },
-  "Religions": {
+  "religions": {
    "text": "Evangelical Lutheran Church of Iceland (official) 58.6% Roman Catholic 3.8%, Independent Congregation of Reykjavik 2.6%, Independent Congregation of Hafnarfjordur 1.9%, pagan worship 1.5%, Icelandic Ethical Humanist Association 1.4%, other (includes Zuist and Pentecostal) or unspecified 18.7%, none 7.7% (2024 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "19.8% (male 36,692/female 35,239)",
     "parsed": {
      "value": 19.8,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "63.2% (male 116,210/female 113,810)",
     "parsed": {
      "value": 63.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "17.1% (2024 est.) (male 29,366/female 32,719)",
     "parsed": {
      "value": 17.1,
@@ -219,29 +219,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "58.3 (2024 est.)",
     "parsed": {
      "value": 58.3,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "31.3 (2024 est.)",
     "parsed": {
      "value": 31.3,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "27 (2024 est.)",
     "parsed": {
      "value": 27,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "3.7 (2024 est.)",
     "parsed": {
      "value": 3.7,
@@ -249,7 +249,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "38.2 years (2025 est.)",
     "parsed": {
@@ -273,7 +273,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.82% (2025 est.)",
    "parsed": {
     "value": 0.82,
@@ -281,7 +281,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "12.47 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 12.47,
@@ -289,7 +289,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.62 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.62,
@@ -297,7 +297,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "2.3 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 2.3,
@@ -305,11 +305,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "Iceland is almost entirely urban, with half of the population located in and around the capital of Reykjavik; smaller clusters are primarily found along the coast in the north and west"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "94% of total population (2023)",
     "parsed": {
      "value": 94,
@@ -317,7 +317,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.74% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.74,
@@ -325,7 +325,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "216,000 REYKJAVIK (capital) (2018)",
    "parsed": {
     "value": 216000,
@@ -333,36 +333,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.9 male(s)/female",
     "parsed": {
      "value": 0.9,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1,
@@ -371,7 +371,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "28.7 years (2020 est.)",
    "parsed": {
     "value": 28.7,
@@ -379,7 +379,7 @@
     "year": 2020
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "3 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 3,
@@ -387,7 +387,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "1.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -411,8 +411,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "84 years (2024 est.)",
     "parsed": {
      "value": 84,
@@ -435,7 +435,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.93 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.93,
@@ -443,35 +443,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.94 (2025 est.)",
    "parsed": {
     "value": 0.94,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "8.6% of GDP (2022)",
     "parsed": {
      "value": 8.6,
@@ -479,7 +479,7 @@
      "year": 2022
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "16.5% of national budget (2022 est.)",
     "parsed": {
      "value": 16.5,
@@ -488,7 +488,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "4.37 physicians/1,000 population (2023)",
    "parsed": {
     "value": 4.37,
@@ -496,7 +496,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2.8 beds/1,000 population (2020 est.)",
    "parsed": {
     "value": 2.8,
@@ -504,27 +504,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "21.9% (2016)",
    "parsed": {
     "value": 21.9,
@@ -532,7 +532,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "7.72 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -565,7 +565,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -574,7 +574,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "8% (2025 est.)",
     "parsed": {
@@ -600,7 +600,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "48.5% (2023 est.)",
    "parsed": {
     "value": 48.5,
@@ -608,8 +608,8 @@
     "year": 2023
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "7.3% of GDP (2022 est.)",
     "parsed": {
      "value": 7.3,
@@ -617,7 +617,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "15.7% national budget (2022 est.)",
     "parsed": {
      "value": 15.7,
@@ -626,7 +626,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "19 years (2022 est.)",
     "parsed": {
@@ -653,23 +653,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "water pollution from fertilizer runoff"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Air Pollution, Air Pollution-Persistent Organic Pollutants, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Air Pollution-Heavy Metals, Environmental Modification, Marine Life Conservation"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; moderated by North Atlantic Current; mild, windy winters; damp, cool summers"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "16.2% (2023 est.)",
     "parsed": {
      "value": 16.2,
@@ -677,13 +677,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 1.2% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 15% (2023 est.)"
    },
    "forest": {
@@ -703,8 +703,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "94% of total population (2023)",
     "parsed": {
      "value": 94,
@@ -712,7 +712,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.74% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.74,
@@ -720,8 +720,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "3.101 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3101000,
@@ -729,7 +729,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "376,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 376000,
@@ -737,7 +737,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "2.725 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2725000,
@@ -746,7 +746,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "5.8 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 5.8,
@@ -754,8 +754,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "225,300 tons (2024 est.)",
     "parsed": {
      "value": 225300,
@@ -763,7 +763,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "55.5% (2022 est.)",
     "parsed": {
      "value": 55.5,
@@ -772,7 +772,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "80 million cubic meters (2022 est.)",
     "parsed": {
@@ -798,7 +798,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "170 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 170000000000,
@@ -806,85 +806,85 @@
     "year": 2022
    }
   },
-  "Geoparks": {
-   "total global geoparks and regional networks": {
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "global geoparks and regional networks": {
+   "global_geoparks_and_regional_networks": {
     "text": "Katla; Reykjanes (2023)"
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Iceland"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "none"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Island"
    },
    "etymology": {
     "text": "Floki VILGERDARSON, an early Norse explorer of the island in the 10th century, applied the name \"Land of Ice,\" from the local words ís (ice) and land (land)"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "unitary parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Reykjavik"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "64 09 N, 21 57 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC 0 (5 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name means \"smoky bay\" in Icelandic and refers to the steam from the hot springs in the area"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "64 municipalities (sveitarfelog, singular - sveitarfelagidh); Akranes, Akureyri, Arneshreppur, Asahreppur, Blaskogabyggdh, Bolungarvik, Borgarbyggdh, Dalabyggdh, Dalvikurbyggdh, Eyjafjardharsveit, Eyja-og Miklaholtshreppur, Fjallabyggdh, Fjardhabyggdh, Fljotsdalshreppur, Floahreppur, Gardhabaer, Grimsnes-og Grafningshreppur, Grindavikurbaer, Grundarfjardharbaer, Grytubakkahreppur, Hafnarfjordhur, Horgarsveit, Hrunamannahreppur, Hunathing Vestra, Hunabyggdh, Hvalfjardharsveit, Hveragerdhi, Isafjardharbaer, Kaldrananeshreppur, Kjosarhreppur, Kopavogur, Langanesbyggdh, Mosfellsbaer, Mulathing, Myrdalshreppur, Nordhurthing, Rangarthing Eystra, Rangarthing Ytra, Reykholahreppur, Reykjanesbaer, Reykjavik, Seltjarnarnes, Skaftarhreppur, Skagabyggdh, Skagafjordhur, Skeidha-og Gnupverjahreppur, Skorradalshreppur, Snaefellsbaer, Strandabyggdh, Stykkisholmur, Sudhavikurhreppur, Sudhurnesjabaer, Svalbardhsstrandarhreppur, Sveitarfelagidh Arborg, Sveitarfelagidh Hornafjordhur, Sveitarfelagidh Olfus, Sveitarfelagidh Skagastrond, Sveitarfelagidh Vogar, Talknafjardharhreppur, Thingeyjarsveit, Tjorneshreppur, Vestmannaeyjar, Vesturbyggdh, Vopnafjardharhreppur",
    "parsed": {
     "value": 64,
     "unit": "municipalities"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system influenced by the Danish model"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest ratified 16 June 1944, effective 17 June 1944 (at independence)"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the Althingi; passage requires approval by the Althingi and by the next elected Althingi, and confirmation by the president of the republic; proposed amendments to Article 62 of the constitution – that the Evangelical Lutheran Church shall be the state church of Iceland – also require passage by referendum"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Iceland"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "3 to 7 years",
     "parsed": {
      "value": 3,
@@ -892,103 +892,103 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Halla TOMASDOTTIR (since 1 August 2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Kristrun FROSTADOTTIR (since 21 December 2024)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president upon the recommendation of the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by simple-majority popular vote for a 4-year term (no term limits); following legislative elections, the leader of the majority party or majority coalition becomes prime minister"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "1 June 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: Halla TOMASDOTTIR elected president; percent of vote - Halla TOMASDOTTIR (independent) 34.1%, Katrin JAKOBSDOTTIR (Left-Green Movement) 25.2%, Halla Hrund LOGADOTTIR (independent) 15.7%, Jon GNARR (Social Democratic Alliance) 10.1%, Baldur PORHALLSSON (independent) 8.4%, other 6.5%\n\n2020: Gudni Thorlacius JOHANNESSON reelected president; percent of vote - Gudni Thorlacius JOHANNESSON (independent) 92.2%, Gudmundur Franklin JONSSON (independent) 7.8%",
     "parsed": {
      "value": 2024,
      "unit": ": Halla TOMASDOTTIR elected president"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "June 2028"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Althingi)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "63 (all directly elected)",
     "parsed": {
      "value": 63
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/30/2024",
     "parsed": {
      "value": 11,
      "unit": "/30/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Social Democratic Alliance (SDA) (15); Independence Party (IP) (14); Liberal Reform Party (11); People’s Party (10); Center Party (8); Progressive Party (PP) (5)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "46%",
     "parsed": {
      "value": 46,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court or Haestirettur (consists of 7 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judges proposed by Ministry of Interior selection committee and appointed by the president for an indefinite period"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Appellate Court or Landsrettur; 8 district courts; Labor Court"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Center Party or M \nIndependence Party or D \nLiberal Reform Party or C\nPeople's Party or F\nProgressive Party or B \nSocial Democratic Alliance or S"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Svanhildur Hólm VALSDÓTTIR (since 18 September 2024)"
    },
    "chancery": {
@@ -997,21 +997,21 @@
    "telephone": {
     "text": "[1] (202) 265-6653"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 265-6656"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "washington@mfa.is\n\nhttps://www.government.is/diplomatic-missions/embassy-of-iceland-in-washington-d.c/"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Erin SAWYER (since January 2025)"
    },
    "embassy": {
     "text": "Engjateigur 7, 105 Reykjavik"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "5640 Reykjavik Place, Washington, D.C. 20521-5640",
     "parsed": {
      "value": 5640,
@@ -1021,63 +1021,63 @@
    "telephone": {
     "text": "[354] 595-2200"
    },
-   "FAX": {
+   "fax": {
     "text": "[354] 562-9118"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ReykjavikConsular@state.gov\n\nhttps://is.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "Arctic Council, Australia Group, BIS, CBSS, CD, CE, EAPC, EBRD, EFTA, FAO, FATF, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, NATO, NC, NEA, NIB, NSG, OAS (observer), OECD, OPCW, OSCE, PCA, Schengen Convention, UN, UNCTAD, UNESCO, UPU, WCO, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "1 December 1918 (became a sovereign state under the Danish Crown); 17 June 1944 (from Denmark; birthday of Jon SIGURDSSON, leader of Iceland's 19th-century independence movement)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 17 June (1944)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: blue with a red cross outlined in white extending to the edges of the flag; the cross is shifted to the left in the style of the Dannebrog (Danish flag)\n\nmeaning: red stands for the island's volcanic fires, white for the snow and ice fields, and blue for the ocean"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "gyrfalcon"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, white, red"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "Iceland’s coat of arms is derived from a 13th-century folktale about four guardians who protect the four corners of the nation; the bull protects the northwest, the eagle the northeast, the dragon the southeast, and the rock-giant the southwest; the shield displays the national flag, with red standing for Iceland’s volcanic fires, white for its snow and ice fields, and blue for the ocean"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Lofsongur\" (Song of Praise)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Matthias JOCHUMSSON/Sveinbjorn SVEINBJORNSSON"
    },
    "history": {
     "text": "adopted 1918"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "3 (1 cultural, 2 natural)",
     "parsed": {
      "value": 3
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Thingvellir National Park (c); Surtsey (n); Vatnajökull National Park - Dynamic Nature of Fire and Ice (n)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income North Atlantic island economy; not an EU member but market integration via European Economic Area (EEA); dominant tourism, fishing, and aluminum industries vulnerable to demand swings and disruption from volcanic activity; inflation remains above target rate; barriers to foreign business access and economic diversification"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$26.561 billion (2024 est.)",
     "parsed": {
      "value": 26561000000,
@@ -1085,7 +1085,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$26.424 billion (2023 est.)",
     "parsed": {
      "value": 26424000000,
@@ -1093,7 +1093,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$25.012 billion (2022 est.)",
     "parsed": {
      "value": 25012000000,
@@ -1103,8 +1103,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "0.5% (2024 est.)",
     "parsed": {
      "value": 0.5,
@@ -1112,7 +1112,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "5.6% (2023 est.)",
     "parsed": {
      "value": 5.6,
@@ -1120,7 +1120,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "9% (2022 est.)",
     "parsed": {
      "value": 9,
@@ -1130,8 +1130,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$65,600 (2024 est.)",
     "parsed": {
      "value": 65600,
@@ -1139,7 +1139,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$67,200 (2023 est.)",
     "parsed": {
      "value": 67200,
@@ -1147,7 +1147,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$65,500 (2022 est.)",
     "parsed": {
      "value": 65500,
@@ -1157,7 +1157,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$33.463 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1166,8 +1166,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "5.9% (2024 est.)",
     "parsed": {
      "value": 5.9,
@@ -1175,7 +1175,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "8.7% (2023 est.)",
     "parsed": {
      "value": 8.7,
@@ -1183,7 +1183,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "8.3% (2022 est.)",
     "parsed": {
      "value": 8.3,
@@ -1193,7 +1193,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "4% (2024 est.)",
     "parsed": {
@@ -1220,8 +1220,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "49.3% (2023 est.)",
     "parsed": {
      "value": 49.3,
@@ -1229,7 +1229,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "25.3% (2023 est.)",
     "parsed": {
      "value": 25.3,
@@ -1237,7 +1237,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "24.8% (2023 est.)",
     "parsed": {
      "value": 24.8,
@@ -1245,7 +1245,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.7% (2023 est.)",
     "parsed": {
      "value": 0.7,
@@ -1253,7 +1253,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "43.4% (2023 est.)",
     "parsed": {
      "value": 43.4,
@@ -1261,7 +1261,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-43.3% (2023 est.)",
     "parsed": {
      "value": -43.3,
@@ -1271,14 +1271,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "milk, chicken, lamb/mutton, barley, potatoes, pork, beef, eggs, other meats, cucumbers/gherkins (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, fish processing; aluminum smelting; geothermal power, hydropower; medical/pharmaceutical products"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-2.3% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1287,7 +1287,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "248,400 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1295,8 +1295,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "3.2% (2024 est.)",
     "parsed": {
      "value": 3.2,
@@ -1304,7 +1304,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "3.6% (2023 est.)",
     "parsed": {
      "value": 3.6,
@@ -1312,7 +1312,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3.8% (2022 est.)",
     "parsed": {
      "value": 3.8,
@@ -1322,7 +1322,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "7.6% (2024 est.)",
     "parsed": {
@@ -1349,7 +1349,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "8.8% (2017 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1358,8 +1358,8 @@
     "year": 2017
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2018": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2018": {
     "text": "26.6 (2018 est.)",
     "parsed": {
      "value": 26.6,
@@ -1368,8 +1368,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3.7% (2018 est.)",
     "parsed": {
      "value": 3.7,
@@ -1377,7 +1377,7 @@
      "year": 2018
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "21.7% (2018 est.)",
     "parsed": {
      "value": 21.7,
@@ -1387,8 +1387,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "0.7% of GDP (2024 est.)",
     "parsed": {
      "value": 0.7,
@@ -1396,7 +1396,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "0.7% of GDP (2023 est.)",
     "parsed": {
      "value": 0.7,
@@ -1404,7 +1404,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.7% of GDP (2022 est.)",
     "parsed": {
      "value": 0.7,
@@ -1414,7 +1414,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$10.023 billion (2023 est.)",
     "parsed": {
@@ -1433,8 +1433,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2023": {
+  "public_debt": {
+   "public_debt_2023": {
     "text": "80.7% of GDP (2023 est.)",
     "parsed": {
      "value": 80.7,
@@ -1444,7 +1444,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "23.3% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1453,11 +1453,11 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$845.319 million (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$290.603 million (2023 est.)",
     "parsed": {
      "value": 290603000,
@@ -1465,13 +1465,13 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$698.165 million (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$13.916 billion (2024 est.)",
     "parsed": {
      "value": 13916000000,
@@ -1479,7 +1479,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$13.702 billion (2023 est.)",
     "parsed": {
      "value": 13702000000,
@@ -1487,7 +1487,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$13.114 billion (2022 est.)",
     "parsed": {
      "value": 13114000000,
@@ -1497,16 +1497,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Netherlands 27%, Germany 11%, USA 10%, UK 8%, Norway 6% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "aluminum, fish, orthopedic appliances, animal meal, iron alloys (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$14.298 billion (2024 est.)",
     "parsed": {
      "value": 14298000000,
@@ -1514,7 +1514,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$13.63 billion (2023 est.)",
     "parsed": {
      "value": 13630000000,
@@ -1522,7 +1522,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$13.237 billion (2022 est.)",
     "parsed": {
      "value": 13237000000,
@@ -1532,16 +1532,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Norway 11%, China 9%, Germany 9%, Netherlands 8%, USA 7% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, cars, carbon-based electronics, aluminum oxide, computers (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$6.403 billion (2024 est.)",
     "parsed": {
      "value": 6403000000,
@@ -1549,7 +1549,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$5.809 billion (2023 est.)",
     "parsed": {
      "value": 5809000000,
@@ -1557,7 +1557,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$5.887 billion (2022 est.)",
     "parsed": {
      "value": 5887000000,
@@ -1567,39 +1567,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Icelandic kronur (ISK) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "137.958 (2024 est.)",
     "parsed": {
      "value": 137.958,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "137.943 (2023 est.)",
     "parsed": {
      "value": 137.943,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "135.28 (2022 est.)",
     "parsed": {
      "value": 135.28,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "126.989 (2021 est.)",
     "parsed": {
      "value": 126.989,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "135.422 (2020 est.)",
     "parsed": {
      "value": 135.422,
@@ -1608,9 +1608,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1619,8 +1619,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "3.005 million kW (2023 est.)",
     "parsed": {
      "value": 3005000,
@@ -1636,7 +1636,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "543 million kWh (2023 est.)",
     "parsed": {
      "value": 543000000,
@@ -1645,7 +1645,7 @@
     }
    }
   },
-  "Electricity generation sources": {
+  "electricity_generation_sources": {
    "hydroelectricity": {
     "text": "70.1% of total installed capacity (2023 est.)",
     "parsed": {
@@ -1663,7 +1663,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "137,000 metric tons (2023 est.)",
     "parsed": {
@@ -1689,8 +1689,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "19,000 bbl/day (2024 est.)",
     "parsed": {
      "value": 19000,
@@ -1700,16 +1700,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "82,000 (2023 est.)",
     "parsed": {
      "value": 82000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "21 (2023 est.)",
     "parsed": {
      "value": 21,
@@ -1717,15 +1717,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "478,000 (2023 est.)",
     "parsed": {
      "value": 478000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "123 (2022 est.)",
     "parsed": {
      "value": 123,
@@ -1733,14 +1733,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-owned public TV broadcaster (RUV) operates 21 TV channels nationally; every household is required to have RUV, which doubles as the emergency broadcast network; 3 privately owned TV stations; 100% of households have multi-channel services though digital and/or fiber-optic connections; RUV operates 3 national and 4 regional radio stations; 1 privately owned radio conglomerate, Syn (4 stations), broadcasts nationwide; over 20 regional radio stations (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".is"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "100% (2023 est.)",
     "parsed": {
      "value": 100,
@@ -1749,7 +1749,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "145,000 (2023 est.)",
     "parsed": {
@@ -1757,7 +1757,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "37 (2023 est.)",
     "parsed": {
      "value": 37,
@@ -1766,25 +1766,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "TF"
   },
-  "Airports": {
+  "airports": {
    "text": "82 (2025)",
    "parsed": {
     "value": 82,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "39 (2023)",
     "parsed": {
@@ -1792,12 +1792,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 5, oil tanker 2, other 32"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "43 (2024)",
     "parsed": {
      "value": 43,
@@ -1822,40 +1822,40 @@
      "value": 2
     }
    },
-   "very small": {
+   "very_small": {
     "text": "17",
     "parsed": {
      "value": 17
     }
    },
-   "size unknown": {
+   "size_unknown": {
     "text": "22",
     "parsed": {
      "value": 22
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "5",
     "parsed": {
      "value": 5
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Grundartangi, Reykjavik, Seydhisfjordhur, Vestmannaeyjar"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "no regular military forces; the Icelandic National Police, the regional police forces, and the Icelandic Coast Guard fall under the purview of the Ministry of Justice (2025)",
    "note": "note: the Icelandic Coast Guard is responsible for operational defense tasks in Iceland including but not limited to operation of Keflavik Air Base, special security zones, and the Icelandic air defense system; it also coordinates with NATO in such areas as air surveillance and military defense exercises"
   },
-  "Military - note": {
+  "military_note": {
    "text": "Iceland was one of the original 12 countries to sign the North Atlantic Treaty (also known as the Washington Treaty) in 1949; Iceland is the only NATO member that has no standing military force; defense of Iceland is a NATO commitment, and NATO maintains an air policing presence in Icelandic airspace; Iceland participates in international peacekeeping missions with the civilian-manned Icelandic Crisis Response Unit (ICRU)\n\nIceland also cooperates with the militaries of other regional countries through the Nordic Defense Cooperation (Denmark, Finland, Iceland, Norway, and Sweden) and the Joint Expeditionary Force (Denmark, Estonia, Finland, Iceland, Latvia, Lithuania, the Netherlands, Norway, Sweden and the UK); in 1951, Iceland and the US concluded an agreement to make arrangements regarding the defense of Iceland and for the use of facilities in Iceland to that end (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "8,960 (2024 est.)",
     "parsed": {
@@ -1863,14 +1863,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "3,700 (2024 est.)",
     "parsed": {
      "value": 3700,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "31 (2024 est.)",
     "parsed": {
      "value": 31,

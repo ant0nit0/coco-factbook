@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Dominica was the last of the Caribbean islands to be colonized by Europeans, due chiefly to the fierce resistance of the native Caribs. France ceded possession to Britain in 1763, and Dominica became a British colony in 1805. Slavery ended in 1833, and in 1835, the first three men of African descent were elected to the legislative assembly of Dominica. In 1871, Dominica became first part of the British Leeward Islands and then the British Windward Islands until 1958. In 1967, Dominica became an associated state of the UK, formally taking responsibility for its internal affairs, and the country gained its independence in 1978. In 1980, Dominica's fortunes improved when Mary Eugenia CHARLES -- the first female prime minister in the Caribbean -- replaced a corrupt and tyrannical administration, and she served for the next 15 years. In 2017, Hurricane Maria passed over the island, causing extensive damage to structures, roads, communications, and the power supply, and largely destroying critical agricultural areas."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Caribbean, island between the Caribbean Sea and the North Atlantic Ocean, about halfway between Puerto Rico and Trinidad and Tobago"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "15 25 N, 61 20 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Central America and the Caribbean"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "751 sq km",
     "parsed": {
      "value": 751,
@@ -33,10 +33,10 @@
     "text": "NEGL"
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly more than four times the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -45,29 +45,29 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "148 km",
    "parsed": {
     "value": 148,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -75,25 +75,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; moderated by northeast trade winds; heavy rainfall"
   },
-  "Terrain": {
+  "terrain": {
    "text": "rugged mountains of volcanic origin"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Morne Diablotins 1,447 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Caribbean Sea 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "timber, hydropower, arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "33.3% (2023 est.)",
     "parsed": {
      "value": 33.3,
@@ -101,13 +101,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 8% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 22.7% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 2.7% (2023 est.)"
    },
    "forest": {
@@ -127,21 +127,21 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "NA"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population is mostly clustered along the coast, with roughly a third living in the parish of St. George, in or around the capital of Roseau; the volcanic interior is sparsely populated"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "flash floods are a constant threat; destructive hurricanes can be expected during the late summer months \n\nvolcanism: Dominica lies in the middle of the volcanic-island arc of the Lesser Antilles that extends from the island of Saba in the north to Grenada in the south; of the 16 volcanoes that make up this arc, five are located on Dominica, more than any other island in the Caribbean: Morne aux Diables (861 m), Morne Diablotins (1,430 m), Morne Trois Pitons (1,387 m), Watt Mountain (1,224 m), which last erupted in 1997, and Morne Plat Pays (940 m); the two best-known volcanic features on Dominica, the Valley of Desolation and the Boiling Lake thermal areas, lie on the flanks of Watt Mountain, and both are popular tourist destinations"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "known as \"The Nature Island of the Caribbean\" due to its lush and varied flora and fauna, which are protected by an extensive natural park system; the most mountainous of the Lesser Antilles, its volcanic peaks are cones of lava craters and include Boiling Lake, the second-largest thermally active lake in the world"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "74,661 (2024 est.)",
     "parsed": {
@@ -162,7 +162,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Dominican(s)"
    },
@@ -170,31 +170,31 @@
     "text": "Dominican"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "African descent 84.5%, mixed 9%, Indigenous 3.8%, other 2.1%, unspecified 0.6% (2011 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "English (official), French patois"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 52.7%, Protestant 29.7% (includes Seventh Day Adventist 6.7%, Pentecostal 6.1%, Baptist 5.2%, Christian Union Church 3.9%, Methodist 2.6%, Gospel Mission 2.1%, other Protestant 3.1%), Jehovah's Witness 1.3%, Rastafarian 1.1%, other 4.3%, none 9.4%, unspecified 1.4% (2011 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "20.7% (male 7,891/female 7,530)",
     "parsed": {
      "value": 20.7,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "65.6% (male 25,000/female 24,009)",
     "parsed": {
      "value": 65.6,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "13.7% (2024 est.) (male 4,862/female 5,369)",
     "parsed": {
      "value": 13.7,
@@ -203,29 +203,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "52.3 (2024 est.)",
     "parsed": {
      "value": 52.3,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "31.5 (2024 est.)",
     "parsed": {
      "value": 31.5,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "20.9 (2024 est.)",
     "parsed": {
      "value": 20.9,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "4.8 (2024 est.)",
     "parsed": {
      "value": 4.8,
@@ -233,7 +233,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "37.5 years (2025 est.)",
     "parsed": {
@@ -257,7 +257,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "-0.04% (2025 est.)",
    "parsed": {
     "value": -0.04,
@@ -265,7 +265,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "13.02 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 13.02,
@@ -273,7 +273,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "8.15 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 8.15,
@@ -281,7 +281,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-5.31 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -5.31,
@@ -289,11 +289,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population is mostly clustered along the coast, with roughly a third living in the parish of St. George, in or around the capital of Roseau; the volcanic interior is sparsely populated"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "72% of total population (2023)",
     "parsed": {
      "value": 72,
@@ -301,7 +301,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.84% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.84,
@@ -309,7 +309,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "15,000 ROSEAU (capital) (2018)",
    "parsed": {
     "value": 15000,
@@ -317,36 +317,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.91 male(s)/female",
     "parsed": {
      "value": 0.91,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.02 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.02,
@@ -355,7 +355,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "36 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 36,
@@ -363,7 +363,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "10.5 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -387,8 +387,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "78.7 years (2024 est.)",
     "parsed": {
      "value": 78.7,
@@ -411,7 +411,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.01 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.01,
@@ -419,15 +419,15 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.98 (2025 est.)",
    "parsed": {
     "value": 0.98,
     "year": 2025
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "6.5% of GDP (2021)",
     "parsed": {
      "value": 6.5,
@@ -435,7 +435,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "6.2% of national budget (2022 est.)",
     "parsed": {
      "value": 6.2,
@@ -444,7 +444,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.16 physicians/1,000 population (2018)",
    "parsed": {
     "value": 1.16,
@@ -452,7 +452,7 @@
     "year": 2018
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "3 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 3,
@@ -460,7 +460,7 @@
     "year": 2021
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "27.9% (2016)",
    "parsed": {
     "value": 27.9,
@@ -468,7 +468,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "6.32 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -501,7 +501,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -510,8 +510,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.4% of GDP (2024 est.)",
     "parsed": {
      "value": 5.4,
@@ -519,7 +519,7 @@
      "year": 2024
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "5.8% national budget (2025 est.)",
     "parsed": {
      "value": 5.8,
@@ -528,7 +528,7 @@
     }
    }
   },
-  "People - note": {
+  "people_note": {
    "text": "3,000-3,500 Kalinago (Carib) still living on Dominica are the only pre-Columbian population remaining in the Caribbean; only 70-100 may be \"pure\" Kalinago because of years of integration into the broader population",
    "parsed": {
     "value": 3000,
@@ -536,23 +536,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "pollution from agrochemicals and from untreated sewage; forests endangered by the expansion of farming; soil erosion; pollution of the coastal zone from agricultural/industrial chemicals and untreated sewage"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Ship Pollution, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; moderated by northeast trade winds; heavy rainfall"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "33.3% (2023 est.)",
     "parsed": {
      "value": 33.3,
@@ -560,13 +560,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 8% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 22.7% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 2.7% (2023 est.)"
    },
    "forest": {
@@ -586,8 +586,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "72% of total population (2023)",
     "parsed": {
      "value": 72,
@@ -595,7 +595,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.84% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.84,
@@ -603,8 +603,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "168,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 168000,
@@ -612,7 +612,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "168,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 168000,
@@ -621,7 +621,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "7.9 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 7.9,
@@ -629,8 +629,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "13,200 tons (2024 est.)",
     "parsed": {
      "value": 13200,
@@ -638,7 +638,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "12.6% (2022 est.)",
     "parsed": {
      "value": 12.6,
@@ -647,7 +647,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "19 million cubic meters (2022 est.)",
     "parsed": {
@@ -673,7 +673,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "200 million cubic meters (2022 est.)",
    "parsed": {
     "value": 200000000,
@@ -682,67 +682,67 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Commonwealth of Dominica"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Dominica"
    },
    "etymology": {
     "text": "the island was named by explorer Christopher COLUMBUS for the day of the week on which he spotted it, Sunday (Domingo in Spanish, dominica dies in Latin), 3 November 1493"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Roseau"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "15 18 N, 61 24 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-4 (1 hour ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name is French for \"reed;\" the first settlement was named after the river reeds that grew in the area"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "10 parishes; Saint Andrew, Saint David, Saint George, Saint John, Saint Joseph, Saint Luke, Saint Mark, Saint Patrick, Saint Paul, Saint Peter",
    "parsed": {
     "value": 10,
     "unit": "parishes"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law based on the English model"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1967 (pre-independence); latest presented 25 July 1978, entered into force 3 November 1978"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the House of Assembly; passage of amendments to constitutional sections such as fundamental rights and freedoms, the government structure, and constitutional amendment procedures requires approval by three fourths of the Assembly membership in the final reading of the amendment bill, approval by simple majority in a referendum, and assent of the president"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "yes"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "yes"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -750,103 +750,103 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Sylvanie BURTON (since 2 October 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Roosevelt SKERRIT (since 8 January 2004)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president on the advice of the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president nominated by the prime minister and leader of the opposition party and elected by the House of Assembly for a 5-year term (eligible for a second term); prime minister appointed by the president"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "27 September 2023"
    },
-   "election results": {
+   "election_results": {
     "text": "2023: parliament elects Sylvanie BURTON (DLP) with 20 votes for and five against\n\n2018: Charles A. SAVARIN (DLP) reelected president unopposed",
     "parsed": {
      "value": 2023,
      "unit": ": parliament elects Sylvanie BURTON"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2028"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "House of Assembly"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "32 (21 directly elected; 9 appointed)",
     "parsed": {
      "value": 32
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "12/6/2022",
     "parsed": {
      "value": 12,
      "unit": "/6/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Dominica Labor Party (DLP) (19); Independents (2)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "40.6%",
     "parsed": {
      "value": 40.6,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "December 2027"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "the Eastern Caribbean Supreme Court (ECSC) is the superior court of the Organization of Eastern Caribbean States; the ECSC is headquartered on St. Lucia and consists of the Court of Appeal -- headed by the chief justice and 4 judges -- and the High Court with 18 judges; the Court of Appeal travels to member states on a schedule to hear appeals from the High Court and subordinate courts; the Caribbean Court of Justice is the final court of appeal"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "chief justice of Eastern Caribbean Supreme Court appointed by the British monarch; other justices and judges appointed by the Judicial and Legal Services Commission, an independent body of judicial officials; Court of Appeal justices appointed for life with mandatory retirement at age 65; High Court judges appointed for life with mandatory retirement at age 62"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Summary Jurisdiction; magistrates' courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Dominica Freedom Party or DFP\nDominica Labor Party or DLP\nDominica United Workers Party or UWP"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Steve FERROL (since 15 September 2023)"
    },
    "chancery": {
@@ -859,47 +859,47 @@
    "telephone": {
     "text": "[1] (202) 364-6781"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 364-6791"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "embdomdc@gmail.com"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "New York"
    }
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "the US does not have an embassy in Dominica; the US Ambassador to Barbados is accredited to Dominica"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, ACS, AOSIS, C, Caricom, CD, CDB, CELAC, Commonwealth of Nations, ECCU, FAO, G-77, IAEA, IBRD, ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, ISO (correspondent), ITU, ITUC (NGOs), MIGA, NAM, OAS, OECS, OIF, OPANAL, OPCW, Petrocaribe, UN, UNCTAD, UNESCO, UNIDO, UPU, WFTU, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "3 November 1978 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 3 November (1978)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: green with a centered cross of three equal bands in yellow, black, and white; in the center of the cross is a red disk with a Sisserou parrot surrounded by 10 five-pointed green stars edged in yellow\n\nmeaning: the stars represent the 10 administrative divisions (parishes); green symbolizes the island's lush vegetation; the tricolor cross represents the Christian Trinity; yellow stands for sunshine, the primary agricultural products (citrus and bananas), and the Carib people; black for the rich soil and the African heritage of most citizens; white for rivers, waterfalls, and the purity of aspirations; the red disc for social justice"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "sisserou parrot, Carib wood flower"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "green, yellow, black, white, red"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "the coat of arms was adopted on July 21, 1961, and features two sisserou parrots supporting a shield that is divided into four sections by a cross, a reference to the island’s discovery on a Sunday; the quadrants feature a palm tree, a banana tree, a frog that is native to the island, and a canoe on the Caribbean Sea; the golden lion symbolizes Dominica’s past colonial ties with the UK; below the shield is the national motto, which means \"After God is the Earth\""
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Isle of Beauty\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Wilfred Oscar Morgan POND/Lemuel McPherson CHRISTIAN"
    },
    "history": {
@@ -907,12 +907,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "highly agrarian OECS island economy; ECCU-member state; large banana exporter; improved oversight of its citizenship-by-investment program; emerging ecotourism, information and communications, and education industries"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$1.241 billion (2024 est.)",
     "parsed": {
      "value": 1241000000,
@@ -920,7 +920,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$1.216 billion (2023 est.)",
     "parsed": {
      "value": 1216000000,
@@ -928,7 +928,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$1.173 billion (2022 est.)",
     "parsed": {
      "value": 1173000000,
@@ -938,8 +938,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "2.1% (2024 est.)",
     "parsed": {
      "value": 2.1,
@@ -947,7 +947,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.7% (2023 est.)",
     "parsed": {
      "value": 3.7,
@@ -955,7 +955,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "10.4% (2022 est.)",
     "parsed": {
      "value": 10.4,
@@ -965,8 +965,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$18,700 (2024 est.)",
     "parsed": {
      "value": 18700,
@@ -974,7 +974,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$18,300 (2023 est.)",
     "parsed": {
      "value": 18300,
@@ -982,7 +982,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$17,600 (2022 est.)",
     "parsed": {
      "value": 17600,
@@ -992,7 +992,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$688.881 million (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1001,8 +1001,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2.6% (2024 est.)",
     "parsed": {
      "value": 2.6,
@@ -1010,7 +1010,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "5.1% (2023 est.)",
     "parsed": {
      "value": 5.1,
@@ -1018,7 +1018,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "2.9% (2022 est.)",
     "parsed": {
      "value": 2.9,
@@ -1028,7 +1028,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "12.2% (2024 est.)",
     "parsed": {
@@ -1055,8 +1055,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "87.7% (2018 est.)",
     "parsed": {
      "value": 87.7,
@@ -1064,7 +1064,7 @@
      "year": 2018
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "27.4% (2018 est.)",
     "parsed": {
      "value": 27.4,
@@ -1072,7 +1072,7 @@
      "year": 2018
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "32.7% (2018 est.)",
     "parsed": {
      "value": 32.7,
@@ -1080,7 +1080,7 @@
      "year": 2018
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2018 est.)",
     "parsed": {
      "value": 0,
@@ -1088,7 +1088,7 @@
      "year": 2018
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "29.2% (2018 est.)",
     "parsed": {
      "value": 29.2,
@@ -1096,7 +1096,7 @@
      "year": 2018
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-77.8% (2018 est.)",
     "parsed": {
      "value": -77.8,
@@ -1106,14 +1106,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "taro, grapefruits, yams, bananas, coconuts, plantains, milk, yautia, sugarcane, oranges (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "soap, coconut oil, tourism, copra, furniture, cement blocks, shoes"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "8.8% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1122,8 +1122,8 @@
     "year": 2024
    }
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "5.6% of GDP (2024 est.)",
     "parsed": {
      "value": 5.6,
@@ -1131,7 +1131,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "5.2% of GDP (2023 est.)",
     "parsed": {
      "value": 5.2,
@@ -1139,7 +1139,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "6.1% of GDP (2022 est.)",
     "parsed": {
      "value": 6.1,
@@ -1149,7 +1149,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$233.831 million (2017 est.)",
     "parsed": {
@@ -1168,8 +1168,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "71.7% of GDP (2016 est.)",
     "parsed": {
      "value": 71.7,
@@ -1178,20 +1178,20 @@
     }
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$160.12 million (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$223.632 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$163.746 million (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$212.753 million (2024 est.)",
     "parsed": {
      "value": 212753000,
@@ -1199,7 +1199,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$188.818 million (2023 est.)",
     "parsed": {
      "value": 188818000,
@@ -1207,7 +1207,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$173.93 million (2022 est.)",
     "parsed": {
      "value": 173930000,
@@ -1217,16 +1217,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Bahamas, The 13%, Saudi Arabia 11%, Iceland 10%, Guyana 7%, Antigua & Barbuda 7% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "iron blocks, medical instruments, excavation machinery, power equipment, soap (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$387.532 million (2024 est.)",
     "parsed": {
      "value": 387532000,
@@ -1234,7 +1234,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$417.164 million (2023 est.)",
     "parsed": {
      "value": 417164000,
@@ -1242,7 +1242,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$354.27 million (2022 est.)",
     "parsed": {
      "value": 354270000,
@@ -1252,16 +1252,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "USA 24%, China 11%, Indonesia 8%, Trinidad & Tobago 7%, Italy 7% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, ships, plastic products, semi-finished iron, cars (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$155.971 million (2024 est.)",
     "parsed": {
      "value": 155971000,
@@ -1269,7 +1269,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$183.53 million (2023 est.)",
     "parsed": {
      "value": 183530000,
@@ -1277,7 +1277,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$204.343 million (2022 est.)",
     "parsed": {
      "value": 204343000,
@@ -1287,8 +1287,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$301.191 million (2023 est.)",
     "parsed": {
      "value": 301191000,
@@ -1298,39 +1298,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "East Caribbean dollars (XCD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "2.7 (2024 est.)",
     "parsed": {
      "value": 2.7,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "2.7 (2023 est.)",
     "parsed": {
      "value": 2.7,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "2.7 (2022 est.)",
     "parsed": {
      "value": 2.7,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "2.7 (2021 est.)",
     "parsed": {
      "value": 2.7,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "2.7 (2020 est.)",
     "parsed": {
      "value": 2.7,
@@ -1339,9 +1339,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1350,8 +1350,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "41,000 kW (2023 est.)",
     "parsed": {
      "value": 41000,
@@ -1367,7 +1367,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "8 million kWh (2023 est.)",
     "parsed": {
      "value": 8000000,
@@ -1376,8 +1376,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "84.3% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 84.3,
@@ -1410,8 +1410,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "1,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 1000,
@@ -1420,8 +1420,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "36.395 million Btu/person (2023 est.)",
     "parsed": {
      "value": 36395000,
@@ -1431,16 +1431,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "7,000 (2021 est.)",
     "parsed": {
      "value": 7000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "11 (2021 est.)",
     "parsed": {
      "value": 11,
@@ -1448,15 +1448,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "56,929 (2022 est.)",
     "parsed": {
      "value": 56929,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "85 (2022 est.)",
     "parsed": {
      "value": 85,
@@ -1464,14 +1464,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "no terrestrial TV service; subscription cable TV provider offers some locally produced programming, plus channels from the US, Latin America, and the Caribbean; state-operated radio broadcasts on 6 stations; privately owned radio broadcasts on about 15 stations (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".dm"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "84% (2023 est.)",
     "parsed": {
      "value": 84,
@@ -1480,7 +1480,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "14,000 (2022 est.)",
     "parsed": {
@@ -1488,7 +1488,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "21 (2022 est.)",
     "parsed": {
      "value": 21,
@@ -1497,18 +1497,18 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "J7"
   },
-  "Airports": {
+  "airports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "77 (2023)",
     "parsed": {
@@ -1516,12 +1516,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 26, oil tanker 10, other 41"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "2 (2024)",
     "parsed": {
      "value": 2,
@@ -1546,33 +1546,33 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Portsmouth, Roseau"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "no regular military forces; Commonwealth of Dominica Police Force (CDPF) under the Ministry of National Security and Legal Affairs"
   },
-  "Military - note": {
+  "military_note": {
    "text": "Dominica has been a member of the Caribbean Regional Security System (RSS) since its creation in 1982; RSS signatories (Antigua and Barbuda, Barbados, Grenada, Guyana, St. Kitts and Nevis, St. Lucia, and St. Vincent and the Grenadines) agreed to prepare contingency plans and assist one another, on request, in national emergencies, prevention of smuggling, search and rescue, immigration control, fishery protection, customs and excise control, maritime policing duties, protection of off-shore installations, pollution control, national and other disasters, and threats to national security (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "5 (2024 est.)",
     "parsed": {

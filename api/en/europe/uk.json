@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The United Kingdom of Great Britain and Northern Ireland was created when the Kingdoms of England and Scotland -- which previously had been distinct states under a single monarchy -- were joined under the 1707 Acts of Union. The island of Ireland was incorporated under the 1800 Acts of Union, while Wales had been part of the Kingdom of England since the 16th century. The United Kingdom has historically played a leading role in developing parliamentary democracy and in advancing literature and science. The 18th and 19th centuries saw the rapid expansion of the British Empire despite the loss of the Thirteen Colonies, and at its zenith in the early 20th century, the British Empire stretched over one fourth of the earth's surface. The first half of the 20th century saw two World Wars seriously deplete the UK's strength and the Irish Republic withdraw from the union. The second half witnessed the dismantling of the Empire and the UK rebuilding itself into a modern and prosperous European nation. As one of five permanent members of the UN Security Council and a founding member of NATO and the Commonwealth of Nations, the UK pursues a global approach to foreign policy. The devolved Scottish Parliament, the National Assembly for Wales, and the Northern Ireland Assembly were established in 1998.\n\nThe UK was an active member of the EU after its accession in 1973, although it chose to remain outside the Economic and Monetary Union. However, motivated in part by frustration at a remote bureaucracy in Brussels and massive migration into the country, UK citizens in 2016 voted by 52 to 48 percent to leave the EU. On 31 January 2020, the UK became the only country to depart the EU -- a move known as \"Brexit\" -- after prolonged negotiations on EU-UK economic and security relationships."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Western Europe, islands - including the northern one-sixth of the island of Ireland - between the North Atlantic Ocean and the North Sea; northwest of France"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "54 00 N, 2 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "243,610 sq km",
     "parsed": {
      "value": 243610,
@@ -38,10 +38,10 @@
    },
    "note": "note 1: England covers 53% of the area, Scotland 32%, Wales 9%, and Northern Ireland 6%\n\nnote 2: includes Rockall and the Shetland Islands, which are part of Scotland"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "twice the size of Pennsylvania; slightly smaller than Oregon"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "499 km",
     "parsed": {
@@ -49,29 +49,29 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Ireland 499 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "12,429 km",
    "parsed": {
     "value": 12429,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "as defined in continental shelf orders or in accordance with agreed upon boundaries"
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -79,20 +79,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; moderated by prevailing southwest winds over the North Atlantic Current; more than one-half of the days are overcast"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly rugged hills and low mountains; level to rolling plains in east and southeast"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Ben Nevis 1,345 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "The Fens -4 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "162 m",
     "parsed": {
      "value": 162,
@@ -100,11 +100,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "coal, petroleum, natural gas, iron ore, lead, zinc, gold, tin, limestone, salt, clay, chalk, gypsum, potash, silica sand, slate, arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "70.3% (2023 est.)",
     "parsed": {
      "value": 70.3,
@@ -112,13 +112,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 25% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.2% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 45.2% (2023 est.)"
    },
    "forest": {
@@ -138,7 +138,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "718 sq km (2018)",
    "parsed": {
     "value": 718,
@@ -146,18 +146,18 @@
     "year": 2018
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the core of the population lies in and around London, with significant clusters found in central Britain around Manchester and Liverpool, in the Scottish lowlands between Edinburgh and Glasgow, in southern Wales in and around Cardiff, and in far-eastern Northern Ireland, centered on Belfast"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "winter windstorms; floods"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "lies near vital North Atlantic sea lanes; only 35 km (22 mi) from France and linked by tunnel under the English Channel (the Channel Tunnel or Chunnel); because of heavily indented coastline, no location is more than 125 km (78 mi) from tidal waters"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "68,751,311 (2025 est.)",
     "parsed": {
@@ -178,7 +178,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Briton(s), British (collective plural)"
    },
@@ -186,32 +186,32 @@
     "text": "British"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "White 87.2%, Black/African/Caribbean/black British 3%, Asian/Asian British: Indian 2.3%, Asian/Asian British: Pakistani 1.9%, mixed 2%, other 3.7% (2011 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "English",
    "note": "note: the following are recognized regional languages: Scots (about 30% of the population of Scotland), Scottish Gaelic (about 60,000 speakers in Scotland), Welsh (about 20% of the population of Wales), Irish (about 10% of the population of Northern Ireland), Cornish (some 2,000 to 3,000 people in Cornwall) (2012 est.)"
   },
-  "Religions": {
+  "religions": {
    "text": "Christian (includes Anglican, Roman Catholic, Presbyterian, Methodist) 59.5%, Muslim 4.4%, Hindu 1.3%, other 2%, unspecified 7.2%, none 25.7% (2011 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "16.7% (male 5,872,937/female 5,592,665)",
     "parsed": {
      "value": 16.7,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "63.9% (male 22,062,643/female 21,702,401)",
     "parsed": {
      "value": 63.9,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "19.3% (2024 est.) (male 6,069,865/female 7,158,544)",
     "parsed": {
      "value": 19.3,
@@ -220,29 +220,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "56.7 (2025 est.)",
     "parsed": {
      "value": 56.7,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "26 (2025 est.)",
     "parsed": {
      "value": 26,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "30.7 (2025 est.)",
     "parsed": {
      "value": 30.7,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "3.3 (2025 est.)",
     "parsed": {
      "value": 3.3,
@@ -250,7 +250,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "40.9 years (2025 est.)",
     "parsed": {
@@ -274,7 +274,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.4% (2025 est.)",
    "parsed": {
     "value": 0.4,
@@ -282,7 +282,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "10.76 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 10.76,
@@ -290,7 +290,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "9.25 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 9.25,
@@ -298,7 +298,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "2.52 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 2.52,
@@ -306,11 +306,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the core of the population lies in and around London, with significant clusters found in central Britain around Manchester and Liverpool, in the Scottish lowlands between Edinburgh and Glasgow, in southern Wales in and around Cardiff, and in far-eastern Northern Ireland, centered on Belfast"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "84.6% of total population (2023)",
     "parsed": {
      "value": 84.6,
@@ -318,7 +318,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.8% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.8,
@@ -326,7 +326,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "9.648 million LONDON (capital), 2.791 million Manchester, 2.665 million Birmingham, 1.929 million West Yorkshire, 1.698 million Glasgow, 952,000 Southampton/Portsmouth (2023)",
    "parsed": {
     "value": 9648000,
@@ -334,36 +334,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.85 male(s)/female",
     "parsed": {
      "value": 0.85,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.99 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.99,
@@ -372,7 +372,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "29 years (2018 est.)",
    "note": "note: data represents England and Wales only",
    "parsed": {
@@ -381,7 +381,7 @@
     "year": 2018
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "8 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 8,
@@ -389,7 +389,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "3.7 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -413,8 +413,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "82.2 years (2024 est.)",
     "parsed": {
      "value": 82.2,
@@ -437,7 +437,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.64 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.64,
@@ -445,35 +445,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.8 (2025 est.)",
    "parsed": {
     "value": 0.8,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "11.3% of GDP (2022)",
     "parsed": {
      "value": 11.3,
@@ -481,7 +481,7 @@
      "year": 2022
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "20.7% of national budget (2022 est.)",
     "parsed": {
      "value": 20.7,
@@ -490,7 +490,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "3.3 physicians/1,000 population (2023)",
    "parsed": {
     "value": 3.3,
@@ -498,7 +498,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2.4 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 2.4,
@@ -506,27 +506,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 99.8% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.8% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.8% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.2% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "27.8% (2016)",
    "parsed": {
     "value": 27.8,
@@ -534,7 +534,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "9.8 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -567,7 +567,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.61 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.61,
@@ -576,7 +576,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "11.5% (2025 est.)",
     "parsed": {
@@ -602,7 +602,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "0.6% (2019 est.)",
    "parsed": {
     "value": 0.6,
@@ -610,7 +610,7 @@
     "year": 2019
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "49.7% (2021 est.)",
    "parsed": {
     "value": 49.7,
@@ -618,8 +618,8 @@
     "year": 2021
    }
   },
-  "Child marriage": {
-   "women married by age 18": {
+  "child_marriage": {
+   "women_married_by_age_18": {
     "text": "0% (2021)",
     "parsed": {
      "value": 0,
@@ -628,8 +628,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.9% of GDP (2021 est.)",
     "parsed": {
      "value": 5.9,
@@ -637,7 +637,7 @@
      "year": 2021
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "11.8% national budget (2021 est.)",
     "parsed": {
      "value": 11.8,
@@ -646,7 +646,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "18 years (2022 est.)",
     "parsed": {
@@ -673,23 +673,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution in the London region; soil pollution from pesticides and heavy metals; decline in marine and coastal habitats from housing, tourism, and industry"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Air Pollution, Air Pollution-Heavy Metals, Air Pollution-Multi-effect Protocol, Air Pollution-Nitrogen Oxides, Air Pollution-Persistent Organic Pollutants, Air Pollution-Sulphur 94, Air Pollution-Volatile Organic Compounds, Antarctic-Environmental Protection, Antarctic-Marine Living Resources, Antarctic Seals, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Marine Life Conservation, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; moderated by prevailing southwest winds over the North Atlantic Current; more than one-half of the days are overcast"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "70.3% (2023 est.)",
     "parsed": {
      "value": 70.3,
@@ -697,13 +697,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 25% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.2% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 45.2% (2023 est.)"
    },
    "forest": {
@@ -723,8 +723,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "84.6% of total population (2023)",
     "parsed": {
      "value": 84.6,
@@ -732,7 +732,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.8% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.8,
@@ -740,8 +740,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "340.94 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 340940000,
@@ -749,7 +749,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "17.093 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 17093000,
@@ -757,7 +757,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "197.133 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 197133000,
@@ -765,7 +765,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "126.713 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 126713000,
@@ -774,7 +774,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "7.8 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 7.8,
@@ -782,7 +782,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "353.4 kt (2022-2024 est.)",
     "parsed": {
@@ -812,8 +812,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "30.771 million tons (2024 est.)",
     "parsed": {
      "value": 30771000,
@@ -821,7 +821,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "34.2% (2022 est.)",
     "parsed": {
      "value": 34.2,
@@ -830,7 +830,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "6.227 billion cubic meters (2022 est.)",
     "parsed": {
@@ -856,7 +856,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "147 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 147000000000,
@@ -864,25 +864,25 @@
     "year": 2022
    }
   },
-  "Geoparks": {
-   "total global geoparks and regional networks": {
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
     "text": "10 (2025)",
     "parsed": {
      "value": 10,
      "year": 2025
     }
    },
-   "global geoparks and regional networks": {
+   "global_geoparks_and_regional_networks": {
     "text": "Arran; Black Country; Cuilcagh Lakelands (includes Ireland); English Riviera; Fforest Fawr; GeoMôn; Mourne Gullion Strangford; North Pennines AONB; North-West Highlands; Shetland (2025)"
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "United Kingdom of Great Britain and Northern Ireland; note - the island of Great Britain includes England, Scotland, and Wales"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "United Kingdom"
    },
    "abbreviation": {
@@ -892,60 +892,60 @@
     "text": "the name United Kingdom is self-descriptive; the name Britain probably derives from the Celtic word pretani, meaning \"painted people;\" the designation of Great Britain for England, Scotland, and Wales dates back to medieval times and was used to distinguish the island from Little Britain, or Brittany, in modern France; the name Ireland evolved from the Gaelic name Eriu, which is possibly derived from the Old Celtic iveriu, meaning \"good land\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary constitutional monarchy; a Commonwealth realm"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "London"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "51 30 N, 0 05 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC 0 (5 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
-   "time zone note": {
+   "time_zone_note": {
     "text": "the time statements apply to the United Kingdom proper, not to its crown dependencies or overseas territories"
    },
    "etymology": {
     "text": "the name derives from the Roman settlement of Londinium, established on the current site of London around A.D. 43; the original meaning of the name is uncertain"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "England: 24 two-tier counties, 32 London boroughs and 1 City of London or Greater London, 36 metropolitan districts, 59 unitary authorities (including 4 single-tier counties*) \n\ntwo-tier counties: Cambridgeshire, Cumbria, Derbyshire, Devon, East Sussex, Essex, Gloucestershire, Hampshire, Hertfordshire, Kent, Lancashire, Leicestershire, Lincolnshire, Norfolk, North Yorkshire, Nottinghamshire, Oxfordshire, Somerset, Staffordshire, Suffolk, Surrey, Warwickshire, West Sussex, Worcestershire \n\nLondon boroughs and City of London or Greater London: Barking and Dagenham, Barnet, Bexley, Brent, Bromley, Camden, Croydon, Ealing, Enfield, Greenwich, Hackney, Hammersmith and Fulham, Haringey, Harrow, Havering, Hillingdon, Hounslow, Islington, Kensington and Chelsea, Kingston upon Thames, Lambeth, Lewisham, City of London, Merton, Newham, Redbridge, Richmond upon Thames, Southwark, Sutton, Tower Hamlets, Waltham Forest, Wandsworth, Westminster \n\nmetropolitan districts: Barnsley, Birmingham, Bolton, Bradford, Bury, Calderdale, Coventry, Doncaster, Dudley, Gateshead, Kirklees, Knowlsey, Leeds, Liverpool, Manchester, Newcastle upon Tyne, North Tyneside, Oldham, Rochdale, Rotherham, Salford, Sandwell, Sefton, Sheffield, Solihull, South Tyneside, St. Helens, Stockport, Sunderland, Tameside, Trafford, Wakefield, Walsall, Wigan, Wirral, Wolverhampton \n\nunitary authorities: Bath and North East Somerset; Bedford; Blackburn with Darwen; Blackpool; Bournemouth, Christchurch and Poole; Bracknell Forest; Brighton and Hove; City of Bristol; Buckinghamshire; Central Bedfordshire; Cheshire East; Cheshire West and Chester; Cornwall; Darlington; Derby; Dorset; Durham County*; East Riding of Yorkshire; Halton; Hartlepool; Herefordshire*; Isle of Wight*; Isles of Scilly; City of Kingston upon Hull; Leicester; Luton; Medway; Middlesbrough; Milton Keynes; North East Lincolnshire; North Lincolnshire; North Northamptonshire; North Somerset; Northumberland*; Nottingham; Peterborough; Plymouth; Portsmouth; Reading; Redcar and Cleveland; Rutland; Shropshire; Slough; South Gloucestershire; Southampton; Southend-on-Sea; Stockton-on-Tees; Stoke-on-Trent; Swindon; Telford and Wrekin; Thurrock; Torbay; Warrington; West Berkshire; West Northamptonshire; Wiltshire; Windsor and Maidenhead; Wokingham; York \n\nNorthern Ireland: 5 borough councils, 4 district councils, 2 city councils \n\nborough councils: Antrim and Newtownabbey; Ards and North Down; Armagh City, Banbridge, and Craigavon; Causeway Coast and Glens; Mid and East Antrim \n\ndistrict councils: Derry City and Strabane; Fermanagh and Omagh; Mid Ulster; Newry, Murne, and Down city councils: Belfast; Lisburn and Castlereagh \n\nScotland: 32 council areas \n\ncouncil areas: Aberdeen City, Aberdeenshire, Angus, Argyll and Bute, Clackmannanshire, Dumfries and Galloway, Dundee City, East Ayrshire, East Dunbartonshire, East Lothian, East Renfrewshire, City of Edinburgh, Eilean Siar (Western Isles), Falkirk, Fife, Glasgow City, Highland, Inverclyde, Midlothian, Moray, North Ayrshire, North Lanarkshire, Orkney Islands, Perth and Kinross, Renfrewshire, Shetland Islands, South Ayrshire, South Lanarkshire, Stirling, The Scottish Borders, West Dunbartonshire, West Lothian \n\nWales: 22 unitary authorities \n\nunitary authorities: Blaenau Gwent, Bridgend, Caerphilly, Cardiff, Carmarthenshire, Ceredigion, Conwy, Denbighshire, Flintshire, Gwynedd, Isle of Anglesey, Merthyr Tydfil, Monmouthshire, Neath Port Talbot, Newport, Pembrokeshire, Powys, Rhondda Cynon Taff, Swansea, The Vale of Glamorgan, Torfaen, Wrexham"
   },
-  "Dependent areas": {
+  "dependent_areas": {
    "text": "Anguilla; Bermuda; British Indian Ocean Territory; British Virgin Islands; Cayman Islands; Falkland Islands; Gibraltar; Montserrat; Pitcairn Islands; Saint Helena, Ascension, and Tristan da Cunha; South Georgia and the South Sandwich Islands; Turks and Caicos Islands (12)"
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law system; has nonbinding judicial review of Acts of Parliament under the Human Rights Act of 1998"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "uncoded; partly statutes, partly common law and practice"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed as a bill for an Act of Parliament by the government, by the House of Commons, or by the House of Lords; passage requires agreement by both houses and by the monarch (Royal Assent)"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of the United Kingdom"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -953,94 +953,94 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Keir STARMER (since 5 July 2024)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; following legislative elections, the leader of the majority party or majority coalition usually becomes the prime minister"
    },
    "note": "note 1: in addition to serving as the UK head of state, the British sovereign is the constitutional monarch for 14 additional Commonwealth countries (each referred to as a \"Commonwealth realm\")\n\nnote 2: King CHARLES III succeeded his mother, Queen ELIZABETH II, after serving as Prince of Wales (heir apparent) for over 64 years -- the longest such tenure in British history"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "UK Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Commons"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "650 (all directly elected)",
     "parsed": {
      "value": 650
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "7/4/2024",
     "parsed": {
      "value": 7,
      "unit": "/4/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Labour Party (411); Conservative Party (121); Liberal Democrats (72); Other (46)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "40.5%",
     "parsed": {
      "value": 40.5,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "July 2029"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "House of Lords"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "800 (all appointed)",
     "parsed": {
      "value": 800
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Conservative Party (286); Labour Party (212); Liberal Democrats (76); Crossover (Independents) 180; other (6)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "31%",
     "parsed": {
      "value": 31,
@@ -1049,22 +1049,22 @@
    },
    "note": "note: the number of total seats in the House of Lords does not include ineligible members or members on leave of absence"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of 12 justices, including the court president and deputy president)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judge candidates selected by an independent committee of several judicial commissions, then recommended to the prime minister, and appointed by the monarch; justices serve for life"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "England and Wales: Court of Appeal (civil and criminal divisions); High Court; Crown Court; County Courts; Magistrates' Courts; Scotland: Court of Sessions; Sheriff Courts; High Court of Justiciary; tribunals; Northern Ireland: Court of Appeal in Northern Ireland; High Court; county courts; magistrates' courts; specialized tribunals"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Alliance Party or APNI (Northern Ireland) \nConservative and Unionist Party \nDemocratic Unionist Party or DUP (Northern Ireland) \nGreen Party of England and Wales or Greens \nLabor (Labour) Party \nLiberal Democrats (Lib Dems)\nParty of Wales (Plaid Cymru) \nReform UK \nScottish National Party or SNP \nSinn Fein (Northern Ireland) \nSocial Democratic and Labor Party or SDLP (Northern Ireland) \nTraditional Unionist Voice or TUV \nUK Independence Party or UKIP \nUlster Unionist Party or UUP (Northern Ireland) \nWorkers Party of Great Britian"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d'Affaires James ROSCOE (since 11 September 2025)"
    },
    "chancery": {
@@ -1077,18 +1077,18 @@
    "telephone": {
     "text": "[1] (202) 588-6500"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 588-7870"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ukin.washington@fcdo.gov.uk\n\nhttps://www.gov.uk/world/organisations/british-embassy-washington"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Atlanta, Boston, Chicago, Houston, Los Angeles, Miami, New York, San Francisco"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Warren A. STEPHENS (since 21 May 2025)"
    },
    "embassy": {
@@ -1098,7 +1098,7 @@
      "unit": "Nine Elms Lane"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "8400 London Place, Washington DC  20521-8400",
     "parsed": {
      "value": 8400,
@@ -1108,63 +1108,63 @@
    "telephone": {
     "text": "[44] (0) 20-7499-9000"
    },
-   "FAX": {
+   "fax": {
     "text": "[44] (0) 20-7891-3845"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "SCSLondon@state.gov\n\nhttps://uk.usembassy.gov/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Belfast, Edinburgh"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB (nonregional member), AfDB (nonregional member), Arctic Council (observer), Australia Group, BIS, C, CBSS (observer), CD, CDB, CE, CERN, EAPC, EBRD, ECB, EIB, EITI (implementing country), ESA, EU, FAO, FATF, G-5, G-7, G-8, G-10, G-20, IADB, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IEA, IFAD, IFC, IFRCS, IGAD (partners), IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, MONUSCO, NATO, NEA, NSG, OAS (observer), OECD, OPCW, OSCE, Pacific Alliance (observer), Paris Club, PCA, PIF (partner), SELEC (observer), SICA (observer), UN, UNCTAD, UNESCO, UNFICYP, UNHCR, UNMISS, UNOOSA, UNRWA, UN Security Council (permanent), UNSOM, UPU, Wassenaar Arrangement, WCO, WHO, WIPO, WMO, WTO, ZC"
   },
-  "Independence": {
+  "independence": {
    "text": "no official date of independence: 927 (minor English kingdoms unite); 3 March 1284 (enactment of the Statute of Rhuddlan uniting England and Wales); 1536 (Act of Union incorporates England and Wales); 1 May 1707 (Acts of Union unite England, Scotland, and Wales as Great Britain); 1 January 1801 (Acts of Union unite Great Britain and Ireland as the United Kingdom of Great Britain and Ireland); 6 December 1921 (Anglo-Irish Treaty formalizes partition of Ireland; six counties become Northern Ireland and remain part of the UK); 12 April 1927 (Royal and Parliamentary Titles Act establishes current name of the United Kingdom of Great Britain and Northern Ireland)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "the UK does not celebrate one particular national holiday"
   },
-  "Flag": {
+  "flag": {
    "text": "description: blue field with the red cross of Saint George (patron saint of England) edged in white on top of the diagonal red cross of Saint Patrick (patron saint of Ireland), which is on top of the diagonal white cross of Saint Andrew (patron saint of Scotland)\n\nhistory: the official name is the Union Flag, but commonly called the Union Jack; the design and colors have been the basis for a number of other flags"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "lion (all of Britain); lion, Tudor rose, oak (England); lion, unicorn, thistle (Scotland); dragon, daffodil, leek (Wales); shamrock, flax (Northern Ireland)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white, blue (all of Britain); red, white (England); blue, white (Scotland); red, white, green (Wales)"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
     "text": "in use since 1745; by tradition, the song serves as both the national and royal anthem; it is known as either \"God Save the Queen\" or \"God Save the King,\" depending on the gender of the reigning monarch; it also serves as the royal anthem for many Commonwealth nations"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "33 (28 cultural, 4 natural, 1 mixed); note - includes one site in Bermuda",
     "parsed": {
      "value": 33
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Giant's Causeway and Causeway Coast (n); Ironbridge Gorge (c); Stonehenge, Avebury, and Associated Sites (c); Castles and Town Walls of King Edward in Gwynedd (c); Blenheim Palace (c); City of Bath (c); Tower of London (c); St Kilda (m); Maritime Greenwich (c); Old and New Towns of Edinburgh (c); Royal Botanic Gardens, Kew (c); The English Lake District (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, non-EU European economy; global financial center and dominant service sector; sluggish growth from stringent monetary policy, reduced business investment, low productivity and participation rates; fiscal austerity in face of high public debt"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$3.636 trillion (2024 est.)",
     "parsed": {
      "value": 3636000000000,
@@ -1172,7 +1172,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$3.596 trillion (2023 est.)",
     "parsed": {
      "value": 3596000000000,
@@ -1180,7 +1180,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$3.582 trillion (2022 est.)",
     "parsed": {
      "value": 3582000000000,
@@ -1190,8 +1190,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "1.1% (2024 est.)",
     "parsed": {
      "value": 1.1,
@@ -1199,7 +1199,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "0.4% (2023 est.)",
     "parsed": {
      "value": 0.4,
@@ -1207,7 +1207,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "4.8% (2022 est.)",
     "parsed": {
      "value": 4.8,
@@ -1217,8 +1217,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$52,500 (2024 est.)",
     "parsed": {
      "value": 52500,
@@ -1226,7 +1226,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$52,500 (2023 est.)",
     "parsed": {
      "value": 52500,
@@ -1234,7 +1234,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$53,000 (2022 est.)",
     "parsed": {
      "value": 53000,
@@ -1244,7 +1244,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$3.644 trillion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1253,8 +1253,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "3.3% (2024 est.)",
     "parsed": {
      "value": 3.3,
@@ -1262,7 +1262,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "6.8% (2023 est.)",
     "parsed": {
      "value": 6.8,
@@ -1270,7 +1270,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "7.9% (2022 est.)",
     "parsed": {
      "value": 7.9,
@@ -1280,7 +1280,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "0.6% (2024 est.)",
     "parsed": {
@@ -1307,8 +1307,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "61.3% (2023 est.)",
     "parsed": {
      "value": 61.3,
@@ -1316,7 +1316,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "20.5% (2023 est.)",
     "parsed": {
      "value": 20.5,
@@ -1324,7 +1324,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "17.6% (2023 est.)",
     "parsed": {
      "value": 17.6,
@@ -1332,7 +1332,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "-0.4% (2023 est.)",
     "parsed": {
      "value": -0.4,
@@ -1340,7 +1340,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "32% (2023 est.)",
     "parsed": {
      "value": 32,
@@ -1348,7 +1348,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-33.1% (2023 est.)",
     "parsed": {
      "value": -33.1,
@@ -1358,14 +1358,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "milk, wheat, sugar beets, barley, potatoes, chicken, rapeseed, pork, beef, oats (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "machine tools, electric power equipment, automation equipment, railroad equipment, shipbuilding, aircraft, motor vehicles and parts, electronics and communications equipment, metals, chemicals, coal, petroleum, paper and paper products, food processing, textiles, clothing, other consumer goods"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-0.5% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1374,7 +1374,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "35.359 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1382,8 +1382,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "4.2% (2024 est.)",
     "parsed": {
      "value": 4.2,
@@ -1391,7 +1391,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "4% (2023 est.)",
     "parsed": {
      "value": 4,
@@ -1399,7 +1399,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3.8% (2022 est.)",
     "parsed": {
      "value": 3.8,
@@ -1409,7 +1409,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "12.4% (2024 est.)",
     "parsed": {
@@ -1436,7 +1436,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "18.6% (2017 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1445,8 +1445,8 @@
     "year": 2017
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2021": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
     "text": "32.4 (2021 est.)",
     "parsed": {
      "value": 32.4,
@@ -1455,8 +1455,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "8.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 8.7,
@@ -1464,7 +1464,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "3% of household expenditures (2023 est.)",
     "parsed": {
      "value": 3,
@@ -1473,8 +1473,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3% (2021 est.)",
     "parsed": {
      "value": 3,
@@ -1482,7 +1482,7 @@
      "year": 2021
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "24.6% (2021 est.)",
     "parsed": {
      "value": 24.6,
@@ -1492,8 +1492,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "0.1% of GDP (2024 est.)",
     "parsed": {
      "value": 0.1,
@@ -1501,7 +1501,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "0.1% of GDP (2023 est.)",
     "parsed": {
      "value": 0.1,
@@ -1509,7 +1509,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.1% of GDP (2022 est.)",
     "parsed": {
      "value": 0.1,
@@ -1519,7 +1519,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$1.211 trillion (2023 est.)",
     "parsed": {
@@ -1538,8 +1538,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2023": {
+  "public_debt": {
+   "public_debt_2023": {
     "text": "138.6% of GDP (2023 est.)",
     "parsed": {
      "value": 138.6,
@@ -1549,7 +1549,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "27.4% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1558,20 +1558,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$96.634 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$118.354 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$70.962 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$1.117 trillion (2024 est.)",
     "parsed": {
      "value": 1117000000000,
@@ -1579,7 +1579,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$1.078 trillion (2023 est.)",
     "parsed": {
      "value": 1078000000000.0001,
@@ -1587,7 +1587,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$1.041 trillion (2022 est.)",
     "parsed": {
      "value": 1040999999999.9999,
@@ -1597,16 +1597,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 14%, China 8%, Germany 8%, Netherlands 7%, Ireland 7% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "cars, gold, gas turbines, packaged medicine, crude petroleum (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$1.158 trillion (2024 est.)",
     "parsed": {
      "value": 1158000000000,
@@ -1614,7 +1614,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$1.114 trillion (2023 est.)",
     "parsed": {
      "value": 1114000000000,
@@ -1622,7 +1622,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$1.1 trillion (2022 est.)",
     "parsed": {
      "value": 1100000000000,
@@ -1632,16 +1632,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 13%, USA 11%, Germany 10%, France 5%, Norway 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "cars, gold, crude petroleum, refined petroleum, natural gas (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$174.598 billion (2024 est.)",
     "parsed": {
      "value": 174598000000,
@@ -1649,7 +1649,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$177.915 billion (2023 est.)",
     "parsed": {
      "value": 177915000000,
@@ -1657,7 +1657,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$176.41 billion (2022 est.)",
     "parsed": {
      "value": 176410000000,
@@ -1667,39 +1667,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "British pounds (GBP) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.782 (2024 est.)",
     "parsed": {
      "value": 0.782,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.805 (2023 est.)",
     "parsed": {
      "value": 0.805,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.811 (2022 est.)",
     "parsed": {
      "value": 0.811,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.727 (2021 est.)",
     "parsed": {
      "value": 0.727,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.78 (2020 est.)",
     "parsed": {
      "value": 0.78,
@@ -1708,9 +1708,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1718,14 +1718,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "99.9%",
     "parsed": {
      "value": 99.9,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
@@ -1733,8 +1733,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "114.749 million kW (2023 est.)",
     "parsed": {
      "value": 114749000,
@@ -1766,7 +1766,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "28.961 billion kWh (2023 est.)",
     "parsed": {
      "value": 28961000000,
@@ -1775,8 +1775,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "36.2% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 36.2,
@@ -1816,7 +1816,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "12.6% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 12.6,
@@ -1825,22 +1825,22 @@
     }
    }
   },
-  "Nuclear energy": {
-   "Number of operational nuclear reactors": {
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
     "text": "9 (2025)",
     "parsed": {
      "value": 9,
      "year": 2025
     }
    },
-   "Number of nuclear reactors under construction": {
+   "number_of_nuclear_reactors_under_construction": {
     "text": "2 (2025)",
     "parsed": {
      "value": 2,
      "year": 2025
     }
    },
-   "Net capacity of operational nuclear reactors": {
+   "net_capacity_of_operational_nuclear_reactors": {
     "text": "5.88GW (2025 est.)",
     "parsed": {
      "value": 5.88,
@@ -1848,7 +1848,7 @@
      "year": 2025
     }
    },
-   "Percent of total electricity production": {
+   "percent_of_total_electricity_production": {
     "text": "12.5% (2023 est.)",
     "parsed": {
      "value": 12.5,
@@ -1856,7 +1856,7 @@
      "year": 2023
     }
    },
-   "Number of nuclear reactors permanently shut down": {
+   "number_of_nuclear_reactors_permanently_shut_down": {
     "text": "36 (2025)",
     "parsed": {
      "value": 36,
@@ -1864,7 +1864,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "1.568 million metric tons (2023 est.)",
     "parsed": {
@@ -1897,7 +1897,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "26 million metric tons (2023 est.)",
     "parsed": {
      "value": 26000000,
@@ -1906,8 +1906,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "753,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 753000,
@@ -1915,7 +1915,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "1.406 million bbl/day (2024 est.)",
     "parsed": {
      "value": 1406000,
@@ -1923,7 +1923,7 @@
      "year": 2024
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "2.5 billion barrels (2021 est.)",
     "parsed": {
      "value": 2500000000,
@@ -1932,7 +1932,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "34.029 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1965,7 +1965,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "180.661 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 180661000000,
@@ -1974,8 +1974,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "94.28 million Btu/person (2023 est.)",
     "parsed": {
      "value": 94280000,
@@ -1985,16 +1985,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "26.627 million (2023 est.)",
     "parsed": {
      "value": 26627000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "39 (2023 est.)",
     "parsed": {
      "value": 39,
@@ -2002,15 +2002,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "84.1 million (2024 est.)",
     "parsed": {
      "value": 84100000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "122 (2024 est.)",
     "parsed": {
      "value": 122,
@@ -2018,14 +2018,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "public-service British Broadcasting Corporation (BBC) is the largest broadcasting company in the world; BBC operates multiple TV networks with regional and local TV; mixed system of public and commercial TV broadcasters along with satellite and cable systems provide access to hundreds of international TV stations; BBC operates multiple national, regional, and local radio networks with multiple transmission sites; large number of commercial and satellite radio stations available (2018)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".uk"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "96% (2023 est.)",
     "parsed": {
      "value": 96,
@@ -2034,7 +2034,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "28.2 million (2023 est.)",
     "parsed": {
@@ -2042,7 +2042,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "41 (2023 est.)",
     "parsed": {
      "value": 41,
@@ -2051,25 +2051,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "G"
   },
-  "Airports": {
+  "airports": {
    "text": "1,057 (2025)",
    "parsed": {
     "value": 1057,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "139 (2025)",
    "parsed": {
     "value": 139,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "16,390 km (2020) 6,167 km electrified",
     "parsed": {
@@ -2079,7 +2079,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "868 (2023)",
     "parsed": {
@@ -2087,13 +2087,13 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 34, container ship 46, general cargo 62, oil tanker 13, other 713"
    },
    "note": "note: includes Channel Islands (total fleet 2; general cargo 1, other 1); excludes Isle of Man"
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "185 (2024)",
     "parsed": {
      "value": 185,
@@ -2118,38 +2118,38 @@
      "value": 67
     }
    },
-   "very small": {
+   "very_small": {
     "text": "86",
     "parsed": {
      "value": 86
     }
    },
-   "size unknown": {
+   "size_unknown": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "67",
     "parsed": {
      "value": 67
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Aberdeen, Barrow-in-Furness, Barry, Belfast, Blyth, Bristol, Cardiff, Dundee, Falmouth Harbour, Glasgow, Greenock, Grimsby, Immingham, Kingston-upon-Hull, Leith, Lerwick, Liverpool, London, Londonderry, Lyness, Manchester, Milford Haven, Newport, Peterhead, Plymouth, Portland Harbour, Portsmouth Harbour, Southampton, Sunderland, Teesport, Tynemouth"
    }
   },
-  "Transportation - note": {
+  "transportation_note": {
    "text": "begun in 1988 and completed in 1994, the Channel Tunnel (nicknamed the Chunnel) is a 50.5-km (31.4-mi) rail tunnel under the English Channel at the Strait of Dover; it runs from Folkestone, Kent, in England to Coquelles, Pas-de-Calais, in northern France and is the only fixed link between the island of Great Britain and mainland Europe"
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "United Kingdom Armed Forces (aka British Armed Forces, aka His Majesty's Armed Forces): British Army, Royal Navy (includes Royal Marines), Royal Air Force (2025)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2025": {
+  "military_expenditures": {
+   "military_expenditures_2025": {
     "text": "2.4% of GDP (2025 est.)",
     "parsed": {
      "value": 2.4,
@@ -2157,7 +2157,7 @@
      "year": 2025
     }
    },
-   "Military Expenditures 2024": {
+   "military_expenditures_2024": {
     "text": "2.3% of GDP (2024 est.)",
     "parsed": {
      "value": 2.3,
@@ -2165,7 +2165,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "2.3% of GDP (2023 est.)",
     "parsed": {
      "value": 2.3,
@@ -2173,7 +2173,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "2.3% of GDP (2022 est.)",
     "parsed": {
      "value": 2.3,
@@ -2181,7 +2181,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "2.3% of GDP (2021 est.)",
     "parsed": {
      "value": 2.3,
@@ -2190,14 +2190,14 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 138,000 Regular Forces (75,000 Army including the Gurkhas; 32,000 Navy including the Royal Marines; 31,000 Air Force) (2025)",
    "note": "note: the military also maintains approximately 40-45,000 reserves and other personnel on active duty"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the British military's inventory is comprised of domestically produced armaments and imported Western weapons systems, particularly from the US; the UK defense industry is capable of producing air, land, and sea weapons systems and is one of the world's top weapons suppliers; it also cooperates with other European countries, as well as Australia and the US, in the research and development of weapons systems (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "16 years of age for enlisted ranks (with parental consent for under 18) and 18 years of age for officers; maximum age varies by military service; conscription abolished in 1963 (2026)",
    "note": "note 1: women serve in all branches and made up nearly 12% of the military's full-time personnel in 2025\n\nnote 2: the British military allows Commonwealth nationals who are current UK residents and have been in the country for at least 5 years to apply; it also accepts Irish citizens\n\nnote 3: the British Army has continued the historic practice of recruiting Gurkhas from Nepal to serve in the Brigade of Gurkhas; the British began to recruit Nepalese citizens (Gurkhas) into the East India Company Army during the Anglo-Nepalese War (1814-1816); the Gurkhas subsequently were brought into the British Indian Army and by 1914, there were 10 Gurkha regiments, collectively known as the Gurkha Brigade; following the partition of India in 1947, an agreement between Nepal, India, and Great Britain allowed for the transfer of the 10 regiments from the British Indian Army to the separate British and Indian armies; four of the regiments were transferred to the British Army, where they have since served continuously as the Brigade of Gurkhas",
    "parsed": {
@@ -2206,26 +2206,26 @@
     "year": 2026
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "the British military has more than 8,000 personnel on permanent or long-term rotational deployments around the globe in support of NATO, UN, or other commitments and agreements; key deployments include approximately 1,000 in Brunei, approximately 2,500 in Cyprus (includes 250 for UNFICYP), approximately 900-1,000 in Estonia (NATO), over 1,000 in the Falkland Islands, 500-600 in Gibraltar, and more than 1,000 in the Middle East; its air and naval forces conduct missions on a global basis; the British military also participates in large scale NATO exercises, including providing some 16,000 personnel for the 6-month 2024 Steadfast Defender exercise (2024)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the British military has a long history, a global presence, and a wide range of missions and responsibilities, including protecting the UK, its dependencies and territories, national interests, and values, preventing conflict, providing humanitarian assistance, participating in international peacekeeping, building relationships, and fulfilling the UK’s alliance and treaty commitments; in addition to its role in the UN, the UK is a leading member of NATO\n\nthe UK is a member of the Five Power Defense Arrangements (FPDA), a series of mutual assistance agreements reached in 1971 embracing Australia, Malaysia, New Zealand, Singapore, and the UK; in 2014, the UK led the formation of the Joint Expeditionary Force (JEF), a pool of high-readiness military forces from the Baltic and Scandinavian countries intended to respond to a wide range of contingencies both in peacetime and in times of crisis or conflict; the UK military also has strong bilateral ties with a variety of foreign militaries, particularly the US, with which it has a mutual defense treaty; British and US military forces have routinely operated side-by-side across a wide range of operations; other close military relationships include Australia, France, Germany, and the Netherlands; in 2010, for example, France and the UK signed a declaration on defense and security cooperation that included greater military interoperability and a Combined Joint Expeditionary Force (CJEF), a deployable, combined Anglo-French military force for use in a range of crisis scenarios (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "UK Space Agency (UKSA; established in 2010) (2025)",
    "note": "note 1: the UKSA replaced the British National Space Center (BNSC; established in 1985); in 2025, the UK Government announced that the UKSA would be absorbed into the Department for Science, Innovation, and Technology (DSIT) as of April 2026\n\nnote 2: in 2021, the British formed the joint service UK Space Command under the Ministry of Defense for military space operations, space workforce, and space capabilities"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "Spaceport 1 (Outer Hebrides, Scotland); Spaceport Machrihanish (Argyll, Scotland); Glasgow Prestwick (South Ayrshire, Scotland); Spaceport Snowdonia (Gwynedd, Wales); SaxaVord UK Spaceport (Unst, Shetland Islands); Sutherland Spaceport (Sutherland, Scotland); Sutherland, Scotland (Cornwall Airport Newquay, Cornwall) (2024)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a long-standing, comprehensive national space program; is active across all areas of the space sector except human space flight, including satellite launch vehicles (SLVs)/rockets, probes, satellites, and spaceports; is a founding member of the ESA and is deeply involved in ESA programs; has bilateral relations with many ESA members and is a close partner of the US NASA; since 2016 has forged over 350 relationships with international organizations across nearly 50 countries; participates in international programs such as the International Space Station and the James Webb Space Telescope; has a large commercial space sector; the UK has a space industrial plan, and the UK Space Agency has provided funding for commercial space projects (2025)",
    "note": "note: the UK was part of several EU-sponsored space programs until departing the EU in 2020, including the Galileo global positioning system and the Space Surveillance and Tracking (SST) project; it remained part of the Copernicus Earth observation and Horizon Europe research and innovation programs after 2020; the UK has participated or continues to participate in multiple ESA programs, including Cassini-Huygens research mission to Saturn, the Mars Express space exploration missions, the Rosetta comet probe, and the Jupiter Icy Moons Explorer (JUICE) mission"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1957 - first suborbital sounding rocket (Skylark) launched\n\n1960s - first satellite (Ariel) launched by US; development of Black Arrow satellite launch vehicle (SLV); launched first of Skynet family of communications satellites\n\n1971 - first successful placement of satellite (Prospero) in orbit on a 3-stage Black Arrow SLV (Black Arrow SLV program ended in early 1970s)\n\n1973 - began participating in development of Ariane SLV along with other European states, particularly France and Germany\n\n1991 - first British astronaut into space to Russian Mir space station\n\n2015 - first British astronaut on International Space Station\n\n2019-2020 - began participating in US Gateway lunar orbital station program and signed US-led Artemis Accords for space and lunar exploration\n\n2024 - first military remote sensing satellite (Tyche) launched by US",
    "parsed": {
     "value": 1957,
@@ -2233,14 +2233,14 @@
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Continuity Irish Republican Army (CIRA); Islamic State of Iraq and ash-Sham (ISIS); al-Qa'ida; Real Irish Republican Army (RIRA)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "640,460 (2024 est.)",
     "parsed": {
@@ -2248,7 +2248,7 @@
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "4,672 (2024 est.)",
     "parsed": {
      "value": 4672,
@@ -2256,8 +2256,8 @@
     }
    }
   },
-  "Illicit drugs": {
-   "USG identification": {
+  "illicit_drugs": {
+   "usg_identification": {
     "text": "major precursor-chemical producer (2025)"
    }
   }

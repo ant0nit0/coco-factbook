@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The first humans settled in New Caledonia around 1600 B.C. The Lapita were skilled navigators, and evidence of their pottery around the Pacific has served as a guide for understanding human expansion in the region. Successive waves of migrants from other islands in Melanesia intermarried with the Lapita, giving rise to the Kanak ethnic group considered indigenous to New Caledonia. British explorer James COOK was the first European to visit New Caledonia in 1774, giving it the Latin name for Scotland. Missionaries first landed in New Caledonia in 1840. In 1853, France annexed New Caledonia to preclude any British attempt to claim the island. France declared it a penal colony in 1864 and sent more than 20,000 prisoners to New Caledonia in the ensuing three decades.\n\nNickel was discovered in 1864, and French prisoners were directed to mine it. France brought in indentured servants and enslaved labor from elsewhere in Southeast Asia to work the mines, blocking Kanaks from accessing the most profitable part of the local economy. In 1878, High Chief ATAI led a rebellion against French rule. The Kanaks were relegated to reservations, leading to periodic smaller uprisings and culminating in a large revolt in 1917 that colonial authorities brutally suppressed. During World War II, New Caledonia became an important base for Allied troops, and the US moved its South Pacific headquarters to the island in 1942. Following the war, France made New Caledonia an overseas territory and granted French citizenship to all inhabitants in 1953, thereby permitting the Kanaks to move off the reservations.\n\nThe Kanak nationalist movement began in the 1950s, but most voters chose to remain a territory in an independence referendum in 1958. The European population of New Caledonia boomed in the 1970s with a renewed focus on nickel mining, reigniting Kanak nationalism. Key Kanak leaders were assassinated in the early 1980s, leading to escalating violence and dozens of fatalities. The Matignon Accords of 1988 provided for a 10-year transition period. The Noumea Accord of 1998 transferred increasing governing responsibility from France to New Caledonia over a 20-year period and provided for three independence referenda. In the first held in 2018, voters rejected independence by 57% to 43%; in the second held in 2020, voters rejected independence 53% to 47%. In the third referendum held in 2021, voters rejected independence 96% to 4%; however, a boycott by key Kanak groups spurred challenges about the legitimacy of the vote. Pro-independence parties subsequently won a majority in the New Caledonian Government for the first time. France and New Caledonia officials remain in talks about the status of the territory."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Oceania, islands in the South Pacific Ocean, east of Australia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "21 30 S, 165 30 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Oceania"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "18,575 sq km",
     "parsed": {
      "value": 18575,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than New Jersey"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,22 +49,22 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "2,254 km",
    "parsed": {
     "value": 2254,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -72,25 +72,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; modified by southeast trade winds; hot, humid"
   },
-  "Terrain": {
+  "terrain": {
    "text": "coastal plains with interior mountains"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Mont Panie 1,628 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Pacific Ocean 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "nickel, chrome, iron, cobalt, manganese, silver, gold, lead, copper"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "10.1% (2023 est.)",
     "parsed": {
      "value": 10.1,
@@ -98,13 +98,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.2% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 9.5% (2023 est.)"
    },
    "forest": {
@@ -124,7 +124,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "100 sq km (2012)",
    "parsed": {
     "value": 100,
@@ -132,18 +132,18 @@
     "year": 2012
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the populace lives in the southern part of the main island, in and around the capital of Noumea"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "cyclones, most frequent from November to March \n\nvolcanism: Matthew and Hunter Islands are historically active"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "consists of the main island of New Caledonia (one of the largest in the Pacific Ocean), the archipelago of Iles Loyauté, and numerous small, sparsely populated islands and atolls"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "307,612 (2025 est.)",
     "parsed": {
@@ -164,7 +164,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "New Caledonian(s)"
    },
@@ -172,36 +172,36 @@
     "text": "New Caledonian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Kanak 39.1%, European 27.1%, Wallisian, Futunian 8.2%, Tahitian 2.1%, Indonesian 1.4%, Ni-Vanuatu 1%, Vietnamese 0.9%, other 17.7%, unspecified 2.5% (2014 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "French (official), 33 Melanesian-Polynesian dialects"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "The World Factbook, une source indispensable d'informations de base. (French)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 85.2%, Muslim 2.8%, other 1.6%, unaffiliated 10.4% (2020 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "20.7% (male 32,238/female 30,858)",
     "parsed": {
      "value": 20.7,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "68.4% (male 104,825/female 103,349)",
     "parsed": {
      "value": 68.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "10.8% (2024 est.) (male 14,326/female 18,571)",
     "parsed": {
      "value": 10.8,
@@ -210,29 +210,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "46.2 (2025 est.)",
     "parsed": {
      "value": 46.2,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "30 (2025 est.)",
     "parsed": {
      "value": 30,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "16.2 (2025 est.)",
     "parsed": {
      "value": 16.2,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "6.2 (2025 est.)",
     "parsed": {
      "value": 6.2,
@@ -240,7 +240,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "34.6 years (2025 est.)",
     "parsed": {
@@ -264,7 +264,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.11% (2025 est.)",
    "parsed": {
     "value": 1.11,
@@ -272,7 +272,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "13.6 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 13.6,
@@ -280,7 +280,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6,
@@ -288,7 +288,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "3.54 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 3.54,
@@ -296,11 +296,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the populace lives in the southern part of the main island, in and around the capital of Noumea"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "72.7% of total population (2023)",
     "parsed": {
      "value": 72.7,
@@ -308,7 +308,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.72% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.72,
@@ -316,7 +316,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "198,000 NOUMEA (capital) (2018)",
    "parsed": {
     "value": 198000,
@@ -324,36 +324,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.01 male(s)/female",
     "parsed": {
      "value": 1.01,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.77 male(s)/female",
     "parsed": {
      "value": 0.77,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.99 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.99,
@@ -362,7 +362,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "4.8 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -386,8 +386,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "79.3 years (2024 est.)",
     "parsed": {
      "value": 79.3,
@@ -410,7 +410,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.82 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.82,
@@ -418,22 +418,22 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.89 (2025 est.)",
    "parsed": {
     "value": 0.89,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: total": {
+  "drinking_water_source": {
+   "improved_total": {
     "text": "total: 99.5% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.5% of population (2022 est.)"
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.24 physicians/1,000 population (2018)",
    "parsed": {
     "value": 0.24,
@@ -441,15 +441,15 @@
     "year": 2018
    }
   },
-  "Sanitation facility access": {
-   "improved: total": {
+  "sanitation_facility_access": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "46.4% (2019 est.)",
    "parsed": {
     "value": 46.4,
@@ -458,15 +458,15 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "preservation of coral reefs; prevention of invasive species; limiting erosion caused by nickel mining and forest fires"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; modified by southeast trade winds; hot, humid"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "10.1% (2023 est.)",
     "parsed": {
      "value": 10.1,
@@ -474,13 +474,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.2% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 9.5% (2023 est.)"
    },
    "forest": {
@@ -500,8 +500,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "72.7% of total population (2023)",
     "parsed": {
      "value": 72.7,
@@ -509,7 +509,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.72% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.72,
@@ -517,8 +517,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "4.887 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 4887000,
@@ -526,7 +526,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "2.312 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2312000,
@@ -534,7 +534,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "2.575 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2575000,
@@ -543,8 +543,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "108,200 tons (2024 est.)",
     "parsed": {
      "value": 108200,
@@ -554,219 +554,219 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Territory of New Caledonia and Dependencies"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "New Caledonia"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Territoire des Nouvelle-Calédonie et dépendances"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Nouvelle-Calédonie"
    },
    "etymology": {
     "text": "the name came from British explorer Captain James COOK in 1774 and uses the Latin name for Scotland, Caledonia"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy (Territorial Congress); an overseas collectivity of France"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "special collectivity of France",
    "note": "note: independence referenda took place in 2018, 2020, and 2021, with a majority voting in each case to reject independence in favor of the status quo"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Noumea"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "22 16 S, 166 27 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+11 (16 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "established in 1854 as Port-de-France, the settlement was renamed Noumea in 1866 to avoid confusion with Fort-de-France in Martinique; the name Noumea may come from the local name of the peninsula the city was founded on"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "3 provinces; Province Iles (Islands Province), Province Nord (North Province), and Province Sud (South Province)",
    "parsed": {
     "value": 3,
     "unit": "provinces"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system based on French civil law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "4 October 1958 (French Constitution with changes as reflected in the Noumea Accord of 5 May 1998)"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "French constitution amendment procedures apply"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see France"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Emmanuel MACRON (since 14 May 2017); represented by High Commissioner Jacques BILLANT (since 3 May 2025)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President of the Government Alcide PONGA (since 8 January 2025)"
    },
    "cabinet": {
     "text": "Cabinet elected from and by the Territorial Congress"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "French president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (eligible for a second term); high commissioner appointed by the French president on the advice of the French Ministry of Interior; president of New Caledonia elected by Territorial Congress for a 5-year term (no term limits)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "8 July 2021"
    },
-   "election results": {
+   "election_results": {
     "text": "2025: Alcide PONGA (The Republicans) elected president by Territorial Congress with 6 of 11 votes\n\n2021: Louis MAPOU (PALIKA) elected president by Territorial Congress with 6 of 11 votes",
     "parsed": {
      "value": 2025,
      "unit": ": Alcide PONGA"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2026",
     "parsed": {
      "value": 2026
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Territorial Congress (Congrès du Territoire)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "54 (indirectly elected)",
     "parsed": {
      "value": 54
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "5/12/2019",
     "parsed": {
      "value": 5,
      "unit": "/12/2019"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Future With Confidence 18, UNI 9, UC 9, CE 7, FLNKS 6, Oceanic Awakening 3, PT 1, LKS 1 (Anti-Independence 28, Pro-Independence 26)"
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "December 2025"
    },
    "note": "note 1: the Customary Senate is the assembly of the various traditional councils of the Kanaks, the indigenous population; it rules on laws affecting Kanaks \n\nnote 2: New Caledonia indirectly elects 2 members to the French Senate and directly elects 2 members to the French National Assembly (see France entry for electoral details)"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Court of Appeal or Cour d'Appel; organized into civil, commercial, social, and pre-trial investigation chambers; court bench normally includes the court president and 2 counselors); Administrative Court (number of judges NA)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judge appointment and tenure based on France's judicial system"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Courts of First Instance include: civil, juvenile, commercial, labor, police, criminal, assizes, and also a pre-trial investigation chamber; Joint Commerce Tribunal; administrative courts"
    },
    "note": "note: final appeals beyond the Court of Appeal are referred to the Court of Cassation or Cour de Cassation (in Paris); final appeals beyond the Administrative Court are referred to the Administrative Court of Appeal (in Paris)"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Caledonia Together or CE \nCaledonian Union or UC \nFuture With Confidence or AEC \nKanak Socialist Front for National Liberation or FLNKS (alliance includes PALIKA, UNI, UC, and UPM) \nLabor Party or PT \nNational Union for Independence or UNI \nOceanian Awakening \nParty of Kanak Liberation or PALIKA \nSocialist Kanak Liberation or LKS \nThe Republicans (formerly The Rally or UMP)"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (overseas territory of France)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (overseas territory of France)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ITUC (NGOs), PIF, SPC, UPU, WFTU (NGOs), WMO"
   },
-  "Independence": {
+  "independence": {
    "text": "none (overseas collectivity of France)",
    "note": "note: in three independence referenda, on 4 November 2018, 4 October 2020, and 12 December 2021, the majority voted to reject independence in favor of maintaining the status quo"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Fête de la Fédération, 14 July (1790)",
    "note": "note 1: the local holiday is New Caledonia Day, 24 September (1853)\n\nnote 2: often incorrectly referred to as Bastille Day, France's national celebration commemorates the storming of the Bastille prison on 14 July 1789 and the establishment of a constitutional monarchy; other names for the holiday are la Fête nationale (National Holiday) and le Quatorze Juillet (14th of July)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: the country has two official flags with equal status, the flag of France and the Kanak (ethnic Melanesian) flag; the latter consists of three equal horizontal bands of blue (top), red, and green; a large yellow disk shifted slightly to the left side is edged in black and displays a black fleche faîtière symbol, a native rooftop adornment"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "flèche faîtière (native rooftop adornment), kagu bird"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "grey, red"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "the emblem features two symbols of the local Kanak people: the flèche faîtière, which is a common rooftop adornment on houses, and the nautilus shell, which represents the sea; the third part of the emblem is a stylized representation of a New Caledonia pine tree"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"La Marseillaise\" (The Song of Marseille)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Claude-Joseph ROUGET de Lisle"
    },
    "history": {
     "text": "official anthem, as a self-governing French territory"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (natural); note - excerpted from the France entry",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Lagoons of New Caledonia"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper-middle-income French Pacific territorial economy; enormous nickel reserves; ongoing French independence negotiations; large Chinese nickel exporter; luxury eco-tourism destination; large French aid recipient; high cost-of-living; lingering wealth disparities"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$8.469 billion (2024 est.)",
     "parsed": {
      "value": 8468999999.999999,
@@ -774,7 +774,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$8.642 billion (2023 est.)",
     "parsed": {
      "value": 8642000000,
@@ -782,7 +782,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$8.678 billion (2022 est.)",
     "parsed": {
      "value": 8678000000,
@@ -792,8 +792,8 @@
    },
    "note": "note: data in 2015 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2022": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2022": {
     "text": "3.5% (2022 est.)",
     "parsed": {
      "value": 3.5,
@@ -801,7 +801,7 @@
      "year": 2022
     }
    },
-   "Real GDP growth rate 2021": {
+   "real_gdp_growth_rate_2021": {
     "text": "-2.1% (2021 est.)",
     "parsed": {
      "value": -2.1,
@@ -809,7 +809,7 @@
      "year": 2021
     }
    },
-   "Real GDP growth rate 2020": {
+   "real_gdp_growth_rate_2020": {
     "text": "-2.4% (2020 est.)",
     "parsed": {
      "value": -2.4,
@@ -819,8 +819,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$34,600 (2024 est.)",
     "parsed": {
      "value": 34600,
@@ -828,7 +828,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$35,000 (2023 est.)",
     "parsed": {
      "value": 35000,
@@ -836,7 +836,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$33,500 (2022 est.)",
     "parsed": {
      "value": 33500,
@@ -846,7 +846,7 @@
    },
    "note": "note: data in 2015 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$10.129 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -855,8 +855,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "3.7% (2022 est.)",
     "parsed": {
      "value": 3.7,
@@ -864,7 +864,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "0.6% (2021 est.)",
     "parsed": {
      "value": 0.6,
@@ -872,7 +872,7 @@
      "year": 2021
     }
    },
-   "Inflation rate (consumer prices) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "-0.5% (2020 est.)",
     "parsed": {
      "value": -0.5,
@@ -882,7 +882,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "1.8% (2019 est.)",
     "parsed": {
@@ -909,8 +909,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "65.6% (2017 est.)",
     "parsed": {
      "value": 65.6,
@@ -918,7 +918,7 @@
      "year": 2017
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "23.5% (2017 est.)",
     "parsed": {
      "value": 23.5,
@@ -926,7 +926,7 @@
      "year": 2017
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "27.9% (2017 est.)",
     "parsed": {
      "value": 27.9,
@@ -934,7 +934,7 @@
      "year": 2017
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "-0.1% (2017 est.)",
     "parsed": {
      "value": -0.1,
@@ -942,7 +942,7 @@
      "year": 2017
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "21% (2017 est.)",
     "parsed": {
      "value": 21,
@@ -950,7 +950,7 @@
      "year": 2017
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-37.9% (2017 est.)",
     "parsed": {
      "value": -37.9,
@@ -960,14 +960,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "coconuts, vegetables, fruits, pork, beef, maize, eggs, bananas, yams, oranges (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "nickel mining and smelting"
   },
-  "Labor force": {
+  "labor_force": {
    "text": "130,800 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -975,8 +975,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "11.2% (2024 est.)",
     "parsed": {
      "value": 11.2,
@@ -984,7 +984,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "11% (2023 est.)",
     "parsed": {
      "value": 11,
@@ -992,7 +992,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "10.8% (2022 est.)",
     "parsed": {
      "value": 10.8,
@@ -1002,7 +1002,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "32.7% (2024 est.)",
     "parsed": {
@@ -1029,8 +1029,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Remittances": {
-   "Remittances 2022": {
+  "remittances": {
+   "remittances_2022": {
     "text": "6.5% of GDP (2022 est.)",
     "parsed": {
      "value": 6.5,
@@ -1038,7 +1038,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "6.2% of GDP (2021 est.)",
     "parsed": {
      "value": 6.2,
@@ -1046,7 +1046,7 @@
      "year": 2021
     }
    },
-   "Remittances 2020": {
+   "remittances_2020": {
     "text": "6.6% of GDP (2020 est.)",
     "parsed": {
      "value": 6.6,
@@ -1056,7 +1056,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$1.995 billion (2015 est.)",
     "parsed": {
@@ -1074,8 +1074,8 @@
     }
    }
   },
-  "Public debt": {
-   "Public debt 2014": {
+  "public_debt": {
+   "public_debt_2014": {
     "text": "6.5% of GDP (2014 est.)",
     "parsed": {
      "value": 6.5,
@@ -1084,20 +1084,20 @@
     }
    }
   },
-  "Current account balance": {
-   "Current account balance 2016": {
+  "current_account_balance": {
+   "current_account_balance_2016": {
     "text": "-$654.237 million (2016 est.)"
    },
-   "Current account balance 2015": {
+   "current_account_balance_2015": {
     "text": "-$1.119 billion (2015 est.)"
    },
-   "Current account balance 2014": {
+   "current_account_balance_2014": {
     "text": "-$1.3 billion (2014 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2021": {
+  "exports": {
+   "exports_2021": {
     "text": "$1.92 billion (2021 est.)",
     "parsed": {
      "value": 1920000000,
@@ -1105,7 +1105,7 @@
      "year": 2021
     }
    },
-   "Exports 2020": {
+   "exports_2020": {
     "text": "$1.8 billion (2020 est.)",
     "parsed": {
      "value": 1800000000,
@@ -1113,7 +1113,7 @@
      "year": 2020
     }
    },
-   "Exports 2019": {
+   "exports_2019": {
     "text": "$1.79 billion (2019 est.)",
     "parsed": {
      "value": 1790000000,
@@ -1123,16 +1123,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 75%, Japan 9%, Taiwan 3%, India 3%, France 2% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "iron alloys, nickel, nickel ore, processed crustaceans, shellfish (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2021": {
+  "imports": {
+   "imports_2021": {
     "text": "$2.26 billion (2021 est.)",
     "parsed": {
      "value": 2260000000,
@@ -1140,7 +1140,7 @@
      "year": 2021
     }
    },
-   "Imports 2020": {
+   "imports_2020": {
     "text": "$2.1 billion (2020 est.)",
     "parsed": {
      "value": 2100000000,
@@ -1148,7 +1148,7 @@
      "year": 2020
     }
    },
-   "Imports 2019": {
+   "imports_2019": {
     "text": "$2.48 billion (2019 est.)",
     "parsed": {
      "value": 2480000000,
@@ -1158,47 +1158,47 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "France 36%, Singapore 16%, Australia 15%, China 6%, NZ 3% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, coal, cars, aircraft, packaged medicine (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Comptoirs Francais du Pacifique francs (XPF) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "110.306 (2024 est.)",
     "parsed": {
      "value": 110.306,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "110.347 (2023 est.)",
     "parsed": {
      "value": 110.347,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "113.474 (2022 est.)",
     "parsed": {
      "value": 113.474,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "100.88 (2021 est.)",
     "parsed": {
      "value": 100.88,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "104.711 (2020 est.)",
     "parsed": {
      "value": 104.711,
@@ -1207,9 +1207,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1218,8 +1218,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "1.174 million kW (2023 est.)",
     "parsed": {
      "value": 1174000,
@@ -1235,7 +1235,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "66.3 million kWh (2023 est.)",
     "parsed": {
      "value": 66300000,
@@ -1244,8 +1244,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "73.8% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 73.8,
@@ -1278,7 +1278,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "1.026 million metric tons (2023 est.)",
     "parsed": {
@@ -1295,7 +1295,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "2 million metric tons (2023 est.)",
     "parsed": {
      "value": 2000000,
@@ -1304,8 +1304,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "17,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 17000,
@@ -1315,16 +1315,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "46,000 (2021 est.)",
     "parsed": {
      "value": 46000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "16 (2022 est.)",
     "parsed": {
      "value": 16,
@@ -1332,15 +1332,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "263,000 (2022 est.)",
     "parsed": {
      "value": 263000,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "92 (2022 est.)",
     "parsed": {
      "value": 92,
@@ -1348,14 +1348,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "the publicly owned French Overseas Network (RFO), which operates in France's overseas departments and territories, broadcasts over the RFO Nouvelle-Calédonie TV and radio stations; a small number of privately owned radio stations also broadcast"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".nc"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "82% (2017 est.)",
     "parsed": {
      "value": 82,
@@ -1364,7 +1364,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "56,000 (2022 est.)",
     "parsed": {
@@ -1372,7 +1372,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "19 (2022 est.)",
     "parsed": {
      "value": 19,
@@ -1381,22 +1381,22 @@
    }
   }
  },
- "Transportation": {
-  "Airports": {
+ "transportation": {
+  "airports": {
    "text": "21 (2025)",
    "parsed": {
     "value": 21,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "23 (2023)",
     "parsed": {
@@ -1404,12 +1404,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 5, oil tanker 1, other 17"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "3 (2024)",
     "parsed": {
      "value": 3,
@@ -1434,30 +1434,30 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Baie de Kouaoua, Baie Ugue, Noumea"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "no regular military forces; Territorial Directorate of the National Police of New Caledonia (DTPN), Gendarmerie of New Caledonia (2025)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "defense is the responsibility of France, which bases land, air, and naval forces on New Caledonia (Forces Armées de la Nouvelle-Calédonie, FANC)"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

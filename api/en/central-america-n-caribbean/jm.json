@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Europeans first saw Jamaica when Christopher COLUMBUS arrived in 1494, and the Spanish settled the island early in the 16th century. The Native Taino, who had inhabited Jamaica for centuries, were gradually exterminated and replaced with African slaves. England seized the island in 1655 and established a plantation economy based on sugar, cocoa, and coffee. The abolition of slavery in 1834 freed a quarter-million slaves, many of whom became small farmers. Jamaica gradually increased its independence from Britain. In 1958, it joined other British Caribbean colonies in forming the Federation of the West Indies. Jamaica withdrew from the Federation in 1961 and gained full independence in 1962. Deteriorating economic conditions during the 1970s led to recurring violence as rival gangs affiliated with the major political parties evolved into powerful organized crime networks involved in international drug smuggling and money laundering. Violent crime, drug trafficking, corruption, and poverty pose significant challenges to the government today. Nonetheless, many rural and resort areas remain relatively safe and contribute substantially to the economy."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Caribbean, island in the Caribbean Sea, south of Cuba"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "18 15 N, 77 30 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Central America and the Caribbean"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "10,991 sq km",
     "parsed": {
      "value": 10991,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about half the size of New Jersey; slightly smaller than Connecticut"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,36 +49,36 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "1,022 km",
    "parsed": {
     "value": 1022,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to edge of the continental margin",
     "parsed": {
      "value": 200,
@@ -87,20 +87,20 @@
    },
    "note": "note: measured from claimed archipelagic straight baselines"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot, humid; temperate interior"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly mountains, with narrow, discontinuous coastal plain"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Blue Mountain Peak 2,256 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Caribbean Sea 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "18 m",
     "parsed": {
      "value": 18,
@@ -108,11 +108,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "bauxite, alumina, gypsum, limestone"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "38.5% (2023 est.)",
     "parsed": {
      "value": 38.5,
@@ -120,13 +120,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 11.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 6.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 21.1% (2023 est.)"
    },
    "forest": {
@@ -146,7 +146,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "250 sq km (2012)",
    "parsed": {
     "value": 250,
@@ -154,18 +154,18 @@
     "year": 2012
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population density is high throughout, but increases in and around Kingston, Montego Bay, and Port Esquivel"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "hurricanes (especially July to November)"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "third largest island in the Caribbean (after Cuba and Hispaniola); strategic location between Cayman Trench and Jamaica Channel, the main sea lanes for the Panama Canal"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "2,938,503 (2025 est.)",
     "parsed": {
@@ -186,7 +186,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Jamaican(s)"
    },
@@ -194,31 +194,31 @@
     "text": "Jamaican"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Black 92.1%, mixed 6.1%, East Indian 0.8%, other 0.4%, unspecified 0.7% (2011 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "English, Jamaican patois"
   },
-  "Religions": {
+  "religions": {
    "text": "Protestant 64.8% (includes Seventh Day Adventist 12.0%, Pentecostal 11.0%, Other Church of God 9.2%, New Testament Church of God 7.2%, Baptist 6.7%, Church of God in Jamaica 4.8%, Church of God of Prophecy 4.5%, Anglican 2.8%, United Church 2.1%, Methodist 1.6%, Revived 1.4%, Brethren 0.9%, and Moravian 0.7%), Roman Catholic 2.2%, Jehovah's Witness 1.9%, Rastafarian 1.1%, other 6.5%, none 21.3%, unspecified 2.3% (2011 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "23.8% (male 342,691/female 329,773)",
     "parsed": {
      "value": 23.8,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "65.7% (male 914,364/female 941,816)",
     "parsed": {
      "value": 65.7,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "10.4% (2024 est.) (male 140,440/female 154,629)",
     "parsed": {
      "value": 10.4,
@@ -227,29 +227,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "50.6 (2025 est.)",
     "parsed": {
      "value": 50.6,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "36 (2025 est.)",
     "parsed": {
      "value": 36,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "14.6 (2025 est.)",
     "parsed": {
      "value": 14.6,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "6.9 (2025 est.)",
     "parsed": {
      "value": 6.9,
@@ -257,7 +257,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "28.8 years (2025 est.)",
     "parsed": {
@@ -281,7 +281,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.25% (2025 est.)",
    "parsed": {
     "value": 0.25,
@@ -289,7 +289,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "16.08 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 16.08,
@@ -297,7 +297,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "7.37 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.37,
@@ -305,7 +305,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-6.2 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -6.2,
@@ -313,11 +313,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population density is high throughout, but increases in and around Kingston, Montego Bay, and Port Esquivel"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "57.4% of total population (2023)",
     "parsed": {
      "value": 57.4,
@@ -325,7 +325,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.79% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.79,
@@ -333,7 +333,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "597,000 KINGSTON (capital) (2023)",
    "parsed": {
     "value": 597000,
@@ -341,36 +341,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.97 male(s)/female",
     "parsed": {
      "value": 0.97,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.91 male(s)/female",
     "parsed": {
      "value": 0.91,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.98 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.98,
@@ -379,7 +379,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "21.2 years (2008 est.)",
    "note": "note: data represents median age at first birth among women 25-29",
    "parsed": {
@@ -388,7 +388,7 @@
     "year": 2008
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "130 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 130,
@@ -396,7 +396,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "14.5 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -420,8 +420,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "76.3 years (2024 est.)",
     "parsed": {
      "value": 76.3,
@@ -444,7 +444,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.86 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.86,
@@ -452,35 +452,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.91 (2025 est.)",
    "parsed": {
     "value": 0.91,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 95.4% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 85.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 91.1% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 4.6% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 14.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 8.9% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "7.2% of GDP (2021)",
     "parsed": {
      "value": 7.2,
@@ -488,7 +488,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "19% of national budget (2022 est.)",
     "parsed": {
      "value": 19,
@@ -497,7 +497,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.46 physicians/1,000 population (2023)",
    "parsed": {
     "value": 0.46,
@@ -505,7 +505,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "1.7 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 1.7,
@@ -513,27 +513,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 98.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 98.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 1.1% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "24.7% (2016)",
    "parsed": {
     "value": 24.7,
@@ -541,7 +541,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "3.46 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -574,7 +574,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.35 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.35,
@@ -583,7 +583,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "9% (2025 est.)",
     "parsed": {
@@ -609,7 +609,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "2.5% (2018 est.)",
    "parsed": {
     "value": 2.5,
@@ -617,7 +617,7 @@
     "year": 2018
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "35.2% (2022 est.)",
    "parsed": {
     "value": 35.2,
@@ -625,8 +625,8 @@
     "year": 2022
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.5% of GDP (2024 est.)",
     "parsed": {
      "value": 5.5,
@@ -634,7 +634,7 @@
      "year": 2024
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "17.9% national budget (2024 est.)",
     "parsed": {
      "value": 17.9,
@@ -643,7 +643,7 @@
     }
    }
   },
-  "Literacy": {
+  "literacy": {
    "female": {
     "text": "90.8% (2022 est.)",
     "parsed": {
@@ -653,7 +653,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "13 years (2015 est.)",
     "parsed": {
@@ -680,23 +680,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "heavy rates of deforestation; coastal waters polluted by industrial waste, sewage, and oil spills; damage to coral reefs; air pollution in Kingston from vehicle emissions; land erosion"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Life Conservation, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot, humid; temperate interior"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "38.5% (2023 est.)",
     "parsed": {
      "value": 38.5,
@@ -704,13 +704,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 11.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 6.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 21.1% (2023 est.)"
    },
    "forest": {
@@ -730,8 +730,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "57.4% of total population (2023)",
     "parsed": {
      "value": 57.4,
@@ -739,7 +739,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.79% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.79,
@@ -747,8 +747,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "7.89 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 7890000,
@@ -756,7 +756,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "239,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 239000,
@@ -764,7 +764,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "6.04 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 6040000,
@@ -772,7 +772,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "1.611 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 1611000,
@@ -781,7 +781,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "14.8 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 14.8,
@@ -789,8 +789,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "1.052 million tons (2024 est.)",
     "parsed": {
      "value": 1052000,
@@ -798,7 +798,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "15% (2022 est.)",
     "parsed": {
      "value": 15,
@@ -807,7 +807,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "339.867 million cubic meters (2022 est.)",
     "parsed": {
@@ -833,7 +833,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "10.823 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 10823000000,
@@ -842,36 +842,36 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Jamaica"
    },
    "etymology": {
     "text": "from the Arawak word xaymaca, meaning \"Land of Wood and Water\" or possibly \"Land of Springs\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy (Parliament) under a constitutional monarchy; a Commonwealth realm"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Kingston"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "18 00 N, 76 48 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-5 (same time as Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name is a blend of the words \"king's\" and \"town;\" named after the English king at the time of the city's founding in 1692, WILLIAM III"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "14 parishes; Clarendon, Hanover, Kingston, Manchester, Portland, Saint Andrew, Saint Ann, Saint Catherine, Saint Elizabeth, Saint James, Saint Mary, Saint Thomas, Trelawny, Westmoreland",
    "note": "note: for local government purposes, Kingston and Saint Andrew were amalgamated in 1923 into the present single corporate body known as the Kingston and Saint Andrew Corporation",
    "parsed": {
@@ -879,31 +879,31 @@
     "unit": "parishes"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law system based on the English model"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous (pre-independence); latest drafted 1961-62, submitted to British Parliament 24 July 1962, entered into force 6 August 1962 (at independence)"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by Parliament; passage of amendments to \"non-entrenched\" constitutional sections, such as lowering the voting age, requires majority vote by the Parliament membership; passage of amendments to \"entrenched\" sections, such as fundamental rights and freedoms, requires two-thirds majority vote of Parliament; passage of amendments to \"specially entrenched\" sections such as the dissolution of Parliament or the executive authority of the monarch requires two-thirds approval by Parliament and approval in a referendum"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "yes"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "yes"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "4 out of the previous 5 years",
     "parsed": {
      "value": 4,
@@ -911,134 +911,134 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Governor General Sir Patrick L. ALLEN (since 26 February 2009)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Andrew HOLNESS (since 3 March 2016)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the governor general on the advice of the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; governor general appointed by the monarch on the recommendation of the prime minister; following legislative elections, the governor general appoints the leader of the majority party or majority coalition in the House of Representatives as prime minister"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Representatives"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "63 (all directly elected)",
     "parsed": {
      "value": 63
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "9/3/2025",
     "parsed": {
      "value": 9,
      "unit": "/3/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Jamaica Labour Party (JLP) (35); People's National Party (PNP) (28)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "30.2%",
     "parsed": {
      "value": 30.2,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "August 2030"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "21 (all appointed)",
     "parsed": {
      "value": 21
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "9/18/2025",
     "parsed": {
      "value": 9,
      "unit": "/18/2025"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "33.3%",
     "parsed": {
      "value": 33.3,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "September 2030"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Court of Appeal (consists of president of the court and a minimum of 4 judges); Supreme Court (40 judges organized in specialized divisions)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "chief justice of the Supreme Court and president of the Court of Appeal appointed by the governor-general on the advice of the prime minister; other judges of both courts appointed by the governor-general on the advice of the Judicial Service Commission; judges of both courts serve till age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "resident magistrate courts, district courts, and petty sessions courts"
    },
    "note": "note: appeals beyond Jamaica's highest courts are referred to the Judicial Committee of the Privy Council (in London) rather than to the Caribbean Court of Justice (the appellate court for member states of the Caribbean Community)"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Jamaica Labor Party or JLP\nJamaica Progressive Party or JPP\nPeople's National Party or PNP\nUnited Independents' Congress or UIC"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Antony B. ANDERSON (since 24 July 2025)"
    },
    "chancery": {
@@ -1051,18 +1051,18 @@
    "telephone": {
     "text": "[1] (202) 452-0660"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 452-0036"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "contactus@jamaicaembassy.org\n\nJamaican Embassy (embassyofjamaica.org)"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Miami, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Scott RENNER (since 13 August 2025)"
    },
    "embassy": {
@@ -1072,7 +1072,7 @@
      "unit": "Old Hope Road"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "3210 Kingston Place, Washington DC  20521-3210",
     "parsed": {
      "value": 3210,
@@ -1082,60 +1082,60 @@
    "telephone": {
     "text": "(876) 702-6000"
    },
-   "FAX": {
+   "fax": {
     "text": "(876) 702-6348"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "KingstonACS@state.gov\n\nhttps://jm.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, ACS, AOSIS, C, Caricom, CDB, CELAC, FAO, G-15, G-77, IADB, IAEA, IBRD, ICAO, ICC (NGOs), ICRM, IDA, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, Interpol, IOC, IOM, ISO, ITSO, ITU, LAES, MIGA, NAM, OAS, OPANAL, OPCW, Petrocaribe, UN, UNCTAD, UNESCO, UNIDO, UNITAR, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "6 August 1962 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 6 August (1962)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: diagonal yellow cross divides the flag into four triangles, two green (top and bottom) and two black (left and right)\n\nmeaning: green stands for hope, vegetation, and agriculture; black for hardships overcome and to be faced; and yellow for sunshine and natural resources"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "green-and-black streamertail (bird), guaiacwood (Guiacum officinale)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "green, yellow, black"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Jamaica, Land We Love\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Hugh Braham SHERLOCK/Robert Charles LIGHTBOURNE"
    },
    "history": {
     "text": "adopted 1962"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "2 ( 1mixed,1 cultural)",
     "parsed": {
      "value": 2
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Blue and John Crow Mountains (m); The Archaeological Ensemble of 17th Century Port Royal (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper-middle-income Caribbean island economy; key agriculture and tourism sectors; high crime, youth unemployment, and poverty; susceptible to natural disasters and global commodity price shocks; progress in reducing public debt and moderating inflation within target range"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$29.13 billion (2024 est.)",
     "parsed": {
      "value": 29130000000,
@@ -1143,7 +1143,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$29.341 billion (2023 est.)",
     "parsed": {
      "value": 29341000000,
@@ -1151,7 +1151,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$28.596 billion (2022 est.)",
     "parsed": {
      "value": 28596000000,
@@ -1161,8 +1161,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "-0.7% (2024 est.)",
     "parsed": {
      "value": -0.7,
@@ -1170,7 +1170,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "2.6% (2023 est.)",
     "parsed": {
      "value": 2.6,
@@ -1178,7 +1178,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "5.2% (2022 est.)",
     "parsed": {
      "value": 5.2,
@@ -1188,8 +1188,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$10,300 (2024 est.)",
     "parsed": {
      "value": 10300,
@@ -1197,7 +1197,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$10,300 (2023 est.)",
     "parsed": {
      "value": 10300,
@@ -1205,7 +1205,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$10,100 (2022 est.)",
     "parsed": {
      "value": 10100,
@@ -1215,7 +1215,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$19.93 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1224,8 +1224,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "5.4% (2024 est.)",
     "parsed": {
      "value": 5.4,
@@ -1233,7 +1233,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "6.5% (2023 est.)",
     "parsed": {
      "value": 6.5,
@@ -1241,7 +1241,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "10.3% (2022 est.)",
     "parsed": {
      "value": 10.3,
@@ -1251,7 +1251,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "9.8% (2024 est.)",
     "parsed": {
@@ -1278,8 +1278,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "76.2% (2019 est.)",
     "parsed": {
      "value": 76.2,
@@ -1287,7 +1287,7 @@
      "year": 2019
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "13.6% (2019 est.)",
     "parsed": {
      "value": 13.6,
@@ -1295,7 +1295,7 @@
      "year": 2019
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "24.1% (2019 est.)",
     "parsed": {
      "value": 24.1,
@@ -1303,7 +1303,7 @@
      "year": 2019
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.2% (2019 est.)",
     "parsed": {
      "value": 0.2,
@@ -1311,7 +1311,7 @@
      "year": 2019
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "38% (2019 est.)",
     "parsed": {
      "value": 38,
@@ -1319,7 +1319,7 @@
      "year": 2019
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-52.1% (2019 est.)",
     "parsed": {
      "value": -52.1,
@@ -1329,14 +1329,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "sugarcane, goat milk, yams, chicken, oranges, coconuts, bananas, plantains, pumpkins/squash, pineapples (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "agriculture, mining, manufacture, construction, financial and insurance services, tourism, telecommunications"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-1.5% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1345,7 +1345,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "1.57 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1353,8 +1353,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "4.9% (2024 est.)",
     "parsed": {
      "value": 4.9,
@@ -1362,7 +1362,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "4.4% (2023 est.)",
     "parsed": {
      "value": 4.4,
@@ -1370,7 +1370,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "4.1% (2022 est.)",
     "parsed": {
      "value": 4.1,
@@ -1380,7 +1380,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "14.5% (2024 est.)",
     "parsed": {
@@ -1407,7 +1407,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "16.7% (2021 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1416,8 +1416,8 @@
     "year": 2021
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2021": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
     "text": "39.9 (2021 est.)",
     "parsed": {
      "value": 39.9,
@@ -1426,8 +1426,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.2% (2021 est.)",
     "parsed": {
      "value": 2.2,
@@ -1435,7 +1435,7 @@
      "year": 2021
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "29.6% (2021 est.)",
     "parsed": {
      "value": 29.6,
@@ -1445,8 +1445,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "17.9% of GDP (2024 est.)",
     "parsed": {
      "value": 17.9,
@@ -1454,7 +1454,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "18.5% of GDP (2023 est.)",
     "parsed": {
      "value": 18.5,
@@ -1462,7 +1462,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "21.6% of GDP (2022 est.)",
     "parsed": {
      "value": 21.6,
@@ -1472,7 +1472,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$4.041 billion (2020 est.)",
     "parsed": {
@@ -1491,8 +1491,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2020": {
+  "public_debt": {
+   "public_debt_2020": {
     "text": "106.3% of GDP (2020 est.)",
     "parsed": {
      "value": 106.3,
@@ -1502,7 +1502,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "25.7% (of GDP) (2020 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1511,8 +1511,8 @@
     "year": 2020
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$678.808 million (2024 est.)",
     "parsed": {
      "value": 678808000,
@@ -1520,7 +1520,7 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$568.932 million (2023 est.)",
     "parsed": {
      "value": 568932000,
@@ -1528,13 +1528,13 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$136.401 million (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$7.124 billion (2024 est.)",
     "parsed": {
      "value": 7124000000,
@@ -1542,7 +1542,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$7.275 billion (2023 est.)",
     "parsed": {
      "value": 7275000000,
@@ -1550,7 +1550,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$6.424 billion (2022 est.)",
     "parsed": {
      "value": 6424000000,
@@ -1560,16 +1560,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 37%, Russia 7%, Latvia 7%, Iceland 7%, UK 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "aluminum oxide, refined petroleum, natural gas, liquor, processed fruits and nuts (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$9.524 billion (2024 est.)",
     "parsed": {
      "value": 9524000000,
@@ -1577,7 +1577,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$9.866 billion (2023 est.)",
     "parsed": {
      "value": 9866000000,
@@ -1585,7 +1585,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$9.726 billion (2022 est.)",
     "parsed": {
      "value": 9726000000,
@@ -1595,16 +1595,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "USA 39%, China 11%, Brazil 4%, Colombia 4%, Japan 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, natural gas, cars, crude petroleum, plastic products (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2023": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$4.869 billion (2023 est.)",
     "parsed": {
      "value": 4869000000,
@@ -1612,7 +1612,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$4.52 billion (2022 est.)",
     "parsed": {
      "value": 4520000000,
@@ -1620,7 +1620,7 @@
      "year": 2022
     }
    },
-   "Reserves of foreign exchange and gold 2021": {
+   "reserves_of_foreign_exchange_and_gold_2021": {
     "text": "$4.838 billion (2021 est.)",
     "parsed": {
      "value": 4838000000,
@@ -1630,8 +1630,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$9.636 billion (2023 est.)",
     "parsed": {
      "value": 9636000000,
@@ -1641,39 +1641,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Jamaican dollars (JMD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "156.44 (2024 est.)",
     "parsed": {
      "value": 156.44,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "154.159 (2023 est.)",
     "parsed": {
      "value": 154.159,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "153.427 (2022 est.)",
     "parsed": {
      "value": 153.427,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "150.79 (2021 est.)",
     "parsed": {
      "value": 150.79,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "142.403 (2020 est.)",
     "parsed": {
      "value": 142.403,
@@ -1682,9 +1682,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1693,8 +1693,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "1.242 million kW (2023 est.)",
     "parsed": {
      "value": 1242000,
@@ -1710,7 +1710,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "1.181 billion kWh (2023 est.)",
     "parsed": {
      "value": 1181000000,
@@ -1719,8 +1719,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "87.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 87.1,
@@ -1752,7 +1752,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "1.3% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 1.3,
@@ -1761,7 +1761,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "106,000 metric tons (2023 est.)",
     "parsed": {
@@ -1787,8 +1787,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "3,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 3000,
@@ -1796,7 +1796,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "41,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 41000,
@@ -1805,7 +1805,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "consumption": {
     "text": "822.549 million cubic meters (2023 est.)",
     "parsed": {
@@ -1823,8 +1823,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "42.095 million Btu/person (2023 est.)",
     "parsed": {
      "value": 42095000,
@@ -1834,16 +1834,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "459,000 (2023 est.)",
     "parsed": {
      "value": 459000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "16 (2023 est.)",
     "parsed": {
      "value": 16,
@@ -1851,15 +1851,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "3.34 million (2024 est.)",
     "parsed": {
      "value": 3340000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "118 (2024 est.)",
     "parsed": {
      "value": 118,
@@ -1867,7 +1867,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "3 free-to-air TV stations, subscription cable services, and roughly 30 radio stations (2019)",
    "parsed": {
     "value": 3,
@@ -1875,11 +1875,11 @@
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".jm"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "83% (2023 est.)",
     "parsed": {
      "value": 83,
@@ -1888,7 +1888,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "448,000 (2023 est.)",
     "parsed": {
@@ -1896,7 +1896,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "16 (2023 est.)",
     "parsed": {
      "value": 16,
@@ -1905,29 +1905,29 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "6Y",
    "parsed": {
     "value": 6,
     "unit": "Y"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "20 (2025)",
    "parsed": {
     "value": 20,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "40 (2023)",
     "parsed": {
@@ -1935,12 +1935,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 1, general cargo 11, oil tanker 1, other 27"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "11 (2024)",
     "parsed": {
      "value": 11,
@@ -1965,30 +1965,30 @@
      "value": 2
     }
    },
-   "very small": {
+   "very_small": {
     "text": "8",
     "parsed": {
      "value": 8
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "5",
     "parsed": {
      "value": 5
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Falmouth, Kingston, Lucea, Montego Bay, Ocho Rios, Port Antonio, Port Esquivel, Port Kaiser, Rio Bueno, Rocky Point, Savannah la Mar"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Jamaica Defense Force (JDF): Jamaica Regiment (Land Force), Maritime, Air, and Cyber Command (MACC), Support Brigade, Caribbean Military Academy, Jamaica National Reserve (2025)",
    "note": "note: the Jamaica Constabulary Force (JCF) is the country’s police force; it has primary responsibility for internal security and has units for community policing, special response, intelligence gathering, and internal affairs; both it and the JDF are under the Ministry of National Security"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "1.4% of GDP (2024 est.)",
     "parsed": {
      "value": 1.4,
@@ -1996,7 +1996,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.2% of GDP (2023 est.)",
     "parsed": {
      "value": 1.2,
@@ -2004,7 +2004,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.3% of GDP (2022 est.)",
     "parsed": {
      "value": 1.3,
@@ -2012,7 +2012,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.4% of GDP (2021 est.)",
     "parsed": {
      "value": 1.4,
@@ -2020,7 +2020,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.7% of GDP (2020 est.)",
     "parsed": {
      "value": 1.7,
@@ -2029,13 +2029,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 4,000 active Jamaica Defense Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the JDF's inventory features equipment mostly from Australia, the Netherlands, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-23 for voluntary military service (17 with parental consent) for men and women; 18-28 for the reserves; no conscription; since 2017, the JDF's standard mode of recruitment is to enroll recruits ages 18-23 through the Jamaica National Service Corps (JNSC), which has a service requirement of 12 months (2025)",
    "note": "note 1: the Jamaica Combined Cadet Force (JCCF), a youth organization under the Ministry of Security, also provides a recruitment pool for the JDF, as well as other government agencies \n\nnote 2: as of 2022, women made up about 20% of the JDF's uniformed personnel",
    "parsed": {
@@ -2044,13 +2044,13 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "in addition to its responsibility of defending against external aggression, the Jamaican Defense Force's (JDF) primary missions are border, cyber, internal, and maritime security; other missions include search and rescue, disaster response, humanitarian assistance, and peacekeeping; it has arrest authority and partners with the Jamaica Constabulary Force (JCF), particularly in support of combating crime and violence; both the JDF and JCF are under the Ministry of National Security, which directs policy for the security forces; the JDF participates in bilateral and multinational training exercises, including with the armed forces of Canada, the UK, the US, and other Caribbean nations\n\nwhile Jamaica had a militia force as early as the 1660s, the JDF was constituted in 1962 from the West India Regiment (WIR), a British colonial regiment which dates back to 1795 (2025)"
   }
  },
- "Transnational Issues": {
-  "Illicit drugs": {
-   "USG identification": {
+ "transnational_issues": {
+  "illicit_drugs": {
+   "usg_identification": {
     "text": "major illicit drug-producing and/or drug-transit country (2025)"
    }
   }

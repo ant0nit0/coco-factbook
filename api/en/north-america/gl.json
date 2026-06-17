@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Greenland, the world's largest island, is about 80% ice capped. The Inuit came to Greenland from North America in a series of migrations that stretched from 2500 BC to the11th century.  Vikings reached the island in the 10th century from Iceland; Danish colonization began in the 18th century, and Greenland became part of the Kingdom of Denmark in 1953. It joined the European Community (now the EU) with Denmark in 1973 but withdrew in 1985 over a dispute centered on stringent fishing quotas. Greenland remains a member of the EU's Overseas Countries and Territories Association. The Danish parliament granted Greenland home rule in 1979; the law went into effect the following year. Greenland voted in favor of self-government in 2008 and acquired greater responsibility for internal affairs when the Act on Greenland Self-Government was signed into law in 2009. The Kingdom of Denmark, however, continues to exercise control over several policy areas on behalf of Greenland, including foreign affairs, security, and financial policy, in consultation with Greenland's Self-Rule Government."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Northern North America, island between the Arctic Ocean and the North Atlantic Ocean, northeast of Canada"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "72 00 N, 40 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Arctic Region"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "2,166,086 sq km",
     "parsed": {
      "value": 2166086,
@@ -30,10 +30,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly more than three times the size of Texas"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -42,29 +42,29 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "44,087 km",
    "parsed": {
     "value": 44087,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "3 nm",
     "parsed": {
      "value": 3,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or agreed boundaries or median line",
     "parsed": {
      "value": 200,
      "unit": "nm or agreed boundaries or median line"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "200 nm or agreed boundaries or median line",
     "parsed": {
      "value": 200,
@@ -72,20 +72,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "arctic to subarctic; cool summers, cold winters"
   },
-  "Terrain": {
+  "terrain": {
    "text": "flat to gradually sloping icecap covers all but a narrow, mountainous, barren, rocky coast"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Gunnbjorn Fjeld 3,694 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "1,792 m",
     "parsed": {
      "value": 1792,
@@ -93,11 +93,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "coal, iron ore, lead, zinc, molybdenum, diamonds, gold, platinum, niobium, tantalite, uranium, fish, seals, whales, hydropower, possible oil and gas"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0.6% (2023 est.)",
     "parsed": {
      "value": 0.6,
@@ -105,13 +105,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0% (2022 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0.6% (2023 est.)"
    },
    "forest": {
@@ -131,21 +131,21 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "NA"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "settlement concentrated on the southwest shoreline, with limited settlements scattered along the remaining coast; interior is uninhabited"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "continuous permafrost over northern two-thirds of the island"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "dominates North Atlantic Ocean between North America and Europe; sparse population confined to small settlements along coast; close to one-quarter of the population lives in the capital, Nuuk; world's second largest ice sheet after that of Antarctica, covering an area of 1.71 million sq km (660,000 sq mi), or about 79% of the island, and containing 2.85 million cu km (684 thousand cu mi) of ice (almost 7% of the world's fresh water)"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "57,751 (2024 est.)",
     "parsed": {
@@ -166,7 +166,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Greenlander(s)"
    },
@@ -174,33 +174,33 @@
     "text": "Greenlandic"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Greenlandic 88.1%, Danish 7.1%, Filipino 1.6%, other Nordic peoples 0.9%, and other 2.3% (2024 est.)",
    "note": "note: data represent population by country of birth"
   },
-  "Languages": {
+  "languages": {
    "text": "Greenlandic, Danish, English",
    "note": "note: West Greenlandic or Kalaallisut is the official language; Tunumiisut (East Greenlandic) and Inuktun (Polar Inuit Greenlandic) are considered dialects of Kalaallisut and spoken by about 10% of Greenlanders"
   },
-  "Religions": {
+  "religions": {
    "text": "Evangelical Lutheran, traditional Inuit spiritual beliefs"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "20.4% (male 5,964/female 5,798)",
     "parsed": {
      "value": 20.4,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "67.1% (male 20,050/female 18,711)",
     "parsed": {
      "value": 67.1,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "12.5% (2024 est.) (male 3,829/female 3,399)",
     "parsed": {
      "value": 12.5,
@@ -209,29 +209,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "49 (2024 est.)",
     "parsed": {
      "value": 49,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "30.3 (2024 est.)",
     "parsed": {
      "value": 30.3,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "18.6 (2024 est.)",
     "parsed": {
      "value": 18.6,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "5.4 (2024 est.)",
     "parsed": {
      "value": 5.4,
@@ -239,7 +239,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "35.6 years (2025 est.)",
     "parsed": {
@@ -263,7 +263,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "-0.08% (2025 est.)",
    "parsed": {
     "value": -0.08,
@@ -271,7 +271,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "13.32 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 13.32,
@@ -279,7 +279,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "9.29 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 9.29,
@@ -287,7 +287,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-4.82 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -4.82,
@@ -295,11 +295,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "settlement concentrated on the southwest shoreline, with limited settlements scattered along the remaining coast; interior is uninhabited"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "87.9% of total population (2023)",
     "parsed": {
      "value": 87.9,
@@ -307,7 +307,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.41% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.41,
@@ -315,7 +315,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "18,000 NUUK (capital) (2018)",
    "parsed": {
     "value": 18000,
@@ -323,36 +323,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.07 male(s)/female",
     "parsed": {
      "value": 1.07,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "1.13 male(s)/female",
     "parsed": {
      "value": 1.13,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.07 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.07,
@@ -361,7 +361,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "8.3 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -385,8 +385,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "74.5 years (2024 est.)",
     "parsed": {
      "value": 74.5,
@@ -409,7 +409,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.87 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.87,
@@ -417,22 +417,22 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.91 (2025 est.)",
    "parsed": {
     "value": 0.91,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: total": {
+  "drinking_water_source": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.87 physicians/1,000 population (2016)",
    "parsed": {
     "value": 1.87,
@@ -440,21 +440,21 @@
     "year": 2016
    }
   },
-  "Sanitation facility access": {
-   "improved: total": {
+  "sanitation_facility_access": {
+   "improved_total": {
     "text": "total: 62.5% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 37.5% of population (2022 est.)"
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "38.8% (2022 est.)",
    "parsed": {
     "value": 38.8,
@@ -462,7 +462,7 @@
     "year": 2022
    }
   },
-  "Education expenditure": {
+  "education_expenditure": {
    "text": "10.2% of GDP (2019 est.)",
    "parsed": {
     "value": 10.2,
@@ -471,15 +471,15 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "changes in sea levels and other disruptions in the Arctic environment"
   },
-  "Climate": {
+  "climate": {
    "text": "arctic to subarctic; cool summers, cold winters"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0.6% (2023 est.)",
     "parsed": {
      "value": 0.6,
@@ -487,13 +487,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0% (2022 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0.6% (2023 est.)"
    },
    "forest": {
@@ -513,8 +513,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "87.9% of total population (2023)",
     "parsed": {
      "value": 87.9,
@@ -522,7 +522,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.41% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.41,
@@ -530,8 +530,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "527,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 527000,
@@ -539,7 +539,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "12 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 12,
@@ -547,7 +547,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "527,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 527000,
@@ -556,8 +556,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "50,000 tons (2024 est.)",
     "parsed": {
      "value": 50000,
@@ -567,51 +567,51 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Greenland"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "none"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Kalaallit Nunaat"
    },
    "etymology": {
     "text": "named by Norse navigator Erik THORVALDSSON (Erik the Red) in A.D. 985 to attract settlers to the island; the original Greenlandic name, Kalaallit Nunaat, means \"land of the people\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy (Parliament of Greenland or Inatsisartut)"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "part of the Kingdom of Denmark; self-governing overseas administrative division of Denmark since 1979"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Nuuk"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "64 11 N, 51 45 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-2 (3 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
-   "time zone note": {
+   "time_zone_note": {
     "text": "Greenland has three time zones"
    },
    "etymology": {
     "text": "nuuk is the Inuit word for \"cape;\" until 1979, the name was Godthab, from the Danish words meaning \"good hope\""
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "5 municipalities (kommuner, singular - kommune); Avannaata, Kujalleq, Qeqertalik, Qeqqata, Sermersooq",
    "note": "note: Northeast Greenland National Park (Kalaallit Nunaanni Nuna Eqqissisimatitaq) and the Pituffik Space Base (formerly known as Thule Air Base) in northwest Greenland are two unincorporated areas; the national park's 972,000 sq km -- about 46% of the island -- makes it the largest national park in the world and also the most northerly",
    "parsed": {
@@ -619,38 +619,38 @@
     "unit": "municipalities"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "Denmark's laws apply in some areas, and Greenland's law for the remainder"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1953 (Greenland established as a constituency in the Danish constitution), 1979 (Greenland Home Rule Act); latest 21 June 2009 (Greenland Self-Government Act)"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see Denmark"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King FREDERIK X of Denmark (since 14 January 2024), represented by High Commissioner Julie Praest WILCHE (since May 2022) (2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Jens-Frederik NIELSEN (since 28 March 2025)"
    },
    "cabinet": {
     "text": "Self-rule Government (Naalakkersuisut) elected by the Parliament (Inatsisartut)"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; high commissioner appointed by the monarch; premier indirectly elected by Parliament for a 4-year term"
    },
-   "election results": {
+   "election_results": {
     "text": "2025: Jens-Frederik NIELSEN (D) elected premier\n\n2021: Mute B. EGEDE elected premier; Parliament vote - Mute B. EGEDE (Inuit Ataqatigiit) unanimous\n\n2014: Kim KIELSEN elected premier; Parliament vote - Kim KIELSEN (S) 27.2%, Sara OLSVIG (IA) 25.5%, Randi Vestergaard EVALDSEN (D) 19.5%, other 27.8%",
     "parsed": {
      "value": 2025,
@@ -658,50 +658,50 @@
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Inatsisartut)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "31 (directly elected)",
     "parsed": {
      "value": 31
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4/6/2021",
     "parsed": {
      "value": 4,
      "unit": "/6/2021"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "IA (12); S (10); N (4); D (3); A (2)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "35%",
     "parsed": {
      "value": 35,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2025",
     "parsed": {
      "value": 2025
@@ -709,23 +709,23 @@
    },
    "note": "note: Greenland elects 2 members to the Danish Parliament to serve 4-year terms"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "High Court of Greenland (consists of the presiding professional judge and 2 lay assessors)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judges appointed by the monarch on the recommendation of the Judicial Appointments Council, a 6-member independent body of judges and lawyers; judges appointed for life with retirement at age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Greenland; 18 district or magistrates' courts"
    },
    "note": "note: appeals beyond the High Court of Greenland can be heard by the Supreme Court (in Copenhagen)"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Democrats Party (Demokraatit) or D \nFellowship Party (Atassut) or A \nForward Party (Siumut) or S \nInuit Community (Inuit Ataqatigiit) or IA \nSignpost Party (Naleraq) or N (formerly Partii Naleraq)"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Kenneth HØEGH, Head of Representation (since 1 August 2021)"
    },
    "chancery": {
@@ -738,16 +738,16 @@
    "telephone": {
     "text": "[1] (202) 234-4300"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 328-1470"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "washington@nanoq.gl\n\nAll Greenlandic Representations | GrÃ¸nlands ReprÃ¦sentation (grl-rep.dk); \nhttps://naalakkersuisut.gl/en/Naalakkersuisut/Groenlands-repraesentation-Washington"
    },
    "note": "note: Greenland also has offices in the Danish consulates in Chicago and New York"
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Consul Susan A. \"Suzi\" WILSON (since August 2025)"
    },
    "embassy": {
@@ -756,58 +756,58 @@
    "telephone": {
     "text": "(+299) 384100"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "USConsulateNuuk@state.gov\n\nHomepage - U.S. Embassy & Consulate in the Kingdom of Denmark (usembassy.gov)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "Arctic Council, ICC, NC, NIB, UPU"
   },
-  "Independence": {
+  "independence": {
    "text": "none (extensive self-rule as part of the Kingdom of Denmark)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "National Day, June 21",
    "note": "note: marks the summer solstice and the longest day of the year in the Northern Hemisphere"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two equal horizontal bands of white (top) and red, with a large disk set slightly to the left; the top half of the disk is red, and the bottom is white\n\nmeaning: the design represents the sun reflecting off a field of ice; the colors are the same as the Danish flag and symbolize Greenland's links to the Kingdom of Denmark"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "polar bear"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Nuna asiilasooq\" (The Land of Great Length)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
     "text": "adopted 1979, when home rule was granted; the Greenlandic government recognizes this local Kalaallit song as a secondary anthem"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "3 (2 cultural, 1 natural); note - excerpted from the Denmark entry",
     "parsed": {
      "value": 3
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Ilulissat Icefjord (n); Kujataa, Norse, and Inuit Farming (c); Aasivissuit–Nipisat, Inuit Hunting Ground (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, self-governing Danish territorial economy; non-EU member but preferential market access; dependent on Danish financial support; exports led by fishing industry; growing tourism and interest in untapped mineral deposits; relies on hydropower for fuel"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2023": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$4.04 billion (2023 est.)",
     "parsed": {
      "value": 4040000000,
@@ -815,7 +815,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$4.005 billion (2022 est.)",
     "parsed": {
      "value": 4005000000,
@@ -823,7 +823,7 @@
      "year": 2022
     }
    },
-   "Real GDP (purchasing power parity) 2021": {
+   "real_gdp_purchasing_power_parity_2021": {
     "text": "$3.926 billion (2021 est.)",
     "parsed": {
      "value": 3926000000,
@@ -833,8 +833,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2023": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
     "text": "0.9% (2023 est.)",
     "parsed": {
      "value": 0.9,
@@ -842,7 +842,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "2% (2022 est.)",
     "parsed": {
      "value": 2,
@@ -850,7 +850,7 @@
      "year": 2022
     }
    },
-   "Real GDP growth rate 2021": {
+   "real_gdp_growth_rate_2021": {
     "text": "1.6% (2021 est.)",
     "parsed": {
      "value": 1.6,
@@ -860,8 +860,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2023": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2023": {
     "text": "$71,000 (2023 est.)",
     "parsed": {
      "value": 71000,
@@ -869,7 +869,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$70,700 (2022 est.)",
     "parsed": {
      "value": 70700,
@@ -877,7 +877,7 @@
      "year": 2022
     }
    },
-   "Real GDP per capita 2021": {
+   "real_gdp_per_capita_2021": {
     "text": "$69,300 (2021 est.)",
     "parsed": {
      "value": 69300,
@@ -887,7 +887,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$3.327 billion (2023 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -896,8 +896,8 @@
     "year": 2023
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "1.2% (2022 est.)",
     "parsed": {
      "value": 1.2,
@@ -905,7 +905,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "0% (2021 est.)",
     "parsed": {
      "value": 0,
@@ -913,7 +913,7 @@
      "year": 2021
     }
    },
-   "Inflation rate (consumer prices) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "2.1% (2020 est.)",
     "parsed": {
      "value": 2.1,
@@ -923,7 +923,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "16.6% (2023 est.)",
     "parsed": {
@@ -950,8 +950,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "32.6% (2023 est.)",
     "parsed": {
      "value": 32.6,
@@ -959,7 +959,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "41.7% (2023 est.)",
     "parsed": {
      "value": 41.7,
@@ -967,7 +967,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "34.7% (2023 est.)",
     "parsed": {
      "value": 34.7,
@@ -975,7 +975,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "1.3% (2023 est.)",
     "parsed": {
      "value": 1.3,
@@ -983,7 +983,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "40.8% (2023 est.)",
     "parsed": {
      "value": 40.8,
@@ -991,7 +991,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-51.1% (2023 est.)",
     "parsed": {
      "value": -51.1,
@@ -1001,13 +1001,13 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "sheep, cattle, reindeer, fish, shellfish"
   },
-  "Industries": {
+  "industries": {
    "text": "fish processing (mainly shrimp and Greenland halibut), anorthosite and ruby mining, handicrafts, hides and skins, small shipyards"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-1.3% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1016,7 +1016,7 @@
     "year": 2023
    }
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$1.719 billion (2016 est.)",
     "parsed": {
@@ -1034,8 +1034,8 @@
     }
    }
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$1.357 billion (2023 est.)",
     "parsed": {
      "value": 1357000000,
@@ -1043,7 +1043,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$1.286 billion (2022 est.)",
     "parsed": {
      "value": 1286000000,
@@ -1051,7 +1051,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$1.122 billion (2021 est.)",
     "parsed": {
      "value": 1122000000,
@@ -1061,16 +1061,16 @@
    },
    "note": "note: GDP expenditure basis - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Denmark 50%, China 23%, UK 5%, Japan 5%, Germany 3% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "fish, shellfish, processed crustaceans, ships, precious stones (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$1.7 billion (2023 est.)",
     "parsed": {
      "value": 1700000000,
@@ -1078,7 +1078,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$1.657 billion (2022 est.)",
     "parsed": {
      "value": 1657000000,
@@ -1086,7 +1086,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$1.635 billion (2021 est.)",
     "parsed": {
      "value": 1635000000,
@@ -1096,47 +1096,47 @@
    },
    "note": "note: GDP expenditure basis - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Denmark 58%, Sweden 19%, Spain 8%, Iceland 7%, Canada 2% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, ships, garments, plastic products, furniture (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Danish kroner (DKK) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "6.894 (2024 est.)",
     "parsed": {
      "value": 6.894,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "6.89 (2023 est.)",
     "parsed": {
      "value": 6.89,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "7.076 (2022 est.)",
     "parsed": {
      "value": 7.076,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "6.287 (2021 est.)",
     "parsed": {
      "value": 6.287,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "6.542 (2020 est.)",
     "parsed": {
      "value": 6.542,
@@ -1145,9 +1145,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1156,8 +1156,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "190,000 kW (2023 est.)",
     "parsed": {
      "value": 190000,
@@ -1173,7 +1173,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "10 million kWh (2023 est.)",
     "parsed": {
      "value": 10000000,
@@ -1182,8 +1182,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "13.6% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 13.6,
@@ -1207,7 +1207,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.5% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.5,
@@ -1216,7 +1216,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "imports": {
     "text": "5 metric tons (2023 est.)",
     "parsed": {
@@ -1225,7 +1225,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "383 million metric tons (2023 est.)",
     "parsed": {
      "value": 383000000,
@@ -1234,8 +1234,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "4,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 4000,
@@ -1245,16 +1245,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "6,000 (2020 est.)",
     "parsed": {
      "value": 6000,
      "year": 2020
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "9 (2022 est.)",
     "parsed": {
      "value": 9,
@@ -1262,15 +1262,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "67,000 (2021 est.)",
     "parsed": {
      "value": 67000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "118 (2021 est.)",
     "parsed": {
      "value": 118,
@@ -1278,14 +1278,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "Greenland Broadcasting Company provides public radio and TV, with a broadcast station and a series of repeaters; a few private local TV and radio stations; Danish public radio rebroadcasts are available (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".gl"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "70% (2017 est.)",
     "parsed": {
      "value": 70,
@@ -1294,7 +1294,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "18,000 (2022 est.)",
     "parsed": {
@@ -1302,7 +1302,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "32 (2022 est.)",
     "parsed": {
      "value": 32,
@@ -1311,25 +1311,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "OY-H"
   },
-  "Airports": {
+  "airports": {
    "text": "25 (2025)",
    "parsed": {
     "value": 25,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "54 (2025)",
    "parsed": {
     "value": 54,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "10 (2023)",
     "parsed": {
@@ -1337,12 +1337,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "other 10"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "23 (2024)",
     "parsed": {
      "value": 23,
@@ -1367,36 +1367,36 @@
      "value": 7
     }
    },
-   "very small": {
+   "very_small": {
     "text": "10",
     "parsed": {
      "value": 10
     }
    },
-   "size unknown": {
+   "size_unknown": {
     "text": "6",
     "parsed": {
      "value": 6
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "5",
     "parsed": {
      "value": 5
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Aasiaat, Illulissat (Jakobshavn), Kusanartoq, Nuuk, Paamuit (Frederikshab), Qeqertarsuaq, Sisimiut"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "no regular military forces"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Danish military’s Joint Arctic Command in Nuuk is responsible for coordinating Denmark's defense of Greenland\n\nthe US Space Force maintains a base on Greenland’s northwest coast, about 750 miles from the North Pole"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

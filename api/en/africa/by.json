@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Established in the 1600s, the Burundi Kingdom has had borders similar to those of modern Burundi since the 1800s. Burundi’s two major ethnic groups, the majority Hutu and minority Tutsi, share a common language and culture and largely lived in peaceful cohabitation under Tutsi monarchs in pre-colonial Burundi. Regional, class, and clan distinctions contributed to social status in the Burundi Kingdom, yielding a complex class structure. German colonial rule in the late 19th and early 20th centuries and Belgian rule after World War I preserved Burundi’s monarchy. Seeking to simplify administration, Belgian colonial officials reduced the number of chiefdoms and eliminated most Hutu chiefs from positions of power. In 1961, the Burundian Tutsi king’s oldest son, Louis RWAGASORE, was murdered by a competing political faction shortly before he was set to become prime minister, triggering increased political competition that contributed to later instability. \n\nBurundi gained its independence from Belgium in 1962 as the Kingdom of Burundi. Revolution in neighboring Rwanda stoked ethnic polarization as the Tutsi increasingly feared violence and loss of political power. A failed Hutu-led coup in 1965 triggered a purge of Hutu officials and set the stage for Tutsi officers to overthrow the monarchy in 1966 and establish a Tutsi-dominated republic. A Hutu rebellion in 1972 resulted in the deaths of several thousand Tutsi civilians and sparked brutal Tutsi-led military reprisals against Hutu civilians which ultimately killed 100,000-200,000 people. International pressure led to a new constitution in 1992 and democratic elections in 1993. Tutsi military officers feared Hutu domination and assassinated Burundi's first democratically elected president, Hutu Melchior NDADAYE, in 1993 after only 100 days in office, sparking a civil war. In 1994, his successor, Cyprien NTARYAMIRA, died when the Rwandan president’s plane he was traveling on was shot down, which triggered the Rwandan genocide and further entrenched ethnic conflict in Burundi. The internationally brokered Arusha Agreement, signed in 2000, and subsequent cease-fire agreements with armed movements ended the 1993-2005 civil war. Burundi’s second democratic elections were held in 2005, resulting in the election of Pierre NKURUNZIZA as president. He was reelected in 2010 and again in 2015 after a controversial court decision allowed him to circumvent a term limit. President Evariste NDAYISHIMIYE -- from NKURUNZIZA’s ruling party -- was elected in 2020."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Central Africa, east of the Democratic Republic of the Congo, west of Tanzania"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "3 30 S, 30 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "27,830 sq km",
     "parsed": {
      "value": 27830,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than Maryland"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "1,140 km",
     "parsed": {
@@ -48,34 +48,34 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Democratic Republic of the Congo 236 km; Rwanda 315 km; Tanzania 589 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "equatorial; high plateau with considerable altitude variation (772 m to 2,670 m above sea level); average annual temperature varies with altitude from 23 to 17 degrees Celsius but is generally moderate; average annual rainfall is about 150 cm with two wet seasons (February to May and September to November) and two dry seasons (June to August and December to January)"
   },
-  "Terrain": {
+  "terrain": {
    "text": "hilly and mountainous, dropping to a plateau in east, some plains"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "unnamed elevation on Mukike Range 2,685 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Lake Tanganyika 772 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "1,504 m",
     "parsed": {
      "value": 1504,
@@ -83,11 +83,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "nickel, uranium, rare earth oxides, peat, cobalt, copper, platinum, vanadium, arable land, hydropower, niobium, tantalum, gold, tin, tungsten, kaolin, limestone"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "83.9% (2023 est.)",
     "parsed": {
      "value": 83.9,
@@ -95,13 +95,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 51.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 13.6% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 18.8% (2023 est.)"
    },
    "forest": {
@@ -121,7 +121,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "230 sq km (2012)",
    "parsed": {
     "value": 230,
@@ -129,28 +129,28 @@
     "year": 2012
    }
   },
-  "Major lakes (area sq km)": {
-   "fresh water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
     "text": "Lake Tanganyika (shared with Democratic Republic of Congo, Tanzania, and Zambia) - 32,000 sq km"
    }
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Congo (3,730,881 sq km), (Mediterranean Sea) Nile (3,254,853 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "one of Africa's most densely populated countries; concentrations tend to be in the north and along the northern shore of Lake Tanganyika in the west; most people live on farms near areas of fertile volcanic soil, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "flooding; landslides; drought"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "landlocked; straddles crest of the Nile-Congo watershed; the Kagera, which drains into Lake Victoria, is the most remote headstream of the White Nile"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "13,590,102 (2024 est.)",
     "parsed": {
@@ -171,7 +171,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Burundian(s)"
    },
@@ -179,37 +179,37 @@
     "text": "Burundian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Hutu, Tutsi, Twa, South Asian"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Kirundi (official), French (official), English (official, least spoken), Swahili (2008 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Igitabo Mpuzamakungu c'ibimenyetso bifatika, isoko ntabanduka ku nkuru z'urufatiro. (Kirundi)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note: data represent languages read and written by people 10 years of age or older; spoken Kirundi is nearly universal"
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 93.9% (Roman Catholic 58.6%, Protestant 35.3% [includes Adventist 2.7% and other Protestant religions 32.6%]), Muslim 3.4%, other 1.3%, none 1.3% (2016-17 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "42.3% (male 2,895,275/female 2,848,286)",
     "parsed": {
      "value": 42.3,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "54.4% (male 3,662,688/female 3,727,022)",
     "parsed": {
      "value": 54.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "3.4% (2024 est.) (male 197,493/female 259,338)",
     "parsed": {
      "value": 3.4,
@@ -218,29 +218,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "83.9 (2024 est.)",
     "parsed": {
      "value": 83.9,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "77.7 (2024 est.)",
     "parsed": {
      "value": 77.7,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "6.2 (2024 est.)",
     "parsed": {
      "value": 6.2,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "16.2 (2024 est.)",
     "parsed": {
      "value": 16.2,
@@ -248,7 +248,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "17.6 years (2025 est.)",
     "parsed": {
@@ -272,7 +272,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "2.96% (2025 est.)",
    "parsed": {
     "value": 2.96,
@@ -280,7 +280,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "35.91 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 35.91,
@@ -288,7 +288,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "5.51 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 5.51,
@@ -296,7 +296,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.81 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.81,
@@ -304,11 +304,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "one of Africa's most densely populated countries; concentrations tend to be in the north and along the northern shore of Lake Tanganyika in the west; most people live on farms near areas of fertile volcanic soil, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "14.8% of total population (2023)",
     "parsed": {
      "value": 14.8,
@@ -316,7 +316,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "5.43% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 5.43,
@@ -324,7 +324,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "1.207 million BUJUMBURA (capital) (2023)",
    "parsed": {
     "value": 1207000,
@@ -332,36 +332,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.98 male(s)/female",
     "parsed": {
      "value": 0.98,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.76 male(s)/female",
     "parsed": {
      "value": 0.76,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.99 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.99,
@@ -370,7 +370,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "21.5 years (2016/17 est.)",
    "note": "note: data represents median age at first birth among women 25-49",
    "parsed": {
@@ -379,7 +379,7 @@
     "year": 2016
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "392 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 392,
@@ -387,7 +387,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "35.3 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -411,8 +411,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "68.1 years (2024 est.)",
     "parsed": {
      "value": 68.1,
@@ -435,7 +435,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "4.94 children born/woman (2025 est.)",
    "parsed": {
     "value": 4.94,
@@ -443,35 +443,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "2.43 (2025 est.)",
    "parsed": {
     "value": 2.43,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 90.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 57.7% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 62.4% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 9.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 42.3% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 37.6% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "9.1% of GDP (2021)",
     "parsed": {
      "value": 9.1,
@@ -479,7 +479,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "4.7% of national budget (2022 est.)",
     "parsed": {
      "value": 4.7,
@@ -488,7 +488,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.08 physicians/1,000 population (2022)",
    "parsed": {
     "value": 0.08,
@@ -496,27 +496,27 @@
     "year": 2022
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 87.4% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 53.7% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 58.6% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 12.6% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 46.3% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 41.4% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "5.4% (2016)",
    "parsed": {
     "value": 5.4,
@@ -524,7 +524,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "4.07 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -557,7 +557,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "2.23 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 2.23,
@@ -566,7 +566,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "9.1% (2025 est.)",
     "parsed": {
@@ -592,7 +592,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "28.3% (2024 est.)",
    "parsed": {
     "value": 28.3,
@@ -600,7 +600,7 @@
     "year": 2024
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "58.2% (2017 est.)",
    "parsed": {
     "value": 58.2,
@@ -608,8 +608,8 @@
     "year": 2017
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "2.8% (2017)",
     "parsed": {
      "value": 2.8,
@@ -617,7 +617,7 @@
      "year": 2017
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "19% (2017)",
     "parsed": {
      "value": 19,
@@ -625,7 +625,7 @@
      "year": 2017
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "1.4% (2017)",
     "parsed": {
      "value": 1.4,
@@ -634,8 +634,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.9% of GDP (2021 est.)",
     "parsed": {
      "value": 4.9,
@@ -643,7 +643,7 @@
      "year": 2021
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "14.4% national budget (2025 est.)",
     "parsed": {
      "value": 14.4,
@@ -652,8 +652,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "71.4% (2020 est.)",
     "parsed": {
      "value": 71.4,
@@ -678,7 +678,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "10 years (2018 est.)",
     "parsed": {
@@ -705,23 +705,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "soil erosion from overgrazing and agricultural expansion; deforestation; wildlife habitat loss"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Ozone Layer Protection, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Law of the Sea, Nuclear Test Ban"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "equatorial; high plateau with considerable altitude variation (772 m to 2,670 m above sea level); average annual temperature varies with altitude from 23 to 17 degrees Celsius but is generally moderate; average annual rainfall is about 150 cm with two wet seasons (February to May and September to November) and two dry seasons (June to August and December to January)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "83.9% (2023 est.)",
     "parsed": {
      "value": 83.9,
@@ -729,13 +729,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 51.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 13.6% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 18.8% (2023 est.)"
    },
    "forest": {
@@ -755,8 +755,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "14.8% of total population (2023)",
     "parsed": {
      "value": 14.8,
@@ -764,7 +764,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "5.43% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 5.43,
@@ -772,8 +772,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "838,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 838000,
@@ -781,7 +781,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "32,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 32000,
@@ -789,7 +789,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "806,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 806000,
@@ -798,7 +798,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "26.3 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 26.3,
@@ -806,8 +806,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "1.872 million tons (2024 est.)",
     "parsed": {
      "value": 1872000,
@@ -815,7 +815,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "7.1% (2022 est.)",
     "parsed": {
      "value": 7.1,
@@ -824,7 +824,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "43.1 million cubic meters (2022 est.)",
     "parsed": {
@@ -850,7 +850,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "12.536 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 12536000000,
@@ -859,18 +859,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Burundi"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Burundi"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "République du Burundi (French)/ Republika y'u Burundi (Kirundi)"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Burundi"
    },
    "former": {
@@ -880,17 +880,17 @@
     "text": "name dates from 1966 and is derived from the name of the local Bantu people, the Rundi or Barundi; ba- is the prefix for the people, and bu- is the prefix for the country; the former name, Urundi, is the Swahili version"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Gitega (political capital), Bujumbura (commercial capital)"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "3 25 S, 29 55 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+2 (7 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
@@ -898,38 +898,38 @@
    },
    "note": "note: in January 2019, the Burundian parliament voted to make Gitega the political capital of the country while Bujumbura would remain its economic capital; as of 2023, the government's move to Gitega remains incomplete"
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "5 provinces: Buhumuza, Bujumbura, Burunga, Butanyerera, Gitega",
    "parsed": {
     "value": 5,
     "unit": "provinces: Buhumuza"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed legal system of Belgian civil law and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous, ratified by referendum 28 February 2005"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the president of the republic after consultation with the government or by absolute majority support of the membership in both houses of Parliament; passage requires at least two-thirds majority vote by the Senate membership and at least four-fifths majority vote by the National Assembly; the president can opt to submit amendment bills to a referendum; constitutional articles including those on national unity, the secularity of Burundi, its democratic form of government, and its sovereignty cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; withdrew from ICCt in October 2017"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "the father must be a citizen of Burundi"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "10 years",
     "parsed": {
      "value": 10,
@@ -937,150 +937,150 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Evariste NDAYISHIMIYE (since 18 June 2020)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Nestor NTAHONTUYE (since 5 August 2025)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 7-year term (eligible for a second term); vice presidents nominated by the president, endorsed by Parliament"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "20 May 2020"
    },
-   "election results": {
+   "election_results": {
     "text": "2020: Evariste NDAYISHIMIYE elected president; percent of vote - Evariste NDAYISHIMIYE (CNDD-FDD) 71.5%, Agathon RWASA (CNL) 25.2%, Gaston SINDIMWO (UPRONA) 1.7%, other 1.6%\n\n2015: Pierre NKURUNZIZA reelected president; percent of vote - Pierre NKURUNZIZA (CNDD-FDD) 69.4%, Agathon RWASA (Hope of Burundians - Amizerio y'ABARUNDI) 19%, other 11.6%",
     "parsed": {
      "value": 2020
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "May 2027"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Parlement)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "National Assembly (Inama Nshingamateka)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "111 (all directly elected)",
     "parsed": {
      "value": 111
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "6/5/2025",
     "parsed": {
      "value": 6,
      "unit": "/5/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "National Council for the Defense of Democracy - Front for the Defense of Democracy (CNDD-FDD) (108); Other (3)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "39.6%",
     "parsed": {
      "value": 39.6,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "June 2030"
    },
    "note": "note: 60% of seats in the National Assembly are allocated to Hutus and 40% to Tutsis; 3 seats are reserved for Twas; 30% of total seats are reserved for women"
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate (Inama Nkenguzamateka)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "13 (all indirectly elected)",
     "parsed": {
      "value": 13
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "7/23/2025",
     "parsed": {
      "value": 7,
      "unit": "/23/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "National Council for the Defense of Democracy - Front for the Defense of Democracy (CNDD-FDD) (10)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "46.2%",
     "parsed": {
      "value": 46.2,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "July 2030"
    },
    "note": "note: 3 seats in the Senate are reserved for Twas, and 30% of all votes are reserved for women"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of 9 judges and organized into judicial, administrative, and cassation chambers); Constitutional Court (consists of 7 members)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court judges nominated by the Judicial Service Commission, a 15-member body of judicial and legal profession officials), appointed by the president and confirmed by the Senate; judge tenure NA; Constitutional Court judges appointed by the president and confirmed by the Senate and serve 6-year nonrenewable terms"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Courts of Appeal; County Courts; Courts of Residence; Martial Court; Commercial Court"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Council for Democracy and the Sustainable Development of Burundi or CODEBU \nFront for Democracy in Burundi-Sahwanya or FRODEBU-Sahwanya \nNational Council for the Defense of Democracy - Front for the Defense of Democracy or CNDD-FDD \nNational Congress for Liberty or CNL \nNational Liberation Forces or FNL \nUnion for National Progress (Union pour le Progress Nationale) or UPRONA"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Jean Bosco BAREGE (since 27 February 2024)"
    },
    "chancery": {
@@ -1093,21 +1093,21 @@
    "telephone": {
     "text": "[1] (202) 342-2574"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 342-2578"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "burundiembusadc@gmail.com\n\nBurundi Embassy Washington D.C. (burundiembassy-usa.com)"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Lisa PETERSON (since 27 June 2024)"
    },
    "embassy": {
     "text": "No 50 Avenue Des Etats-Unis, 110-01-02, Bujumbura"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2100 Bujumbura Place, Washington DC  20521-2100",
     "parsed": {
      "value": 2100,
@@ -1117,36 +1117,36 @@
    "telephone": {
     "text": "[257] 22-207-000"
    },
-   "FAX": {
+   "fax": {
     "text": "[257] 22-222-926"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "BujumburaC@state.gov\n\nhttps://bi.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, ATMIS, AU, CEMAC, CEPGL, CICA, COMESA, EAC, FAO, G-77, IBRD, ICAO, ICGLR, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, Interpol, IOC, IOM, IPU, ISO (correspondent), ITU, ITUC (NGOs), MIGA, NAM, OIF, OPCW, UN, UNCTAD, UNESCO, UNHRC, UNIDO, UNISFA, UNMISS, UNWTO, UPU, WCO, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "1 July 1962 (from UN trusteeship under Belgian administration)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 1 July (1962)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: divided by a white diagonal cross into red triangles (top and bottom) and green triangles (on each side) with a white disk at the center bearing three six-pointed red stars outlined in green and arranged in a triangular design\n\nmeaning: green stands for hope and optimism, white for purity and peace, and red for the blood shed in the struggle for independence; the three stars represent the major ethnic groups (Hutu, Twa, Tutsi), as well as unity, work, and progress"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "lion"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white, green"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Burundi Bwacu\" (Our Beloved Burundi)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Jean-Baptiste NTAHOKAJA/Marc BARENGAYABO"
    },
    "history": {
@@ -1154,12 +1154,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "highly agrarian, low-income Sub-Saharan economy; declining foreign assistance; increasing fiscal insolvencies; dense and still growing population; COVID-19 weakened economic recovery and flipped two years of deflation"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$11.739 billion (2024 est.)",
     "parsed": {
      "value": 11739000000,
@@ -1167,7 +1167,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$11.343 billion (2023 est.)",
     "parsed": {
      "value": 11343000000,
@@ -1175,7 +1175,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$11.048 billion (2022 est.)",
     "parsed": {
      "value": 11048000000,
@@ -1185,8 +1185,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "3.5% (2024 est.)",
     "parsed": {
      "value": 3.5,
@@ -1194,7 +1194,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "2.7% (2023 est.)",
     "parsed": {
      "value": 2.7,
@@ -1202,7 +1202,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "1.8% (2022 est.)",
     "parsed": {
      "value": 1.8,
@@ -1212,8 +1212,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$800 (2024 est.)",
     "parsed": {
      "value": 800,
@@ -1221,7 +1221,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$800 (2023 est.)",
     "parsed": {
      "value": 800,
@@ -1229,7 +1229,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$800 (2022 est.)",
     "parsed": {
      "value": 800,
@@ -1239,7 +1239,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$2.162 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1248,8 +1248,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "20.2% (2024 est.)",
     "parsed": {
      "value": 20.2,
@@ -1257,7 +1257,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "26.9% (2023 est.)",
     "parsed": {
      "value": 26.9,
@@ -1265,7 +1265,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "18.8% (2022 est.)",
     "parsed": {
      "value": 18.8,
@@ -1275,7 +1275,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "25.3% (2023 est.)",
     "parsed": {
@@ -1302,8 +1302,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "75.9% (2023 est.)",
     "parsed": {
      "value": 75.9,
@@ -1311,7 +1311,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "30.7% (2023 est.)",
     "parsed": {
      "value": 30.7,
@@ -1319,7 +1319,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "13.1% (2023 est.)",
     "parsed": {
      "value": 13.1,
@@ -1327,7 +1327,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2023 est.)",
     "parsed": {
      "value": 0,
@@ -1335,7 +1335,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "5.3% (2023 est.)",
     "parsed": {
      "value": 5.3,
@@ -1343,7 +1343,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-24.4% (2023 est.)",
     "parsed": {
      "value": -24.4,
@@ -1353,14 +1353,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "cassava, bananas, sweet potatoes, beans, maize, vegetables, potatoes, rice, sugarcane, fruits (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "light consumer goods (sugar, shoes, soap, beer); cement, assembly of imported components; public works construction; food processing (fruits)"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-0.2% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1369,7 +1369,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "6.107 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1377,8 +1377,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "1% (2024 est.)",
     "parsed": {
      "value": 1,
@@ -1386,7 +1386,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "1% (2023 est.)",
     "parsed": {
      "value": 1,
@@ -1394,7 +1394,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "1% (2022 est.)",
     "parsed": {
      "value": 1,
@@ -1404,7 +1404,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "1.6% (2024 est.)",
     "parsed": {
@@ -1431,7 +1431,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "51% (2020 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1440,8 +1440,8 @@
     "year": 2020
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2020": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2020": {
     "text": "37.5 (2020 est.)",
     "parsed": {
      "value": 37.5,
@@ -1450,8 +1450,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.9% (2020 est.)",
     "parsed": {
      "value": 2.9,
@@ -1459,7 +1459,7 @@
      "year": 2020
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "29.9% (2020 est.)",
     "parsed": {
      "value": 29.9,
@@ -1469,8 +1469,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "7.5% of GDP (2023 est.)",
     "parsed": {
      "value": 7.5,
@@ -1478,7 +1478,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "4.9% of GDP (2022 est.)",
     "parsed": {
      "value": 4.9,
@@ -1486,7 +1486,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "6.1% of GDP (2021 est.)",
     "parsed": {
      "value": 6.1,
@@ -1496,7 +1496,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$713.694 million (2021 est.)",
     "parsed": {
@@ -1515,8 +1515,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "48.4% of GDP (2016 est.)",
     "parsed": {
      "value": 48.4,
@@ -1525,7 +1525,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "15.6% (of GDP) (2021 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1534,20 +1534,20 @@
     "year": 2021
    }
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "-$625.597 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$621.969 million (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$393.88 million (2021 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$378.229 million (2023 est.)",
     "parsed": {
      "value": 378229000,
@@ -1555,7 +1555,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$333.637 million (2022 est.)",
     "parsed": {
      "value": 333637000,
@@ -1563,7 +1563,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$302.752 million (2021 est.)",
     "parsed": {
      "value": 302752000,
@@ -1573,16 +1573,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "UAE 59%, Uganda 8%, China 5%, Germany 5%, USA 3% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "gold, coffee, tea, tin ores, iron bars (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$1.433 billion (2023 est.)",
     "parsed": {
      "value": 1433000000,
@@ -1590,7 +1590,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$1.42 billion (2022 est.)",
     "parsed": {
      "value": 1420000000,
@@ -1598,7 +1598,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$1.166 billion (2021 est.)",
     "parsed": {
      "value": 1166000000,
@@ -1608,16 +1608,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Tanzania 26%, China 15%, Uganda 10%, Kenya 10%, India 6% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "fertilizers, cement, packaged medicine, plastic products, cars (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2023": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$90.35 million (2023 est.)",
     "parsed": {
      "value": 90350000,
@@ -1625,7 +1625,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$158.53 million (2022 est.)",
     "parsed": {
      "value": 158530000,
@@ -1633,7 +1633,7 @@
      "year": 2022
     }
    },
-   "Reserves of foreign exchange and gold 2021": {
+   "reserves_of_foreign_exchange_and_gold_2021": {
     "text": "$266.164 million (2021 est.)",
     "parsed": {
      "value": 266164000,
@@ -1643,8 +1643,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$805.174 million (2023 est.)",
     "parsed": {
      "value": 805174000,
@@ -1654,39 +1654,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Burundi francs (BIF) per US dollar -"
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "2,574.052 (2023 est.)",
     "parsed": {
      "value": 2574.052,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "2,034.307 (2022 est.)",
     "parsed": {
      "value": 2034.307,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "1,975.951 (2021 est.)",
     "parsed": {
      "value": 1975.951,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "1,915.046 (2020 est.)",
     "parsed": {
      "value": 1915.046,
      "year": 2020
     }
    },
-   "Exchange rates 2019": {
+   "exchange_rates_2019": {
     "text": "1,845.623 (2019 est.)",
     "parsed": {
      "value": 1845.623,
@@ -1695,9 +1695,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "10.3% (2022 est.)",
     "parsed": {
      "value": 10.3,
@@ -1705,14 +1705,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "64%",
     "parsed": {
      "value": 64,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "1.7%",
     "parsed": {
      "value": 1.7,
@@ -1720,8 +1720,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "131,000 kW (2023 est.)",
     "parsed": {
      "value": 131000,
@@ -1745,7 +1745,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "39.994 million kWh (2023 est.)",
     "parsed": {
      "value": 39994000,
@@ -1754,8 +1754,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "31.2% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 31.2,
@@ -1779,7 +1779,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "1.6% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 1.6,
@@ -1788,7 +1788,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "1,000 metric tons (2023 est.)",
     "parsed": {
@@ -1806,8 +1806,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "6,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 6000,
@@ -1816,8 +1816,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "946,000 Btu/person (2023 est.)",
     "parsed": {
      "value": 946000,
@@ -1827,28 +1827,28 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "14,000 (2023 est.)",
     "parsed": {
      "value": 14000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2023 est.) less than 1"
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "8,646,690 (2023 est.)",
     "parsed": {
      "value": 8646690,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "63 (2023 est.)",
     "parsed": {
      "value": 63,
@@ -1856,14 +1856,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-controlled Radio Television Nationale de Burundi (RTNB) operates a TV station and a national radio network; 3 private TV stations and about 10 privately owned radio stations; transmissions of several international broadcasters are available in Bujumbura (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".bi"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "11% (2023 est.)",
     "parsed": {
      "value": 11,
@@ -1872,7 +1872,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "3,000 (2023 est.)",
     "parsed": {
@@ -1880,20 +1880,20 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2023 est.) less than 1"
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "9U",
    "parsed": {
     "value": 9,
     "unit": "U"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "6 (2025)",
    "parsed": {
     "value": 6,
@@ -1901,13 +1901,13 @@
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Burundi National Defense Force (BNDF; Force de Defense Nationale du Burundi, FDNB): Land Force (Army), Naval Force, Air Force, Specialized Units\n\nMinistry of Interior, Community Development, and Public Security: Burundi National Police (Police Nationale du Burundi, PNB) (2024)",
    "note": "note: the Naval Force is responsible for monitoring Burundi’s 175-km shoreline on Lake Tanganyika; the Specialized Units include a special security brigade for the protection of institutions (aka BSPI), commandos, special forces, and military police"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "3.5% of GDP (2024 est.)",
     "parsed": {
      "value": 3.5,
@@ -1915,7 +1915,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "3% of GDP (2023 est.)",
     "parsed": {
      "value": 3,
@@ -1923,7 +1923,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "2.6% of GDP (2022 est.)",
     "parsed": {
      "value": 2.6,
@@ -1931,7 +1931,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "2% of GDP (2021 est.)",
     "parsed": {
      "value": 2,
@@ -1939,7 +1939,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "2.1% of GDP (2020 est.)",
     "parsed": {
      "value": 2.1,
@@ -1948,20 +1948,20 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "limited available information; estimated 25-30,000 active-duty Defense Force troops (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military has a mix of mostly older armaments typically of French, Russian, and Soviet origin, and a smaller selection of more modern equipment from such countries as China, Egypt, South Africa, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 years of age for voluntary military service for men and women (2025)",
    "parsed": {
     "value": 18,
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "770 Central African Republic (MINUSCA); up to 10,000 Democratic Republic of the Congo (2025)",
    "parsed": {
     "value": 770,
@@ -1969,12 +1969,12 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the National Defense Force (FDNB) is responsible for defending Burundi’s territorial integrity and protecting its sovereignty; it has an internal security role, including maintaining and restoring public order if required; the FDNB also participates in providing humanitarian/disaster assistance, countering terrorism, narcotics trafficking, piracy, and illegal arms trade, and protecting the country’s environment; the FDNB conducts limited training with foreign partners such as Russia and participates in regional peacekeeping missions, most recently in the Central African Republic, the Democratic Republic of the Congo (DRC), and Somalia; in recent years the FDNB has conducted operations against anti-government rebel groups based in the neighboring DRC that have carried out sporadic attacks in Burundi, such as the such as National Forces of Liberation (FNL), the Resistance for the Rule of Law-Tabara (aka RED Tabara), and Popular Forces of Burundi (FPB or FOREBU); Burundi has accused Rwanda of supporting the RED-Tabara\n\nthe Arusha Accords that ended the 1993-2005 civil war created a unified military by balancing the predominantly Tutsi ex-Burundi Armed Forces (ex-FAB) and the largely Hutu dominated armed movements and requiring the military to have a 50/50 ethnic mix of Tutsis and Hutus (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "91,164 (2024 est.)",
     "parsed": {
@@ -1982,14 +1982,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "92,174 (2024 est.)",
     "parsed": {
      "value": 92174,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "791 (2024 est.)",
     "parsed": {
      "value": 791,

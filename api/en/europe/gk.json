@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Guernsey and the other Channel Islands represent the last remnants of the medieval Duchy of Normandy, which held sway in both France and England. The islands were the only British soil that Germany occupied in World War II. The Bailiwick of Guernsey consists of the main island of Guernsey and a number of smaller islands, including Alderney, Sark, Herm, Jethou, Brecqhou, and Lihou. The Bailiwick is a self-governing British Crown dependency that is not part of the UK. However, the UK Government is constitutionally responsible for its defense and international representation."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Western Europe, islands in the English Channel, northwest of France"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "49 28 N, 2 35 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "78 sq km",
     "parsed": {
      "value": 78,
@@ -38,10 +38,10 @@
    },
    "note": "note: includes Alderney, Guernsey, Herm, Sark, and some other smaller islands"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about one-half the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -50,22 +50,22 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "50 km",
    "parsed": {
     "value": 50,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
@@ -73,25 +73,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate with mild winters and cool summers; about 50% of days are overcast"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly flat with low hills in southwest"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Le Moulin on Sark 114 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "English Channel 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "cropland"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "43.3% (2022 est.)",
     "parsed": {
      "value": 43.3,
@@ -99,13 +99,13 @@
      "year": 2022
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 18.3% (2022 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 24.9% (2022 est.)"
    },
    "forest": {
@@ -125,18 +125,18 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "NA"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "very large tidal variation and fast currents can make local waters dangerous"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "large, deepwater harbor at Saint Peter Port"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "67,923 (2025 est.)",
     "parsed": {
@@ -157,7 +157,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Channel Islander(s)"
    },
@@ -165,32 +165,32 @@
     "text": "Channel Islander"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Guernsey 53.5%, UK and Ireland 23.8%, Portugal 2.1%, Latvia 1.4%, other Europe 2.7%, other Crown Dependencies 0.7%, other 5.3%, unspecified 10.5% (2022 est.)",
    "note": "note: data represent population by country of birth; the native population is of British and Norman-French descent"
   },
-  "Languages": {
+  "languages": {
    "text": "English, French, Norman-French dialect spoken in country districts"
   },
-  "Religions": {
+  "religions": {
    "text": "Protestant (Anglican, Presbyterian, Baptist, Congregational, Methodist), Roman Catholic"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "14.3% (male 4,999/female 4,717)",
     "parsed": {
      "value": 14.3,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "64.1% (male 21,937/female 21,547)",
     "parsed": {
      "value": 64.1,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "21.5% (2024 est.) (male 6,776/female 7,811)",
     "parsed": {
      "value": 21.5,
@@ -199,29 +199,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "56.8 (2025 est.)",
     "parsed": {
      "value": 56.8,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "22.4 (2025 est.)",
     "parsed": {
      "value": 22.4,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "34.4 (2025 est.)",
     "parsed": {
      "value": 34.4,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "2.9 (2025 est.)",
     "parsed": {
      "value": 2.9,
@@ -229,7 +229,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "45.1 years (2025 est.)",
     "parsed": {
@@ -253,7 +253,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.19% (2025 est.)",
    "parsed": {
     "value": 0.19,
@@ -261,7 +261,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "9.64 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 9.64,
@@ -269,7 +269,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "9.19 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 9.19,
@@ -277,7 +277,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "1.47 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 1.47,
@@ -285,8 +285,8 @@
     "year": 2025
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "31.2% of total population (2023)",
     "parsed": {
      "value": 31.2,
@@ -294,7 +294,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.68% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.68,
@@ -303,7 +303,7 @@
    },
    "note": "note: data include Guernsey and Jersey"
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "16,000 SAINT PETER PORT (capital) (2018)",
    "parsed": {
     "value": 16000,
@@ -311,36 +311,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.87 male(s)/female",
     "parsed": {
      "value": 0.87,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.99 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.99,
@@ -349,7 +349,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "3.2 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -373,8 +373,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "83.6 years (2024 est.)",
     "parsed": {
      "value": 83.6,
@@ -397,7 +397,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.59 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.59,
@@ -405,7 +405,7 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.78 (2025 est.)",
    "parsed": {
     "value": 0.78,
@@ -413,15 +413,15 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "coastal erosion, coastal flooding; declining biodiversity"
   },
-  "Climate": {
+  "climate": {
    "text": "temperate with mild winters and cool summers; about 50% of days are overcast"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "43.3% (2022 est.)",
     "parsed": {
      "value": 43.3,
@@ -429,13 +429,13 @@
      "year": 2022
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 18.3% (2022 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 24.9% (2022 est.)"
    },
    "forest": {
@@ -455,8 +455,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "31.2% of total population (2023)",
     "parsed": {
      "value": 31.2,
@@ -464,7 +464,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.68% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.68,
@@ -473,8 +473,8 @@
    },
    "note": "note: data include Guernsey and Jersey"
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "178,900 tons (2024 est.)",
     "parsed": {
      "value": 178900,
@@ -482,7 +482,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "28.4% (2016 est.)",
     "parsed": {
      "value": 28.4,
@@ -493,12 +493,12 @@
    "note": "note: data include combined totals for Guernsey and Jersey."
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Bailiwick of Guernsey"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Guernsey"
    },
    "former": {
@@ -508,82 +508,82 @@
     "text": "the name is of Old Norse origin; the meaning of the root \"Guern(s)\" is unclear but may refer to a person's name, Grani, or to the color green; the \"-ey\" ending means \"island\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy (States of Deliberation)"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "British crown dependency"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Saint Peter Port"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "49 27 N, 2 32 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC 0 (5 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
     "text": "named for the patron saint of fishermen; \"port\" distinguishes it from the Saint Peter (sometimes called Saint Peter in the Wood) on the other side of the island"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "no first-order administrative divisions as defined by the US government, but 10 parishes: Castel, Forest, Saint Andrew, Saint Martin, Saint Peter Port, Saint Pierre du Bois, Saint Sampson, Saint Saviour, Torteval, Vale",
    "note": "note: two additional parishes for Guernsey are sometimes listed -- Saint Anne on the island of Alderney and Saint Peter on the island of Sark"
   },
-  "Legal system": {
+  "legal_system": {
    "text": "customary system based on Norman customary law; includes elements of the French civil code and English common law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "unwritten; includes royal charters, statutes, and common law and practice"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "new laws or changes to existing laws are initiated by the States of Deliberation; passage requires majority vote"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see United Kingdom"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "16 years of age; universal",
    "parsed": {
     "value": 16,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Lieutenant-Governor Richard CRIPWELL (since 15 February 2022)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Chief Minister Lindsay de SAUSMAREZ (since 1 July 2025)"
    },
    "cabinet": {
     "text": "none"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; lieutenant governor and bailiff appointed by the monarch; chief minister, who is the president of the Policy and Resources Committee, indirectly elected by the States of Deliberation for a 4-year term"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "7/1/2025",
     "parsed": {
      "value": 7,
      "unit": "/1/2025"
     }
    },
-   "election results": {
+   "election_results": {
     "text": "2025: Lindsay de SAUSMAREZ (independent) elected president of the Policy and Resources Committee and chief minister\n\n2020: Peter FERBRACHE (independent) elected president of the Policy and Resources Committee and chief minister: percent of States of Guernsey vote - 57.5%\n\n2016: Gavin ST. PIER (independent) elected president of the Policy and Resources Committee and chief minister",
     "parsed": {
      "value": 2025,
      "unit": ": Lindsay de SAUSMAREZ"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2029",
     "parsed": {
      "value": 2029
@@ -591,50 +591,50 @@
    },
    "note": "note: the chief minister is the president of the Policy and Resources Committee and is the de facto head of government; the Policy and Resources Committee, elected by the States of Deliberation, functions as the executive; the 5 members all have equal voting rights"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "States of Deliberation"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "38 (directly elected)",
     "parsed": {
      "value": 38
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "7/1/2025",
     "parsed": {
      "value": 7,
      "unit": "/1/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "independent (35); Forward Guernsey (3)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "20%",
     "parsed": {
      "value": 20,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2030",
     "parsed": {
      "value": 2030
@@ -642,52 +642,52 @@
    },
    "note": "note: non-voting members include the bailiff (presiding officer), attorney-general, and solicitor-general"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Guernsey Court of Appeal (consists of the Bailiff of Guernsey, who is the ex-officio president of the Guernsey Court of Appeal, and at least 12 judges); Royal Court (organized into 3 divisions - Full Court sits with 1 judge and 7 to 12 jurats acting as judges of fact, Ordinary Court sits with 1 judge and normally 3 jurats, and Matrimonial Causes Division sits with 1 judge and 4 jurats)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Royal Court Bailiff, Deputy Bailiff, and Court of Appeal justices appointed by the British Crown and hold office at Her Majesty's pleasure; jurats elected by the States of Election, a body chaired by the Bailiff and a number of jurats"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Alderney; Court of the Seneschal of Sark; Magistrates' Court (includes Juvenile Court); Contracts Court; Ecclesiastical Court; Court of Chief Pleas"
    },
    "note": "note: appeals beyond Guernsey courts are heard by the Judicial Committee of the Privy Council (in London)"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Forward Guernsey"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (British crown dependency)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (British crown dependency)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "UPU"
   },
-  "Independence": {
+  "independence": {
    "text": "none (British Crown dependency)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Liberation Day, 9 May (1945)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: white with the red cross of Saint George (patron saint of England) extending to the edges of the flag and a yellow equal-armed cross of William the Conqueror on top of the Saint George cross\n\nmeaning: the red cross represents Guernsey's status as a British Crown dependency \n\nhistory: the gold cross is a replica of the one William the Conqueror carried at the Battle of Hastings in 1066"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Guernsey cow, donkey"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white, yellow"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
@@ -695,12 +695,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income English Channel island economy; strong financial sector but stressed due to COVID-19 disruptions; manufacturing, tourism, and construction industries suffered but expected to recover; stable inflation; maintains independent taxation authority"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2023": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.7% (2023 est.)",
     "parsed": {
      "value": 3.7,
@@ -708,7 +708,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "5.3% (2022 est.)",
     "parsed": {
      "value": 5.3,
@@ -716,7 +716,7 @@
      "year": 2022
     }
    },
-   "Real GDP growth rate 2021": {
+   "real_gdp_growth_rate_2021": {
     "text": "9.9% (2021 est.)",
     "parsed": {
      "value": 9.9,
@@ -726,7 +726,7 @@
    },
    "note": "note: annual GDP % growth based on constant local currency; entry includes Jersey and Guernsey"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$12.508 billion (2023 est.)",
    "note": "note: data in current dollars at official exchange rate; entry includes Jersey and Guernsey",
    "parsed": {
@@ -735,7 +735,7 @@
     "year": 2023
    }
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "0.6% (2023 est.)",
     "parsed": {
@@ -762,13 +762,13 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "tomatoes, greenhouse flowers, sweet peppers, eggplant, fruit; Guernsey cattle"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, banking"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "1.3% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency; entry includes Jersey and Guernsey",
    "parsed": {
@@ -777,7 +777,7 @@
     "year": 2023
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "82,400 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work;entry includes Jersey and Guernsey",
    "parsed": {
@@ -785,8 +785,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "6.3% (2024 est.)",
     "parsed": {
      "value": 6.3,
@@ -794,7 +794,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "6.2% (2023 est.)",
     "parsed": {
      "value": 6.2,
@@ -802,7 +802,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "6.2% (2022 est.)",
     "parsed": {
      "value": 6.2,
@@ -812,7 +812,7 @@
    },
    "note": "note: % of labor force seeking employment; entry includes Jersey and Guernsey"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "14.1% (2024 est.)",
     "parsed": {
@@ -839,52 +839,52 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "almost entirely United Kingdom (2022)"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "aircraft, photo lab equipment, clocks, ships, paintings (2022)",
    "note": "top five export commodities based on value in dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "almost entirely United Kingdom (2022)"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "ships, aircraft, refined petroleum, mineral manufactures, beverages (2022)"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Guernsey pound per US dollar"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.782 (2024 est.)",
     "parsed": {
      "value": 0.782,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.805 (2023 est.)",
     "parsed": {
      "value": 0.805,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.811 (2022 est.)",
     "parsed": {
      "value": 0.811,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.727 (2021 est.)",
     "parsed": {
      "value": 0.727,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.78 (2020 est.)",
     "parsed": {
      "value": 0.78,
@@ -893,9 +893,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -906,16 +906,16 @@
    "note": "note: includes Guernsey and Jersey"
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "32,637 (2023 est.)",
     "parsed": {
      "value": 32637,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "51 (2023 est.)",
     "parsed": {
      "value": 51,
@@ -923,15 +923,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "75,126 (2023 est.)",
     "parsed": {
      "value": 75126,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "117 (2023 est.)",
     "parsed": {
      "value": 117,
@@ -939,14 +939,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "multiple UK terrestrial TV broadcasts are received via a transmitter in Jersey with relays in Jersey, Guernsey, and Alderney; satellite packages are available; BBC Radio Guernsey and 1 other radio station"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".gg"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "86.6% (2021 est.)",
     "parsed": {
      "value": 86.6,
@@ -955,7 +955,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "25,336 (2020 est.)",
     "parsed": {
@@ -963,7 +963,7 @@
      "year": 2020
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "40 (2020 est.)",
     "parsed": {
      "value": 40,
@@ -972,29 +972,29 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "2",
    "parsed": {
     "value": 2
    }
   },
-  "Airports": {
+  "airports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "3 (2024)",
     "parsed": {
      "value": 3,
@@ -1019,27 +1019,27 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Alderney Harbour, Saint Peter Port, Saint Sampson"
    }
   }
  },
- "Military and Security": {
-  "Military - note": {
+ "military_and_security": {
+  "military_note": {
    "text": "defense is the responsibility of the UK"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

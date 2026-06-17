@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Ancient Peru was the seat of several prominent Andean civilizations, most notably that of the Incas whose empire was captured by Spanish conquistadors in 1533. Peru declared its independence in 1821, and remaining Spanish forces were defeated in 1824. After a dozen years of military rule, Peru returned to democratic leadership in 1980 but experienced economic problems and the growth of a violent insurgency. President Alberto FUJIMORI's election in 1990 ushered in a decade that saw a dramatic turnaround in the economy and significant progress in curtailing guerrilla activity. Nevertheless, an economic slump and the president's increasing reliance on authoritarian measures in the late 1990s generated mounting dissatisfaction with his regime, which led to his resignation in 2000. \n\nA caretaker government oversaw a new election in 2001 that installed Alejandro TOLEDO Manrique as the new head of government - Peru's first democratically elected president of indigenous ethnicity. The presidential election of 2006 saw the return of Alan GARCIA Perez who, after a disappointing presidential term from 1985 to 1990, presided over a robust economic rebound. Former army officer Ollanta HUMALA Tasso was elected president in 2011 and carried on the market-oriented economic policies of the three preceding administrations. Pedro Pablo KUCZYNSKI Godard won a very narrow runoff in the 2016 presidential election. Facing impeachment after evidence surfaced of his involvement in a vote-buying scandal, KUCZYNSKI offered his resignation in 2018, and First Vice President Martin Alberto VIZCARRA Cornejo was sworn in as president. In 2019, VIZCARRA invoked his constitutional authority to dissolve Peru's Congress after months of battling with the body over anticorruption reforms. New congressional elections in 2020 resulted in an opposition-led legislature. The Congress impeached VIZCARRA for a second time and removed him from office after accusations of corruption and mishandling of the COVID-19 pandemic. Because of vacancies in the vice-presidential positions, the President of the Peruvian Congress, Manuel MERINO, became the next president. His ascension to office was not well received, and large protests forced his resignation later in 2020. Francisco SAGASTI assumed the position of President of Peru after being appointed President of the Congress the previous day. Jose Pedro CASTILLO Terrones won presidential election in 2021 but was impeached and ousted the following year; his vice president, Dina BOLUARTE, assumed the presidency by constitutional succession in 2022."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Western South America, bordering the South Pacific Ocean, between Chile and Ecuador"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "10 00 S, 76 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "South America"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "1,285,216 sq km",
     "parsed": {
      "value": 1285216,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "almost twice the size of Texas; slightly smaller than Alaska"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "7,062 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Bolivia 1,212 km; Brazil 2,659 km; Chile 168 km; Colombia 1,494 km; Ecuador 1,529 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "2,414 km",
    "parsed": {
     "value": 2414,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "200 nm; note: the US does not recognize this claim",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -82,20 +82,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "varies from tropical in east to dry desert in west; temperate to frigid in Andes"
   },
-  "Terrain": {
+  "terrain": {
    "text": "western coastal plain (costa), high and rugged Andes in center (sierra), eastern lowland jungle of Amazon Basin (selva)"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Nevado Huascaran 6,746 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Pacific Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "1,555 m",
     "parsed": {
      "value": 1555,
@@ -103,11 +103,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "copper, silver, gold, petroleum, timber, fish, iron ore, coal, phosphate, potash, hydropower, natural gas"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "19.1% (2023 est.)",
     "parsed": {
      "value": 19.1,
@@ -115,13 +115,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 3.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.8% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 14.2% (2023 est.)"
    },
    "forest": {
@@ -141,7 +141,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "25,800 sq km (2012)",
    "parsed": {
     "value": 25800,
@@ -149,34 +149,34 @@
     "year": 2012
    }
   },
-  "Major lakes (area sq km)": {
-   "fresh water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
     "text": "Lago Titicaca (shared with Bolivia) - 8,030 sq km"
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Amazon river source (shared with Brazil [m]) - 6,400 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Amazon (6,145,186 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Amazon Basin"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "approximately one third of the population resides along the desert coastal belt in the  west, with a strong focus on the capital city of Lima; the Andean highlands, or sierra, contain roughly half of the population; the eastern slopes of the Andes and adjoining rainforest are sparsely populated"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "earthquakes, tsunamis, flooding, landslides, mild volcanic activity \n\nvolcanism: volcanic activity in the Andes Mountains; Ubinas (5,672 m) is the country's most active volcano; other historically active volcanoes include El Misti, Huaynaputina, Sabancaya, and Yucamane; see note 2 under \"Geography - note\""
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "note 1: shares control of Lago Titicaca, world's highest navigable lake, with Bolivia; a remote slope of Nevado Mismi, a 5,316-m (17,441-ft) peak, is the ultimate source of the Amazon River \n\nnote 2: Peru is one of the countries along the Ring of Fire, which is a belt bordering the Pacific Ocean that contains about 75% of the world's volcanoes and up to 90% of the world's earthquakes\n\nnote 3: on 19 February 1600, Mount Huaynaputina in the southern Peruvian Andes erupted in the largest volcanic explosion in South America in historical times; intermittent eruptions lasted until 5 March 1600 and pumped an estimated 16 to 32 million metric tons of particulates into the atmosphere, reducing the amount of sunlight reaching the earth's surface and affecting weather worldwide; over the next two-and-a-half years, millions died around the globe in famines from bitterly cold winters, cool summers, and the loss of crops and animals"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "32,768,614 (2025 est.)",
     "parsed": {
@@ -197,7 +197,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Peruvian(s)"
    },
@@ -205,36 +205,36 @@
     "text": "Peruvian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Mestizo (mixed Indigenous and White) 60.2%, Indigenous 25.8%, White 5.9%, African descent 3.6%, other (includes Chinese and Japanese descent) 1.2%, unspecified 3.3% (2017 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Spanish (official) 82.9%, Quechua (official) 13.6%, Aymara (official) 1.6%, Ashaninka 0.3%, other native languages (includes many minor Amazonian languages) 0.8%, other 0.2%, none 0.1%, unspecified 0.7% (2017 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "La Libreta Informativa del Mundo, la fuente indispensable de información básica. (Spanish)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Catholic 76%, Evangelical Christian 15.7%, no religion 5.1%, other religions 3.2% (2017 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "25.8% (male 4,293,229/female 4,119,269)",
     "parsed": {
      "value": 25.8,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "66.2% (male 10,546,502/female 11,041,106)",
     "parsed": {
      "value": 66.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "8% (2024 est.) (male 1,112,825/female 1,487,318)",
     "parsed": {
      "value": 8,
@@ -243,29 +243,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "50.4 (2025 est.)",
     "parsed": {
      "value": 50.4,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "38.4 (2025 est.)",
     "parsed": {
      "value": 38.4,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "12 (2025 est.)",
     "parsed": {
      "value": 12,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "8.3 (2025 est.)",
     "parsed": {
      "value": 8.3,
@@ -273,7 +273,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "30.4 years (2025 est.)",
     "parsed": {
@@ -297,7 +297,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.55% (2025 est.)",
    "parsed": {
     "value": 0.55,
@@ -305,7 +305,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "16.43 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 16.43,
@@ -313,7 +313,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "9.79 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 9.79,
@@ -321,7 +321,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-1.16 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -1.16,
@@ -329,11 +329,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "approximately one third of the population resides along the desert coastal belt in the  west, with a strong focus on the capital city of Lima; the Andean highlands, or sierra, contain roughly half of the population; the eastern slopes of the Andes and adjoining rainforest are sparsely populated"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "78.9% of total population (2023)",
     "parsed": {
      "value": 78.9,
@@ -341,7 +341,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.33% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.33,
@@ -349,7 +349,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "11.204 million LIMA (capital), 959,000 Arequipa, 904,000 Trujillo (2023)",
    "parsed": {
     "value": 11204000,
@@ -357,36 +357,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.96 male(s)/female",
     "parsed": {
      "value": 0.96,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.75 male(s)/female",
     "parsed": {
      "value": 0.75,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.96 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.96,
@@ -395,7 +395,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "21.9 years (2013 est.)",
    "note": "note: data represents median age at first birth among women 25-49",
    "parsed": {
@@ -404,7 +404,7 @@
     "year": 2013
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "51 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 51,
@@ -412,7 +412,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "10.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -436,8 +436,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "68.9 years (2024 est.)",
     "parsed": {
      "value": 68.9,
@@ -460,7 +460,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.12 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.12,
@@ -468,35 +468,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.04 (2025 est.)",
    "parsed": {
     "value": 1.04,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 97.5% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 84.9% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 94.8% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 2.5% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 15.1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 5.2% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "6.2% of GDP (2021)",
     "parsed": {
      "value": 6.2,
@@ -504,7 +504,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "16.7% of national budget (2022 est.)",
     "parsed": {
      "value": 16.7,
@@ -513,7 +513,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.69 physicians/1,000 population (2023)",
    "parsed": {
     "value": 1.69,
@@ -521,7 +521,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "1.6 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 1.6,
@@ -529,27 +529,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 94.1% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 65.9% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 88.1% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 5.9% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 34.1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 11.9% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "19.7% (2016)",
    "parsed": {
     "value": 19.7,
@@ -557,7 +557,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "5.74 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -590,7 +590,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.01 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.01,
@@ -599,7 +599,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "5.7% (2025 est.)",
     "parsed": {
@@ -625,7 +625,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "2.7% (2023 est.)",
    "parsed": {
     "value": 2.7,
@@ -633,7 +633,7 @@
     "year": 2023
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "52.7% (2022 est.)",
    "parsed": {
     "value": 52.7,
@@ -641,8 +641,8 @@
     "year": 2022
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "2% (2020)",
     "parsed": {
      "value": 2,
@@ -650,7 +650,7 @@
      "year": 2020
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "14.1% (2020)",
     "parsed": {
      "value": 14.1,
@@ -659,8 +659,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.2% of GDP (2023 est.)",
     "parsed": {
      "value": 4.2,
@@ -668,7 +668,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "19.2% national budget (2024 est.)",
     "parsed": {
      "value": 19.2,
@@ -677,8 +677,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "93.7% (2024 est.)",
     "parsed": {
      "value": 93.7,
@@ -703,7 +703,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "15 years (2017 est.)",
     "parsed": {
@@ -730,23 +730,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "deforestation (some the result of illegal logging); overgrazing leading to soil erosion; desertification; air pollution in Lima; pollution of rivers and coastal waters from municipal and mining wastes; overfishing"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Antarctic-Environmental Protection, Antarctic-Marine Living Resources, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Desertification, Endangered Species, Hazardous Wastes, Marine Dumping-London Convention, Marine Dumping-London Protocol, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "varies from tropical in east to dry desert in west; temperate to frigid in Andes"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "19.1% (2023 est.)",
     "parsed": {
      "value": 19.1,
@@ -754,13 +754,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 3.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.8% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 14.2% (2023 est.)"
    },
    "forest": {
@@ -780,8 +780,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "78.9% of total population (2023)",
     "parsed": {
      "value": 78.9,
@@ -789,7 +789,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.33% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.33,
@@ -797,8 +797,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "58.903 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 58903000,
@@ -806,7 +806,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "2.177 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2177000,
@@ -814,7 +814,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "34.863 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 34863000,
@@ -822,7 +822,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "21.863 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 21863000,
@@ -831,7 +831,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "31.7 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 31.7,
@@ -839,7 +839,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "233.6 kt (2022-2024 est.)",
     "parsed": {
@@ -869,8 +869,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "8.357 million tons (2024 est.)",
     "parsed": {
      "value": 8356999.999999999,
@@ -878,7 +878,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "9.2% (2022 est.)",
     "parsed": {
      "value": 9.2,
@@ -887,7 +887,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "3.141 billion cubic meters (2022)",
     "parsed": {
@@ -913,7 +913,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "1.88 trillion cubic meters (2022 est.)",
    "parsed": {
     "value": 1880000000000,
@@ -921,85 +921,85 @@
     "year": 2022
    }
   },
-  "Geoparks": {
-   "total global geoparks and regional networks": {
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "global geoparks and regional networks": {
+   "global_geoparks_and_regional_networks": {
     "text": "Colca y Volcanes de Andagua (2023)"
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Peru"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Peru"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "República del Perú"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Perú"
    },
    "etymology": {
     "text": "the name may derive from the Guarani word biru, meaning \"river\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Lima"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "12 03 S, 77 03 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-5 (same time as Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name is an early Spanish mispronunciation of the Quechua name Rimak, referring to a god and deriving from the word rima (to speak); Quechua priests used to speak to worshippers from inside statues of their gods"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "24 departments (departamentos, singular - departamento), 1 province* (provincia), and 1 constitutional province** (provincia constitucional); Amazonas, Ancash, Apurimac, Arequipa, Ayacucho, Cajamarca, Callao**, Cusco, Huancavelica, Huánuco, Ica, Junín, La Libertad, Lambayeque, Lima, Lima*, Loreto, Madre de Dios, Moquegua, Pasco, Piura, Puno, San Martin, Tacna, Tumbes, Ucayali",
    "parsed": {
     "value": 24,
     "unit": "departments"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest promulgated 29 December 1993, enacted 31 December 1993"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by Congress, by the president of the republic with the approval of the Council of Ministers or by petition of at least 0.3% of voters; passage requires absolute majority approval by the Congress membership, followed by approval in a referendum; a referendum is not required if Congress approves the amendment by greater than two-thirds majority vote in each of two successive sessions"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "yes"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "yes"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "2 years",
     "parsed": {
      "value": 2,
@@ -1007,103 +1007,103 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal and compulsory until the age of 70",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President José Enrique JERÍ Oré (since 10 October 2025)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President José Enrique JERÍ Oré (since 10 October 2025)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (eligible for nonconsecutive terms)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11 April 2021, with a runoff on 6 June 2021"
    },
-   "election results": {
+   "election_results": {
     "text": "2021: Jose Pedro CASTILLO Terrones elected president in second round; percent of vote in first round - Jose Pedro CASTILLO Terrones (PL) 18.9%, Keiko Sofia FUJIMORI Higuchi (FP) 13.4%, Rafael LOPEZ ALIAGA Cazorla (RP) 11.8%, Hernando DE SOTO Polar (Social Integration Party) 11.6%, Yonhy LESCANO Ancieta (AP) 9.1%, Veronika MENDOZA Frisch (JP) 7.9%, Cesar ACUNA Peralta (APP) 6%, George FORSYTH Sommer (VN) 5.7%, Daniel Belizario URRESTI Elera (PP) 5.6%, other 10%; percent of vote second round - Jose Pedro CASTILLO Terrones 50.1%, Keiko Sofia FUJIMORI Higuchi 49.9%\n\n2016: Pedro Pablo KUCZYNSKI Godard elected president in second round; percent of vote in first round - Keiko FUJIMORI Higuchi (FP) 39.9%, Pedro Pablo KUCZYNSKI Godard (PPK) 21.1%, Veronika MENDOZA (FA) 18.7%, Alfredo BARNECHEA (AP) 7%, Alan GARCIA (APRA) 5.8%, other 7.5%; percent of vote in second round - Pedro Pablo KUCZYNSKI Godard 50.1%, Keiko FUJIMORI Higuchi 49.9%",
     "parsed": {
      "value": 2021
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "12 April 2026"
    },
    "note": "note 1: First Vice President Dina Ercilia BOLUARTE Zegarra assumed the office of the president on 7 December 2022 after President Jose Pedro CASTILLO Terrones was impeached and arrested; on 10 October 2025, the president of the Congress, José Enrique JERÍ Oré, was sworn in as the new president after Congress overwhelmingly voted to remove BOLUARTE from office \n\nnote 2: Prime Minister Ernesto ÁLVAREZ (since 14 October 2025) does not exercise executive power; this power rests with the president\n\nnote 3: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Congress of the Republic (Congreso de la República)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "130 (all directly elected)",
     "parsed": {
      "value": 130
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4/11/2021",
     "parsed": {
      "value": 4,
      "unit": "/11/2021"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Free Peru (PL) (37); Popular Force (FP) (24); Popular Action (AP) (16); Alliance for Progress (APP) (15); Go on Country - Social Integration Party (AvP) (10); Popular Renewal (RP) (9); We Are Peru\" (SP) - Purple Party (PM) (9); Other (10)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "41.5%",
     "parsed": {
      "value": 41.5,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2026"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of 16 judges and divided into civil, criminal, and constitutional-social sectors)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices proposed by the National Board of Justice (a 7-member independent body), nominated by the president, and confirmed by the Congress; justices can serve until mandatory retirement at age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Constitutional Guarantees; Superior Courts or Cortes Superiores; specialized civil, criminal, and mixed courts; 2 types of peace courts in which professional judges and selected members of the local communities preside"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Advance the Nation (Avanza País) or AvP\nAlliance for Progress (Alianza para el Progreso) or APP\nBroad Front (Frente Amplio) or FA\nFree Peru (Perú Libre) or PL\nFront for Hope (Frente Esperanza)\nMagisterial Block of National Concentration (Bloque Magisterial de Concertación Nacional) or BMCN\nNational Victory (Victoria Nacional) or VN\nPeru Bicentennial (Perú Bicentenario) or PB\nPopular Action (Acción Popular) or AP\nPopular Force (Fuerza Popular) or FP\nPopular Renewal (Renovación Popular) or RP\nPurple Party (Partido Morado)\nSocial Integration Party (Avanza País - Partido de Integración Social)\nTogether For Perú (Juntos por el Peru) or JP\nWe Are Peru (Somos Perú) of SP\nWe Can Peru (Podemos Perú) or PP"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Alfredo Santiago Carlos FERRERO DIEZ CANSECO (since 27 February 2024)"
    },
    "chancery": {
@@ -1116,24 +1116,24 @@
    "telephone": {
     "text": "[1] (202) 833-9860"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 659-8124"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "Webadmin@embassyofperu.us\n\nEmbassy of Peru in the United States - E-United States - Platform of the Peruvian State (www.gob.pe)"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Atlanta, Boston, Chicago, Dallas, Denver, Hartford (CT), Houston, Los Angeles, Miami, New York, Paterson (NJ), San Francisco"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador-designate Bernardo NAVARRO; Chargé d’Affaires Joan PERKINS (since 18 April 2025)"
    },
    "embassy": {
     "text": "Avenida La Encalada, Cuadra 17 s/n, Surco, Lima 33"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "3230 Lima Place, Washington DC  20521-3230",
     "parsed": {
      "value": 3230,
@@ -1143,60 +1143,60 @@
    "telephone": {
     "text": "[51] (1) 618-2000"
    },
-   "FAX": {
+   "fax": {
     "text": "[51] (1) 618-2724"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "lima_webmaster@state.gov\n\nhttps://pe.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "AIIB, APEC, BIS, CAN, CD, CELAC, EITI (compliant country), FAO, G-24, G-77, IADB, IAEA, IBRD, ICAO, ICC (NGOs), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), LAES, LAIA, Mercosur (associate), MIGA, MINUSTAH, MONUSCO, NAM, OAS, OPANAL, OPCW, Pacific Alliance, PCA, PROSUR, SICA (observer), UN, UNAMID, UNASUR, UNCTAD, UNESCO, UNHCR, UNIDO, Union Latina, UNISFA, UNMISS, UNOCI, UNOOSA, UN Security Council (temporary), UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "28 July 1821 (from Spain)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 28-29 July (1821)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal vertical bands of red (left side), white, and red, with the coat of arms centered on the white band; the coat of arms has a shield with a vicuna, a cinchona tree, and a yellow cornucopia spilling out coins\n\nmeaning: the vicuna represents fauna, the cinchona tree is the source of quinine, and the cornucopia symbolizes mineral wealth; red stands for blood shed for independence, and white for peace"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "vicuna (a camelid related to the llama)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Himno Nacional del Peru\" (National Anthem of Peru)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Jose DE LA TORRE Ugarte/Jose Bernardo ALZEDO"
    },
    "history": {
     "text": "adopted 1821"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "13 (9 cultural, 2 natural, 2 mixed)",
     "parsed": {
      "value": 13
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Cuzco (c); Machu Picchu (m); Chavin (c); Historic Lima (c); Huascarán National Park (n); Chan Chan (c); Manú National Park (n); Lines and Geoglyphs of Nazca (c); Rio Abiseo National Park (m); Historic Arequipa (c); Sacred City of Caral-Supe (c); Qhapaq Ñan/Andean Road System (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper-middle-income South American economy; strong post-COVID rebound tempered by political uncertainty and climate risks; exports driven by mineral extraction and agriculture; large informal sector and uneven access to public services; stable fiscal position and financial sector"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$535.911 billion (2024 est.)",
     "parsed": {
      "value": 535910999999.99994,
@@ -1204,7 +1204,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$518.771 billion (2023 est.)",
     "parsed": {
      "value": 518770999999.99994,
@@ -1212,7 +1212,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$520.872 billion (2022 est.)",
     "parsed": {
      "value": 520871999999.99994,
@@ -1222,8 +1222,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "3.3% (2024 est.)",
     "parsed": {
      "value": 3.3,
@@ -1231,7 +1231,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "-0.4% (2023 est.)",
     "parsed": {
      "value": -0.4,
@@ -1239,7 +1239,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "2.8% (2022 est.)",
     "parsed": {
      "value": 2.8,
@@ -1249,8 +1249,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$15,700 (2024 est.)",
     "parsed": {
      "value": 15700,
@@ -1258,7 +1258,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$15,300 (2023 est.)",
     "parsed": {
      "value": 15300,
@@ -1266,7 +1266,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$15,600 (2022 est.)",
     "parsed": {
      "value": 15600,
@@ -1276,7 +1276,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$289.222 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1285,8 +1285,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2% (2024 est.)",
     "parsed": {
      "value": 2,
@@ -1294,7 +1294,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "6.5% (2023 est.)",
     "parsed": {
      "value": 6.5,
@@ -1302,7 +1302,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "8.3% (2022 est.)",
     "parsed": {
      "value": 8.3,
@@ -1312,7 +1312,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "6.1% (2024 est.)",
     "parsed": {
@@ -1339,8 +1339,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "61.6% (2024 est.)",
     "parsed": {
      "value": 61.6,
@@ -1348,7 +1348,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "13.4% (2024 est.)",
     "parsed": {
      "value": 13.4,
@@ -1356,7 +1356,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "20.8% (2024 est.)",
     "parsed": {
      "value": 20.8,
@@ -1364,7 +1364,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "-1.4% (2024 est.)",
     "parsed": {
      "value": -1.4,
@@ -1372,7 +1372,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "28.5% (2024 est.)",
     "parsed": {
      "value": 28.5,
@@ -1380,7 +1380,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-22.9% (2024 est.)",
     "parsed": {
      "value": -22.9,
@@ -1390,14 +1390,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "sugarcane, potatoes, rice, bananas, milk, maize, chicken, oil palm fruit, cassava, grapes (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "mining and refining of minerals; steel, metal fabrication; petroleum extraction and refining, natural gas and natural gas liquefaction; fishing and fish processing, cement, glass, textiles, clothing, food processing, beer, soft drinks, rubber, machinery, electrical machinery, chemicals, furniture"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "3.1% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1406,7 +1406,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "18.918 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1414,8 +1414,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "4.9% (2024 est.)",
     "parsed": {
      "value": 4.9,
@@ -1423,7 +1423,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "4.9% (2023 est.)",
     "parsed": {
      "value": 4.9,
@@ -1431,7 +1431,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3.9% (2022 est.)",
     "parsed": {
      "value": 3.9,
@@ -1441,7 +1441,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "8.8% (2024 est.)",
     "parsed": {
@@ -1468,7 +1468,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "27.5% (2022 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1477,8 +1477,8 @@
     "year": 2022
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2023": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2023": {
     "text": "40.7 (2023 est.)",
     "parsed": {
      "value": 40.7,
@@ -1487,8 +1487,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "26.9% of household expenditures (2023 est.)",
     "parsed": {
      "value": 26.9,
@@ -1496,7 +1496,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "2.5% of household expenditures (2023 est.)",
     "parsed": {
      "value": 2.5,
@@ -1505,8 +1505,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2% (2023 est.)",
     "parsed": {
      "value": 2,
@@ -1514,7 +1514,7 @@
      "year": 2023
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "30.6% (2023 est.)",
     "parsed": {
      "value": 30.6,
@@ -1524,8 +1524,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "1.7% of GDP (2023 est.)",
     "parsed": {
      "value": 1.7,
@@ -1533,7 +1533,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "1.5% of GDP (2022 est.)",
     "parsed": {
      "value": 1.5,
@@ -1541,7 +1541,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "1.6% of GDP (2021 est.)",
     "parsed": {
      "value": 1.6,
@@ -1551,7 +1551,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$48.003 billion (2021 est.)",
     "parsed": {
@@ -1570,8 +1570,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2021": {
+  "public_debt": {
+   "public_debt_2021": {
     "text": "35.2% of GDP (2021 est.)",
     "parsed": {
      "value": 35.2,
@@ -1581,7 +1581,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "15.9% (of GDP) (2021 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1590,8 +1590,8 @@
     "year": 2021
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$6.39 billion (2024 est.)",
     "parsed": {
      "value": 6390000000,
@@ -1599,7 +1599,7 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$881.934 million (2023 est.)",
     "parsed": {
      "value": 881934000,
@@ -1607,13 +1607,13 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$9.972 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$83.325 billion (2024 est.)",
     "parsed": {
      "value": 83325000000,
@@ -1621,7 +1621,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$72.97 billion (2023 est.)",
     "parsed": {
      "value": 72970000000,
@@ -1629,7 +1629,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$71.39 billion (2022 est.)",
     "parsed": {
      "value": 71390000000,
@@ -1639,16 +1639,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 34%, USA 14%, Canada 5%, India 4%, Switzerland 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "copper ore, gold, refined copper, refined petroleum, grapes (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$67.16 billion (2024 est.)",
     "parsed": {
      "value": 67160000000,
@@ -1656,7 +1656,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$63.776 billion (2023 est.)",
     "parsed": {
      "value": 63776000000,
@@ -1664,7 +1664,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$69.936 billion (2022 est.)",
     "parsed": {
      "value": 69936000000,
@@ -1674,16 +1674,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 26%, USA 21%, Brazil 7%, Argentina 5%, Mexico 3% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, crude petroleum, cars, trucks, broadcasting equipment (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$79.246 billion (2024 est.)",
     "parsed": {
      "value": 79246000000,
@@ -1691,7 +1691,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$71.394 billion (2023 est.)",
     "parsed": {
      "value": 71394000000,
@@ -1699,7 +1699,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$72.328 billion (2022 est.)",
     "parsed": {
      "value": 72328000000,
@@ -1709,8 +1709,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$38.102 billion (2023 est.)",
     "parsed": {
      "value": 38102000000,
@@ -1720,39 +1720,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "nuevo sol (PEN) per US dollar -"
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "3.744 (2023 est.)",
     "parsed": {
      "value": 3.744,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "3.835 (2022 est.)",
     "parsed": {
      "value": 3.835,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "3.881 (2021 est.)",
     "parsed": {
      "value": 3.881,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "3.495 (2020 est.)",
     "parsed": {
      "value": 3.495,
      "year": 2020
     }
    },
-   "Exchange rates 2019": {
+   "exchange_rates_2019": {
     "text": "3.337 (2019 est.)",
     "parsed": {
      "value": 3.337,
@@ -1761,9 +1761,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "96.2% (2022 est.)",
     "parsed": {
      "value": 96.2,
@@ -1771,14 +1771,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "99%",
     "parsed": {
      "value": 99,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "85.1%",
     "parsed": {
      "value": 85.1,
@@ -1786,8 +1786,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "16.164 million kW (2023 est.)",
     "parsed": {
      "value": 16164000.000000002,
@@ -1811,7 +1811,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "6.638 billion kWh (2023 est.)",
     "parsed": {
      "value": 6638000000,
@@ -1820,8 +1820,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "44.8% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 44.8,
@@ -1853,7 +1853,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 1,
@@ -1862,7 +1862,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "1.382 million metric tons (2023 est.)",
     "parsed": {
@@ -1895,7 +1895,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "1.567 billion metric tons (2023 est.)",
     "parsed": {
      "value": 1567000000,
@@ -1904,8 +1904,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "118,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 118000,
@@ -1913,7 +1913,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "255,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 255000,
@@ -1921,7 +1921,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "858.89 million barrels (2021 est.)",
     "parsed": {
      "value": 858890000,
@@ -1930,7 +1930,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "14.647 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1955,7 +1955,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "300.159 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 300159000000,
@@ -1964,8 +1964,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "30.923 million Btu/person (2023 est.)",
     "parsed": {
      "value": 30923000,
@@ -1975,16 +1975,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "1.504 million (2023 est.)",
     "parsed": {
      "value": 1504000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "4 (2023 est.)",
     "parsed": {
      "value": 4,
@@ -1992,15 +1992,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "42.6 million (2024 est.)",
     "parsed": {
      "value": 42600000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "125 (2024 est.)",
     "parsed": {
      "value": 125,
@@ -2008,7 +2008,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "10 major TV networks of which only one, Television Nacional de Peru, is state owned; multi-channel cable TV services are available; in excess of 5,000 radio stations including a substantial number of local-language stations (2021)",
    "parsed": {
     "value": 10,
@@ -2016,11 +2016,11 @@
     "year": 2021
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".pe"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "80% (2023 est.)",
     "parsed": {
      "value": 80,
@@ -2029,7 +2029,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "3.53 million (2023 est.)",
     "parsed": {
@@ -2037,7 +2037,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "10 (2023 est.)",
     "parsed": {
      "value": 10,
@@ -2046,25 +2046,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "OB"
   },
-  "Airports": {
+  "airports": {
    "text": "174 (2025)",
    "parsed": {
     "value": 174,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "7 (2025)",
    "parsed": {
     "value": 7,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "1,854.4 km (2017)",
     "parsed": {
@@ -2073,7 +2073,7 @@
      "year": 2017
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "1,730.4 km (2014) 1.435-m gauge (34 km electrified)",
     "parsed": {
      "value": 1730.4,
@@ -2081,7 +2081,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "124 km (2014) 0.914-m gauge",
     "parsed": {
      "value": 124,
@@ -2090,7 +2090,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "111 (2023)",
     "parsed": {
@@ -2098,12 +2098,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 1, oil tanker 9, other 101"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "20 (2024)",
     "parsed": {
      "value": 20,
@@ -2128,29 +2128,29 @@
      "value": 3
     }
    },
-   "very small": {
+   "very_small": {
     "text": "16",
     "parsed": {
      "value": 16
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "16",
     "parsed": {
      "value": 16
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Bahia de Matarani, Iquitos, Puerto del Callao, Talara"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Armed Forces of Peru (Fuerzas Armadas del Perú or FAP): Peruvian Army (Ejercito del Peru), Peruvian Navy (Marina de Guerra del Peru, MGP, includes naval infantry and General Directorate of Captaincies and Coast Guards, DICAPI), Air Force of Peru (Fuerza Aerea del Peru, FAP)\n\nMinistry of the Interior: Peruvian National Police (Policía Nacional del Perú, PNP) (2025)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.8% of GDP (2024 est.)",
     "parsed": {
      "value": 0.8,
@@ -2158,7 +2158,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1% of GDP (2023 est.)",
     "parsed": {
      "value": 1,
@@ -2166,7 +2166,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.1% of GDP (2022 est.)",
     "parsed": {
      "value": 1.1,
@@ -2174,7 +2174,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.1% of GDP (2021 est.)",
     "parsed": {
      "value": 1.1,
@@ -2182,7 +2182,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.2% of GDP (2020 est.)",
     "parsed": {
      "value": 1.2,
@@ -2191,13 +2191,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "information varies; approximately 85,000 active-duty Armed Forces (50,000 Army; 25,000 Navy; 10,000 Air Force); approximately 75,000 National Police (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military's inventory consists of mostly older or secondhand armaments originating from a range of countries, including Brazil, China, France, Germany, Italy, Russia/former Soviet Union, South Korea, Spain, and the US; Peru has a small defense industry, including a shipyard that builds and upgrades naval vessels; it also has defense industrial cooperation agreements with several countries, including Russia, South Korea, Spain, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-30 years of age for voluntary military service (12-24 months) (2025)",
    "note": "note: as of 2024, women made up about 11% of the active-duty military",
    "parsed": {
@@ -2205,7 +2205,7 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "225 Central African Republic (MINUSCA) (2025)",
    "parsed": {
     "value": 225,
@@ -2213,35 +2213,35 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Peruvian Armed Forces (FAP) are responsible for external defense in addition to some domestic security responsibilities in designated emergency areas and in exceptional circumstances; key areas of focus include counterinsurgency, counternarcotics, cyber defense, disaster relief, and maritime security operations; the FAP supported the police during anti-government protests in early 2023; it has contributed to UN missions since 1958 and has ties to regional militaries, particularly Colombia, as well as those of numerous other countries such as China, Russia, Spain, and the US; the FAP’s last external conflict was a brief border war with Ecuador in 1995\n\nthe Special Command of the Valley of the Apurimac, Ene, and Mantaro rivers (CE-VRAEM) is responsible for combating the remnants of the Shining Path terrorist group (aka Sendero Luminoso) and includes several thousand air, ground, naval, police, and special forces personnel; the FAP also provides aircraft, vehicles, and logistical support to the command (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "National Aerospace Research and Development Commission (Comisión Nacional de Investigación y Desarrollo Aeroespacia, CONIDA; established 1974) (2025)"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "in 2024, Peru announced an initiative to develop a future spaceport in Talara (Piura department)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "focuses on acquiring satellites, applying space applications such as data satellite imagery, and building small rockets; has built a small science/technology satellite; operates satellites and processes satellite imagery data; builds and launches sounding rockets with goal of developing a satellite/space launch vehicle (SLV); researching, developing, and acquiring technologies for manufacturing satellites and satellite payloads, including remote sensing (RS) capabilities; member of Latin American and Caribbean Space Agency (ALCE) since its formation in 2021; cooperates with a variety of foreign space agencies and industries, including those of Brazil, China, the ESA, individual ESA member states (particularly France and Germany), India, Russia, South Korea, Thailand, and the US, as well as other ALCE signatories (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "2006 - launched first sounding rocket/space probe (Paulet-1)\n\n2013 - first domestically built scientific/research satellite (PUCP-SAT-1) launched by Russia; launched first domestically built rocket (Paulet 1-B) capable of reaching the stratosphere\n\n2016 - first remote sensing satellite (PeruSat-1) acquired from France and launched on European rocket\n\n2024 - signed US-led Artemis Accords on space and lunar exploration",
    "parsed": {
     "value": 2006
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Shining Path (Sendero Luminoso); Tren de Aragua (TdA)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "546,699 (2024 est.)",
     "parsed": {
@@ -2249,14 +2249,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "83,441 (2024 est.)",
     "parsed": {
      "value": 83441,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "32 (2024 est.)",
     "parsed": {
      "value": 32,
@@ -2264,8 +2264,8 @@
     }
    }
   },
-  "Illicit drugs": {
-   "USG identification": {
+  "illicit_drugs": {
+   "usg_identification": {
     "text": "major illicit drug-producing and/or drug-transit country\n\nmajor precursor-chemical producer (2025)"
    }
   }

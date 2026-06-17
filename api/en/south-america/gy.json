@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Originally a Dutch colony in the 17th century, by 1815 Guyana had become a British possession. The abolition of slavery led to former slaves settling urban areas and indentured servants being imported from India to work the sugar plantations. The resulting ethnocultural divide has persisted and has led to turbulent politics. Guyana achieved independence from the UK in 1966, and since then primarily socialist-oriented governments have ruled the country. \n\nIn 1992, Cheddi JAGAN was elected president in what is considered the country's first free and fair election since independence. After his death five years later, his wife, Janet JAGAN, became president but resigned in 1999 due to poor health. Her successor, Bharrat JAGDEO, was elected in 2001 and again in 2006. Donald RAMOTAR won in 2011, but early elections held in 2015 resulted in the first change in governing party, and David GRANGER took office. After a 2018 no-confidence vote against the GRANGER government, the administration ignored a constitutional requirement to hold elections and remained in place until the 2020 elections, when Irfaan ALI became president. \n\nThe discovery of massive offshore oil reserves in 2015 has been Guyana's primary economic and political focus, with many hoping the reserves will transform one of the poorest countries in the region. Guyana is the only English-speaking country in South America and shares cultural and historical bonds with the Anglophone Caribbean."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Northern South America, bordering the North Atlantic Ocean, between Suriname and Venezuela"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "5 00 N, 59 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "South America"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "214,969 sq km",
     "parsed": {
      "value": 214969,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than Idaho; almost twice the size of Tennessee"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "2,933 km",
     "parsed": {
@@ -48,53 +48,53 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Brazil 1,308 km; Suriname 836 km; Venezuela 789 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "459 km",
    "parsed": {
     "value": 459,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to the outer edge of the continental margin",
     "parsed": {
      "value": 200
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot, humid, moderated by northeast trade winds; two rainy seasons (May to August, November to January)"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly rolling highlands; low coastal plain; savanna in south"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Laberintos del Norte on Mount Roraima 2,775 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "207 m",
     "parsed": {
      "value": 207,
@@ -102,11 +102,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "bauxite, gold, diamonds, hardwood timber, shrimp, fish"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "3.4% (2023 est.)",
     "parsed": {
      "value": 3.4,
@@ -114,13 +114,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 2.8% (2023 est.)"
    },
    "forest": {
@@ -140,7 +140,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "1,430 sq km (2012)",
    "parsed": {
     "value": 1430,
@@ -148,23 +148,23 @@
     "year": 2012
    }
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Amazon (6,145,186 sq km), Orinoco (953,675 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population is heavily concentrated in the northeast in and around Georgetown, with notable concentrations along the Berbice River to the east; the remainder of the country is sparsely populated"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "flash flood threat during rainy seasons"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "the third-smallest country in South America after Suriname and Uruguay; contains some of the largest unspoiled rainforests on the continent"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "794,099 (2024 est.)",
     "parsed": {
@@ -185,7 +185,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Guyanese (singular and plural)"
    },
@@ -193,31 +193,31 @@
     "text": "Guyanese"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "East Indian 39.8%, African descent 29.3%, mixed 19.9%, Indigenous 10.5%, other 0.5% (includes Portuguese, Chinese, White) (2012 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "English (official), Guyanese Creole, Amerindian languages (including Caribbean and Arawak languages), Indian languages (including Caribbean Hindustani, a dialect of Hindi), Chinese (2014 est.)"
   },
-  "Religions": {
+  "religions": {
    "text": "Protestant 34.8% (Pentecostal 22.8%, Seventh Day Adventist 5.4%, Anglican 5.2%, Methodist 1.4%), Hindu 24.8%, other Christian 20.8%, Roman Catholic 7.1%, Muslim 6.8%, Jehovah's Witness 1.3%, Rastafarian 0.5%, other 0.9%, none 3.1% (2012 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "23.5% (male 95,223/female 91,272)",
     "parsed": {
      "value": 23.5,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "68.4% (male 281,669/female 261,261)",
     "parsed": {
      "value": 68.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "8.1% (2024 est.) (male 28,352/female 36,322)",
     "parsed": {
      "value": 8.1,
@@ -226,29 +226,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "46.3 (2024 est.)",
     "parsed": {
      "value": 46.3,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "34.3 (2024 est.)",
     "parsed": {
      "value": 34.3,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "11.9 (2024 est.)",
     "parsed": {
      "value": 11.9,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "8.4 (2024 est.)",
     "parsed": {
      "value": 8.4,
@@ -256,7 +256,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "28.7 years (2025 est.)",
     "parsed": {
@@ -280,7 +280,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.35% (2025 est.)",
    "parsed": {
     "value": 0.35,
@@ -288,7 +288,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "16.68 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 16.68,
@@ -296,7 +296,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "7.05 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.05,
@@ -304,7 +304,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-6.14 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -6.14,
@@ -312,11 +312,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population is heavily concentrated in the northeast in and around Georgetown, with notable concentrations along the Berbice River to the east; the remainder of the country is sparsely populated"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "27.2% of total population (2023)",
     "parsed": {
      "value": 27.2,
@@ -324,7 +324,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.01% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.01,
@@ -332,7 +332,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "110,000 GEORGETOWN (capital) (2018)",
    "parsed": {
     "value": 110000,
@@ -340,36 +340,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.08 male(s)/female",
     "parsed": {
      "value": 1.08,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.78 male(s)/female",
     "parsed": {
      "value": 0.78,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.04 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.04,
@@ -378,7 +378,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "20.8 years (2009 est.)",
    "note": "note: data represents median age at first birth among women 25-29",
    "parsed": {
@@ -387,7 +387,7 @@
     "year": 2009
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "75 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 75,
@@ -395,7 +395,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "20.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -419,8 +419,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "72.4 years (2024 est.)",
     "parsed": {
      "value": 72.4,
@@ -443,7 +443,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.04 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.04,
@@ -451,35 +451,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1 (2025 est.)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 96% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 95.8% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 95.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 4.2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 4.1% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "4.9% of GDP (2021)",
     "parsed": {
      "value": 4.9,
@@ -487,7 +487,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "10.5% of national budget (2022 est.)",
     "parsed": {
      "value": 10.5,
@@ -496,7 +496,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.39 physicians/1,000 population (2020)",
    "parsed": {
     "value": 1.39,
@@ -504,7 +504,7 @@
     "year": 2020
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2.6 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 2.6,
@@ -512,27 +512,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 98.7% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.5% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.3% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.3% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.5% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.7% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "20.2% (2016)",
    "parsed": {
     "value": 20.2,
@@ -540,7 +540,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "5.11 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -573,7 +573,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.02 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.02,
@@ -582,7 +582,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "9.2% (2025 est.)",
     "parsed": {
@@ -608,7 +608,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "9.4% (2019 est.)",
    "parsed": {
     "value": 9.4,
@@ -616,7 +616,7 @@
     "year": 2019
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "59% (2020 est.)",
    "parsed": {
     "value": 59,
@@ -624,8 +624,8 @@
     "year": 2020
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "6.3% (2020)",
     "parsed": {
      "value": 6.3,
@@ -633,7 +633,7 @@
      "year": 2020
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "32.3% (2020)",
     "parsed": {
      "value": 32.3,
@@ -641,7 +641,7 @@
      "year": 2020
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "11.9% (2020)",
     "parsed": {
      "value": 11.9,
@@ -650,8 +650,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.5% of GDP (2018 est.)",
     "parsed": {
      "value": 4.5,
@@ -659,7 +659,7 @@
      "year": 2018
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "7.2% national budget (2025 est.)",
     "parsed": {
      "value": 7.2,
@@ -668,8 +668,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "85.6% (2020 est.)",
     "parsed": {
      "value": 85.6,
@@ -695,23 +695,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "water pollution from sewage and agricultural/industrial chemicals; deforestation"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Protocol, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot, humid, moderated by northeast trade winds; two rainy seasons (May to August, November to January)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "3.4% (2023 est.)",
     "parsed": {
      "value": 3.4,
@@ -719,13 +719,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 2.8% (2023 est.)"
    },
    "forest": {
@@ -745,8 +745,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "27.2% of total population (2023)",
     "parsed": {
      "value": 27.2,
@@ -754,7 +754,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.01% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.01,
@@ -762,8 +762,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "2.639 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2639000,
@@ -771,7 +771,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "2.635 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2635000,
@@ -779,7 +779,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "4,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 4000,
@@ -788,7 +788,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "11.2 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 11.2,
@@ -796,7 +796,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "103 kt (2022-2024 est.)",
     "parsed": {
@@ -826,8 +826,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "179,300 tons (2024 est.)",
     "parsed": {
      "value": 179300,
@@ -835,7 +835,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "23% (2022 est.)",
     "parsed": {
      "value": 23,
@@ -844,7 +844,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "61.3 million cubic meters (2022 est.)",
     "parsed": {
@@ -870,7 +870,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "271 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 271000000000,
@@ -879,12 +879,12 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Cooperative Republic of Guyana"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Guyana"
    },
    "former": {
@@ -894,159 +894,159 @@
     "text": "the name is derived from Guiana, the original name for the region that included British Guiana, Dutch Guiana, and French Guiana; the name Guiana may be derived from a local term meaning \"Land of Water\" (referring to the area's multitude of rivers and streams)"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Georgetown"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "6 48 N, 58 09 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-4 (1 hour ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the British founded the town in 1781 and named it in honor of King GEORGE III (1738-1820)"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "10 regions; Barima-Waini, Cuyuni-Mazaruni, Demerara-Mahaica, East Berbice-Corentyne, Essequibo Islands-West Demerara, Mahaica-Berbice, Pomeroon-Supenaam, Potaro-Siparuni, Upper Demerara-Berbice, Upper Takutu-Upper Essequibo",
    "parsed": {
     "value": 10,
     "unit": "regions"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law system, based on the English model, with some Roman-Dutch civil law influence"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest promulgated 6 October 1980"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the National Assembly; passage of amendments affecting constitutional articles, such as national sovereignty, government structure and powers, and constitutional amendment procedures, requires approval by the Assembly membership, approval in a referendum, and assent of the president; other amendments only require Assembly approval"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "yes"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "yes"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "na"
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Mohammed Irfaan ALI (since 2 August 2020)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Mohammed Irfaan ALI (since 2 August 2020)"
    },
    "cabinet": {
     "text": "Cabinet of Ministers appointed by the president, responsible to the National Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the predesignated candidate of the winning party in the last National Assembly election becomes president for a 5-year term (no term limits); prime minister appointed by the president"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "1 September 2025"
    },
-   "election results": {
+   "election_results": {
     "text": "2025: Mohammed Irfaan ALI (PPP/C) reelected president by the majority party in the National Assembly\n\n2020: Mohammed Irfaan ALI (PPP/C) designated president by the majority party in the National Assembly\n\n2015: David GRANGER (APNU-AFC) designated president by the majority party in the National Assembly",
     "parsed": {
      "value": 2025,
      "unit": ": Mohammed Irfaan ALI"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "August 2030"
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament of the Co-operative Republic of Guyana"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "chamber name": {
+   "chamber_name": {
     "text": "National Assembly"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "72 (all directly elected)",
     "parsed": {
      "value": 72
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "9/1/2025",
     "parsed": {
      "value": 9,
      "unit": "/1/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "People's Progressive Party/Civic (PPP/C) (36); We Invest in Nationhood (W.I.N.) (16); A Partnership for National Unity (APNU) (12); Other (1)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "36.1%",
     "parsed": {
      "value": 36.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "August 2030"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of Judicature (consists of the Court of Appeal with a chief justice and 3 justices, and the High Court with a chief justice and 10 justices organized into 3- or 5-judge panels); Caribbean Court of Justice is the final court of appeal in civil and criminal cases"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Court of Appeal and High Court chief justices appointed by the president; other judges of both courts appointed by the Judicial Service Commission, a body appointed by the president; judges appointed for life with retirement at age 65"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Land Court; magistrates' courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "A New and United Guyana or ANUG\nA Partnership for National Unity or APNU\nAlliance for Change or AFC\nJustice for All Party\nLiberty and Justice Party or LJP\nNational Independent Party or NIP\nPeople's Progressive Party/Civic or PPP/C\nThe New Movement or TNM\nThe United Force or TUF\nUnited Republican Party or URP"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Samuel Archibald HINDS (since 7 July 2021)"
    },
    "chancery": {
@@ -1059,18 +1059,18 @@
    "telephone": {
     "text": "[1] (202) 265-6900"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 232-1297"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "guyanaembassydc@verizon.net\n\nhttp://www.guyanaembassydc.org/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Nicole THERIOT (since 14 October 2023)"
    },
    "embassy": {
@@ -1080,7 +1080,7 @@
      "unit": "Young and Duke Streets"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "3170 Georgetown Place, Washington DC 20521-3170",
     "parsed": {
      "value": 3170,
@@ -1090,39 +1090,39 @@
    "telephone": {
     "text": "[592] 225-4900 through 4909"
    },
-   "FAX": {
+   "fax": {
     "text": "[592] 225-8497"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "acsgeorge@state.gov\n\nhttps://gy.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, ACS, AOSIS, C, Caricom, CD, CDB, CELAC, FAO, G-77, IADB, IBRD, ICAO, ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, ISO (correspondent), ITU, LAES, MIGA, NAM, OAS, OIC, OPANAL, OPCW, PCA, Petrocaribe, PROSUR, UN, UNASUR, UNCTAD, UNESCO, UNIDO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "26 May 1966 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Republic Day, 23 February (1970)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: green with a red isosceles triangle (based on the left side) on top of a long yellow arrowhead shape that extends to the opposite side of the flag; a narrow black border sits between the red and yellow, and a narrow white border between the yellow and green\n\nmeaning: green stands for forest and foliage, yellow for mineral resources and a bright future, white for the rivers, red for zeal and the people's sacrifice, and black for perseverance"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Canje pheasant (hoatzin), jaguar, Victoria Regia water lily"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, yellow, green, black, white"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "Guyana’s coat of arms was adopted in 1966, the year of the country’s independence from the United Kingdom; the jaguars signify strength and resilience, with one holding a pickaxe that stands for labor and the other holding stalks of rice and sugarcane for agriculture; two national symbols, the Canje pheasant and the Victorian lily, are on the shield, with the national motto underneath; three wavy blue lines stand for the Essequibo, Demerara, and Berbice rivers, the headdress for the country’s ethnic groups, and the diamonds for the mining industry; the helmet is a symbol of past UK rule in Guyana"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Dear Land of Guyana, of Rivers and Plains\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Archibald Leonard LUKERL/Robert Cyril Gladstone POTTER"
    },
    "history": {
@@ -1130,12 +1130,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "small, hydrocarbon-driven South American export economy; major forest coverage being leveraged in carbon credit offsets to encourage preservation; strengthening financial sector; large bauxite and gold resources"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$58.423 billion (2024 est.)",
     "parsed": {
      "value": 58423000000,
@@ -1143,7 +1143,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$40.749 billion (2023 est.)",
     "parsed": {
      "value": 40749000000,
@@ -1151,7 +1151,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$30.457 billion (2022 est.)",
     "parsed": {
      "value": 30457000000,
@@ -1161,8 +1161,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "43.4% (2024 est.)",
     "parsed": {
      "value": 43.4,
@@ -1170,7 +1170,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "33.8% (2023 est.)",
     "parsed": {
      "value": 33.8,
@@ -1178,7 +1178,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "63.3% (2022 est.)",
     "parsed": {
      "value": 63.3,
@@ -1188,8 +1188,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$70,300 (2024 est.)",
     "parsed": {
      "value": 70300,
@@ -1197,7 +1197,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$49,300 (2023 est.)",
     "parsed": {
      "value": 49300,
@@ -1205,7 +1205,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$37,100 (2022 est.)",
     "parsed": {
      "value": 37100,
@@ -1215,7 +1215,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$24.836 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1224,8 +1224,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2.9% (2024 est.)",
     "parsed": {
      "value": 2.9,
@@ -1233,7 +1233,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "2.8% (2023 est.)",
     "parsed": {
      "value": 2.8,
@@ -1241,7 +1241,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "6.1% (2022 est.)",
     "parsed": {
      "value": 6.1,
@@ -1251,7 +1251,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "8% (2024 est.)",
     "parsed": {
@@ -1278,14 +1278,14 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "rice, sugarcane, plantains, cassava, papayas, pumpkins/squash, chicken, milk, ginger, eggplants (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "bauxite, sugar, rice milling, timber, textiles, gold mining"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "53.3% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1294,7 +1294,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "292,200 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1302,8 +1302,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "10.2% (2024 est.)",
     "parsed": {
      "value": 10.2,
@@ -1311,7 +1311,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "12.1% (2023 est.)",
     "parsed": {
      "value": 12.1,
@@ -1319,7 +1319,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "12.1% (2022 est.)",
     "parsed": {
      "value": 12.1,
@@ -1329,7 +1329,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "22.3% (2024 est.)",
     "parsed": {
@@ -1356,8 +1356,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "3.2% of GDP (2023 est.)",
     "parsed": {
      "value": 3.2,
@@ -1365,7 +1365,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "3.7% of GDP (2022 est.)",
     "parsed": {
      "value": 3.7,
@@ -1373,7 +1373,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "6.9% of GDP (2021 est.)",
     "parsed": {
      "value": 6.9,
@@ -1383,7 +1383,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$1.333 billion (2019 est.)",
     "parsed": {
@@ -1401,8 +1401,8 @@
     }
    }
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "50.7% of GDP (2016 est.)",
     "parsed": {
      "value": 50.7,
@@ -1411,8 +1411,8 @@
     }
    }
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "$2.352 billion (2023 est.)",
     "parsed": {
      "value": 2352000000,
@@ -1420,7 +1420,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$4.242 billion (2022 est.)",
     "parsed": {
      "value": 4242000000,
@@ -1428,13 +1428,13 @@
      "year": 2022
     }
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$1.36 billion (2021 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$13.739 billion (2023 est.)",
     "parsed": {
      "value": 13739000000,
@@ -1442,7 +1442,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$11.517 billion (2022 est.)",
     "parsed": {
      "value": 11517000000,
@@ -1450,7 +1450,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$4.594 billion (2021 est.)",
     "parsed": {
      "value": 4594000000,
@@ -1460,16 +1460,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 20%, Trinidad & Tobago 11%, Netherlands 10%, Singapore 10%, Germany 7% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "crude petroleum, railway cargo containers, gold, ships, rice (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$10.956 billion (2023 est.)",
     "parsed": {
      "value": 10956000000,
@@ -1477,7 +1477,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$7.033 billion (2022 est.)",
     "parsed": {
      "value": 7033000000,
@@ -1485,7 +1485,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$6.588 billion (2021 est.)",
     "parsed": {
      "value": 6588000000,
@@ -1495,16 +1495,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "USA 28%, China 13%, Trinidad & Tobago 11%, Brazil 5%, Bahamas, The 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, ships, construction vehicles, excavation machinery, cars (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$1.01 billion (2024 est.)",
     "parsed": {
      "value": 1010000000,
@@ -1512,7 +1512,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$895.275 million (2023 est.)",
     "parsed": {
      "value": 895275000,
@@ -1520,7 +1520,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$917.877 million (2022 est.)",
     "parsed": {
      "value": 917877000,
@@ -1530,8 +1530,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$1.805 billion (2023 est.)",
     "parsed": {
      "value": 1805000000,
@@ -1541,39 +1541,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Guyanese dollars (GYD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "208.5 (2024 est.)",
     "parsed": {
      "value": 208.5,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "208.5 (2023 est.)",
     "parsed": {
      "value": 208.5,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "208.5 (2022 est.)",
     "parsed": {
      "value": 208.5,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "208.5 (2021 est.)",
     "parsed": {
      "value": 208.5,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "208.5 (2020 est.)",
     "parsed": {
      "value": 208.5,
@@ -1582,9 +1582,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "93% (2022 est.)",
     "parsed": {
      "value": 93,
@@ -1592,14 +1592,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "98%",
     "parsed": {
      "value": 98,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "91.6%",
     "parsed": {
      "value": 91.6,
@@ -1607,8 +1607,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "259,000 kW (2023 est.)",
     "parsed": {
      "value": 259000,
@@ -1624,7 +1624,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "268.803 million kWh (2023 est.)",
     "parsed": {
      "value": 268803000,
@@ -1633,8 +1633,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "92.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 92.9,
@@ -1658,7 +1658,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "5.4% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 5.4,
@@ -1667,8 +1667,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "391,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 391000,
@@ -1676,7 +1676,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "18,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 18000,
@@ -1685,7 +1685,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "consumption": {
     "text": "1.991 million cubic meters (2023 est.)",
     "parsed": {
@@ -1703,8 +1703,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "46.045 million Btu/person (2023 est.)",
     "parsed": {
      "value": 46045000,
@@ -1714,16 +1714,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "125,000 (2021 est.)",
     "parsed": {
      "value": 125000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "15 (2022 est.)",
     "parsed": {
      "value": 15,
@@ -1731,15 +1731,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "856,000 (2021 est.)",
     "parsed": {
      "value": 856000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "106 (2021 est.)",
     "parsed": {
      "value": 106,
@@ -1747,14 +1747,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "government-dominated broadcast media; the National Communications Network (NCN) TV is state-owned; a few private TV stations relay satellite services; the state owns and operates 2 radio stations broadcasting on multiple frequencies; government limits on licensing of new private radio stations has constrained competition"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".gy"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "82% (2023 est.)",
     "parsed": {
      "value": 82,
@@ -1763,7 +1763,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "106,000 (2022 est.)",
     "parsed": {
@@ -1771,7 +1771,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "13 (2022 est.)",
     "parsed": {
      "value": 13,
@@ -1780,22 +1780,22 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "8R",
    "parsed": {
     "value": 8,
     "unit": "R"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "55 (2025)",
    "parsed": {
     "value": 55,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "80 (2023)",
     "parsed": {
@@ -1803,12 +1803,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 45, oil tanker 10, other 25"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "3 (2024)",
     "parsed": {
      "value": 3,
@@ -1833,30 +1833,30 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "3",
     "parsed": {
      "value": 3
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Georgetown, Linden, New Amsterdam"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "the Guyana Defense Force (GDF) is a unified force with ground, air, and coast guard components, as well as the Guyana National Reserve (2026)",
    "note": "note: the Guyana Police Force under the Ministry of Home Affairs is responsible for internal security"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.9% of GDP (2024 est.)",
     "parsed": {
      "value": 0.9,
@@ -1864,7 +1864,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.6% of GDP (2023 est.)",
     "parsed": {
      "value": 0.6,
@@ -1872,7 +1872,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.6% of GDP (2022 est.)",
     "parsed": {
      "value": 0.6,
@@ -1880,7 +1880,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1% of GDP (2021 est.)",
     "parsed": {
      "value": 1,
@@ -1888,7 +1888,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.2% of GDP (2020 est.)",
     "parsed": {
      "value": 1.2,
@@ -1897,25 +1897,25 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 3,500 active-duty Guyana Defense Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military has a limited inventory comprised mostly of older or secondhand platforms imported from a variety of foreign suppliers, including Brazil, China, India, the former Soviet Union, the UK, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 years of age or older for voluntary military service; no conscription (2026)",
    "parsed": {
     "value": 18,
     "year": 2026
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Guyana Defense Force (GDF) was established in 1965; its primary missions are territorial defense, maritime security, search and rescue, medical evacuation, aviation and engineering support, disaster relief and humanitarian assistance, peace support operations, and community engagement; key areas of concern include illegal fishing, narcotics trafficking, piracy, porous borders, and threats from Venezuela over disputed territory; the GDF participates in both bilateral and multinational exercises and has relationships with Brazil, China, France, the UK, and the US\n\nGuyana joined the Caribbean Regional Security System (RSS) in 2022; RSS signatories (Antigua and Barbuda, Barbados, Dominica, Grenada, Saint Kitts and Nevis, Saint Lucia, and Saint Vincent and the Grenadines) agreed to prepare contingency plans and assist one another, on request, in national emergencies, prevention of smuggling, search and rescue, immigration control, fishery protection, customs and excise control, maritime policing duties, protection of off-shore installations, pollution control, national and other disasters, and threats to national security (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "79 (2024 est.)",
     "parsed": {

@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Several Indigenous groups, principally belonging to the Guarani language family, inhabited the area of modern Paraguay before the arrival of the Spanish in the early 16th century, when the territory was incorporated into the Viceroyalty of Peru. Paraguay achieved its independence from Spain in 1811 with the help of neighboring states. In the aftermath of independence, a series of military dictators ruled the country until 1870. During the disastrous War of the Triple Alliance (1864-70) -- fought against Argentina, Brazil, and Uruguay -- Paraguay lost two thirds of its adult males and much of its territory. The country stagnated economically for the next half-century and experienced a tumultuous series of political regimes. Following the Chaco War of 1932-35 with Bolivia, Paraguay gained a large part of the Chaco lowland region. The 35-year military dictatorship of Alfredo STROESSNER ended in 1989, and Paraguay has held relatively free and regular presidential elections since the country's return to democracy."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Central South America, northeast of Argentina, southwest of Brazil"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "23 00 S, 58 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "South America"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "406,752 sq km",
     "parsed": {
      "value": 406752,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about three times the size of New York State; slightly smaller than California"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "4,655 km",
     "parsed": {
@@ -48,34 +48,34 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Argentina 2,531 km; Bolivia 753 km; Brazil 1,371 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "subtropical to temperate; substantial rainfall in the eastern portions, becoming semiarid in the far west"
   },
-  "Terrain": {
+  "terrain": {
    "text": "grassy plains and wooded hills east of Rio Paraguay; Gran Chaco region west of Rio Paraguay mostly low, marshy plain near the river, and dry forest and thorny scrub elsewhere"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Cerro Pero 842 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "junction of Río Paraguay and Río Paraná 46 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "178 m",
     "parsed": {
      "value": 178,
@@ -83,11 +83,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "hydropower, timber, iron ore, manganese, limestone"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "54.1% (2023 est.)",
     "parsed": {
      "value": 54.1,
@@ -95,13 +95,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 11.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.2% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 42.4% (2023 est.)"
    },
    "forest": {
@@ -121,7 +121,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "1,362 sq km (2012)",
    "parsed": {
     "value": 1362,
@@ -129,29 +129,29 @@
     "year": 2012
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Río de la Plata/Paraná (shared with Brazil [s], Argentina, and Uruguay [m]) - 4,880 km; Paraguay river mouth (shared with Brazil [s] and Argentina) - 2,549 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Paraná (2,582,704 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Guarani Aquifer System"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population resides in the eastern half of the country; to the west lies the Gran Chaco (a semi-arid lowland plain), which accounts for 60% of the land territory, but only 2% of the overall population"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "local flooding in southeast (early September to June); poorly drained plains may become boggy (early October to June)"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "landlocked; lies between Argentina, Bolivia, and Brazil; population concentrated in eastern and southern part of country"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "7,604,044 (2025 est.)",
     "parsed": {
@@ -172,7 +172,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Paraguayan(s)"
    },
@@ -180,37 +180,37 @@
     "text": "Paraguayan"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Mestizo (mixed Spanish and Indigenous ancestry) 95%, other 5%"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Spanish (official) and Guarani (official) 46.3%, only Guarani 34%, only Spanish 15.2%, other (includes Portuguese, German, other Indigenous languages) 4.1%, no response 0.4% (2012 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "La Libreta Informativa del Mundo, la fuente indispensable de información básica. (Spanish)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note: data represent predominant household language"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 80.4%, Protestant 7% (Evangelical (non-specific) 6.7%, Evangelical Pentecostal <0.1%, Adventist <0.1%, Protestant (non-specific) <0.1%), Believer (not belonging to the church) 5.7%, other 0.6%, agnostic <0.1%, none 0.2%, unspecified 6.2% (2023 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "22.2% (male 850,191/female 821,237)",
     "parsed": {
      "value": 22.2,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "68.4% (male 2,582,021/female 2,561,962)",
     "parsed": {
      "value": 68.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "9.4% (2024 est.) (male 337,164/female 369,974)",
     "parsed": {
      "value": 9.4,
@@ -219,29 +219,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "46.7 (2025 est.)",
     "parsed": {
      "value": 46.7,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "32.4 (2025 est.)",
     "parsed": {
      "value": 32.4,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "14.3 (2025 est.)",
     "parsed": {
      "value": 14.3,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "7 (2025 est.)",
     "parsed": {
      "value": 7,
@@ -249,7 +249,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "32.3 years (2025 est.)",
     "parsed": {
@@ -273,7 +273,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.06% (2025 est.)",
    "parsed": {
     "value": 1.06,
@@ -281,7 +281,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "15.66 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 15.66,
@@ -289,7 +289,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "4.97 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.97,
@@ -297,7 +297,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.07 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.07,
@@ -305,11 +305,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population resides in the eastern half of the country; to the west lies the Gran Chaco (a semi-arid lowland plain), which accounts for 60% of the land territory, but only 2% of the overall population"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "63.1% of total population (2023)",
     "parsed": {
      "value": 63.1,
@@ -317,7 +317,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.64% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.64,
@@ -325,7 +325,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "3.511 million ASUNCION (capital) (2023)",
    "parsed": {
     "value": 3511000,
@@ -333,36 +333,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.01 male(s)/female",
     "parsed": {
      "value": 1.01,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.91 male(s)/female",
     "parsed": {
      "value": 0.91,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1,
@@ -371,7 +371,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "22.9 years (2008 est.)",
    "note": "note: data represents median age at first birth among women 25-29",
    "parsed": {
@@ -380,7 +380,7 @@
     "year": 2008
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "58 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 58,
@@ -388,7 +388,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "21.4 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -412,8 +412,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "78.8 years (2024 est.)",
     "parsed": {
      "value": 78.8,
@@ -436,7 +436,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.88 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.88,
@@ -444,35 +444,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.92 (2025 est.)",
    "parsed": {
     "value": 0.92,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99.9% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.1% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.6% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.1% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.9% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.4% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "8% of GDP (2021)",
     "parsed": {
      "value": 8,
@@ -480,7 +480,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "17.4% of national budget (2022 est.)",
     "parsed": {
      "value": 17.4,
@@ -489,7 +489,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "3.89 physicians/1,000 population (2022)",
    "parsed": {
     "value": 3.89,
@@ -497,7 +497,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "1 beds/1,000 population (2020 est.)",
    "parsed": {
     "value": 1,
@@ -505,27 +505,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 94.9% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 98.1% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 5.1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 1.9% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "20.3% (2016)",
    "parsed": {
     "value": 20.3,
@@ -533,7 +533,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "5.47 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -566,7 +566,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.03 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.03,
@@ -575,7 +575,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "9.3% (2025 est.)",
     "parsed": {
@@ -601,7 +601,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "1.3% (2016 est.)",
    "parsed": {
     "value": 1.3,
@@ -609,7 +609,7 @@
     "year": 2016
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "54.8% (2022 est.)",
    "parsed": {
     "value": 54.8,
@@ -617,8 +617,8 @@
     "year": 2022
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "3.6% (2016)",
     "parsed": {
      "value": 3.6,
@@ -626,7 +626,7 @@
      "year": 2016
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "21.6% (2016)",
     "parsed": {
      "value": 21.6,
@@ -635,8 +635,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "3.4% of GDP (2023 est.)",
     "parsed": {
      "value": 3.4,
@@ -644,7 +644,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "11.7% national budget (2025 est.)",
     "parsed": {
      "value": 11.7,
@@ -653,8 +653,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "94.9% (2024 est.)",
     "parsed": {
      "value": 94.9,
@@ -680,23 +680,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "deforestation; water pollution; toxic dumping in rivers and streams; loss of wetlands; inadequate means for waste disposal in urban areas"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Nuclear Test Ban, Tropical Timber 2006"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "subtropical to temperate; substantial rainfall in the eastern portions, becoming semiarid in the far west"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "54.1% (2023 est.)",
     "parsed": {
      "value": 54.1,
@@ -704,13 +704,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 11.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.2% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 42.4% (2023 est.)"
    },
    "forest": {
@@ -730,8 +730,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "63.1% of total population (2023)",
     "parsed": {
      "value": 63.1,
@@ -739,7 +739,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.64% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.64,
@@ -747,8 +747,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "7.509 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 7509000,
@@ -756,7 +756,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "2,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2000,
@@ -764,7 +764,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "7.507 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 7507000,
@@ -773,7 +773,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "12.5 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 12.5,
@@ -781,7 +781,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "37.3 kt (2022-2024 est.)",
     "parsed": {
@@ -811,8 +811,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "1.819 million tons (2024 est.)",
     "parsed": {
      "value": 1819000,
@@ -820,7 +820,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "18.1% (2022 est.)",
     "parsed": {
      "value": 18.1,
@@ -829,7 +829,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "362 million cubic meters (2022 est.)",
     "parsed": {
@@ -855,7 +855,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "387.77 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 387770000000,
@@ -864,73 +864,73 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Paraguay"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Paraguay"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "República del Paraguay"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Paraguay"
    },
    "etymology": {
     "text": "derives from the river of the same name; the river's name may come from the Guarani words para (water or river) and guay (born)"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Asunción"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "25 16 S, 57 40 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-3 (2 hour ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name means \"assumption\" in Spanish; the Spanish founded the city on August 15, 1537, the Catholic feast day for the Assumption of the Virgin Mary"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "17 departments (departamentos, singular - departamento) and 1 capital city*; Alto Paraguay, Alto Parana, Amambay, Asuncion*, Boquerón, Caaguazú, Caazapá, Canindeyú, Central, Concepcion, Cordillera, Guairá, Itapúa, Misiones, Ñeembucú, Paraguarí, Presidente Hayes, San Pedro",
    "parsed": {
     "value": 17,
     "unit": "departments"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system with influences from Argentine, Spanish, Roman, and French civil law models; Supreme Court of Justice reviews legislative acts"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest approved and promulgated 20 June 1992"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed at the initiative of at least one quarter of either chamber of the National Congress, by the president of the republic, or by petition of at least 30,000 voters; passage requires a two-thirds majority vote by both chambers and approval in a referendum"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "yes"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a native-born citizen of Paraguay"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "3 years",
     "parsed": {
      "value": 3,
@@ -938,152 +938,152 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal and compulsory until the age of 75",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Santiago PEÑA Palacios (since 15 August 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Santiago PEÑA Palacios (since 15 August 2023)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president and vice president directly elected on the same ballot by simple-majority popular vote for a single 5-year term"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "30 April 2023"
    },
-   "election results": {
+   "election_results": {
     "text": "2023: Santiago PEÑA Palacios elected president; percent of vote - Santiago PEÑA Palacios (ANR) 43.9%, Efraín ALEGRE (PLRA) 28.3%, Paraguayo \"Payo\" CUBAS Colomés (PCN) 23.6%, other 4.2%\n\n2018: Mario ABDO BENÍTEZ elected president; percent of vote - Mario ABDO BENÍTEZ (ANR) 49%, Efraín ALEGRE (PLRA) 45.1%, other 5.9%",
     "parsed": {
      "value": 2023
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2028"
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Congress (Congreso)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "Chamber of Deputies (Cámara de Diputados)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "80 (all directly elected)",
     "parsed": {
      "value": 80
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4/30/2023",
     "parsed": {
      "value": 4,
      "unit": "/30/2023"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "National Republican Association/Colorado Party (ANR) (48); Authentic Radical Liberal Party (PLRA) - Alliances (23); National Crusade Party (CN) (4); Other (5)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "23.8%",
     "parsed": {
      "value": 23.8,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2028"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate (Cámara de Senadores)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "45 (all directly elected)",
     "parsed": {
      "value": 45
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4/30/2023",
     "parsed": {
      "value": 4,
      "unit": "/30/2023"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "National Republican Association/Colorado Party (ANR) (23); Authentic Radical Liberal Party (PLRA) - Alliances (12); National Crusade Party (CN) (5); Other (5)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "22.2%",
     "parsed": {
      "value": 22.2,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of Justice or Corte Suprema de Justicia (consists of 9 justices divided 3 each into the Constitutional Court, Civil and Commercial Chamber, and Criminal Division)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices proposed by the Council of Magistrates or Consejo de la Magistratura, a 6-member independent body, and appointed by the Chamber of Senators with presidential concurrence; judges can serve until mandatory retirement at age 75"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "appellate courts; first instance courts; minor courts, including justices of the peace"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Asociacion Nacional Republicana (National Republican Association) - Colorado Party or ANR\nAvanza Pais coalition or AP\nFrente Guasu (Broad Front coalition) or FG\nGANAR Alliance (Great Renewed National Alliance) (alliance between PLRA and Guasú Front)\nMovimiento Hagamos or MH\nMovimiento Union Nacional de Ciudadanos Eticos (National Union of Ethical Citizens) or UNACE\nPartido Cruzada Nacional (National Crusade Party) or PCN; note - formerly Movimiento Cruzada Nacional\nPartido del Movimiento al Socialismo or P-MAS\nPartido Democratica Progresista (Progressive Democratic Party) or PDP\nPartido Encuentro Nacional or PEN\nPartido Liberal Radical Autentico (Authentic Radical Liberal Party) or PLRA\nPartido Pais Solidario or PPS\nPartido Popular Tekojoja or PPT\nPatria Querida (Beloved Fatherland Party) or PPQ"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Gustavo Alfredo LEITE Gusinky (since 5 September 2025)"
    },
    "chancery": {
@@ -1096,18 +1096,18 @@
    "telephone": {
     "text": "[1] (202) 483-6960"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 234-4508"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "gabineteembaparusa@mre.gov.py\n\nEmbajada de la República del Paraguay ante los Estados Unidos de América :: The Embassy (mre.gov.py)"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Los Angeles, Miami, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Robert ALTER (since July 2025)"
    },
    "embassy": {
@@ -1117,7 +1117,7 @@
      "unit": "Mariscal Lopez Avenue"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "3020 Asuncion Place, Washington DC  20521-3020",
     "parsed": {
      "value": 3020,
@@ -1127,17 +1127,17 @@
    "telephone": {
     "text": "[595] (21) 248-3000"
    },
-   "FAX": {
+   "fax": {
     "text": "[595] (21) 213-728"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ParaguayACS@state.gov\n\nhttps://py.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "CAN (associate), CD, CELAC, FAO, G-11, G-77, IADB, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO (correspondent), ITSO, ITU, ITUC (NGOs), LAES, LAIA, Mercosur, MIGA, MINURSO, MINUSTAH, MONUSCO, NAM (observer), OAS, OPANAL, OPCW, Pacific Alliance (observer), PCA, PROSUR, UN, UNASUR, UNCTAD, UNESCO, UNFICYP, UNHRC, UNIDO, Union Latina, UNISFA, UNMIL, UNMISS, UNOCI, UNOOSA, UNWTO, UPU, WCO, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "14-15 May 1811 (from Spain)",
    "note": "note: the uprising against Spanish authorities took place during the night of 14-15 May 1811, so both days are celebrated in Paraguay",
    "parsed": {
@@ -1145,48 +1145,48 @@
     "unit": "-15 May 1811"
    }
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 14-15 May (1811) (observed 15 May); 14 May is celebrated as Flag Day"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal horizontal bands of red (top), white, and blue, with an emblem centered on the white band; the emblem on one side of the flag is the national coat of arms, which has a five-pointed yellow star in a green wreath with the words REPUBLICA DEL PARAGUAY around it, all inside two circles; the other side of the flag has a circular treasury seal (a yellow lion below a red Cap of Liberty and the words PAZ Y JUSTICIA)\n\nmeaning: red stands for bravery and patriotism, white for integrity and peace, and blue for liberty and generosity",
    "note": "note 1: resembles the flag of the Netherlands, which does not have a central emblem\n\nnote 2: one of three national flags that differ on each side -- the others are Moldova and Saudi Arabia"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "lion"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white, blue"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Paraguayos, Republica o muerte!\" (Paraguayans, the Republic or Death!)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Francisco Esteban ACUNA de Figueroa/Remberto GIMENEZ"
    },
    "history": {
     "text": "adopted 1846 (lyrics) and 1934 (music)"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (cultural)",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangue"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper middle-income South American economy; COVID-19 hit while still recovering from 2019 Argentina-driven recession; global hydroelectricity leader; major corruption and money-laundering locale; highly agrarian economy; significant income inequality"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$112.919 billion (2024 est.)",
     "parsed": {
      "value": 112919000000,
@@ -1194,7 +1194,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$108.316 billion (2023 est.)",
     "parsed": {
      "value": 108316000000,
@@ -1202,7 +1202,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$103.159 billion (2022 est.)",
     "parsed": {
      "value": 103159000000,
@@ -1212,8 +1212,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "4.2% (2024 est.)",
     "parsed": {
      "value": 4.2,
@@ -1221,7 +1221,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "5% (2023 est.)",
     "parsed": {
      "value": 5,
@@ -1229,7 +1229,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "0.2% (2022 est.)",
     "parsed": {
      "value": 0.2,
@@ -1239,8 +1239,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$16,300 (2024 est.)",
     "parsed": {
      "value": 16300,
@@ -1248,7 +1248,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$15,800 (2023 est.)",
     "parsed": {
      "value": 15800,
@@ -1256,7 +1256,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$15,300 (2022 est.)",
     "parsed": {
      "value": 15300,
@@ -1266,7 +1266,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$44.458 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1275,8 +1275,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "3.8% (2024 est.)",
     "parsed": {
      "value": 3.8,
@@ -1284,7 +1284,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "4.6% (2023 est.)",
     "parsed": {
      "value": 4.6,
@@ -1292,7 +1292,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "9.8% (2022 est.)",
     "parsed": {
      "value": 9.8,
@@ -1302,7 +1302,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "10.7% (2024 est.)",
     "parsed": {
@@ -1329,8 +1329,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "67% (2024 est.)",
     "parsed": {
      "value": 67,
@@ -1338,7 +1338,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "12.6% (2024 est.)",
     "parsed": {
      "value": 12.6,
@@ -1346,7 +1346,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "21% (2024 est.)",
     "parsed": {
      "value": 21,
@@ -1354,7 +1354,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "1.8% (2024 est.)",
     "parsed": {
      "value": 1.8,
@@ -1362,7 +1362,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "37.2% (2024 est.)",
     "parsed": {
      "value": 37.2,
@@ -1370,7 +1370,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-39.6% (2024 est.)",
     "parsed": {
      "value": -39.6,
@@ -1380,14 +1380,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "soybeans, sugarcane, maize, cassava, wheat, rice, milk, beef, oranges, bananas (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "sugar processing, cement, textiles, beverages, wood products, steel, base metals, electric power"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "2.2% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1396,7 +1396,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "3.502 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1404,8 +1404,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "6.1% (2024 est.)",
     "parsed": {
      "value": 6.1,
@@ -1413,7 +1413,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "5.8% (2023 est.)",
     "parsed": {
      "value": 5.8,
@@ -1421,7 +1421,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "6.8% (2022 est.)",
     "parsed": {
      "value": 6.8,
@@ -1431,7 +1431,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "14.1% (2024 est.)",
     "parsed": {
@@ -1458,7 +1458,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "24.7% (2022 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1467,8 +1467,8 @@
     "year": 2022
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2023": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2023": {
     "text": "44.4 (2023 est.)",
     "parsed": {
      "value": 44.4,
@@ -1477,8 +1477,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "29.3% of household expenditures (2023 est.)",
     "parsed": {
      "value": 29.3,
@@ -1486,7 +1486,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "4.2% of household expenditures (2023 est.)",
     "parsed": {
      "value": 4.2,
@@ -1495,8 +1495,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "1.8% (2023 est.)",
     "parsed": {
      "value": 1.8,
@@ -1504,7 +1504,7 @@
      "year": 2023
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "34.4% (2023 est.)",
     "parsed": {
      "value": 34.4,
@@ -1514,8 +1514,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "2% of GDP (2024 est.)",
     "parsed": {
      "value": 2,
@@ -1523,7 +1523,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "1.7% of GDP (2023 est.)",
     "parsed": {
      "value": 1.7,
@@ -1531,7 +1531,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "1.4% of GDP (2022 est.)",
     "parsed": {
      "value": 1.4,
@@ -1541,7 +1541,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$7.751 billion (2023 est.)",
     "parsed": {
@@ -1560,8 +1560,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "18.9% of GDP (2016 est.)",
     "parsed": {
      "value": 18.9,
@@ -1570,7 +1570,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "10.1% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1579,20 +1579,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$1.666 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$176.597 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$2.948 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$17.395 billion (2024 est.)",
     "parsed": {
      "value": 17395000000,
@@ -1600,7 +1600,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$18.581 billion (2023 est.)",
     "parsed": {
      "value": 18581000000,
@@ -1608,7 +1608,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$14.971 billion (2022 est.)",
     "parsed": {
      "value": 14971000000,
@@ -1618,16 +1618,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Argentina 33%, Brazil 25%, Chile 10%, USA 2%, Uruguay 2% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "soybeans, beef, electricity, corn, soybean meal (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$18.377 billion (2024 est.)",
     "parsed": {
      "value": 18377000000,
@@ -1635,7 +1635,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$17.848 billion (2023 est.)",
     "parsed": {
      "value": 17848000000,
@@ -1643,7 +1643,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$17.088 billion (2022 est.)",
     "parsed": {
      "value": 17088000000.000002,
@@ -1653,16 +1653,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 33%, Brazil 24%, USA 8%, Argentina 7%, Germany 2% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "broadcasting equipment, refined petroleum, fertilizers, cars, pesticides (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2023": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$9.886 billion (2023 est.)",
     "parsed": {
      "value": 9886000000,
@@ -1670,7 +1670,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$9.519 billion (2022 est.)",
     "parsed": {
      "value": 9519000000,
@@ -1678,7 +1678,7 @@
      "year": 2022
     }
    },
-   "Reserves of foreign exchange and gold 2021": {
+   "reserves_of_foreign_exchange_and_gold_2021": {
     "text": "$9.661 billion (2021 est.)",
     "parsed": {
      "value": 9661000000,
@@ -1688,8 +1688,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$13.783 billion (2023 est.)",
     "parsed": {
      "value": 13783000000,
@@ -1699,39 +1699,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "guarani (PYG) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "7,560.248 (2024 est.)",
     "parsed": {
      "value": 7560.248,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "7,288.872 (2023 est.)",
     "parsed": {
      "value": 7288.872,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "6,982.752 (2022 est.)",
     "parsed": {
      "value": 6982.752,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "6,774.163 (2021 est.)",
     "parsed": {
      "value": 6774.163,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "6,771.097 (2020 est.)",
     "parsed": {
      "value": 6771.097,
@@ -1740,9 +1740,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1751,8 +1751,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "8.928 million kW (2023 est.)",
     "parsed": {
      "value": 8928000,
@@ -1776,7 +1776,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "5.209 billion kWh (2023 est.)",
     "parsed": {
      "value": 5209000000,
@@ -1785,7 +1785,7 @@
     }
    }
   },
-  "Electricity generation sources": {
+  "electricity_generation_sources": {
    "hydroelectricity": {
     "text": "99.4% of total installed capacity (2023 est.)",
     "parsed": {
@@ -1794,7 +1794,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.5% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.5,
@@ -1803,7 +1803,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "700 metric tons (2023 est.)",
     "parsed": {
@@ -1829,8 +1829,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "2,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 2000,
@@ -1838,7 +1838,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "52,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 52000,
@@ -1847,8 +1847,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "25.733 million Btu/person (2023 est.)",
     "parsed": {
      "value": 25733000,
@@ -1858,16 +1858,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "206,000 (2023 est.)",
     "parsed": {
      "value": 206000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "3 (2023 est.)",
     "parsed": {
      "value": 3,
@@ -1875,15 +1875,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "8.67 million (2023 est.)",
     "parsed": {
      "value": 8670000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "127 (2023 est.)",
     "parsed": {
      "value": 127,
@@ -1891,7 +1891,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "6 privately owned TV stations; about 75 commercial and community radio stations; 1 state-owned radio network (2019)",
    "parsed": {
     "value": 6,
@@ -1899,11 +1899,11 @@
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".py"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "78% (2023 est.)",
     "parsed": {
      "value": 78,
@@ -1912,7 +1912,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "878,000 (2023 est.)",
     "parsed": {
@@ -1920,7 +1920,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "13 (2023 est.)",
     "parsed": {
      "value": 13,
@@ -1929,25 +1929,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "ZP"
   },
-  "Airports": {
+  "airports": {
    "text": "83 (2025)",
    "parsed": {
     "value": 83,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "29 (2025)",
    "parsed": {
     "value": 29,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "30 km (2014)",
     "parsed": {
@@ -1956,7 +1956,7 @@
      "year": 2014
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "30 km (2014) 1.435-m gauge",
     "parsed": {
      "value": 30,
@@ -1965,7 +1965,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "108 (2023)",
     "parsed": {
@@ -1973,12 +1973,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "container ship 2, general cargo 22, oil tanker 5, other 79"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
@@ -2003,29 +2003,29 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Puerto de Asuncion"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Armed Forces of Paraguay (Fuerzas Armadas de Paraguay; aka Armed Forces of the Nation or Fuerzas Armadas de la Nación): Paraguayan Army (Ejército Paraguayo), Paraguayan Navy (Armada Paraguaya; includes marines), Paraguayan Air Force (Fuerza Aérea Paraguaya)\n\nMinistry of Internal Affairs: National Police of Paraguay (Policía Nacional del Paraguay, PNP) (2025)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.8% of GDP (2024 est.)",
     "parsed": {
      "value": 0.8,
@@ -2033,7 +2033,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.8% of GDP (2023 est.)",
     "parsed": {
      "value": 0.8,
@@ -2041,7 +2041,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.8% of GDP (2022 est.)",
     "parsed": {
      "value": 0.8,
@@ -2049,7 +2049,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1% of GDP (2021 est.)",
     "parsed": {
      "value": 1,
@@ -2057,7 +2057,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1% of GDP (2020 est.)",
     "parsed": {
      "value": 1,
@@ -2066,45 +2066,45 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 15,000 active duty Armed Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military's inventory is comprised of mostly older or obsolescent equipment from a variety of foreign suppliers, particularly Brazil and the US; in recent years, the military has received small quantities of more modern equipment, such as light attack aircraft from Brazil and secondhand helicopters from Taiwan (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-25 years of age for voluntary service for men and women; all men 18-25 are required to perform military service for at least 12 months (2025)",
    "parsed": {
     "value": 18,
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Paraguayan military is responsible for external defense and has a role in domestic security duties; it provides support for natural disasters and cooperates with the National Police and other internal security organizations in combating the Paraguayan People’s Army (Ejército del Pueblo Paraguayo or EPP) and transnational criminal organizations, largely narcotics traffickers; the EPP is a small, domestic criminal/guerrilla group operating in the rural northern part of the country along the border with Brazil; the activities of the EPP and its offshoots—Marsical López’s Army (EML) and the Armed Peasant Association (ACA)—have consisted largely of isolated attacks on remote police and army posts, or against ranchers and peasants accused of aiding Paraguayan security forces\n\nthe Paraguayan military has deployed small numbers of troops on UN peacekeeping missions and cooperates with neighboring countries, such as Argentina and Brazil, on security issues, particularly organized crime and narco-trafficking in what is known as the Tri-Border Area; Paraguay has not fought a war against a neighboring country since the Chaco War with Bolivia in the 1930s (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Space Agency of Paraguay (Agencia Especial del Paraguay, AEP; established 2014) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a small, recently established space program focused on the acquisition of satellites, satellite data, and the technologies and capabilities to manufacture satellites, as well as promoting domestic expertise and industry; a priority is acquiring remote sensing capabilities to support socio-economic development, including resource mapping, weather, and crop monitoring; has built a cube satellite with foreign assistance; operates satellites; cooperates with foreign space agencies and industries, including those of India, Japan, Taiwan, the US, and member states of the Latin American and Caribbean Space Agency (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "2017 - organized country’s first international conference on space issues\n\n2021 - first research/technology-demonstrator cube satellite (Guaranisat-1) built jointly with Japan, launched by US, and deployed from International Space Station; signed protocols for the establishment of the Latin American and Caribbean Space Agency\n\n2025 - developing Guarani-Sat-2, which will be Paraguay's second satellite and the first designed and built domestically",
    "parsed": {
     "value": 2017
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Hizballah",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "7,649 (2024 est.)",
     "parsed": {
@@ -2112,14 +2112,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "141 (2024 est.)",
     "parsed": {
      "value": 141,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "5 (2024 est.)",
     "parsed": {
      "value": 5,

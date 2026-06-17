@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Malaysia’s location has long made it an important cultural, economic, historical, social, and trade link between the islands of Southeast Asia and the mainland. Through the Strait of Malacca, which separates the Malay Peninsula from the archipelago, flowed maritime trade and with it influences from China, India, the Middle East, and the east coast of Africa. Prior to the 14th century, several powerful maritime empires existed in what is modern-day Malaysia, including the Srivijayan, which controlled much of the southern part of the peninsula between the 7th and 13th centuries, and the Majapahit Empire, which took control over most of the peninsula and the Malay Archipelago between the 13th and 14th centuries. The adoption of Islam between the 13th and 17th centuries also saw the rise of a number of powerful maritime states and sultanates on the Malay Peninsula and the island of Borneo, such as the port city of Malacca (Melaka), which at its height in the 15th century had a navy and hosted thousands of Chinese, Arab, Persian, and Indian merchants.\n\nThe Portuguese in the 16th century and the Dutch in the 17th century were the first European colonial powers to establish themselves on the Malay Peninsula and in Southeast Asia. However, it was the British who ultimately secured hegemony across the territory and during the late 18th and 19th centuries established colonies and protectorates in the area that is now Malaysia. Japan occupied these holdings from 1942 to 1945. In 1948, the British-ruled territories on the Malay Peninsula (except Singapore) formed the Federation of Malaya, which became independent in 1957. Malaysia was formed in 1963 when the former British colonies of Singapore, as well as Sabah and Sarawak on the northern coast of Borneo, joined the Federation. \n\nA communist insurgency, confrontations with Indonesia, Philippine claims to Sabah, and Singapore's expulsion in 1965 marred the first several years of the country's independence. During the 22-year term of Prime Minister MAHATHIR Mohamad (1981-2003), Malaysia was successful in diversifying its economy from dependence on exports of raw materials to the development of manufacturing, services, and tourism. Former Prime Minister MAHATHIR and a newly formed coalition of opposition parties defeated Prime Minister Mohamed NAJIB bin Abdul Razak's United Malays National Organization (UMNO) in 2018, ending over 60 years of uninterrupted UMNO rule. From 2018-2022, Malaysia underwent considerable political upheaval, with a succession of coalition governments holding power. Following legislative elections in 2022, ANWAR Ibrahim was appointed prime minister after more than 20 years in opposition. His political coalition, Pakatan Harapan (PH), joined its longtime UNMO rival to form a government, but the two groups have remained deeply divided on many issues."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southeastern Asia, peninsula bordering Thailand and northern one-third of the island of Borneo, bordering Indonesia, Brunei, and the South China Sea, south of Vietnam"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "2 30 N, 112 30 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Southeast Asia"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "329,847 sq km",
     "parsed": {
      "value": 329847,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than New Mexico"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "2,742 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Brunei 266 km; Indonesia 1,881 km; Thailand 595 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "4,675 km (Peninsular Malaysia 2,068 km; East Malaysia 2,607 km)",
    "parsed": {
     "value": 4675,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200-m depth or to the depth of exploitation; specified boundary in the South China Sea",
     "parsed": {
      "value": 200,
@@ -82,20 +82,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; annual southwest (April to October) and northeast (October to February) monsoons"
   },
-  "Terrain": {
+  "terrain": {
    "text": "coastal plains rising to hills and mountains"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Gunung Kinabalu 4,095 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Indian Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "419 m",
     "parsed": {
      "value": 419,
@@ -103,11 +103,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "tin, petroleum, timber, copper, iron ore, natural gas, bauxite"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "26.1% (2023 est.)",
     "parsed": {
      "value": 26.1,
@@ -115,13 +115,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 2.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 22.7% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0.9% (2023 est.)"
    },
    "forest": {
@@ -141,7 +141,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "4,420 sq km (2022)",
    "parsed": {
     "value": 4420,
@@ -149,18 +149,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a highly uneven distribution, with over 80% of the population residing on the Malay Peninsula"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "flooding; landslides; forest fires"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "strategic location along Strait of Malacca and southern South China Sea"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "34,905,275 (2025 est.)",
     "parsed": {
@@ -181,7 +181,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Malaysian(s)"
    },
@@ -189,37 +189,37 @@
     "text": "Malaysian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Bumiputera 63.8% (Malay 52.8% and indigenous peoples, including Orang Asli, Dayak, Anak Negeri, 11%), Chinese 20.6%, Indian 6%, other 0.6%, non-citizens 9% (2023 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Bahasa Malaysia (official), English, Chinese (Cantonese, Mandarin, Hokkien, Hakka, Hainan, Foochow), Tamil, Telugu, Malayalam, Panjabi, Thai"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Buku Fakta Dunia, sumber yang diperlukan untuk maklumat asas. (Bahasa Malaysia)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note: Malaysia has 134 languages (112 indigenous and 22 non-indigenous); in East Malaysia, there are several indigenous languages, and the most widely spoken are Iban and Kadazan"
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim (official) 63.5%, Buddhist 18.7%, Christian 9.1%, Hindu 6.1%, other (Confucianism, Taoism, other traditional Chinese religions) 0.9%, none/unspecified 1.8% (2020 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "22.2% (male 3,947,914/female 3,730,319)",
     "parsed": {
      "value": 22.2,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "69.4% (male 12,308,938/female 11,666,947)",
     "parsed": {
      "value": 69.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "8.4% (2024 est.) (male 1,409,360/female 1,501,332)",
     "parsed": {
      "value": 8.4,
@@ -228,29 +228,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "44.3 (2025 est.)",
     "parsed": {
      "value": 44.3,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "31.7 (2025 est.)",
     "parsed": {
      "value": 31.7,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "12.6 (2025 est.)",
     "parsed": {
      "value": 12.6,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "7.9 (2025 est.)",
     "parsed": {
      "value": 7.9,
@@ -258,7 +258,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "32.2 years (2025 est.)",
     "parsed": {
@@ -282,7 +282,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.97% (2025 est.)",
    "parsed": {
     "value": 0.97,
@@ -290,7 +290,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "14.05 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 14.05,
@@ -298,7 +298,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "5.8 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 5.8,
@@ -306,7 +306,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "1.43 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 1.43,
@@ -314,11 +314,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a highly uneven distribution, with over 80% of the population residing on the Malay Peninsula"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "78.7% of total population (2023)",
     "parsed": {
      "value": 78.7,
@@ -326,7 +326,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.87% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.87,
@@ -334,7 +334,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "8.622 million KUALA LUMPUR (capital), 1.086 million Johor Bahru, 857,000 Ipoh (2023)",
    "parsed": {
     "value": 8622000,
@@ -342,36 +342,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.07 male(s)/female",
     "parsed": {
      "value": 1.07,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.94 male(s)/female",
     "parsed": {
      "value": 0.94,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.05 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.05,
@@ -380,7 +380,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "26 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 26,
@@ -388,7 +388,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "6.3 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -412,8 +412,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "76.6 years (2024 est.)",
     "parsed": {
      "value": 76.6,
@@ -436,7 +436,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.73 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.73,
@@ -444,35 +444,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.83 (2025 est.)",
    "parsed": {
     "value": 0.83,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99.1% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 90.1% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 97.2% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.9% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 9.9% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 2.8% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "4.4% of GDP (2021)",
     "parsed": {
      "value": 4.4,
@@ -480,7 +480,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "8% of national budget (2022 est.)",
     "parsed": {
      "value": 8,
@@ -489,7 +489,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "2.34 physicians/1,000 population (2023)",
    "parsed": {
     "value": 2.34,
@@ -497,7 +497,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 2,
@@ -505,27 +505,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.9% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "15.6% (2016)",
    "parsed": {
     "value": 15.6,
@@ -533,7 +533,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "0.64 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -566,7 +566,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.01 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.01,
@@ -575,7 +575,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "21.5% (2025 est.)",
     "parsed": {
@@ -601,7 +601,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "15.3% (2022 est.)",
    "parsed": {
     "value": 15.3,
@@ -609,8 +609,8 @@
     "year": 2022
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "3.5% of GDP (2023 est.)",
     "parsed": {
      "value": 3.5,
@@ -618,7 +618,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "14.1% national budget (2023 est.)",
     "parsed": {
      "value": 14.1,
@@ -627,8 +627,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "95.8% (2022 est.)",
     "parsed": {
      "value": 95.8,
@@ -653,7 +653,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "12 years (2023 est.)",
     "parsed": {
@@ -680,23 +680,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution from industrial and vehicular emissions; water pollution from raw sewage; deforestation; smoke/haze from Indonesian forest fires; endangered species; coastal reclamation damaging mangroves and turtle nesting sites"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Antarctic-Environmental Protection, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Life Conservation, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; annual southwest (April to October) and northeast (October to February) monsoons"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "26.1% (2023 est.)",
     "parsed": {
      "value": 26.1,
@@ -704,13 +704,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 2.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 22.7% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0.9% (2023 est.)"
    },
    "forest": {
@@ -730,8 +730,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "78.7% of total population (2023)",
     "parsed": {
      "value": 78.7,
@@ -739,7 +739,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.87% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.87,
@@ -747,8 +747,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "260.005 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 260005000,
@@ -756,7 +756,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "76.78 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 76780000,
@@ -764,7 +764,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "90.273 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 90273000,
@@ -772,7 +772,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "92.951 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 92951000,
@@ -781,7 +781,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "23.7 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 23.7,
@@ -789,7 +789,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "818.9 kt (2022-2024 est.)",
     "parsed": {
@@ -819,8 +819,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "12.983 million tons (2024 est.)",
     "parsed": {
      "value": 12983000,
@@ -828,7 +828,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "22.1% (2022 est.)",
     "parsed": {
      "value": 22.1,
@@ -837,7 +837,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "1.342 billion cubic meters (2022 est.)",
     "parsed": {
@@ -863,7 +863,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "580 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 580000000000,
@@ -871,30 +871,30 @@
     "year": 2022
    }
   },
-  "Geoparks": {
-   "total global geoparks and regional networks": {
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "global geoparks and regional networks": {
+   "global_geoparks_and_regional_networks": {
     "text": "Kinabalu; Langkawi (2023)"
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Malaysia"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "none"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Malaysia"
    },
    "former": {
@@ -904,18 +904,18 @@
     "text": "devised in the early 19th century by British geographers; the suffix -sia was added to the name of the Malay people to form a classical-style name; the name Malay may come from the Tamil word malai, meaning \"mountain\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "federal parliamentary constitutional monarchy",
    "note": "note: all Peninsular Malaysian states have hereditary rulers (commonly referred to as sultans) except Melaka (Malacca) and Pulau Pinang (Penang); those two states along with Sabah and Sarawak in East Malaysia have governors appointed by government; powers of state governments are limited by the federal constitution; under terms of federation, Sabah and Sarawak retain certain constitutional prerogatives (e.g., right to maintain their own immigration controls)"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Kuala Lumpur"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "3 10 N, 101 42 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+8 (13 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
@@ -923,38 +923,38 @@
    },
    "note": "note: nearby Putrajaya is referred to as a federal government administrative center but not as the capital; the legislature meets in Kuala Lumpur"
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "13 states (negeri-negeri, singular - negeri); Johor, Kedah, Kelantan, Melaka, Negeri Sembilan, Pahang, Perak, Perlis, Pulau Pinang, Sabah, Sarawak, Selangor, Terengganu; and 1 federal territory (Wilayah Persekutuan) with 3 components, Kuala Lumpur, Labuan, and Putrajaya",
    "parsed": {
     "value": 13,
     "unit": "states"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of English common law, Islamic law (sharia), and customary law; the Federal Court can review legislative acts at the request of the supreme head of the federation"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1948; latest drafted 21 February 1957, effective 27 August 1957"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed as a bill by Parliament; passage requires at least two-thirds majority vote by the Parliament membership in the bill’s second and third readings; a number of constitutional sections are excluded from amendment or repeal"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Malaysia"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "10 out 12 years preceding application",
     "parsed": {
      "value": 10,
@@ -962,97 +962,97 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King Sultan IBRAHIM ibni al-Marhum Sultan Iskandar (since 31 January 2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister ANWAR Ibrahim (since 24 November 2022)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the prime minister from among members of Parliament with the consent of the king"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "king elected by and from the hereditary rulers of 9 states for a 5-year term; election is on a rotational basis among rulers of the 9 states; prime minister designated from among members of the House of Representatives; following legislative elections, the leader who has support of the majority of members in the House becomes prime minister"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "24 October 2023"
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2028, with inauguration in January 2029"
    },
    "note": "note: the position of the king is primarily ceremonial, but he is the final arbiter on the appointment of the prime minister"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Parlimen)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Representatives (Dewan Rakyat)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "223 (all directly elected)",
     "parsed": {
      "value": 223
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/19/2022",
     "parsed": {
      "value": 11,
      "unit": "/19/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Pakatan Harapan (PH) (76); National Alliance (PN) (52); National Front (BN) (30); Sarawak Parties Alliance (GPS) (23); Pan-Malaysian Islamic Party (PAS) (22); Other (19)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "13.5%",
     "parsed": {
      "value": 13.5,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2027"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate (Dewan Negara)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "70 (26 indirectly elected; 44 appointed)",
     "parsed": {
      "value": 70
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "16.1%",
     "parsed": {
      "value": 16.1,
@@ -1060,23 +1060,23 @@
     }
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Federal Court (consists of the chief justice, president of the Court of Appeal, chief justice of the High Court of Malaya, chief judge of the High Court of Sabah and Sarawak, 8 judges, and 1 \"additional\" judge)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Federal Court justices appointed by the monarch on advice of the prime minister; judges serve until mandatory retirement at age 66 with the possibility of a single 6-month extension"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Appeal; High Court; Sessions Court; Magistrates' Court"
    },
    "note": "note: Malaysia has a dual judicial hierarchy of civil and religious (sharia) courts"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "National Front (Barisan Nasional) or BN:\nMalaysian Chinese Association (Persatuan Cina Malaysia) or MCA \nMalaysian Indian Congress (Kongres India Malaysia) or MIC \nUnited Malays National Organization (Pertubuhan Kebansaan Melayu Bersatu) or UMNO \nUnited Sabah People's Party (Parti Bersatu Rakyat Sabah) or PBRS \n\nAlliance of Hope (Pakatan Harapan) or PH:\nDemocratic Action Party (Parti Tindakan Demokratik) or DAP \nNational Trust Party (Parti Amanah Negara) or AMANAH \nPeople's Justice Party (Parti Keadilan Rakyat) or PKR \nUnited Progressive Kinabalu Organization (Pertubuhan Kinabalu Progresif Bersatu) or UPKO \n\nNational Alliance (Perikatan Nasional) or PN:\nMalaysian People's Movement Party (Parti Gerakan Rakyat Malaysia) or GERAKAN or PGRM \nMalaysian United Indigenous Party (Parti Pribumi Bersatu Malaysia) or PPBM or BERSATU \nPan-Malaysian Islamic Party (Parti Islam Se-Malaysia) or PAS \n\nSabah People's Alliance (Gabungan Rakya Sabah) or GRS:\nHomeland Solidarity Party (Parti Solidariti Tanah Airku) or STAR \nLove Sabah Party (Parti Cinta Sabah) or PCS\nSabah People's Ideas Party (Parti Gagasan Rakyat Sabah) or GAGASAN or PGRS \n\nSarawak Parties Alliance (Gabungan Parti Sarawak) or GPS:\nProgressive Democratic Party (Parti Demokratik Progresif) or PDP \nSarawak People's Party (Parti Rakyat Sarawak) or PRS \nSarawak United People's Party (Parti Rakyat Bersatu Sarawak) or SUPP \nUnited Bumiputera Heritage Party (Parti Pesaka Bumiputera Bersata) or PBB \n\nHomeland Movement/Party (Gerakan Tanah Air) or GTA\nHomeland Fighter's Party (Parti Pejuang Tanah Air) or PEJUANG \nPerkasa Bumiputera Party of Malaysia (Parti Bumiputera Perkasa Malaysia)\nAll-Malaysian Jemaah Islamiah Front (Barisan Jemaah Islamiah Se-Malaysia)\nNational All India Muslim Alliance Party (Parti Perikatan India Muslim Nasional)\n\nothers: \nMalaysian Nation Party (Parti Bangsa Malaysia) or PBM\nHeritage Party (Parti Warisan) or WARISAN \nMalaysian United Democratic Alliance (Ikatan Demokratik Malaysia) or MUDA \nUnited Sarawak Party (PSB)"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Tan Sri Muhammad SHAHRUL Ikram bin Yaakob (since 24 July 2025)"
    },
    "chancery": {
@@ -1089,18 +1089,18 @@
    "telephone": {
     "text": "[1] (202) 572-9700"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 572-9882"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "mwwashington@kln.gov.my\n\nhttps://www.kln.gov.my/web/usa_washington/home"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Los Angeles, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Edgard D. KAGAN (since 20 March 2024)"
    },
    "embassy": {
@@ -1110,7 +1110,7 @@
      "unit": "Jalan Tun Razak"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "4210 Kuala Lumpur, Washington DC  20521-4210",
     "parsed": {
      "value": 4210,
@@ -1120,61 +1120,61 @@
    "telephone": {
     "text": "[60] (3) 2168-5000"
    },
-   "FAX": {
+   "fax": {
     "text": "[60] (3) 2142-2207"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "KLACS@state.gov\n\nhttps://my.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB, APEC, ARF, ASEAN, BIS, C, CICA (observer), CP, D-8, EAS, FAO, G-15, G-77, IAEA, IBRD, ICAO, ICC (national committees), ICRM, IDA, IDB, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, MINURSO, MONUSCO, NAM, OIC, OPCW, PCA, PIF (partner), UN, UNAMID, UNCTAD, UNESCO, UNHRC, UNIDO, UNIFIL, UNISFA, UNMIL, UNOOSA, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "31 August 1957 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day (or Merdeka Day), 31 August (1957) (independence of Malaya); Malaysia Day, 16 September (1963) (formation of Malaysia)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: 14 equal horizontal stripes of red alternating with white; a dark blue rectangle in the upper-left corner has a yellow crescent and a 14-pointed yellow star \n\nmeaning: the flag is often called Jalur Gemilang (Stripes of Glory); the 14 stripes stand for the equal status of the 13 member states and the federal government; the points on the star represent the unity among these entities; the crescent is a traditional symbol of Islam; blue symbolizes the unity of the Malay people, and yellow is the royal color",
    "note": "note: the design is based on the US flag"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "tiger, hibiscus"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "gold, black"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Negaraku\" (My Country)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "collective, led by Tunku ABDUL RAHMAN/Pierre Jean DE BERANGER"
    },
    "history": {
     "text": "adopted 1957; full version only performed in the king's presence,  the shorter version performed for the queen and lesser officials"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "6 (4 cultural, 2 natural)",
     "parsed": {
      "value": 6
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Gunung Mulu National Park (n); Kinabalu Park (n); Melaka and George Town, Historic Cities of the Straits of Melaka (c); Archaeological Heritage of the Lenggong Valley (c); The Archaeological Heritage of Niah National Park’s Caves Complex (c); Forest Research Institute Malaysia Forest Park Selangor (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper middle-income Southeast Asian economy; implementing key anticorruption policies; major electronics, oil, and chemicals exporter; trade sector employs over 40% of jobs; key economic equity initiative; high labor productivity"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$1.212 trillion (2024 est.)",
     "parsed": {
      "value": 1212000000000,
@@ -1182,7 +1182,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$1.153 trillion (2023 est.)",
     "parsed": {
      "value": 1153000000000,
@@ -1190,7 +1190,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$1.113 trillion (2022 est.)",
     "parsed": {
      "value": 1113000000000,
@@ -1200,8 +1200,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "5.1% (2024 est.)",
     "parsed": {
      "value": 5.1,
@@ -1209,7 +1209,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.6% (2023 est.)",
     "parsed": {
      "value": 3.6,
@@ -1217,7 +1217,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "8.9% (2022 est.)",
     "parsed": {
      "value": 8.9,
@@ -1227,8 +1227,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$34,100 (2024 est.)",
     "parsed": {
      "value": 34100,
@@ -1236,7 +1236,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$32,800 (2023 est.)",
     "parsed": {
      "value": 32800,
@@ -1244,7 +1244,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$32,100 (2022 est.)",
     "parsed": {
      "value": 32100,
@@ -1254,7 +1254,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$421.972 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1263,8 +1263,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "1.8% (2024 est.)",
     "parsed": {
      "value": 1.8,
@@ -1272,7 +1272,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "2.5% (2023 est.)",
     "parsed": {
      "value": 2.5,
@@ -1280,7 +1280,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "3.4% (2022 est.)",
     "parsed": {
      "value": 3.4,
@@ -1290,7 +1290,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "8.2% (2024 est.)",
     "parsed": {
@@ -1317,8 +1317,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "60.8% (2024 est.)",
     "parsed": {
      "value": 60.8,
@@ -1326,7 +1326,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "12% (2024 est.)",
     "parsed": {
      "value": 12,
@@ -1334,7 +1334,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "20.6% (2024 est.)",
     "parsed": {
      "value": 20.6,
@@ -1342,7 +1342,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "1.3% (2024 est.)",
     "parsed": {
      "value": 1.3,
@@ -1350,7 +1350,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "71.4% (2024 est.)",
     "parsed": {
      "value": 71.4,
@@ -1358,7 +1358,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-66% (2024 est.)",
     "parsed": {
      "value": -66,
@@ -1368,14 +1368,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "oil palm fruit, rice, chicken, eggs, tropical fruits, coconuts, vegetables, pineapples, rubber, bananas (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "Peninsular Malaysia - rubber and oil palm processing and manufacturing, petroleum and natural gas, light manufacturing, pharmaceuticals, medical technology, electronics and semiconductors, timber processing; Sabah - logging, petroleum and natural gas production; Sarawak - agriculture processing, petroleum and natural gas production, logging"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "4.9% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1384,7 +1384,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "18.264 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1392,8 +1392,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "3.9% (2024 est.)",
     "parsed": {
      "value": 3.9,
@@ -1401,7 +1401,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "3.9% (2023 est.)",
     "parsed": {
      "value": 3.9,
@@ -1409,7 +1409,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "4% (2022 est.)",
     "parsed": {
      "value": 4,
@@ -1419,7 +1419,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "12.3% (2024 est.)",
     "parsed": {
@@ -1446,7 +1446,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "6.2% (2021 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1455,8 +1455,8 @@
     "year": 2021
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2021": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
     "text": "40.7 (2021 est.)",
     "parsed": {
      "value": 40.7,
@@ -1465,8 +1465,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "26.4% of household expenditures (2023 est.)",
     "parsed": {
      "value": 26.4,
@@ -1474,7 +1474,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "1.6% of household expenditures (2023 est.)",
     "parsed": {
      "value": 1.6,
@@ -1483,8 +1483,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.3% (2021 est.)",
     "parsed": {
      "value": 2.3,
@@ -1492,7 +1492,7 @@
      "year": 2021
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "30.9% (2021 est.)",
     "parsed": {
      "value": 30.9,
@@ -1502,8 +1502,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "0.4% of GDP (2024 est.)",
     "parsed": {
      "value": 0.4,
@@ -1511,7 +1511,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "0.4% of GDP (2023 est.)",
     "parsed": {
      "value": 0.4,
@@ -1519,7 +1519,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.4% of GDP (2022 est.)",
     "parsed": {
      "value": 0.4,
@@ -1529,7 +1529,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$69.055 billion (2023 est.)",
     "parsed": {
@@ -1548,8 +1548,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2023": {
+  "public_debt": {
+   "public_debt_2023": {
     "text": "64.3% of GDP (2023 est.)",
     "parsed": {
      "value": 64.3,
@@ -1559,7 +1559,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "12.6% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1568,8 +1568,8 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$7.15 billion (2024 est.)",
     "parsed": {
      "value": 7150000000,
@@ -1577,7 +1577,7 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$6.257 billion (2023 est.)",
     "parsed": {
      "value": 6257000000,
@@ -1585,7 +1585,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$12.738 billion (2022 est.)",
     "parsed": {
      "value": 12738000000,
@@ -1595,8 +1595,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$301.789 billion (2024 est.)",
     "parsed": {
      "value": 301789000000,
@@ -1604,7 +1604,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$274.1 billion (2023 est.)",
     "parsed": {
      "value": 274100000000.00003,
@@ -1612,7 +1612,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$312.88 billion (2022 est.)",
     "parsed": {
      "value": 312880000000,
@@ -1622,16 +1622,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 21%, Singapore 12%, USA 12%, Japan 5%, Hong Kong 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "integrated circuits, refined petroleum, crude petroleum, natural gas, palm oil (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$279.09 billion (2024 est.)",
     "parsed": {
      "value": 279090000000,
@@ -1639,7 +1639,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$253.665 billion (2023 est.)",
     "parsed": {
      "value": 253665000000,
@@ -1647,7 +1647,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$283.758 billion (2022 est.)",
     "parsed": {
      "value": 283758000000,
@@ -1657,16 +1657,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 24%, Singapore 11%, USA 7%, Japan 5%, Taiwan 5% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "integrated circuits, refined petroleum, crude petroleum, coal, broadcasting equipment (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$116.229 billion (2024 est.)",
     "parsed": {
      "value": 116229000000,
@@ -1674,7 +1674,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$113.463 billion (2023 est.)",
     "parsed": {
      "value": 113463000000,
@@ -1682,7 +1682,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$114.659 billion (2022 est.)",
     "parsed": {
      "value": 114659000000,
@@ -1692,39 +1692,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "ringgits (MYR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "4.576 (2024 est.)",
     "parsed": {
      "value": 4.576,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "4.561 (2023 est.)",
     "parsed": {
      "value": 4.561,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "4.401 (2022 est.)",
     "parsed": {
      "value": 4.401,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "4.143 (2021 est.)",
     "parsed": {
      "value": 4.143,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "4.203 (2020 est.)",
     "parsed": {
      "value": 4.203,
@@ -1733,9 +1733,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1744,8 +1744,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "37.22 million kW (2023 est.)",
     "parsed": {
      "value": 37220000,
@@ -1777,7 +1777,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "13.188 billion kWh (2023 est.)",
     "parsed": {
      "value": 13188000000,
@@ -1786,8 +1786,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "81.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 81.9,
@@ -1811,7 +1811,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.6% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.6,
@@ -1820,7 +1820,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "4.476 million metric tons (2023 est.)",
     "parsed": {
@@ -1853,7 +1853,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "226 million metric tons (2023 est.)",
     "parsed": {
      "value": 226000000,
@@ -1862,8 +1862,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "582,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 582000,
@@ -1871,7 +1871,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "672,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 672000,
@@ -1879,7 +1879,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "3.6 billion barrels (2021 est.)",
     "parsed": {
      "value": 3600000000,
@@ -1888,7 +1888,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "74.32 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1921,7 +1921,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "1.189 trillion cubic meters (2021 est.)",
     "parsed": {
      "value": 1189000000000,
@@ -1930,8 +1930,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "113.163 million Btu/person (2023 est.)",
     "parsed": {
      "value": 113163000,
@@ -1941,16 +1941,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "8.402 million (2023 est.)",
     "parsed": {
      "value": 8402000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "24 (2023 est.)",
     "parsed": {
      "value": 24,
@@ -1958,15 +1958,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "49.7 million (2024 est.)",
     "parsed": {
      "value": 49700000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "140 (2024 est.)",
     "parsed": {
      "value": 140,
@@ -1974,14 +1974,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-owned TV broadcaster operates 2 TV networks with relays; the leading private commercial media group operates 4 TV stations with numerous relays; satellite TV subscription service is available; state-owned radio broadcaster operates multiple national networks, as well as regional and local stations; many private commercial radio broadcasters and some subscription satellite radio services are available; about 55 radio stations overall (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".my"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "98% (2023 est.)",
     "parsed": {
      "value": 98,
@@ -1990,7 +1990,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "4.58 million (2023 est.)",
     "parsed": {
@@ -1998,7 +1998,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "13 (2023 est.)",
     "parsed": {
      "value": 13,
@@ -2007,29 +2007,29 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "9M",
    "parsed": {
     "value": 9,
     "unit": "M"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "100 (2025)",
    "parsed": {
     "value": 100,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "24 (2025)",
    "parsed": {
     "value": 24,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "1,851 km (2014)",
     "parsed": {
@@ -2038,7 +2038,7 @@
      "year": 2014
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "59 km (2014) 1.435-m gauge (59 km electrified)",
     "parsed": {
      "value": 59,
@@ -2046,7 +2046,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "1,792 km (2014) 1.000-m gauge (339 km electrified)",
     "parsed": {
      "value": 1792,
@@ -2055,7 +2055,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "1,750 (2023)",
     "parsed": {
@@ -2063,12 +2063,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 14, container ship 35, general cargo 169, oil tanker 148, other 1,384"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "35 (2024)",
     "parsed": {
      "value": 35,
@@ -2093,30 +2093,30 @@
      "value": 10
     }
    },
-   "very small": {
+   "very_small": {
     "text": "18",
     "parsed": {
      "value": 18
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "24",
     "parsed": {
      "value": 24
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Johor, Kota Kinabalu, Port Dickson, Port Klang, Pulau Pinang, Tanjung Pelepas, Tapis Marine Terminal A"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Malaysian Armed Forces (Angkatan Tentera Malaysia, ATM): Malaysian Army, Royal Malaysian Navy, Royal Malaysian Air Force\n\nMinistry of Home Affairs: Royal Malaysia Police (RMP or Polis Diraja Malaysia, PDRM), Malaysian Maritime Enforcement Agency (MMEA; aka Malaysian Coast Guard) (2025)",
    "note": "note: the Royal Malaysia Police includes the General Operations Force, a paramilitary force with a variety of roles, including patrolling borders, counterterrorism, maritime security, and counterinsurgency"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "1% of GDP (2024 est.)",
     "parsed": {
      "value": 1,
@@ -2124,7 +2124,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.9% of GDP (2023 est.)",
     "parsed": {
      "value": 0.9,
@@ -2132,7 +2132,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.1% of GDP (2022 est.)",
     "parsed": {
      "value": 1.1,
@@ -2140,7 +2140,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1% of GDP (2021 est.)",
     "parsed": {
      "value": 1,
@@ -2148,7 +2148,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.1% of GDP (2020 est.)",
     "parsed": {
      "value": 1.1,
@@ -2157,20 +2157,20 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 110,000 active Malaysian Armed Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military fields a diverse array of mostly older but growing quantities of more modern weapons and equipment; its inventory originates from a variety of suppliers across Europe, Asia, and the US; Malaysia has a domestic defense industry that has some co-production agreements with countries such as France, Germany, and Türkiye in areas such as armored vehicles and naval vessels (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "17 years 6 months of age for voluntary military service for men and women (younger with parental consent and proof of age); mandatory retirement age 60; no conscription (2025)",
    "parsed": {
     "value": 17,
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "825 Lebanon (UNIFIL) (2025)",
    "parsed": {
     "value": 825,
@@ -2178,36 +2178,36 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Malaysian military is responsible for defense of the country's national interests, sovereignty, and territorial integrity; it also has some domestic responsibilities, such as responding to natural disasters; key areas of focus for the military include cyber defense, crime and piracy in the Strait of Malacca, and tensions in the South China Sea; the Army has traditionally been the dominant service, but air and maritime security have received increased emphasis in recent years; Malaysia has undertaken efforts to procure more modern aircraft and ships, improve air and maritime surveillance, expand the Navy’s support infrastructure (particularly bases/ports) and domestic ship-building capacities, and increase cooperation with regional and international partners such as Australia, Indonesia, the Philippines, Singapore, and the US\n\nMalaysia is a member of the Five Powers Defense Arrangements (FPDA), a series of mutual assistance agreements reached in 1971 embracing Australia, Malaysia, New Zealand, Singapore, and the UK; the FPDA commits the members to consult with one another in the event or threat of an armed attack on any of the members and to mutually decide what measures should be taken, jointly or separately; there is no specific obligation to intervene militarily (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Malaysian Space Agency (MYSA; established 2019) (2025)",
    "note": "note: MYSA was established through the merging of the National Space Agency (ANGKASA; established 2002) and the Malaysian Remote Sensing Agency (MRSA; established 1998)"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "has launched feasibility studies for potential space launch sites in Pahang, Sabah, and Sarawak (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a national space policy and program focused on the areas of remote sensing (RS), navigational services, and telecommunications to support domestic economic sectors; seeks to promote a domestic space industry; acquires, manufactures, and operates satellites; conducts research in RS capabilities and space sciences such as astronomy, atmospherics, space environment, and weather; has an astronaut training exchange program with Russia and works with a variety of foreign space agencies and industries, including those of the ESA, individual ESA member states, India, Japan, Russia, South Korea, the UK, and the US (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1996 - first of a series of domestically produced commercial communications satellites (MEASAT) launched on European rocket\n\n2000 - first multipurpose (remote sensing/RS, communications, scientific) microsatellite (TiungSat-1) produced with technology and training from the UK and launched by Russia\n\n2007 - first Malaysian astronaut (trained in Russia) to space on International Space Station\n\n2009 - first RS satellite (RazakSat) built with assistance from South Korea and launched by US\n\n2011 - completed construction of a satellite assembly, integration, and testing facility\n\n2025 - first commercial high-resolution RS satellite (UzmaSat-1) launched by US; signed US-led Artemis Accords",
    "parsed": {
     "value": 1996
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Abu Sayyaf Group, al-Qa'ida, Islamic State of Iraq and ash-Sham (ISIS)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "191,343 (2024 est.)",
     "parsed": {
@@ -2215,7 +2215,7 @@
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "120,857 (2024 est.)",
     "parsed": {
      "value": 120857,

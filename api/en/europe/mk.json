@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "North Macedonia gained its independence peacefully from Yugoslavia in 1991 under the name of \"Macedonia.\" Greece objected to the new country’s name, insisting it implied territorial pretensions to the northern Greek province of Macedonia, and democratic backsliding for several years stalled North Macedonia's movement toward Euro-Atlantic integration. Immediately after Macedonia declared independence, Greece sought to block its efforts to gain UN membership if the name \"Macedonia\" was used. The country was eventually admitted to the UN in 1993 as \"The former Yugoslav Republic of Macedonia,\" and at the same time it agreed to UN-sponsored negotiations on the name dispute. In 1995, Greece lifted a 20-month trade embargo and the two countries agreed to normalize relations, but the issue of the name remained unresolved amid ongoing negotiations. As an interim measure, the US and over 130 other nations recognized Macedonia by its constitutional name, Republic of Macedonia. \n\nEthnic Albanian grievances over perceived political and economic inequities escalated into an armed conflict in 2001 that eventually led to the internationally brokered Ohrid Framework Agreement, which ended the fighting and established guidelines for constitutional amendments and new laws that enhanced the rights of minorities. In 2018, the government adopted a new law on languages, which elevated the Albanian language to an official language at the national level and kept the Macedonian language as the sole official language in international relations, but ties between ethnic Macedonians and ethnic Albanians remain complicated.\n\nIn 2018, Macedonia and Greece signed the Prespa Agreement whereby Macedonia agreed to change its name to North Macedonia, and the agreement went in to force on 12 February 2019. North Macedonia joined NATO in 2020 after amending its constitution as agreed and opened EU accession talks in 2022 after a two-year veto by Bulgaria over identity, language, and historical disputes. The 2014 legislative and presidential election triggered a political crisis that lasted almost three years and escalated in 2015 when the opposition party began releasing wiretapped material revealing alleged widespread government corruption and abuse. The country still faces challenges, including fully implementing reforms to overcome years of democratic backsliding, stimulating economic growth and development, and fighting organized crime and corruption."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southeastern Europe, north of Greece"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "41 50 N, 22 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "25,713 sq km",
     "parsed": {
      "value": 25713,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than Vermont; almost four times the size of Delaware"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "838 km",
     "parsed": {
@@ -48,34 +48,34 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Albania 181 km; Bulgaria 162 km; Greece 234 km; Kosovo 160 km; Serbia 101 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "warm, dry summers and autumns; relatively cold winters with heavy snowfall"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mountainous with deep basins and valleys; three large lakes, each divided by a frontier line; country bisected by the Vardar River"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Golem Korab (Maja e Korabit) 2,764 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Vardar River 50 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "741 m",
     "parsed": {
      "value": 741,
@@ -83,11 +83,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "low-grade iron ore, copper, lead, zinc, chromite, manganese, nickel, tungsten, gold, silver, asbestos, gypsum, timber, arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "49.6% (2023 est.)",
     "parsed": {
      "value": 49.6,
@@ -95,13 +95,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 16.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.6% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 31.5% (2023 est.)"
    },
    "forest": {
@@ -121,7 +121,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "844 sq km (2016)",
    "parsed": {
     "value": 844,
@@ -129,23 +129,23 @@
     "year": 2016
    }
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "(Black Sea) Danube (795,656 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a fairly even distribution throughout most of the country, with urban areas attracting larger and denser populations"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "high seismic risks"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "landlocked; major transportation corridor from Western and Central Europe to Aegean Sea and Southern Europe to Western Europe"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "2,137,556 (2025 est.)",
     "parsed": {
@@ -166,7 +166,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Macedonian(s)"
    },
@@ -174,38 +174,38 @@
     "text": "Macedonian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Macedonian 58.4%, Albanian 24.3%, Turkish 3.9%, Romani 2.5%, Serb 1.3%, other 2.3%, no ethnic affiliation data available 7.2% (2021 est.)",
    "note": "note: data represent total resident population; Romani populations are usually underestimated in official statistics and may represent 6.5–13% of North Macedonia’s population"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Macedonian (official) 61.4%, Albanian (official) 24.3%, Turkish 3.4%, Romani 1.7%, other (includes Aromanian (Vlach) and Bosnian) 2%, unspecified 7.2% (2021 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Книга на Светски Факти, неопходен извор на основни информации. (Macedonian)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note: data represent mother tongue; minority languages are co-official with Macedonian in municipalities where at least 20% of the population are speakers, with Albanian co-official in Tetovo, Brvenica, Vrapciste, and other municipalities, Turkish in Centar Zupa and Plasnica, Romani in Suto Orizari, Aromanian in Krusevo, Serbian in Cucer Sandevo"
   },
-  "Religions": {
+  "religions": {
    "text": "Orthodox 46.1%, Islam 32.2%, Christian 13.2%, Other 7.2%; less than 1%: atheist, Catholic, other religions, not specified, Protestant (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "16% (male 176,423/female 164,945)",
     "parsed": {
      "value": 16,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "68.4% (male 740,649/female 719,627)",
     "parsed": {
      "value": 68.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "15.6% (2024 est.) (male 147,655/female 186,323)",
     "parsed": {
      "value": 15.6,
@@ -214,29 +214,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "46.9 (2025 est.)",
     "parsed": {
      "value": 46.9,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "23.3 (2025 est.)",
     "parsed": {
      "value": 23.3,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "23.6 (2025 est.)",
     "parsed": {
      "value": 23.6,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "4.2 (2025 est.)",
     "parsed": {
      "value": 4.2,
@@ -244,7 +244,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "40.9 years (2025 est.)",
     "parsed": {
@@ -268,7 +268,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.08% (2025 est.)",
    "parsed": {
     "value": 0.08,
@@ -276,7 +276,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "10.07 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 10.07,
@@ -284,7 +284,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "9.62 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 9.62,
@@ -292,7 +292,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "0.38 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 0.38,
@@ -300,11 +300,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a fairly even distribution throughout most of the country, with urban areas attracting larger and denser populations"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "59.5% of total population (2023)",
     "parsed": {
      "value": 59.5,
@@ -312,7 +312,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.61% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.61,
@@ -320,7 +320,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "611,000 SKOPJE (capital) (2023)",
    "parsed": {
     "value": 611000,
@@ -328,36 +328,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.07 male(s)/female",
     "parsed": {
      "value": 1.07,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.07 male(s)/female",
     "parsed": {
      "value": 1.07,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.79 male(s)/female",
     "parsed": {
      "value": 0.79,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.99 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.99,
@@ -366,7 +366,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "26.9 years (2020 est.)",
    "parsed": {
     "value": 26.9,
@@ -374,7 +374,7 @@
     "year": 2020
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "3 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 3,
@@ -382,7 +382,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "6.8 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -406,8 +406,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "77.3 years (2024 est.)",
     "parsed": {
      "value": 77.3,
@@ -430,7 +430,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.53 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.53,
@@ -438,35 +438,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.74 (2025 est.)",
    "parsed": {
     "value": 0.74,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 98.1% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 97.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 97.8% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.9% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 2.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 2.2% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "8.5% of GDP (2021)",
     "parsed": {
      "value": 8.5,
@@ -474,7 +474,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "12.4% of national budget (2022 est.)",
     "parsed": {
      "value": 12.4,
@@ -483,7 +483,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "2.94 physicians/1,000 population (2022)",
    "parsed": {
     "value": 2.94,
@@ -491,7 +491,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "4.2 beds/1,000 population (2020 est.)",
    "parsed": {
     "value": 4.2,
@@ -499,27 +499,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 98.6% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.4% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 1.4% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.6% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "22.4% (2016)",
    "parsed": {
     "value": 22.4,
@@ -527,7 +527,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "3.9 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -560,7 +560,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.03 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.03,
@@ -569,7 +569,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "0.9% (2019 est.)",
    "parsed": {
     "value": 0.9,
@@ -577,7 +577,7 @@
     "year": 2019
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "66.1% (2021 est.)",
    "parsed": {
     "value": 66.1,
@@ -585,8 +585,8 @@
     "year": 2021
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "0.3% (2019)",
     "parsed": {
      "value": 0.3,
@@ -594,7 +594,7 @@
      "year": 2019
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "7.5% (2019)",
     "parsed": {
      "value": 7.5,
@@ -603,7 +603,7 @@
     }
    }
   },
-  "Literacy": {
+  "literacy": {
    "female": {
     "text": "97.8% (2018 est.)",
     "parsed": {
@@ -613,7 +613,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "15 years (2022 est.)",
     "parsed": {
@@ -640,23 +640,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution from metallurgical plants, smoke from wood-burning stoves, and vehicle emissions"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Air Pollution, Air Pollution-Heavy Metals, Air Pollution-Multi-effect Protocol, Air Pollution-Nitrogen Oxides, Air Pollution-Persistent Organic Pollutants, Air Pollution-Sulphur 85, Air Pollution-Sulphur 94, Air Pollution-Volatile Organic Compounds, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "warm, dry summers and autumns; relatively cold winters with heavy snowfall"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "49.6% (2023 est.)",
     "parsed": {
      "value": 49.6,
@@ -664,13 +664,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 16.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.6% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 31.5% (2023 est.)"
    },
    "forest": {
@@ -690,8 +690,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "59.5% of total population (2023)",
     "parsed": {
      "value": 59.5,
@@ -699,7 +699,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.61% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.61,
@@ -707,8 +707,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "7.369 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 7369000,
@@ -716,7 +716,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "3.014 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3014000,
@@ -724,7 +724,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "3.682 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3682000,
@@ -732,7 +732,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "673,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 673000,
@@ -741,7 +741,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "28.7 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 28.7,
@@ -749,8 +749,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "627,000 tons (2024 est.)",
     "parsed": {
      "value": 627000,
@@ -758,7 +758,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "4.9% (2022 est.)",
     "parsed": {
      "value": 4.9,
@@ -767,7 +767,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "305.4 million cubic meters (2022 est.)",
     "parsed": {
@@ -793,7 +793,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "6.4 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 6400000000,
@@ -802,18 +802,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of North Macedonia"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "North Macedonia"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republika Severna Makedonija"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Severna Makedonija"
    },
    "former": {
@@ -823,58 +823,58 @@
     "text": "the name derives from the ancient kingdom of Macedon (7th to 2nd centuries B.C.), whose name origin is unclear; it may derive from the mythological Macedon, the son of the Greek god Zeus; alternatively, it may come from the Greek word makednos, meaning \"tail,\" or the Illyrian word maketia, meaning \"cattle\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Skopje"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "42 00 N, 21 26 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
     "text": "the name is of Illyrian or Macedonian origin, and the meaning is unclear; derives from Scupi, its name during the Roman era"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "80 municipalities (opstini, singular - opstina) and 1 city* (grad); Aracinovo, Berovo, Bitola, Bogdanci, Bogovinje, Bosilovo, Brvenica, Caska, Centar Zupa, Cesinovo-Oblesevo, Cucer Sandevo, Debar, Debarca, Delcevo, Demir Hisar, Demir Kapija, Dojran, Dolneni, Gevgelija, Gostivar, Gradsko, Ilinden, Jegunovce, Karbinci, Kavadarci, Kicevo, Kocani, Konce, Kratovo, Kriva Palanka, Krivogastani, Krusevo, Kumanovo, Lipkovo, Lozovo, Makedonska Kamenica, Makedonski Brod, Mavrovo i Rostuse, Mogila, Negotino, Novaci, Novo Selo, Ohrid, Pehcevo, Petrovec, Plasnica, Prilep, Probistip, Radovis, Rankovce, Resen, Rosoman, Skopje*, Sopiste, Staro Nagoricane, Stip, Struga, Strumica, Studenicani, Sveti Nikole, Tearce, Tetovo, Valandovo, Vasilevo, Veles, Vevcani, Vinica, Vrapciste, Zelenikovo, Zelino, Zrnovci\n\n*the Greater Skopje area is composed of 10 municipalities: Aerodrom, Butel, Centar, Chair, Gazi Baba, Gjorce Petrov, Karposh, Kisela Voda, Saraj, and Shuto Orizari",
    "parsed": {
     "value": 80,
     "unit": "municipalities"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system; judicial review of legislative acts"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous (since 1944); latest adopted 17 November 1991, effective 20 November 1991"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the president of the republic, by the government, by at least 30 members of the Assembly, or by petition of at least 150,000 citizens; final approval requires a two-thirds majority vote by the Assembly"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of North Macedonia"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "8 years",
     "parsed": {
      "value": 8,
@@ -882,105 +882,105 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Gordana SILJANOVSKA-DAVKOVA (since 12 May 2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Hristijan MICKOSKI (since 23 June 2024)"
    },
    "cabinet": {
     "text": "Council of Ministers elected by the Assembly by simple majority vote"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected using a modified 2-round system; a candidate can only be elected in the first round with an absolute majority from all registered voters; in the second round, voter turnout must be at least 40% for the result to be valid; president elected for a 5-year term (eligible for a second term); following legislative elections, the Assembly usually elects the leader of the majority party or majority coalition as prime minister"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "24 April and 8 May 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: Hristijan MICKOSKI elected prime minister; Assembly vote - 77 for, 22 against\n\n2024: Gordana SILJANOVSKA-DAVKOVA elected president in the second round; percent of vote - Gordana SILJANOVSKA-DAVKOVA (VMRO-DPMNE) 69%, Stevo PENDAROVSKI (SDSM) 31%\n\n2024: Talat XHAFERI elected caretaker prime minister; Assembly vote - 65 for (opposition boycott)\n\n2022: Dimitar KOVACEVSKI elected prime minister; Assembly vote - NA",
     "parsed": {
      "value": 2024
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2029",
     "parsed": {
      "value": 2029
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Assembly of the Republic (Sobranie)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "123 (all directly elected)",
     "parsed": {
      "value": 123
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "mixed system"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "5/8/2024",
     "parsed": {
      "value": 5,
      "unit": "/8/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Coalition \"Your Macedonia\" (led by VMRO-DPMNE) (58); Coalition \"European Front\" (led by the Democratic Union for Integration – DUI) (18); Coalition \"For a European Future\" (led by the Social Democratic Union of Macedonia – SDSM) (18); Coalition VLEN (14); ZNAM (Movement \"I know\": For our Macedonia) (6); The Left (Levica) (6)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "39.2%",
     "parsed": {
      "value": 39.2,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "May 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of 22 judges); Constitutional Court (consists of 9 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court judges nominated by the Judicial Council, a 7-member body of legal professionals, and appointed by the Assembly; judge tenure NA; Constitutional Court judges appointed by the Assembly for nonrenewable, 9-year terms"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Courts of Appeal; Basic Courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Alliance for Albanians or AfA or ASH\nAlternative (Alternativa) or AAA\nBesa Movement or BESA\nCitizen Option for Macedonia or GROM \nDemocratic Alliance or DS\nDemocratic Movement or LD \nDemocratic Party of Albanians or PDSH\nDemocratic Party of Serbs or DPSM\nDemocratic Renewal of Macedonia or DOM\nDemocratic Union for Integration or BDI\nEuropean Democratic Party or PDE \nInternal Macedonian Revolutionary Organization - Democratic Party for Macedonian National Unity or VMRO-DPMNE\nInternal Macedonian Revolutionary Organization - People's Party or VMRO-NP\nLiberal Democratic Party or LDP\nNew Social-Democratic Party or NSDP\nSocial Democratic Union of Macedonia or SDSM\nSocialist Party of Macedonia or SPM\nSrpska Stranka in Macedonia or SSM\nThe Left (Levica) \nThe People Movement or LP\nTurkish Democratic Party or TDP \nTurkish Movement Party or THP \nWe Can! (coalition includes SDSM/BESA/VMRO-NP, DPT, LDP)"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Zoran POPOV (since 16 September 2022)"
    },
    "chancery": {
@@ -993,24 +993,24 @@
    "telephone": {
     "text": "[1] (202) 667-0501"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 667-2104"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "washington@mfa.gov.mk\n\nUnited States (mfa.gov.mk)"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Chicago, Detroit, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Angela AGGELER (since 8 November 2022)"
    },
    "embassy": {
     "text": "Str. Samoilova, Nr. 21, 1000 Skopje"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "7120 Skopje Place, Washington, DC 20521-7120",
     "parsed": {
      "value": 7120,
@@ -1020,61 +1020,61 @@
    "telephone": {
     "text": "[389] (2) 310-2000"
    },
-   "FAX": {
+   "fax": {
     "text": "[389] (2) 310-2499"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "SkopjeACS@state.gov\n\nhttps://mk.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "BIS, CD, CE, CEI, EAPC, EBRD, EU (candidate country), FAO, IAEA, IBRD, ICAO, ICC (NGOs), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO, ITU, ITUC (NGOs), MIGA, NATO, OAS (observer), OIF, OPCW, OSCE, PCA, PFP, SELEC, UN, UNCTAD, UNESCO, UNHCR, UNIDO, UNIFIL, UNWTO, UPU, WCO, WHO, WIPO, WMO, WTO",
    "note": "note: North Macedonia is an EU candidate country whose satisfactory completion of accession criteria is required before being granted full EU membership"
   },
-  "Independence": {
+  "independence": {
    "text": "8 September 1991 (referendum endorsed independence from Yugoslavia)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 8 September (1991), also known as National Day"
   },
-  "Flag": {
+  "flag": {
    "text": "description: a red field with a yellow sun (the Sun of Liberty) in the center, with eight broadening rays extending to the edges\n\nmeaning: the red and yellow colors have long been associated with Macedonia"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "eight-rayed sun"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, yellow"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Denes nad Makedonija\" (Today Over Macedonia)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Vlado MALESKI/Todor SKALOVSKI"
    },
    "history": {
     "text": "written in 1943 and adopted in 1991, the song previously served as the anthem of the Socialist Republic of Macedonia, when it was part of Yugoslavia"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "2 (both natural)",
     "parsed": {
      "value": 2
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Natural and Cultural Heritage of the Ohrid Region; Ancient and Primeval Beech Forests of the Carpathians"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper-middle-income European economy; GDP growth driven by private consumption, public infrastructure investments, and wage growth; stalled progress on EU accession; public debt rising due to high pensions, wages, and interest payments; structural challenges of emigration, low productivity growth, and governance"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$43.844 billion (2024 est.)",
     "parsed": {
      "value": 43844000000,
@@ -1082,7 +1082,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$42.668 billion (2023 est.)",
     "parsed": {
      "value": 42668000000,
@@ -1090,7 +1090,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$41.801 billion (2022 est.)",
     "parsed": {
      "value": 41801000000,
@@ -1100,8 +1100,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "2.8% (2024 est.)",
     "parsed": {
      "value": 2.8,
@@ -1109,7 +1109,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "2.1% (2023 est.)",
     "parsed": {
      "value": 2.1,
@@ -1117,7 +1117,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "2.8% (2022 est.)",
     "parsed": {
      "value": 2.8,
@@ -1127,8 +1127,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$24,500 (2024 est.)",
     "parsed": {
      "value": 24500,
@@ -1136,7 +1136,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$23,300 (2023 est.)",
     "parsed": {
      "value": 23300,
@@ -1144,7 +1144,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$22,800 (2022 est.)",
     "parsed": {
      "value": 22800,
@@ -1154,7 +1154,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$16.685 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1163,8 +1163,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "3.5% (2024 est.)",
     "parsed": {
      "value": 3.5,
@@ -1172,7 +1172,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "9.4% (2023 est.)",
     "parsed": {
      "value": 9.4,
@@ -1180,7 +1180,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "14.2% (2022 est.)",
     "parsed": {
      "value": 14.2,
@@ -1190,7 +1190,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "6% (2024 est.)",
     "parsed": {
@@ -1217,8 +1217,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "67.9% (2024 est.)",
     "parsed": {
      "value": 67.9,
@@ -1226,7 +1226,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "16.8% (2024 est.)",
     "parsed": {
      "value": 16.8,
@@ -1234,7 +1234,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "28.4% (2024 est.)",
     "parsed": {
      "value": 28.4,
@@ -1242,7 +1242,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2024 est.)",
     "parsed": {
      "value": 0,
@@ -1250,7 +1250,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "62.7% (2024 est.)",
     "parsed": {
      "value": 62.7,
@@ -1258,7 +1258,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-75.8% (2024 est.)",
     "parsed": {
      "value": -75.8,
@@ -1268,14 +1268,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "chillies/peppers, milk, wheat, potatoes, grapes, barley, cabbages, maize, watermelons, tomatoes (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "food processing, beverages, textiles, chemicals, iron, steel, cement, energy, pharmaceuticals, automotive parts"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "1.8% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1284,7 +1284,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "779,200 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1292,8 +1292,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "13.5% (2024 est.)",
     "parsed": {
      "value": 13.5,
@@ -1301,7 +1301,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "13.2% (2023 est.)",
     "parsed": {
      "value": 13.2,
@@ -1309,7 +1309,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "14.5% (2022 est.)",
     "parsed": {
      "value": 14.5,
@@ -1319,7 +1319,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "30.3% (2024 est.)",
     "parsed": {
@@ -1346,7 +1346,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "21.8% (2019 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1355,8 +1355,8 @@
     "year": 2019
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2019": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2019": {
     "text": "33.5 (2019 est.)",
     "parsed": {
      "value": 33.5,
@@ -1365,8 +1365,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "30.6% of household expenditures (2023 est.)",
     "parsed": {
      "value": 30.6,
@@ -1374,7 +1374,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "4.8% of household expenditures (2023 est.)",
     "parsed": {
      "value": 4.8,
@@ -1383,8 +1383,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "1.9% (2019 est.)",
     "parsed": {
      "value": 1.9,
@@ -1392,7 +1392,7 @@
      "year": 2019
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "22.9% (2019 est.)",
     "parsed": {
      "value": 22.9,
@@ -1402,8 +1402,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "2.7% of GDP (2024 est.)",
     "parsed": {
      "value": 2.7,
@@ -1411,7 +1411,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "2.9% of GDP (2023 est.)",
     "parsed": {
      "value": 2.9,
@@ -1419,7 +1419,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "3.3% of GDP (2022 est.)",
     "parsed": {
      "value": 3.3,
@@ -1429,7 +1429,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$4.787 billion (2023 est.)",
     "parsed": {
@@ -1448,8 +1448,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2017": {
+  "public_debt": {
+   "public_debt_2017": {
     "text": "39.3% of GDP (2017 est.)",
     "parsed": {
      "value": 39.3,
@@ -1459,7 +1459,7 @@
    },
    "note": "note: official data from Ministry of Finance; data cover central government debt; this data excludes debt instruments issued (or owned) by government entities other than the treasury; includes treasury debt held by foreign entitites; excludes debt issued by sub-national entities; there are no debt instruments sold for social funds"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "17.9% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1468,11 +1468,11 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$374.385 million (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$56.573 million (2023 est.)",
     "parsed": {
      "value": 56573000,
@@ -1480,13 +1480,13 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$868.965 million (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$10.445 billion (2024 est.)",
     "parsed": {
      "value": 10445000000,
@@ -1494,7 +1494,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$10.691 billion (2023 est.)",
     "parsed": {
      "value": 10691000000,
@@ -1502,7 +1502,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$10.123 billion (2022 est.)",
     "parsed": {
      "value": 10123000000,
@@ -1512,16 +1512,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Germany 39%, Serbia 8%, Bulgaria 6%, Greece 5%, Czechia 3% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "reaction and catalytic products, insulated wire, electricity, garments, seats (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$12.644 billion (2024 est.)",
     "parsed": {
      "value": 12644000000,
@@ -1529,7 +1529,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$12.748 billion (2023 est.)",
     "parsed": {
      "value": 12748000000,
@@ -1537,7 +1537,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$13.009 billion (2022 est.)",
     "parsed": {
      "value": 13009000000,
@@ -1547,16 +1547,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "UK 12%, Germany 10%, Greece 9%, China 9%, Serbia 8% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "platinum, refined petroleum, laboratory ceramic ware, cars, natural gas (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$5.252 billion (2024 est.)",
     "parsed": {
      "value": 5252000000,
@@ -1564,7 +1564,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$5.015 billion (2023 est.)",
     "parsed": {
      "value": 5015000000,
@@ -1572,7 +1572,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$4.12 billion (2022 est.)",
     "parsed": {
      "value": 4120000000,
@@ -1582,8 +1582,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$5.637 billion (2023 est.)",
     "parsed": {
      "value": 5637000000,
@@ -1593,39 +1593,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Macedonian denars (MKD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "56.873 (2024 est.)",
     "parsed": {
      "value": 56.873,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "56.947 (2023 est.)",
     "parsed": {
      "value": 56.947,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "58.574 (2022 est.)",
     "parsed": {
      "value": 58.574,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "52.102 (2021 est.)",
     "parsed": {
      "value": 52.102,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "54.144 (2020 est.)",
     "parsed": {
      "value": 54.144,
@@ -1634,9 +1634,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1645,8 +1645,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "2.467 million kW (2023 est.)",
     "parsed": {
      "value": 2467000,
@@ -1678,7 +1678,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "993.662 million kWh (2023 est.)",
     "parsed": {
      "value": 993662000,
@@ -1687,8 +1687,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "68.2% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 68.2,
@@ -1720,7 +1720,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.8% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.8,
@@ -1729,7 +1729,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "4 million metric tons (2023 est.)",
     "parsed": {
@@ -1762,7 +1762,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "332 million metric tons (2023 est.)",
     "parsed": {
      "value": 332000000,
@@ -1771,8 +1771,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "24,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 24000,
@@ -1781,7 +1781,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "consumption": {
     "text": "348.078 million cubic meters (2023 est.)",
     "parsed": {
@@ -1799,8 +1799,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "56.104 million Btu/person (2023 est.)",
     "parsed": {
      "value": 56104000,
@@ -1810,16 +1810,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "439,000 (2022 est.)",
     "parsed": {
      "value": 439000,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "24 (2022 est.)",
     "parsed": {
      "value": 24,
@@ -1827,15 +1827,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "1.98 million (2024 est.)",
     "parsed": {
      "value": 1980000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "108 (2024 est.)",
     "parsed": {
      "value": 108,
@@ -1843,14 +1843,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "public TV broadcaster Macedonian Radio and Television operates 5 national terrestrial TV channels and 2 satellite TV channels; 11 regional TV stations broadcast nationally; 29 regional and local broadcasters; a large number of cable operators offer domestic and international programming; the public radio broadcaster operates 3 stations; 4 privately owned national radio stations and 60 regional and local operators (2023)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".mk"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "87% (2023 est.)",
     "parsed": {
      "value": 87,
@@ -1859,7 +1859,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "515,000 (2022 est.)",
     "parsed": {
@@ -1867,7 +1867,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "28 (2022 est.)",
     "parsed": {
      "value": 28,
@@ -1876,25 +1876,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "Z3"
   },
-  "Airports": {
+  "airports": {
    "text": "13 (2025)",
    "parsed": {
     "value": 13,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "13 (2025)",
    "parsed": {
     "value": 13,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "699 km (2020) 313 km electrified",
     "parsed": {
@@ -1905,13 +1905,13 @@
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Army of the Republic of North Macedonia (ARSM or ARNM): joint force with air, ground, reserve, special operations, and support forces (2025)",
    "note": "note: the Police of Macedonia maintain internal security, including migration and border enforcement, and report to the Ministry of the Interior"
   },
-  "Military expenditures": {
-   "Military Expenditures 2025": {
+  "military_expenditures": {
+   "military_expenditures_2025": {
     "text": "2% of GDP (2025 est.)",
     "parsed": {
      "value": 2,
@@ -1919,7 +1919,7 @@
      "year": 2025
     }
    },
-   "Military Expenditures 2024": {
+   "military_expenditures_2024": {
     "text": "1.9% of GDP (2024 est.)",
     "parsed": {
      "value": 1.9,
@@ -1927,7 +1927,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.7% of GDP (2023 est.)",
     "parsed": {
      "value": 1.7,
@@ -1935,7 +1935,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.6% of GDP (2022 est.)",
     "parsed": {
      "value": 1.6,
@@ -1943,7 +1943,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.5% of GDP (2021 est.)",
     "parsed": {
      "value": 1.5,
@@ -1952,13 +1952,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 6,000 active military personnel (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military's inventory is a mix of Russian/Soviet-era armaments and growing quantities of more modern equipment from countries such as Türkiye, the UK, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 years of age for voluntary military service; conscription abolished in 2007 (2025)",
    "note": "note: as of 2024, women made up about 10% of the military's full-time personnel",
    "parsed": {
@@ -1966,18 +1966,18 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Army of the Republic of North Macedonia (ARSM) is responsible for the defense of the country’s territory and independence, fulfilling North Macedonia’s commitments to NATO and European security, and contributing to EU, NATO, and UN peace and security missions; the ARSM has participated in multinational missions and operations in Afghanistan (NATO), Bosnia and Herzegovina (EU), Eastern Europe (NATO), Iraq (NATO), Kosovo (NATO), and Lebanon (UN); a key area of focus over the past decade has been improving capabilities and bringing the largely Soviet-era-equipped ARSM up to NATO standards; it has increased its participation in NATO training exercises since becoming the 30th member of the Alliance in 2020 and currently has small numbers of combat troops deployed to Bulgaria and Romania as part of NATO’s Enhance Forward Presence mission implemented because of Russian military aggression against Ukraine (2025)"
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Islamic State of Iraq and ash-Sham (ISIS)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "20,937 (2024 est.)",
     "parsed": {
@@ -1985,7 +1985,7 @@
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "159 (2024 est.)",
     "parsed": {
      "value": 159,

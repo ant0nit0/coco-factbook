@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Celtic tribes arrived in Ireland between 600 and 150 B.C. Norse invasions that began in the late 8th century finally ended when King Brian BORU defeated the Danes in 1014. Norman invasions began in the 12th century and set off more than seven centuries of Anglo-Irish struggle marked by fierce rebellions and harsh repressions. The Irish famine of the mid-19th century caused an almost 25-percent decline in the island's population through starvation, disease, and emigration. The population of the island continued to fall until the 1960s, but over the last 50 years, Ireland's high birthrate has made it demographically one of the youngest populations in the EU.\n\nThe modern Irish state traces its origins to the failed 1916 Easter Monday Uprising that galvanized nationalist sentiment. The ensuing guerrilla war led to independence from the UK in 1921 with the signing of the Anglo-Irish Treaty and the creation of the Irish Free State. The treaty was deeply controversial in Ireland, in part because it helped solidify the country's partition, with six of the 32 counties remaining in the UK as Northern Ireland. The split between pro-Treaty and anti-Treaty partisans led to the Irish Civil War (1922-23). The traditionally dominant political parties in Ireland, Fine Gael and Fianna Fail, are de facto descendants of the opposing sides of the treaty debate. Ireland declared itself a republic in 1949 and formally left the British Dominion.\n\nBeginning in the 1960s, deep sectarian divides between the Catholic and Protestant populations and systemic discrimination in Northern Ireland erupted into years of violence known as the Troubles. In 1998, the governments of Ireland and the UK, along with most political parties in Northern Ireland, reached the Belfast/Good Friday Agreement with the support of the US. This agreement helped end the Troubles and initiated a new phase of cooperation between the Irish and British Governments. \n\nIreland was neutral in World War II and continues its policy of military neutrality. Ireland joined the European Community in 1973 and the euro-zone currency union in 1999. The economic boom years of the Celtic Tiger (1995-2007) saw rapid economic growth that came to an abrupt end in 2008 with the meltdown of the Irish banking system. As a small, open economy, Ireland has excelled at courting foreign direct investment, especially from US multi-nationals, which has helped the economy recover from the financial crisis and insulated it somewhat from the economic shocks of the COVID-19 pandemic."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Western Europe, occupying five-sixths of the island of Ireland in the North Atlantic Ocean, west of Great Britain"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "53 00 N, 8 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "70,273 sq km",
     "parsed": {
      "value": 70273,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than West Virginia"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "490 km",
     "parsed": {
@@ -48,26 +48,26 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "UK 499 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "1,448 km",
    "parsed": {
     "value": 1448,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -75,20 +75,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate maritime; modified by North Atlantic Current; mild winters, cool summers; consistently humid; overcast about half the time"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly flat to rolling interior plain surrounded by rugged hills and low mountains; sea cliffs on west coast"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Carrauntoohil 1,041 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "118 m",
     "parsed": {
      "value": 118,
@@ -96,11 +96,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "natural gas, peat, copper, lead, zinc, silver, barite, gypsum, limestone, dolomite"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "60.8% (2023 est.)",
     "parsed": {
      "value": 60.8,
@@ -108,13 +108,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 6.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 54.4% (2023 est.)"
    },
    "forest": {
@@ -134,7 +134,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0 sq km (2022)",
    "parsed": {
     "value": 0,
@@ -142,18 +142,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population distribution is weighted to the eastern side of the island, with the largest concentration in and around Dublin; populations in the west are small due to mountainous land, poorer soil, and lack of transport routes"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "rare extreme weather events"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "strategic location on major air and sea routes between North America and northern Europe; over 40% of the population resides within 100 km of Dublin"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "5,233,461 (2024 est.)",
     "parsed": {
@@ -174,7 +174,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Irishman(men), Irishwoman(women), Irish (collective plural)"
    },
@@ -182,31 +182,31 @@
     "text": "Irish"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Irish 76.6%, Irish travelers 0.6%, other White 9.9%, Asian 3.3%, Black 1.5%, other (includes Arab, Roma, and persons of mixed backgrounds) 2%, unspecified 2.6% (2022 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "English (official, the language generally used), Irish (Gaelic or Gaeilge) (official, spoken by approximately 37.7% of the population)"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 69.2% (includes lapsed), Protestant 3.7% (Church of Ireland/England/Anglican/Episcopalian 2.5%, other Protestant 1.2%), Orthodox 2%, other Christian 0.9%, Muslim 1.6%, other 1.4%, agnostic/atheist 0.1%, none 14.5%, unspecified 6.7% (2022 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "18.6% (male 498,124/female 477,848)",
     "parsed": {
      "value": 18.6,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "65.5% (male 1,701,680/female 1,728,041)",
     "parsed": {
      "value": 65.5,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "15.8% (2024 est.) (male 390,738/female 437,030)",
     "parsed": {
      "value": 15.8,
@@ -215,29 +215,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "52.6 (2024 est.)",
     "parsed": {
      "value": 52.6,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "28.5 (2024 est.)",
     "parsed": {
      "value": 28.5,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "24.1 (2024 est.)",
     "parsed": {
      "value": 24.1,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "4.1 (2024 est.)",
     "parsed": {
      "value": 4.1,
@@ -245,7 +245,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "40.5 years (2025 est.)",
     "parsed": {
@@ -269,7 +269,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.8% (2025 est.)",
    "parsed": {
     "value": 0.8,
@@ -277,7 +277,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "10.95 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 10.95,
@@ -285,7 +285,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "7.43 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.43,
@@ -293,7 +293,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "4.48 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.48,
@@ -301,11 +301,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population distribution is weighted to the eastern side of the island, with the largest concentration in and around Dublin; populations in the west are small due to mountainous land, poorer soil, and lack of transport routes"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "64.5% of total population (2023)",
     "parsed": {
      "value": 64.5,
@@ -313,7 +313,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.15% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.15,
@@ -321,7 +321,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "1.270 million DUBLIN (capital) (2023)",
    "parsed": {
     "value": 1270000,
@@ -329,36 +329,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.98 male(s)/female",
     "parsed": {
      "value": 0.98,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.89 male(s)/female",
     "parsed": {
      "value": 0.89,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.98 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.98,
@@ -367,7 +367,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "30.9 years (2020 est.)",
    "parsed": {
     "value": 30.9,
@@ -375,7 +375,7 @@
     "year": 2020
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "4 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 4,
@@ -383,7 +383,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "3.2 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -407,8 +407,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "82 years (2024 est.)",
     "parsed": {
      "value": 82,
@@ -431,7 +431,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.72 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.72,
@@ -439,35 +439,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.83 (2025 est.)",
    "parsed": {
     "value": 0.83,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 95.4% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 97% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 96% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 4.6% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 3% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 4% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "6.1% of GDP (2022)",
     "parsed": {
      "value": 6.1,
@@ -475,7 +475,7 @@
      "year": 2022
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "22.3% of national budget (2022 est.)",
     "parsed": {
      "value": 22.3,
@@ -484,7 +484,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "3.88 physicians/1,000 population (2023)",
    "parsed": {
     "value": 3.88,
@@ -492,7 +492,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2.9 beds/1,000 population (2020 est.)",
    "parsed": {
     "value": 2.9,
@@ -500,27 +500,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 94.8% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 98.2% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 96.1% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 5.2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 1.8% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 3.9% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "25.3% (2016)",
    "parsed": {
     "value": 25.3,
@@ -528,7 +528,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "10.91 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -561,7 +561,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.82 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.82,
@@ -570,7 +570,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "16.8% (2025 est.)",
     "parsed": {
@@ -596,7 +596,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "47.1% (2022 est.)",
    "parsed": {
     "value": 47.1,
@@ -604,8 +604,8 @@
     "year": 2022
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "2.9% of GDP (2021 est.)",
     "parsed": {
      "value": 2.9,
@@ -613,7 +613,7 @@
      "year": 2021
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "12.3% national budget (2021 est.)",
     "parsed": {
      "value": 12.3,
@@ -622,7 +622,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "19 years (2022 est.)",
     "parsed": {
@@ -649,23 +649,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "water pollution, especially of lakes, from agricultural runoff; deforestation, including problems with acid rain"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Air Pollution, Air Pollution-Nitrogen Oxides, Air Pollution-Persistent Organic Pollutants, Air Pollution-Sulphur 94, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Air Pollution-Heavy Metals, Air Pollution-Multi-effect Protocol, Marine Life Conservation"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate maritime; modified by North Atlantic Current; mild winters, cool summers; consistently humid; overcast about half the time"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "60.8% (2023 est.)",
     "parsed": {
      "value": 60.8,
@@ -673,13 +673,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 6.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 54.4% (2023 est.)"
    },
    "forest": {
@@ -699,8 +699,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "64.5% of total population (2023)",
     "parsed": {
      "value": 64.5,
@@ -708,7 +708,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.15% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.15,
@@ -716,8 +716,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "35.486 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 35486000,
@@ -725,7 +725,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "3.029 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3029000,
@@ -733,7 +733,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "22.635 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 22635000,
@@ -741,7 +741,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "9.822 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 9822000,
@@ -750,7 +750,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "7.5 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 7.5,
@@ -758,8 +758,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "2.911 million tons (2024 est.)",
     "parsed": {
      "value": 2911000,
@@ -767,7 +767,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "42.4% (2022 est.)",
     "parsed": {
      "value": 42.4,
@@ -776,7 +776,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "1.106 billion cubic meters (2022 est.)",
     "parsed": {
@@ -802,7 +802,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "52 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 52000000000,
@@ -810,88 +810,88 @@
     "year": 2022
    }
   },
-  "Geoparks": {
-   "total global geoparks and regional networks": {
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
     "text": "3",
     "parsed": {
      "value": 3
     }
    },
-   "global geoparks and regional networks": {
+   "global_geoparks_and_regional_networks": {
     "text": "Burren & Cliffs of Moher; Copper Coast; Marble Arch Caves (includes United Kingdom) (2023)"
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Ireland"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "none"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Eire"
    },
    "etymology": {
     "text": "the Irish name Eire evolved from the Gaelic name Eriu, which is possibly derived from the Old Celtic iveriu, meaning \"good land;\" the English name, Ireland, is a direct translation"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Dublin"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "53 19 N, 6 14 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC 0 (5 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
     "text": "derived from the Irish words dubh (black or dark) and linn (pool), referring to the color of the Liffey River"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "28 counties and 3 cities*; Carlow, Cavan, Clare, Cork, Cork*, Donegal, Dublin*, Dun Laoghaire-Rathdown, Fingal, Galway, Galway*, Kerry, Kildare, Kilkenny, Laois, Leitrim, Limerick, Longford, Louth, Mayo, Meath, Monaghan, Offaly, Roscommon, Sligo, South Dublin, Tipperary, Waterford, Westmeath, Wexford, Wicklow",
    "parsed": {
     "value": 28,
     "unit": "counties and 3 cities*"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law system based on the English model but substantially modified by customary law; Supreme Court reviews legislative acts"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1922; latest drafted 14 June 1937, adopted by plebiscite 1 July 1937, effective 29 December 1937"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed as bills by Parliament; passage requires majority vote by both the Senate and House of Representatives, majority vote in a referendum, and presidential signature"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no, unless a parent of a child born in Ireland has been legally resident in Ireland for at least three of the four years prior to the birth of the child"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "yes"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "4 of the previous 8 years",
     "parsed": {
      "value": 4,
@@ -899,148 +899,148 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Catherine CONNOLLY (since 11 November 2025)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Taoiseach (Prime Minister) Michael MARTIN (since 23 January 2025)"
    },
    "cabinet": {
     "text": "Cabinet nominated by the prime minister, appointed by the president, approved by the Dali Eireann (lower house of Parliament)"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by majority popular vote for a 7-year term (eligible for a second term); taoiseach (prime minister) nominated by the House of Representatives (Dail Eireann), appointed by the president"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "26 October 2018"
    },
-   "election results": {
+   "election_results": {
     "text": "2025: Michael MARTIN is elected taoiseach by parliament, 95 votes to 76, and is appointed taoiseach by the president\n\n2024: Simon HARRIS is elected taoiseach by parliament, 88 votes to 69, and is appointed taoiseach by the president\n\n2018: Michael D. HIGGINS reelected president in first round; percent of vote in first round - Michael D. HIGGINS (independent) 55.8%, Peter CASEY (independent) 23.3%, Sean GALLAGHER (independent) 6.4%, Liadh NI RIADA (Sinn Fein) 6.4%, Joan FREEMAN (independent) 6%, Gavin DUFFY (independent) 2.2%",
     "parsed": {
      "value": 2025
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "no later than November 2025"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Oireachtas)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Representatives (Dáil Éireann)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "174 (all directly elected)",
     "parsed": {
      "value": 174
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "1/29/2025 to 1/30/2025",
     "parsed": {
      "value": 1,
      "unit": "/29/2025 to 1/30/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Fianna Fáil (48); Sinn Féin (39); Fine Gael (38); Social Democratic Party (11); Labour Party (11); Independents (16); Other (11)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "25.3%",
     "parsed": {
      "value": 25.3,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2029"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate (Seanad Éireann - Senate)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "60 (49 indirectly elected; 11 appointed)",
     "parsed": {
      "value": 60
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/29/2024",
     "parsed": {
      "value": 11,
      "unit": "/29/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Fianna Fail (19); Fine Gael (18); Sinn Fein (6); Independents (12); other (5)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "45%",
     "parsed": {
      "value": 45,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "January 2030"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of Ireland (consists of the chief justice, 9 judges, 2 ex-officio members -- the presidents of the High Court and Court of Appeal -- and organized in 3-, 5-, or 7-judge panels, depending on the importance or complexity of an issue of law)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judges nominated by the prime minister and Cabinet and appointed by the president; chief justice serves in the position for 7 years; judges can serve until age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "High Court, Court of Appeal; circuit and district courts; criminal courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Aontu \nSolidarity-People Before Profit or PBP-S \nFianna Fail \nFine Gael \nGreen Party \nHuman Dignity Alliance\nIndependent Ireland \nLabor (Labour) Party\n100% Redress \nRight to Change or RTC\nSinn Fein \nSocial Democrats \nSocialist Party\nThe Workers' Party"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Geraldine BYRNE NASON (since 16 September 2022)"
    },
    "chancery": {
@@ -1053,18 +1053,18 @@
    "telephone": {
     "text": "[1] (202) 462-3939"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 232-5993"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "https://www.ireland.ie/en/usa/washington/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Atlanta, Austin (TX), Boston, Chicago, Los Angeles, Miami, New York, San Francisco"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Edward S. WALSH (since 1 July 2025)"
    },
    "embassy": {
@@ -1074,7 +1074,7 @@
      "unit": "Elgin Road"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "5290 Dublin Place, Washington DC  20521-5290",
     "parsed": {
      "value": 5290,
@@ -1084,65 +1084,65 @@
    "telephone": {
     "text": "[353] (1) 668-8777"
    },
-   "FAX": {
+   "fax": {
     "text": "[353] (1) 688-8056"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ACSDublin@state.gov\n\nhttps://ie.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB (nonregional member), Australia Group, BIS, CD, CE, EAPC, EBRD, ECB, EIB, EMU, ESA, EU, FAO, FATF, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IEA, IFAD, IFC, IFRCS, IGAD (partners), IHO, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, MINURSO, MONUSCO, NEA, NSG, OAS (observer), OECD, OPCW, OSCE, Paris Club, PCA, PFP, UN, UNCTAD, UNDOF, UNESCO, UNHCR, UNIDO, UNIFIL, UNOCI, UNRWA, UNTSO, UPU, Wassenaar Arrangement, WCO, WHO, WIPO, WMO, WTO, ZC"
   },
-  "Independence": {
+  "independence": {
    "text": "6 December 1921 (from the UK); 6 December 1922 (Irish Free State established); 18 April 1949 (Republic of Ireland Act enabled)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Saint Patrick's Day, 17 March",
    "note": "note: marks the traditional death date of Saint Patrick, patron saint of Ireland, during the latter half of the fifth century A.D. (most commonly cited years are c. 461 and c. 493); Saint Patrick's feast day was celebrated as early as the ninth century, but it only became an official public holiday in 1903"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three equal vertical bands of green (left side), white, and orange\n\nmeaning: the flag colors have no official meaning, but a common interpretation is that the green stands for the Irish nationalist tradition, orange for the Orange tradition (minority supporters of William of Orange), and white for peace or a lasting truce between the green and the orange",
    "note": "note: similar to the flag of Cote d'Ivoire, which is shorter and has the colors reversed; also similar to the flag of Italy, which is shorter and has red instead of orange"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "harp, shamrock (trefoil)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, green"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "the coat of arms features a gold harp on a blue shield and dates back to the 13th century, although it only became official in 1945; the harp, a national symbol that Ireland adopted after gaining independence from the United Kingdom in 1921, represents the country’s history, culture, and national identity"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Amhran na bhFiann\" (The Soldier's Song)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Peadar KEARNEY [English], Liam O RINN [Irish]/Patrick HEENEY and Peadar KEARNEY"
    },
    "history": {
     "text": "adopted 1926; the song \"Ireland's Call\" is often used as the anthem at athletic events if citizens of Ireland and Northern Ireland are competing as a unified team"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "2 (both cultural)",
     "parsed": {
      "value": 2
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Brú na Bóinne - Archaeological Ensemble of the Bend of the Boyne; Sceilg Mhichíl"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, export-oriented EU economy; large multinational business sector contributes to growth and tax revenues but poses volatility risks; high living standards; strong labor market challenged by skill shortages and aging workforce"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$620.544 billion (2024 est.)",
     "parsed": {
      "value": 620544000000,
@@ -1150,7 +1150,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$613.056 billion (2023 est.)",
     "parsed": {
      "value": 613056000000,
@@ -1158,7 +1158,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$648.943 billion (2022 est.)",
     "parsed": {
      "value": 648943000000,
@@ -1168,8 +1168,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "1.2% (2024 est.)",
     "parsed": {
      "value": 1.2,
@@ -1177,7 +1177,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "-5.5% (2023 est.)",
     "parsed": {
      "value": -5.5,
@@ -1185,7 +1185,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "8.6% (2022 est.)",
     "parsed": {
      "value": 8.6,
@@ -1195,8 +1195,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$115,300 (2024 est.)",
     "parsed": {
      "value": 115300,
@@ -1204,7 +1204,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$115,500 (2023 est.)",
     "parsed": {
      "value": 115500,
@@ -1212,7 +1212,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$124,500 (2022 est.)",
     "parsed": {
      "value": 124500,
@@ -1222,7 +1222,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$577.389 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1231,8 +1231,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2.1% (2024 est.)",
     "parsed": {
      "value": 2.1,
@@ -1240,7 +1240,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "6.3% (2023 est.)",
     "parsed": {
      "value": 6.3,
@@ -1248,7 +1248,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "7.8% (2022 est.)",
     "parsed": {
      "value": 7.8,
@@ -1258,7 +1258,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "1.1% (2024 est.)",
     "parsed": {
@@ -1285,8 +1285,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "26.8% (2023 est.)",
     "parsed": {
      "value": 26.8,
@@ -1294,7 +1294,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "12.2% (2023 est.)",
     "parsed": {
      "value": 12.2,
@@ -1302,7 +1302,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "23.2% (2023 est.)",
     "parsed": {
      "value": 23.2,
@@ -1310,7 +1310,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "3.1% (2023 est.)",
     "parsed": {
      "value": 3.1,
@@ -1318,7 +1318,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "135.1% (2023 est.)",
     "parsed": {
      "value": 135.1,
@@ -1326,7 +1326,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-102.2% (2023 est.)",
     "parsed": {
      "value": -102.2,
@@ -1336,14 +1336,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "milk, barley, beef, wheat, potatoes, pork, oats, chicken, rapeseed, beans (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "pharmaceuticals, chemicals, computer hardware and software, food products, beverages and brewing; medical devices"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-4.9% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1352,7 +1352,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "2.857 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1360,8 +1360,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "4.4% (2024 est.)",
     "parsed": {
      "value": 4.4,
@@ -1369,7 +1369,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "4.3% (2023 est.)",
     "parsed": {
      "value": 4.3,
@@ -1377,7 +1377,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "4.6% (2022 est.)",
     "parsed": {
      "value": 4.6,
@@ -1387,7 +1387,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "11.1% (2024 est.)",
     "parsed": {
@@ -1414,7 +1414,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "14% (2021 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1423,8 +1423,8 @@
     "year": 2021
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2022": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
     "text": "29.9 (2022 est.)",
     "parsed": {
      "value": 29.9,
@@ -1433,8 +1433,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "8.6% of household expenditures (2023 est.)",
     "parsed": {
      "value": 8.6,
@@ -1442,7 +1442,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "4% of household expenditures (2023 est.)",
     "parsed": {
      "value": 4,
@@ -1451,8 +1451,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3.6% (2022 est.)",
     "parsed": {
      "value": 3.6,
@@ -1460,7 +1460,7 @@
      "year": 2022
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "24.5% (2022 est.)",
     "parsed": {
      "value": 24.5,
@@ -1470,8 +1470,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "0.1% of GDP (2023 est.)",
     "parsed": {
      "value": 0.1,
@@ -1479,7 +1479,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.1% of GDP (2022 est.)",
     "parsed": {
      "value": 0.1,
@@ -1487,7 +1487,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "0% of GDP (2021 est.)",
     "parsed": {
      "value": 0,
@@ -1497,7 +1497,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$118.231 billion (2022 est.)",
     "parsed": {
@@ -1516,8 +1516,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2022": {
+  "public_debt": {
+   "public_debt_2022": {
     "text": "45.4% of GDP (2022 est.)",
     "parsed": {
      "value": 45.4,
@@ -1527,7 +1527,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "16.8% (of GDP) (2022 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1536,8 +1536,8 @@
     "year": 2022
    }
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "$44.744 billion (2023 est.)",
     "parsed": {
      "value": 44744000000,
@@ -1545,7 +1545,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$48.427 billion (2022 est.)",
     "parsed": {
      "value": 48427000000,
@@ -1553,7 +1553,7 @@
      "year": 2022
     }
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "$65.118 billion (2021 est.)",
     "parsed": {
      "value": 65117999999.99999,
@@ -1563,8 +1563,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$761.876 billion (2023 est.)",
     "parsed": {
      "value": 761876000000,
@@ -1572,7 +1572,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$763.233 billion (2022 est.)",
     "parsed": {
      "value": 763233000000,
@@ -1580,7 +1580,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$722.655 billion (2021 est.)",
     "parsed": {
      "value": 722655000000,
@@ -1590,16 +1590,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 28%, Germany 11%, UK 8%, Belgium 8%, China 7% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "vaccines, packaged medicine, nitrogen compounds, integrated circuits, hormones (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$580.399 billion (2023 est.)",
     "parsed": {
      "value": 580399000000,
@@ -1607,7 +1607,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$536.882 billion (2022 est.)",
     "parsed": {
      "value": 536881999999.99994,
@@ -1615,7 +1615,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$500.334 billion (2021 est.)",
     "parsed": {
      "value": 500334000000,
@@ -1625,16 +1625,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "UK 20%, USA 17%, France 10%, China 7%, Germany 7% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "aircraft, nitrogen compounds, vaccines, packaged medicine, integrated circuits (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$12.698 billion (2024 est.)",
     "parsed": {
      "value": 12698000000,
@@ -1642,7 +1642,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$12.905 billion (2023 est.)",
     "parsed": {
      "value": 12905000000,
@@ -1650,7 +1650,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$13.039 billion (2022 est.)",
     "parsed": {
      "value": 13039000000,
@@ -1660,39 +1660,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "euros (EUR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.924 (2024 est.)",
     "parsed": {
      "value": 0.924,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.925 (2023 est.)",
     "parsed": {
      "value": 0.925,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.95 (2022 est.)",
     "parsed": {
      "value": 0.95,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.845 (2021 est.)",
     "parsed": {
      "value": 0.845,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.876 (2020 est.)",
     "parsed": {
      "value": 0.876,
@@ -1701,9 +1701,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1712,8 +1712,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "12.321 million kW (2023 est.)",
     "parsed": {
      "value": 12321000,
@@ -1745,7 +1745,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "2.489 billion kWh (2023 est.)",
     "parsed": {
      "value": 2489000000,
@@ -1754,8 +1754,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "55.7% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 55.7,
@@ -1787,7 +1787,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "3.7% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 3.7,
@@ -1796,7 +1796,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "1.341 million metric tons (2023 est.)",
     "parsed": {
@@ -1821,7 +1821,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "40 million metric tons (2023 est.)",
     "parsed": {
      "value": 40000000,
@@ -1830,8 +1830,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "600 bbl/day (2023 est.)",
     "parsed": {
      "value": 600,
@@ -1839,7 +1839,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "159,000 bbl/day (2024 est.)",
     "parsed": {
      "value": 159000,
@@ -1848,7 +1848,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "1.165 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1873,7 +1873,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "9.911 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 9911000000,
@@ -1882,8 +1882,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "113.837 million Btu/person (2023 est.)",
     "parsed": {
      "value": 113837000,
@@ -1893,16 +1893,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "1.176 million (2023 est.)",
     "parsed": {
      "value": 1176000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "23 (2023 est.)",
     "parsed": {
      "value": 23,
@@ -1910,15 +1910,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "5.76 million (2023 est.)",
     "parsed": {
      "value": 5760000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "113 (2022 est.)",
     "parsed": {
      "value": 113,
@@ -1926,14 +1926,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "publicly owned broadcaster Radio Telefis Eireann (RTE) operates 4 TV stations; commercial TV stations are available; about 75% of households use multi-channel satellite and TV services that provide access to a wide range of stations; RTE operates 4 national radio stations and has launched digital audio broadcasts on several; a number of commercial broadcast stations operate at the national, regional, and local levels (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".ie"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "97% (2023 est.)",
     "parsed": {
      "value": 97,
@@ -1942,7 +1942,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "1.65 million (2023 est.)",
     "parsed": {
@@ -1950,7 +1950,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "32 (2023 est.)",
     "parsed": {
      "value": 32,
@@ -1959,25 +1959,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "EI"
   },
-  "Airports": {
+  "airports": {
    "text": "100 (2025)",
    "parsed": {
     "value": 100,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "10 (2025)",
    "parsed": {
     "value": 10,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "1,688 km (2020) 53 km electrified",
     "parsed": {
@@ -1987,7 +1987,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "94 (2023)",
     "parsed": {
@@ -1995,12 +1995,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 12, general cargo 32, oil tanker 1, other 49"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "21 (2024)",
     "parsed": {
      "value": 21,
@@ -2025,30 +2025,30 @@
      "value": 3
     }
    },
-   "very small": {
+   "very_small": {
     "text": "14",
     "parsed": {
      "value": 14
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "8",
     "parsed": {
      "value": 8
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Cobh, Cork, Dublin, Foynes"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Irish Defense Forces (Oglaigh na h-Eireannn): Army, Air Corps, Naval Service, Reserve Defense Forces (2025)",
    "note": "note: An Garda Siochana (or Garda) is the national police force and maintains internal security under the auspices of the Department of Justice"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.2% of GDP (2024 est.)",
     "parsed": {
      "value": 0.2,
@@ -2056,7 +2056,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.2% of GDP (2023 est.)",
     "parsed": {
      "value": 0.2,
@@ -2064,7 +2064,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.3% of GDP (2022 est.)",
     "parsed": {
      "value": 0.3,
@@ -2072,7 +2072,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "0.3% of GDP (2021 est.)",
     "parsed": {
      "value": 0.3,
@@ -2080,7 +2080,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "0.3% of GDP (2020 est.)",
     "parsed": {
      "value": 0.3,
@@ -2089,13 +2089,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 7,500 active-duty Defense Forces (authorized establishment of 9,500) (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the Irish Defense Forces have an inventory of imported weapons systems from a variety of mostly European countries (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-38 years of age for men and women for voluntary military service (2026)",
    "note": "note 1: as of 2025, women made up about 7.5% of the military's full-time personnel\n\nnote 2: the Defense Forces are open to refugees under the Refugee Act of 1996 and nationals of the European Economic Area, which include EU member states, Iceland, Liechtenstein, and Norway",
    "parsed": {
@@ -2103,7 +2103,7 @@
     "year": 2026
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "330 Lebanon (UNIFIL); also contributes small numbers of troops to EU, NATO, and other UN missions (2025)",
    "parsed": {
     "value": 330,
@@ -2111,18 +2111,18 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Irish Defense Forces (IDF) are responsible for external defense, assisting civil authorities upon request, participating in multinational peacekeeping and humanitarian operations, and providing for maritime security; the IDF traces its origins back to the Irish Volunteers, a unit established in 1913 which took part in the 1916 Easter Rising and the Irish War of Independence (1919-1921)\n\nIreland has a long-standing policy of military neutrality; however, Ireland is a signatory of the EU’s Common Security and Defense Policy and has committed a battalion of troops to the EU’s Rapid Reaction Force; Ireland is not a member of NATO but has a relationship with it going back to 1997, when it deployed personnel in support of the NATO-led peacekeeping operation in Bosnia and Herzegovina; Ireland joined NATO’s Partnership for Peace program in 1999; it has been active in UN peacekeeping operations since the 1950s (2025)"
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Continuity Irish Republican Army (CIRA); Real Irish Republican Army (RIRA); Islamic State of Iraq and ash-Sham (ISIS)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "156,441 (2024 est.)",
     "parsed": {
@@ -2130,7 +2130,7 @@
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "48 (2024 est.)",
     "parsed": {
      "value": 48,

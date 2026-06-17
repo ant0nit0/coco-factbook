@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Some of the earliest human remains in the fossil record were found in South Africa. By about A.D. 500, Bantu-speaking groups began settling into what is now northeastern South Africa, displacing Khoisan-speaking groups to the southwest. Dutch traders landed at the southern tip of present-day South Africa in 1652 and established a stopover point on the spice route between the Netherlands and the Far East, founding the city of Cape Town. After the British seized the Cape of Good Hope area in 1806, many settlers of Dutch descent -- known then as \"Boers,\" or farmers, but later called Afrikaners -- trekked north to found their own republics, Transvaal and Orange Free State. In the 1820s, several decades of wars began as the Zulus expanded their territory, moving out of what is today southeastern South Africa and clashing with other indigenous peoples and the growing European settlements. The discovery of diamonds (1867) and gold (1886) spurred mass immigration, predominantly from Europe.\n\nThe Zulu kingdom's territory was incorporated into the British Empire after the Anglo-Zulu War in 1879, and the Afrikaner republics were incorporated after their defeat in the Second South African War (1899-1902). Beginning in 1910, the British and the Afrikaners ruled together under the Union of South Africa, which left the British Commonwealth to become a fully self-governing republic in 1961 after a Whites-only referendum. In 1948, the National Party was voted into power and instituted a policy of apartheid -– billed as \"separate development\" of the races -- which favored the White minority and suppressed the Black majority and other non-White groups. The African National Congress (ANC) led the resistance to apartheid, and many top ANC leaders such as Nelson MANDELA spent decades in South Africa's prisons. Internal protests and insurgency, as well as boycotts from some Western nations and institutions, led to the regime's eventual willingness to unban the ANC and negotiate a peaceful transition to majority rule.\n\nThe first multi-racial elections in 1994 ushered in majority rule under an ANC-led government. South Africa has since struggled to address apartheid-era imbalances in wealth, housing, education, and health care under successive administrations. President Cyril RAMAPHOSA, who was reelected as the ANC leader in 2022, has made some progress in reigning in corruption."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southern Africa, at the southern tip of the continent of Africa"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "29 00 S, 24 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "1,219,090 sq km",
     "parsed": {
      "value": 1219090,
@@ -38,10 +38,10 @@
    },
    "note": "note: includes Prince Edward Islands (Marion Island and Prince Edward Island)"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly less than twice the size of Texas"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "5,244 km",
     "parsed": {
@@ -49,40 +49,40 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Botswana 1,969 km; Lesotho 1,106 km; Mozambique 496 km; Namibia 1,005 km; Eswatini 438 km; Zimbabwe 230 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "2,798 km",
    "parsed": {
     "value": 2798,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to edge of the continental margin",
     "parsed": {
      "value": 200,
@@ -90,20 +90,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "mostly semiarid; subtropical along east coast; sunny days, cool nights"
   },
-  "Terrain": {
+  "terrain": {
    "text": "vast interior plateau rimmed by rugged hills and narrow coastal plain"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Ntheledi (Mafadi) 3,450 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic/Indian Oceans 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "1,034 m",
     "parsed": {
      "value": 1034,
@@ -111,12 +111,12 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "gold, chromium, antimony, coal, iron ore, manganese, nickel, phosphates, tin, rare earth elements, uranium, gem diamonds, platinum, copper, vanadium, salt, natural gas",
    "note": "note: South Africa was the World's leading chromite ore producer in 2022 with an output of 18,000 mt"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "79.4% (2023 est.)",
     "parsed": {
      "value": 79.4,
@@ -124,13 +124,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 9.9% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 69.2% (2023 est.)"
    },
    "forest": {
@@ -150,7 +150,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "16,700 sq km (2012)",
    "parsed": {
     "value": 16700,
@@ -158,29 +158,29 @@
     "year": 2012
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Orange (shared with Lesotho [s], and Namibia [m]) - 2,092 km; Limpoporivier (Limpopo) river source (shared with Botswana, Zimbabwe, and Mozambique [m]) - 1,800 km; Vaal [s] - 1,210 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Orange (941,351 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Karoo Basin, Lower Kalahari-Stampriet Basin"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the population is concentrated along the southern and southeastern coast, and inland around Pretoria; the eastern half of the country is more densely populated than the west, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "prolonged droughts \n\nvolcanism: the volcano that formed Marion Island in the Prince Edward Islands is South Africa's only active volcano"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "note 1: South Africa completely surrounds Lesotho and almost completely surrounds Eswatini\n\nnote 2: sometimes mistaken for the southernmost point of Africa, the Cape of Good Hope is more accurately described as the southwestern-most point of the African continent; Cape Agulhas, the meeting point of the Atlantic and Indian Oceans, is the southernmost point of the African continent"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "61,089,926 (2025 est.)",
     "parsed": {
@@ -201,7 +201,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "South African(s)"
    },
@@ -209,38 +209,38 @@
     "text": "South African"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Black African 80.9%, Colored 8.8%, White 7.8%, Indian/Asian 2.6%  (2021 est.)",
    "note": "note: Colored is a term used in South Africa, including on the national census, for persons of mixed race ancestry who developed a distinct cultural identity over several hundred years"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "isiZulu or Zulu (official) 25.3%, isiXhosa or Xhosa (official) 14.8%, Afrikaans (official) 12.2%, Sepedi or Pedi (official) 10.1%, Setswana or Tswana (official) 9.1%, English (official) 8.1%, Sesotho or Sotho (official) 7.9%, Xitsonga or Tsonga (official) 3.6%, siSwati or Swati (official) 2.8%, Tshivenda or Venda (official) 2.5%, isiNdebele or Ndebele (official) 1.6%, other (includes South African sign language (official) and Khoi or Khoisan or Khoe languages) 2% (2018 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Die Wereld Feite Boek, n’ onontbeerlike bron vir basiese informasie. (Afrikaans)\n\nThe World Factbook, the indispensable source for basic information. (English)"
    },
    "note": "note: data represent language spoken most often at home"
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 86%, ancestral, tribal, animist, or other traditional African religions 5.4%, Muslim 1.9%, other 1.5%, nothing in particular 5.2% (2015 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "27.2% (male 8,227,690/female 8,194,392)",
     "parsed": {
      "value": 27.2,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "65.3% (male 19,524,873/female 19,947,839)",
     "parsed": {
      "value": 65.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "7.5% (2024 est.) (male 1,911,825/female 2,636,028)",
     "parsed": {
      "value": 7.5,
@@ -249,29 +249,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "53 (2025 est.)",
     "parsed": {
      "value": 53,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "41.1 (2025 est.)",
     "parsed": {
      "value": 41.1,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "11.8 (2025 est.)",
     "parsed": {
      "value": 11.8,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "8.4 (2025 est.)",
     "parsed": {
      "value": 8.4,
@@ -279,7 +279,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "30.7 years (2025 est.)",
     "parsed": {
@@ -303,7 +303,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.06% (2025 est.)",
    "parsed": {
     "value": 1.06,
@@ -311,7 +311,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "17.21 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 17.21,
@@ -319,7 +319,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.56 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.56,
@@ -327,7 +327,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.07 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.07,
@@ -335,11 +335,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the population is concentrated along the southern and southeastern coast, and inland around Pretoria; the eastern half of the country is more densely populated than the west, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "68.8% of total population (2023)",
     "parsed": {
      "value": 68.8,
@@ -347,7 +347,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.72% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.72,
@@ -355,7 +355,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "10.316 million Johannesburg (includes Ekurhuleni), 4.890 million Cape Town (legislative capital), 3.228 million Durban, 2.818 million PRETORIA (administrative capital), 1.296 million Port Elizabeth, 934,000 West Rand (2023)",
    "parsed": {
     "value": 10316000,
@@ -363,36 +363,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1 male(s)/female",
     "parsed": {
      "value": 1,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.98 male(s)/female",
     "parsed": {
      "value": 0.98,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.73 male(s)/female",
     "parsed": {
      "value": 0.73,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.96 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.96,
@@ -401,7 +401,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "118 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 118,
@@ -409,7 +409,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "19.7 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -433,8 +433,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "71.9 years (2024 est.)",
     "parsed": {
      "value": 71.9,
@@ -457,7 +457,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.23 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.23,
@@ -465,35 +465,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.1 (2025 est.)",
    "parsed": {
     "value": 1.1,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99.1% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 84.5% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 94.5% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.9% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 15.5% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 5.5% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "8.3% of GDP (2021)",
     "parsed": {
      "value": 8.3,
@@ -501,7 +501,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "16.9% of national budget (2022 est.)",
     "parsed": {
      "value": 16.9,
@@ -510,7 +510,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.79 physicians/1,000 population (2022)",
    "parsed": {
     "value": 0.79,
@@ -518,27 +518,27 @@
     "year": 2022
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 95.9% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 81.7% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 91.4% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 4.1% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 18.3% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 8.6% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "28.3% (2016)",
    "parsed": {
     "value": 28.3,
@@ -546,7 +546,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "7.21 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -579,7 +579,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.7 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.7,
@@ -588,7 +588,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "20.1% (2025 est.)",
     "parsed": {
@@ -614,7 +614,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "4.9% (2017 est.)",
    "parsed": {
     "value": 4.9,
@@ -622,7 +622,7 @@
     "year": 2017
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "33.6% (2020 est.)",
    "parsed": {
     "value": 33.6,
@@ -630,8 +630,8 @@
     "year": 2020
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "0.9% (2016)",
     "parsed": {
      "value": 0.9,
@@ -639,7 +639,7 @@
      "year": 2016
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "3.6% (2016)",
     "parsed": {
      "value": 3.6,
@@ -647,7 +647,7 @@
      "year": 2016
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "0.6% (2016)",
     "parsed": {
      "value": 0.6,
@@ -656,8 +656,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "6% of GDP (2024 est.)",
     "parsed": {
      "value": 6,
@@ -665,7 +665,7 @@
      "year": 2024
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "19.1% national budget (2025 est.)",
     "parsed": {
      "value": 19.1,
@@ -674,8 +674,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "91.2% (2024 est.)",
     "parsed": {
      "value": 91.2,
@@ -700,7 +700,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "14 years (2022 est.)",
     "parsed": {
@@ -727,23 +727,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "limited freshwater resources due to lack of major rivers or lakes; pollution of rivers from agricultural runoff and urban waste; air pollution resulting in acid rain; deforestation; soil erosion; land degradation; desertification; solid waste pollution; significant floral extinctions"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Antarctic-Environmental Protection, Antarctic-Marine Living Resources, Antarctic Seals, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Marine Life Conservation, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "mostly semiarid; subtropical along east coast; sunny days, cool nights"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "79.4% (2023 est.)",
     "parsed": {
      "value": 79.4,
@@ -751,13 +751,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 9.9% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.3% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 69.2% (2023 est.)"
    },
    "forest": {
@@ -777,8 +777,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "68.8% of total population (2023)",
     "parsed": {
      "value": 68.8,
@@ -786,7 +786,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.72% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.72,
@@ -794,8 +794,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "446.704 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 446704000,
@@ -803,7 +803,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "365.269 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 365269000,
@@ -811,7 +811,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "73.913 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 73913000,
@@ -819,7 +819,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "7.522 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 7522000,
@@ -828,7 +828,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "17 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 17,
@@ -836,7 +836,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "1,489.2 kt (2022-2024 est.)",
     "parsed": {
@@ -866,8 +866,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "18.457 million tons (2024 est.)",
     "parsed": {
      "value": 18457000,
@@ -875,7 +875,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "28.2% (2022 est.)",
     "parsed": {
      "value": 28.2,
@@ -884,7 +884,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "3.476 billion cubic meters (2022)",
     "parsed": {
@@ -910,7 +910,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "51.35 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 51350000000,
@@ -919,12 +919,12 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of South Africa"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "South Africa"
    },
    "former": {
@@ -937,55 +937,55 @@
     "text": "self-descriptive name from the country's location on the continent; \"Africa\" is derived from the Roman designation of the area corresponding to present-day Tunisia \"Africa terra,\" which meant \"Land of the Afri\" (the tribe resident in that area), but which eventually came to mean the entire continent"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Pretoria (administrative capital); Cape Town (legislative capital); Bloemfontein (judicial capital)"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "25 42 S, 28 13 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+2 (7 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "Pretoria was named in honor of Boer statesman Andries PRETORIUS in 1855; Cape Town's name refers to its location on the Cape of Good Hope; Bloemfontein was named after the farm on which it was built in 1846, whose name combined the Dutch words bloem (flower) and fontein (fountain)"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "9 provinces; Eastern Cape, Free State, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga, Northern Cape, North West, Western Cape",
    "parsed": {
     "value": 9,
     "unit": "provinces"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of Roman-Dutch civil law, English common law, and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest drafted 8 May 1996, approved by the Constitutional Court 4 December 1996, effective 4 February 1997"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the National Assembly of Parliament; passage of amendments affecting constitutional sections on human rights and freedoms, non-racism and non-sexism, supremacy of the constitution, suffrage, the multi-party system of democratic government, and amendment procedures requires at least 75% majority vote of the Assembly, approval by at least six of the nine provinces represented in the National Council of Provinces, and assent of the president of the republic; passage of amendments affecting the Bill of Rights, and those related to provincial boundaries, powers, and authorities requires at least two-thirds majority vote of the Assembly, approval by at least six of the nine provinces represented in the National Council, and assent of the president"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of South Africa"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes, but requires prior permission of the government"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 year",
     "parsed": {
      "value": 5,
@@ -993,145 +993,145 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Matamela Cyril RAMAPHOSA (since 19 June 2024)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Matamela Cyril RAMAPHOSA (since 19 June 2024)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president indirectly elected by the National Assembly for a 5-year term (eligible for a second term)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "29 May 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: Matamela Cyril RAMAPHOSA (ANC) elected president by the National Assembly unopposed\n\n2019: Matamela Cyril RAMAPHOSA (ANC) elected president by the National Assembly unopposed",
     "parsed": {
      "value": 2024,
      "unit": ": Matamela Cyril RAMAPHOSA"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "May 2029"
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "National Assembly"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "400 (all directly elected)",
     "parsed": {
      "value": 400
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "6/15/2024",
     "parsed": {
      "value": 6,
      "unit": "/15/2024"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "44.7%",
     "parsed": {
      "value": 44.7,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "May 2029"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "National Council of Provinces"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "90 (all appointed)",
     "parsed": {
      "value": 90
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "5/29/2024",
     "parsed": {
      "value": 5,
      "unit": "/29/2024"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "44.4%",
     "parsed": {
      "value": 44.4,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "June 2029"
    },
    "note": "note: the Council has special powers to protect regional interests, including safeguarding cultural and linguistic traditions among ethnic minorities"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of Appeals (consists of the court president, deputy president, and 21 judges); Constitutional Court (consists of the chief and deputy chief justices and 9 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court of Appeals president and vice president appointed by the national president after consultation with the Judicial Services Commission (JSC), a 23-member body chaired by the chief justice; other Supreme Court judges appointed by the national president on the advice of the JSC and hold office until discharged from active service by an Act of Parliament; Constitutional Court chief and deputy chief justices appointed by the president of South Africa after consultation with the JSC and with heads of the National Assembly; other Constitutional Court judges appointed by the national president after consultation with the chief justice and leaders of the National Assembly; Constitutional Court judges serve 12-year nonrenewable terms or until age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "High Courts; Magistrates' Courts; labor courts; land claims courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "African Christian Democratic Party or ACDP \nAfrican Independent Congress or AIC \nAfrican National Congress or ANC \nAfrican People's Convention or APC \nAgang SA \nCongress of the People or COPE \nDemocratic Alliance or DA \nEconomic Freedom Fighters or EFF \nFreedom Front Plus or FF+ \nGOOD \nInkatha Freedom Party or IFP \nNational Freedom Party or NFP \nPan-Africanist Congress of Azania or PAC \nUnited Christian Democratic Party or UCDP \nUnited Democratic Movement or UDM"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d’Affaires Ismail ESAU (since 17 March 2025)"
    },
    "chancery": {
@@ -1144,18 +1144,18 @@
    "telephone": {
     "text": "[1] (240) 937-5760"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 265-1607"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "Info.saembassyDC@dirco.gov.za\n\nhttps://www.saembassy.org/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Los Angeles, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador-designate Leo Brent BOZELL III; Chargé d’Affaires Marc DILLARD (since October 2025)"
    },
    "embassy": {
@@ -1165,7 +1165,7 @@
      "unit": "Pretorius Street"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "9300 Pretoria Place, Washington DC  20521-9300",
     "parsed": {
      "value": 9300,
@@ -1175,64 +1175,64 @@
    "telephone": {
     "text": "[27] (12) 431-4000"
    },
-   "FAX": {
+   "fax": {
     "text": "[27] (12) 342-2299"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ACSJohannesburg@state.gov\n\nhttps://za.usembassy.gov/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Cape Town, Durban, Johannesburg"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, AIIB, AU, BIS, BRICS, C, CD, FAO, FATF, G-20, G-24, G-5, G-77, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, MONUSCO, NAM, NSG, OECD (enhanced engagement), OPCW, Paris Club (associate), PCA, SACU, SADC, UN, UNAMID, UNCTAD, UNESCO, UNHCR, UNIDO, UNISFA, UNITAR, UNOOSA, UNWTO, UPU, Wassenaar Arrangement, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO, ZC"
   },
-  "Independence": {
+  "independence": {
    "text": "31 May 1910 (Union of South Africa formed from four British colonies: Cape Colony, Natal, Transvaal, and Orange Free State); 22 August 1934 (Status of the Union Act); 31 May 1961 (republic declared); 27 April 1994 (majority rule)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Freedom Day, 27 April (1994)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two equal-width horizontal bands of red (top) and blue separated by a central green band that splits into a horizontal Y; a black isosceles triangle is in the Y, with narrow yellow bands around it; the red and blue bands are bordered by narrow white stripes\n\nmeaning: the colors have no official meaning, but the Y stands for \"the convergence of diverse elements within South African society, taking the road ahead in unity\"",
    "note": "note: South Africa has one of two national flags that display six colors as part of the primary design -- the other is South Sudan's"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "springbok (antelope), king protea flower"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, green, blue, yellow, black, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"National Anthem of South Africa\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Enoch SONTONGA and Cornelius Jacob LANGENHOVEN/Enoch SONTONGA and Marthinus LOURENS de Villiers"
    },
    "history": {
     "text": "adopted 1997; a combination of \"N'kosi Sikelel' iAfrica\" (God Bless Africa) and \"Die Stem van Suid Afrika\" (The Call of South Africa), which were respectively the anthems of the non-white and white communities under apartheid; official lyrics contain a mixture of Xhosa, Zulu, Sesotho, Afrikaans, and English (the five most widely spoken of South Africa's 11 official languages)"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "12 (7 cultural, 4 natural, 1 mixed)",
     "parsed": {
      "value": 12
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Fossil Hominid Sites of South Africa (c); iSimangaliso Wetland Park (n); Robben Island (c); Maloti-Drakensberg Park (m); Mapungubwe Cultural Landscape (c); Cape Floral Region Protected Areas (n); Vredefort Dome (n); Richtersveld Cultural and Botanical Landscape (c); Khomani Cultural Landscape (c); Barberton Makhonjwa Mountains (n); Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites (c); The Emergence of Modern Human Behaviour: The Pleistocene Occupation Sites of South Africa (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper-middle-income, largest southern African economy; Government of National Unity facing slow growth, fiscal gaps, and structural challenges; high income inequality, unemployment, and poverty; reforms to address electricity generation, transport, and logistics; leading producer and exporter of critical minerals"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$870.42 billion (2024 est.)",
     "parsed": {
      "value": 870420000000,
@@ -1240,7 +1240,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$865.402 billion (2023 est.)",
     "parsed": {
      "value": 865402000000,
@@ -1248,7 +1248,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$859.399 billion (2022 est.)",
     "parsed": {
      "value": 859399000000,
@@ -1258,8 +1258,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "0.6% (2024 est.)",
     "parsed": {
      "value": 0.6,
@@ -1267,7 +1267,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "0.7% (2023 est.)",
     "parsed": {
      "value": 0.7,
@@ -1275,7 +1275,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "1.9% (2022 est.)",
     "parsed": {
      "value": 1.9,
@@ -1285,8 +1285,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$13,600 (2024 est.)",
     "parsed": {
      "value": 13600,
@@ -1294,7 +1294,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$13,700 (2023 est.)",
     "parsed": {
      "value": 13700,
@@ -1302,7 +1302,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$13,800 (2022 est.)",
     "parsed": {
      "value": 13800,
@@ -1312,7 +1312,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$400.261 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1321,8 +1321,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "4.4% (2024 est.)",
     "parsed": {
      "value": 4.4,
@@ -1330,7 +1330,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "6.1% (2023 est.)",
     "parsed": {
      "value": 6.1,
@@ -1338,7 +1338,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "7% (2022 est.)",
     "parsed": {
      "value": 7,
@@ -1348,7 +1348,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "2.9% (2024 est.)",
     "parsed": {
@@ -1375,8 +1375,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "64.8% (2024 est.)",
     "parsed": {
      "value": 64.8,
@@ -1384,7 +1384,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "19.2% (2024 est.)",
     "parsed": {
      "value": 19.2,
@@ -1392,7 +1392,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "14.5% (2024 est.)",
     "parsed": {
      "value": 14.5,
@@ -1400,7 +1400,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "-0.6% (2024 est.)",
     "parsed": {
      "value": -0.6,
@@ -1408,7 +1408,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "31.8% (2024 est.)",
     "parsed": {
      "value": 31.8,
@@ -1416,7 +1416,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-29.9% (2024 est.)",
     "parsed": {
      "value": -29.9,
@@ -1426,14 +1426,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "sugarcane, maize, milk, soybeans, potatoes, wheat, grapes, chicken, oranges, apples (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "mining (world's largest producer of platinum, gold, chromium), automobile assembly, metalworking, machinery, textiles, iron and steel, chemicals, fertilizer, foodstuffs, commercial ship repair"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-0.4% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1442,7 +1442,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "27.766 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1450,8 +1450,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "33.2% (2024 est.)",
     "parsed": {
      "value": 33.2,
@@ -1459,7 +1459,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "32.1% (2023 est.)",
     "parsed": {
      "value": 32.1,
@@ -1467,7 +1467,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "33.3% (2022 est.)",
     "parsed": {
      "value": 33.3,
@@ -1477,7 +1477,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "60.9% (2024 est.)",
     "parsed": {
@@ -1504,8 +1504,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "16.1% of household expenditures (2023 est.)",
     "parsed": {
      "value": 16.1,
@@ -1513,7 +1513,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "4.1% of household expenditures (2023 est.)",
     "parsed": {
      "value": 4.1,
@@ -1522,8 +1522,8 @@
     }
    }
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "0.2% of GDP (2024 est.)",
     "parsed": {
      "value": 0.2,
@@ -1531,7 +1531,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "0.2% of GDP (2023 est.)",
     "parsed": {
      "value": 0.2,
@@ -1539,7 +1539,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.2% of GDP (2022 est.)",
     "parsed": {
      "value": 0.2,
@@ -1549,7 +1549,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$123.263 billion (2022 est.)",
     "parsed": {
@@ -1568,8 +1568,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2022": {
+  "public_debt": {
+   "public_debt_2022": {
     "text": "76.2% of GDP (2022 est.)",
     "parsed": {
      "value": 76.2,
@@ -1579,7 +1579,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "26% (of GDP) (2022 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1588,20 +1588,20 @@
     "year": 2022
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$2.384 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$6.143 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$1.878 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$127.629 billion (2024 est.)",
     "parsed": {
      "value": 127629000000,
@@ -1609,7 +1609,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$124.671 billion (2023 est.)",
     "parsed": {
      "value": 124671000000,
@@ -1617,7 +1617,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$136.01 billion (2022 est.)",
     "parsed": {
      "value": 136009999999.99998,
@@ -1627,16 +1627,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "China 19%, USA 8%, Germany 7%, India 7%, UK 6% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "gold, platinum, coal, cars, iron ore (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$119.59 billion (2024 est.)",
     "parsed": {
      "value": 119590000000,
@@ -1644,7 +1644,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$123.454 billion (2023 est.)",
     "parsed": {
      "value": 123454000000,
@@ -1652,7 +1652,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$127.669 billion (2022 est.)",
     "parsed": {
      "value": 127669000000,
@@ -1662,16 +1662,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 21%, India 7%, USA 7%, Germany 6%, UAE 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, crude petroleum, gold, cars, broadcasting equipment (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$65.435 billion (2024 est.)",
     "parsed": {
      "value": 65435000000,
@@ -1679,7 +1679,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$62.492 billion (2023 est.)",
     "parsed": {
      "value": 62492000000,
@@ -1687,7 +1687,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$60.553 billion (2022 est.)",
     "parsed": {
      "value": 60553000000,
@@ -1697,8 +1697,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$93.879 billion (2023 est.)",
     "parsed": {
      "value": 93879000000,
@@ -1708,39 +1708,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "rand (ZAR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "18.329 (2024 est.)",
     "parsed": {
      "value": 18.329,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "18.45 (2023 est.)",
     "parsed": {
      "value": 18.45,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "16.356 (2022 est.)",
     "parsed": {
      "value": 16.356,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "14.779 (2021 est.)",
     "parsed": {
      "value": 14.779,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "16.459 (2020 est.)",
     "parsed": {
      "value": 16.459,
@@ -1749,9 +1749,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "86.5% (2022 est.)",
     "parsed": {
      "value": 86.5,
@@ -1759,14 +1759,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "87.1%",
     "parsed": {
      "value": 87.1,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "93.4%",
     "parsed": {
      "value": 93.4,
@@ -1774,8 +1774,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "65.989 million kW (2023 est.)",
     "parsed": {
      "value": 65989000.00000001,
@@ -1807,7 +1807,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "22.838 billion kWh (2023 est.)",
     "parsed": {
      "value": 22838000000,
@@ -1816,8 +1816,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "87.3% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 87.3,
@@ -1857,7 +1857,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.2% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.2,
@@ -1866,15 +1866,15 @@
     }
    }
   },
-  "Nuclear energy": {
-   "Number of operational nuclear reactors": {
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
     "text": "2 (2025)",
     "parsed": {
      "value": 2,
      "year": 2025
     }
    },
-   "Net capacity of operational nuclear reactors": {
+   "net_capacity_of_operational_nuclear_reactors": {
     "text": "1.85GW (2025 est.)",
     "parsed": {
      "value": 1.85,
@@ -1882,7 +1882,7 @@
      "year": 2025
     }
    },
-   "Percent of total electricity production": {
+   "percent_of_total_electricity_production": {
     "text": "4.4% (2023 est.)",
     "parsed": {
      "value": 4.4,
@@ -1891,7 +1891,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "239.712 million metric tons (2023 est.)",
     "parsed": {
@@ -1924,7 +1924,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "9.893 billion metric tons (2023 est.)",
     "parsed": {
      "value": 9893000000,
@@ -1933,8 +1933,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "88,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 88000,
@@ -1942,7 +1942,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "609,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 609000,
@@ -1950,7 +1950,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "15 million barrels (2021 est.)",
     "parsed": {
      "value": 15000000,
@@ -1959,7 +1959,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "66.094 million cubic meters (2023 est.)",
     "parsed": {
@@ -1985,8 +1985,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "86.197 million Btu/person (2023 est.)",
     "parsed": {
      "value": 86197000,
@@ -1996,16 +1996,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "1.353 million (2023 est.)",
     "parsed": {
      "value": 1353000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "2 (2023 est.)",
     "parsed": {
      "value": 2,
@@ -2013,15 +2013,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "115 million (2024 est.)",
     "parsed": {
      "value": 115000000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "167 (2024 est.)",
     "parsed": {
      "value": 167,
@@ -2029,14 +2029,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "the South African Broadcasting Corporation (SABC) operates 6 free-to-air TV stations; 1 private TV station; multiple subscription TV services with mix of local and international channels; mix of public and private radio stations at the national, regional, and local levels; state-owned SABC radio network has 18 stations, including one for each of the 11 official languages, 4 community stations, and 3 commercial stations; over 100 community stations with rural coverage"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".za"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "76% (2023 est.)",
     "parsed": {
      "value": 76,
@@ -2045,7 +2045,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "2.15 million (2023 est.)",
     "parsed": {
@@ -2053,7 +2053,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "3 (2023 est.)",
     "parsed": {
      "value": 3,
@@ -2062,25 +2062,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "ZS"
   },
-  "Airports": {
+  "airports": {
    "text": "573 (2025)",
    "parsed": {
     "value": 573,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "49 (2025)",
    "parsed": {
     "value": 49,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "30,400 km (2021)",
     "parsed": {
@@ -2089,7 +2089,7 @@
      "year": 2021
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "80 km (2021) 1.435-m gauge (80 km electrified)",
     "parsed": {
      "value": 80,
@@ -2097,7 +2097,7 @@
      "year": 2021
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "19,756 km (2014) 1.065-m gauge (8,271 km electrified)",
     "parsed": {
      "value": 19756,
@@ -2106,7 +2106,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "110 (2023)",
     "parsed": {
@@ -2114,12 +2114,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 3, general cargo 1, oil tanker 7, other 99"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "8 (2024)",
     "parsed": {
      "value": 8,
@@ -2144,29 +2144,29 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "7",
     "parsed": {
      "value": 7
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Cape Town, Durban, Mossel Bay, Port Elizabeth, Richards Bay, Saldanha Bay"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "South African National Defense Force (SANDF): South African Army (includes Reserve Force), South African Navy (SAN), South African Air Force (SAAF), South African Military Health Services\n\nMinistry of Police: South African Police Service (SAPS) (2025)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.7% of GDP (2024 est.)",
     "parsed": {
      "value": 0.7,
@@ -2174,7 +2174,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.7% of GDP (2023 est.)",
     "parsed": {
      "value": 0.7,
@@ -2182,7 +2182,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.8% of GDP (2022 est.)",
     "parsed": {
      "value": 0.8,
@@ -2190,7 +2190,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "0.8% of GDP (2021 est.)",
     "parsed": {
      "value": 0.8,
@@ -2198,7 +2198,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.1% of GDP (2020 est.)",
     "parsed": {
      "value": 1.1,
@@ -2207,13 +2207,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 65-70,000 active-duty National Defense Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the SANDF's inventory is a mix of domestically produced and foreign-supplied equipment; South Africa's domestic defense industry produced most of the Army's major weapons systems (some were jointly produced with foreign companies), while the Air Force and Navy inventories include a mix of European, Israeli, and US origin armaments, alongside some domestic systems, such as combat helicopters and some naval vessels; South Africa has one of Africa's leading defense industries (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-22 (18-26 for college graduates) years of age for voluntary military service for men and women; initial 24-month service obligation (2025)",
    "note": "note: in 2023, women comprised nearly 30% of the military",
    "parsed": {
@@ -2222,24 +2222,24 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "approximately 2,000 Democratic Republic of the Congo (MONUSCO and Southern African Development Community) (2025)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the South African National Defense Force's (SANDF) primary responsibilities include territorial and maritime defense, supporting the Police Service, protecting key infrastructure, responding to disasters, and participating in international peacekeeping missions; border security and maintaining a rapid reaction capability for regional security missions and disaster response have been priorities; in recent years, it has been deployed internally to assist the Police with quelling unrest and assisting with border security; the SANDF also regularly participates in African and UN peacekeeping missions and is a member of the Southern Africa Development Community (SADC) Standby Force\n\nthe SANDF was created in 1994 to replace the South African Defense Force (SADF); the SANDF was opened to all South Africans who met military requirements, while the SADF was a mostly white force (only whites were subject to conscription) with non-whites only allowed to join in a voluntary capacity; the SANDF also absorbed members of the various anti-apartheid opposition groups, including the African National Congress, the Pan Africanist Congress, and the Inkatha Freedom Party, as well as the security forces of the formerly independent Bantustan homelands (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "South African National Space Agency (SANSA; established 2010) (2025)"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "Arniston launch facility (Western Cape) used to support space launch vehicle and ballistic missile program (1980s-1990s); it is now a weapons testing facility called the Denel Overberg Test Range (2024)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "key areas of emphasis for its national space program include Earth observation/remote sensing (RS) capabilities, weather monitoring, research, engineering, and operations (tracking, telemetry, etc.); produces and operates satellites; has a sounding rocket program for carrying experimental payloads for research; cooperates with a range of foreign space agencies and industries, including those of China, France, India, Russia, and the US; member of the African Space Agency; participates in international programs such as the Square Kilometer Array Project; has a number of state- and privately-owned aerospace companies, as well as academic and research institutions involved in space-related activities (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1976 - established a satellite remote sensing (RS)/radio astronomy center (originally built by the US in 1961 to receive data from US space missions)\n\n1980s - conducted program to launch reconnaissance satellites on a domestically produced satellite launch vehicle (abandoned in 1994 along with nuclear program)\n\n1999 - first domestically built RS/technology demonstrator microsatellite (Sunsat-1) launched by US\n\n2009 - first government-owned and -operated RS/scientific/technology demonstrator satellite (SumbandilaSat) launched by Russia\n\n2018 - inaugurated a radio space telescope array (Karoo Array Telescope or MeerKAT)\n\n2021 - began construction of the international Square Kilometer Array radio telescope observatory; launched a sounding rocket for research purposes to an altitude of nearly 18,000 km (11,185 mi)\n\n2022 - opened Africa's first regional space weather center\n\n2023 - agreed to participate in China's international lunar research station project",
    "parsed": {
     "value": 1976,
@@ -2247,14 +2247,14 @@
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Islamic State of Iraq and ash-Sham (ISIS)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "171,484 (2024 est.)",
     "parsed": {
@@ -2262,7 +2262,7 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "7,385 (2024 est.)",
     "parsed": {
      "value": 7385,
@@ -2270,13 +2270,13 @@
     }
    }
   },
-  "Trafficking in persons": {
-   "tier rating": {
+  "trafficking_in_persons": {
+   "tier_rating": {
     "text": "Tier 2 Watch List — the government did not demonstrate overall increasing efforts to eliminate trafficking compared with the previous reporting period, therefore South Africa was downgraded to Tier 2 Watch List; for more details, go to: https://www.state.gov/reports/2025-trafficking-in-persons-report/south-africa/"
    }
   },
-  "Illicit drugs": {
-   "USG identification": {
+  "illicit_drugs": {
+   "usg_identification": {
     "text": "major precursor-chemical producer (2025)"
    }
   }

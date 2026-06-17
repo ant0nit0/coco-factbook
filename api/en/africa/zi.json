@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The hunter-gatherer San people first inhabited the area that eventually became Zimbabwe. Farming communities migrated to the area around A.D. 500 during the Bantu expansion, and Shona-speaking societies began to develop in the Limpopo valley and Zimbabwean highlands around the 9th century. These societies traded with Arab merchants on the Indian Ocean coast and organized under the Kingdom of Mapungubwe in the 11th century. A series of powerful trade-oriented Shona states succeeded Mapungubwe, including the Kingdom of Zimbabwe (ca. 1220-1450), Kingdom of Mutapa (ca. 1450-1760), and the Rozwi Empire. The Rozwi Empire expelled Portuguese colonists from the Zimbabwean plateau, but the Ndebele clan of Zulu King MZILIKAZI eventually conquered the area in 1838 during the era of conflict and population displacement known as the Mfecane. \n\nIn the 1880s, colonists arrived with the British South Africa Company (BSAC) and obtained a written concession for mining rights from Ndebele King LOBENGULA. The king later disavowed the concession and accused the BSAC agents of deceit. The BSAC annexed Mashonaland and then conquered Matabeleland during the First Matabele War of 1893-1894, establishing company rule over the territory. In 1923, the UK annexed BSAC holdings south of the Zambezi River, which became the British colony of Southern Rhodesia. The 1930 Land Apportionment Act restricted Black land ownership and established rules that would favor the White minority for decades. A new constitution in 1961 further cemented White minority rule.\n\nIn 1965, the government under White Prime Minister Ian SMITH unilaterally declared its independence from the UK. London did not recognize Rhodesia’s independence and demanded more voting rights for the Black majority in the country. International diplomacy and an uprising by Black Zimbabweans led to biracial elections in 1979 and independence (as Zimbabwe) in 1980. Robert MUGABE, who led the uprising and became the nation's first prime minister, was the country's only ruler (as president since 1987) from independence until 2017. In the mid-1980s, the government tortured and killed thousands of civilians in a crackdown on dissent known as the Gukurahundi campaign. Economic mismanagement and chaotic implementation of land redistribution policies periodically crippled the economy. General elections in 2002, 2008, and 2013 were severely flawed and widely condemned but allowed MUGABE to remain president. In 2017, Vice President Emmerson MNANGAGWA became president after a military intervention that forced MUGABE to resign, and MNANGAGWA cemented power by sidelining rival Grace MUGABE (Robert MUGABE’s wife). In 2018, MNANGAGWA won the presidential election, and he has maintained the government's longstanding practice of violently disrupting protests and politicizing institutions. Economic conditions remain dire under MNANGAGWA."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southern Africa, between South Africa and Zambia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "20 00 S, 30 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "390,757 sq km",
     "parsed": {
      "value": 390757,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about four times the size of Indiana; slightly larger than Montana"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "3,229 km",
     "parsed": {
@@ -48,34 +48,34 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Botswana 834 km; Mozambique 1,402 km; South Africa 230 km; Zambia 763 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; moderated by altitude; rainy season (November to March)"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly high plateau with higher central plateau (high veld); mountains in east"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Inyangani 2,592 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "junction of the Runde and Save Rivers 162 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "961 m",
     "parsed": {
      "value": 961,
@@ -83,11 +83,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "coal, chromium ore, asbestos, gold, nickel, copper, iron ore, vanadium, lithium, tin, platinum group metals"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "41.8% (2023 est.)",
     "parsed": {
      "value": 41.8,
@@ -95,13 +95,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 10.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 31.3% (2023 est.)"
    },
    "forest": {
@@ -121,7 +121,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "1,740 sq km (2012)",
    "parsed": {
     "value": 1740,
@@ -129,32 +129,32 @@
     "year": 2012
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Zambezi (shared with Zambia [s]), Angola, Namibia, Botswana, and Mozambique [m]) - 2,740 km; Limpopo (shared with South Africa [s], Botswana, and Mozambique [m]) - 1,800 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Indian Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "indian_ocean_drainage": {
     "text": "Zambezi (1,332,412 sq km)"
    },
-   "Internal (endorheic basin) drainage": {
+   "internal_endorheic_basin_drainage": {
     "text": "Okavango Basin (863,866 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Upper Kalahari-Cuvelai-Upper Zambezi Basin"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "aside from major urban agglomerations in Harare and Bulawayo, population distribution is fairly even, with slightly greater overall numbers in the eastern half, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "recurring droughts; floods and severe storms are rare"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "landlocked; the Zambezi forms a natural river boundary with Zambia; in full flood (February-April), the massive Victoria Falls on the river forms the world's largest curtain of falling water; Lake Kariba on the Zambia-Zimbabwe border forms the world's largest reservoir by volume (180 cu km; 43 cu mi)"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "17,472,752 (2025 est.)",
     "parsed": {
@@ -175,7 +175,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Zimbabwean(s)"
    },
@@ -183,32 +183,32 @@
     "text": "Zimbabwean"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "African 99.6% (predominantly Shona; Ndebele is the second largest ethnic group), other (includes Caucasian, Asiatic, mixed race) 0.4% (2022 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "Shona (official, most widely spoken) 80.9%, Ndebele (official, second most widely spoken) 11.5%, English (official, traditionally used for official business) 0.3%, 13 minority languages (official; includes Chewa, Chibarwe, Kalanga, Koisan, Nambya, Ndau, Shangani, sign language, Sotho, Tonga, Tswana, Venda, and Xhosa) 7%, other 0.3% (2022 est.)",
    "note": "note: data represent population by mother tongue"
   },
-  "Religions": {
+  "religions": {
    "text": "Apostolic Sect 40.3%, Pentecostal 17%, Protestant 13.8%, other Christian 7.8%, Roman Catholic 6.4%, African traditionalist 5%, other 1.5% (includes Muslim, Jewish, Hindu), none 8.3% (2022 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "38.3% (male 3,315,075/female 3,254,643)",
     "parsed": {
      "value": 38.3,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "57.8% (male 4,758,120/female 5,152,773)",
     "parsed": {
      "value": 57.8,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "3.9% (2024 est.) (male 270,595/female 399,146)",
     "parsed": {
      "value": 3.9,
@@ -217,29 +217,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "72.3 (2025 est.)",
     "parsed": {
      "value": 72.3,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "65.5 (2025 est.)",
     "parsed": {
      "value": 65.5,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "6.8 (2025 est.)",
     "parsed": {
      "value": 6.8,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "14.7 (2025 est.)",
     "parsed": {
      "value": 14.7,
@@ -247,7 +247,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "21.3 years (2025 est.)",
     "parsed": {
@@ -271,7 +271,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.82% (2025 est.)",
    "parsed": {
     "value": 1.82,
@@ -279,7 +279,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "28.18 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 28.18,
@@ -287,7 +287,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.4 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.4,
@@ -295,7 +295,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-3.58 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -3.58,
@@ -303,11 +303,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "aside from major urban agglomerations in Harare and Bulawayo, population distribution is fairly even, with slightly greater overall numbers in the eastern half, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "32.5% of total population (2023)",
     "parsed": {
      "value": 32.5,
@@ -315,7 +315,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.41% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.41,
@@ -323,7 +323,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "1.578 million HARARE (capital) (2023)",
    "parsed": {
     "value": 1578000,
@@ -331,36 +331,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.92 male(s)/female",
     "parsed": {
      "value": 0.92,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.68 male(s)/female",
     "parsed": {
      "value": 0.68,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.95 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.95,
@@ -369,7 +369,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "20.3 years (2015 est.)",
    "note": "note: data represents median age at first birth among women 25-49",
    "parsed": {
@@ -378,7 +378,7 @@
     "year": 2015
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "358 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 358,
@@ -386,7 +386,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "32.8 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -410,8 +410,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "67.2 years (2024 est.)",
     "parsed": {
      "value": 67.2,
@@ -434,7 +434,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "3.42 children born/woman (2025 est.)",
    "parsed": {
     "value": 3.42,
@@ -442,35 +442,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.68 (2025 est.)",
    "parsed": {
     "value": 1.68,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 92.8% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 47.7% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 62.3% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 7.2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 52.3% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 37.7% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "2.8% of GDP (2021)",
     "parsed": {
      "value": 2.8,
@@ -478,7 +478,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "5.2% of national budget (2022 est.)",
     "parsed": {
      "value": 5.2,
@@ -487,7 +487,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.14 physicians/1,000 population (2023)",
    "parsed": {
     "value": 0.14,
@@ -495,27 +495,27 @@
     "year": 2023
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 97.5% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 50.3% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 65.6% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 2.5% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 49.7% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 34.4% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "15.5% (2016)",
    "parsed": {
     "value": 15.5,
@@ -523,7 +523,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "3.11 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -556,7 +556,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "1.47 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 1.47,
@@ -565,7 +565,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "8.4% (2025 est.)",
     "parsed": {
@@ -591,7 +591,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "9.6% (2024 est.)",
    "parsed": {
     "value": 9.6,
@@ -599,7 +599,7 @@
     "year": 2024
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "62.2% (2022 est.)",
    "parsed": {
     "value": 62.2,
@@ -607,8 +607,8 @@
     "year": 2022
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "5.4% (2019)",
     "parsed": {
      "value": 5.4,
@@ -616,7 +616,7 @@
      "year": 2019
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "33.7% (2019)",
     "parsed": {
      "value": 33.7,
@@ -624,7 +624,7 @@
      "year": 2019
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "1.9% (2019)",
     "parsed": {
      "value": 1.9,
@@ -633,8 +633,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "0.4% of GDP (2023 est.)",
     "parsed": {
      "value": 0.4,
@@ -642,7 +642,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "17.9% national budget (2025 est.)",
     "parsed": {
      "value": 17.9,
@@ -651,8 +651,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "93.2% (2019 est.)",
     "parsed": {
      "value": 93.2,
@@ -678,23 +678,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "deforestation; soil erosion; land degradation; air and water pollution; poaching; toxic waste and heavy metal pollution from mining"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; moderated by altitude; rainy season (November to March)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "41.8% (2023 est.)",
     "parsed": {
      "value": 41.8,
@@ -702,13 +702,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 10.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 31.3% (2023 est.)"
    },
    "forest": {
@@ -728,8 +728,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "32.5% of total population (2023)",
     "parsed": {
      "value": 32.5,
@@ -737,7 +737,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.41% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.41,
@@ -745,8 +745,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "12.578 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 12578000,
@@ -754,7 +754,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "7.629 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 7629000,
@@ -762,7 +762,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "4.949 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 4949000,
@@ -771,7 +771,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "14.5 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 14.5,
@@ -779,8 +779,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "1.45 million tons (2024 est.)",
     "parsed": {
      "value": 1450000,
@@ -788,7 +788,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "21.8% (2022 est.)",
     "parsed": {
      "value": 21.8,
@@ -797,7 +797,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "547.078 million cubic meters (2022 est.)",
     "parsed": {
@@ -823,7 +823,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "20 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 20000000000,
@@ -832,12 +832,12 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Zimbabwe"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Zimbabwe"
    },
    "former": {
@@ -847,54 +847,54 @@
     "text": "takes its name from the Kingdom of Zimbabwe (13th-15th century) and its capital of Great Zimbabwe, which was built of stone; the name Zimbabwe comes from the Bantu phrase zimba we bahwe, meaning \"houses of stones;\" the former name, Rhodesia, was derived from the name of British colonial administrator Cecil RHODES"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Harare"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "17 49 S, 31 02 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+2 (7 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "named after a village of Harare at the site of the present capital; the village name derived from a Shona chieftain, NE-HARAWA, whose name meant \"he who does not sleep\""
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "8 provinces and 2 cities* with provincial status; Bulawayo*, Harare*, Manicaland, Mashonaland Central, Mashonaland East, Mashonaland West, Masvingo, Matabeleland North, Matabeleland South, Midlands",
    "parsed": {
     "value": 8
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of English common law, Roman-Dutch civil law, and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1965 (at Rhodesian independence), 1979 (Lancaster House Agreement), 1980 (at Zimbabwean independence); latest final draft completed January 2013, approved by referendum 16 March 2013, approved by Parliament 9 May 2013, effective 22 May 2013"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the Senate or by the National Assembly; passage requires two-thirds majority vote by the membership of both houses of Parliament and assent of the president of the republic; amendments to constitutional chapters on fundamental human rights and freedoms and on agricultural lands also require approval by a majority of votes cast in a referendum"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "the father must be a citizen of Zimbabwe; in the case of a child born out of wedlock, the mother must be a citizen"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -902,154 +902,154 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Emmerson Dambudzo MNANGAGWA (since 4 September 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Vice President Constantino CHIWENGA (since 11 September 2023)"
    },
    "cabinet": {
     "text": "Cabinet appointed by president, responsible to National Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "each presidential candidate nominated with a nomination paper signed by at least 10 registered voters (at least 1 candidate from each province) and directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (no term limits); co-vice presidents drawn from party leadership"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "23 August 2023"
    },
-   "election results": {
+   "election_results": {
     "text": "2023: Emmerson MNANGAGWA reelected president in first round; percent of vote - Emmerson MNANGAGWA (ZANU-PF) 52.6%, Nelson CHAMISA (MDC-T) 44%, Wilbert MUBAIWA (NPC) 1.2%, other 2.2%\n\n2018: Emmerson MNANGAGWA elected president in first round; percent of vote - Emmerson MNANGAGWA (ZANU-PF) 50.7%, Nelson CHAMISA (MDC-T) 44.4%, Thokozani KHUPE (MDC-N) 0.9%, other 4%",
     "parsed": {
      "value": 2023
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2028",
     "parsed": {
      "value": 2028
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "National Assembly"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "280 (all directly elected)",
     "parsed": {
      "value": 280
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "mixed system"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "45161",
     "parsed": {
      "value": 45161
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "ZANU-PF (175); Citizens Coalition for Change (CCC) (104)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "30.1%",
     "parsed": {
      "value": 30.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "August 2028"
    },
    "note": "note: 60 seats are reserved for women and 10 additional seats are reserved for candidates aged 21 - 35"
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "80 (60 directly elected; 20 indirectly elected)",
     "parsed": {
      "value": 80
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "45161",
     "parsed": {
      "value": 45161
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "ZANU-PF (33); Citizens Coalition for Change (CCC) (27)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "44.3%",
     "parsed": {
      "value": 44.3,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "August 2028"
    },
    "note": "note: 18 seats are reserved for the National Council Chiefs, and 2 reserved for members with disabilities"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the chief justice and 4 judges); Constitutional Court (consists of the chief and deputy chief justices and 9 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court judges appointed by the president on recommendation of the Judicial Service Commission, an independent body consisting of the chief justice, Public Service Commission chairman, attorney general, and 2-3 members appointed by the president; judges normally serve until age 65 but can elect to serve until age 70; Constitutional Court judge appointment NA; judges serve nonrenewable 15-year terms"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "High Court; Labor Court; Administrative Court; regional magistrate courts; customary law courts; special courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Citizens Coalition for Change \nMovement for Democratic Change or MDC-T \nNational People's Congress or NPC \nZimbabwe African National Union-Patriotic Front or ZANU-PF \nZimbabwe African Peoples Union or ZAPU"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d'Affaires Sarah BHOROMA (since 12 November 2024)"
    },
    "chancery": {
@@ -1062,15 +1062,15 @@
    "telephone": {
     "text": "[1] (202) 332-7100"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 483-9326"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "general@zimembassydc.org\n\nhttps://zimembassydc.org/"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Pamela M. TREMONT (since August 2024)"
    },
    "embassy": {
@@ -1080,7 +1080,7 @@
      "unit": "Lorraine Drive"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2180 Harare Place, Washington DC  20521-2180",
     "parsed": {
      "value": 2180,
@@ -1090,60 +1090,60 @@
    "telephone": {
     "text": "[263] 867-701-1000"
    },
-   "FAX": {
+   "fax": {
     "text": "[263] 24-233-4320"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "consularharare@state.gov\n\nhttps://zw.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, ATMIS, AU, COMESA, FAO, G-15, G-77, IAEA, IBRD, ICAO, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, NAM, OPCW, PCA, SADC, UN, UNAMID, UNCTAD, UNESCO, UNIDO, UNISFA, UNMIL, UNMISS, UNOCI, UNSOM, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "18 April 1980 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 18 April (1980)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: seven equal horizontal bands of green (top), yellow, red, black, red, yellow, and green, with a white isosceles triangle edged in black based on the left side; in the middle of the triangle, a yellow bird is on top of a five-pointed red star\n\nmeaning: the bird represents the long history of the country; white stands for peace, green for agriculture, yellow for mineral wealth, red for the blood shed to achieve independence, and black for the people"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Zimbabwe bird symbol, African fish eagle, flame lily"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "green, yellow, red, black, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Kalibusiswe Ilizwe leZimbabwe\" [Ndebele] \"Simudzai Mureza WeZimbabwe\" [Shona] (Blessed Be the Land of Zimbabwe)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Solomon MUTSWAIRO/Fred Lecture CHANGUNDEGA"
    },
    "history": {
     "text": "adopted 1994; lyrics in the country's three main languages were written by Zimbabwean poet and academic MUTSWAIRO"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "5 (3 cultural, 2 natural)",
     "parsed": {
      "value": 5
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Mana Pools National Park, Sapi, and Chewore Safari Areas (n); Great Zimbabwe National Monument (c); Khami Ruins National Monument (c); Mosi-oa-Tunya/Victoria Falls (n); Matobo Hills (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "low income Sub-Saharan economy; political instability and endemic corruption have prevented reforms and stalled debt restructuring; new Zimbabwe Gold (ZiG) currency latest effort to combat ongoing hyperinflation; reliant on natural resource extraction, agriculture and remittances"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$57.391 billion (2024 est.)",
     "parsed": {
      "value": 57391000000,
@@ -1151,7 +1151,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$56.249 billion (2023 est.)",
     "parsed": {
      "value": 56249000000,
@@ -1159,7 +1159,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$53.399 billion (2022 est.)",
     "parsed": {
      "value": 53399000000,
@@ -1169,8 +1169,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "2% (2024 est.)",
     "parsed": {
      "value": 2,
@@ -1178,7 +1178,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "5.3% (2023 est.)",
     "parsed": {
      "value": 5.3,
@@ -1186,7 +1186,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "6.1% (2022 est.)",
     "parsed": {
      "value": 6.1,
@@ -1196,8 +1196,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$3,500 (2024 est.)",
     "parsed": {
      "value": 3500,
@@ -1205,7 +1205,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$3,400 (2023 est.)",
     "parsed": {
      "value": 3400,
@@ -1213,7 +1213,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$3,300 (2022 est.)",
     "parsed": {
      "value": 3300,
@@ -1223,7 +1223,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$44.188 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1232,8 +1232,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "104.7% (2022 est.)",
     "parsed": {
      "value": 104.7,
@@ -1241,7 +1241,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "98.5% (2021 est.)",
     "parsed": {
      "value": 98.5,
@@ -1249,7 +1249,7 @@
      "year": 2021
     }
    },
-   "Inflation rate (consumer prices) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "557.2% (2020 est.)",
     "parsed": {
      "value": 557.2,
@@ -1259,7 +1259,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "5.4% (2024 est.)",
     "parsed": {
@@ -1286,8 +1286,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "91.5% (2024 est.)",
     "parsed": {
      "value": 91.5,
@@ -1295,7 +1295,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "12.5% (2024 est.)",
     "parsed": {
      "value": 12.5,
@@ -1303,7 +1303,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "3.6% (2024 est.)",
     "parsed": {
      "value": 3.6,
@@ -1311,7 +1311,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.9% (2024 est.)",
     "parsed": {
      "value": 0.9,
@@ -1319,7 +1319,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "22.1% (2024 est.)",
     "parsed": {
      "value": 22.1,
@@ -1327,7 +1327,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-30.6% (2024 est.)",
     "parsed": {
      "value": -30.6,
@@ -1337,14 +1337,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "sugarcane, beef, maize, cabbages, potatoes, tomatoes, milk, onions, bananas, wheat (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "mining (coal, gold, platinum, copper, nickel, tin, diamonds, clay, numerous metallic and nonmetallic ores), steel, wood products, cement, chemicals, fertilizer, clothing and footwear, foodstuffs, beverages"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "2.7% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1353,7 +1353,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "6.386 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1361,8 +1361,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "8.6% (2024 est.)",
     "parsed": {
      "value": 8.6,
@@ -1370,7 +1370,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "8.8% (2023 est.)",
     "parsed": {
      "value": 8.8,
@@ -1378,7 +1378,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "10.1% (2022 est.)",
     "parsed": {
      "value": 10.1,
@@ -1388,7 +1388,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "14% (2024 est.)",
     "parsed": {
@@ -1415,7 +1415,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "38.3% (2019 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1424,8 +1424,8 @@
     "year": 2019
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2020": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2020": {
     "text": "50.3 (2020 est.)",
     "parsed": {
      "value": 50.3,
@@ -1434,8 +1434,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.5% (2017 est.)",
     "parsed": {
      "value": 2.5,
@@ -1443,7 +1443,7 @@
      "year": 2017
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "34.8% (2017 est.)",
     "parsed": {
      "value": 34.8,
@@ -1453,8 +1453,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "9.4% of GDP (2023 est.)",
     "parsed": {
      "value": 9.4,
@@ -1462,7 +1462,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "9.4% of GDP (2022 est.)",
     "parsed": {
      "value": 9.4,
@@ -1470,7 +1470,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "9.4% of GDP (2021 est.)",
     "parsed": {
      "value": 9.4,
@@ -1480,7 +1480,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$17 million (2018 est.)",
     "parsed": {
@@ -1498,8 +1498,8 @@
     }
    }
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "69.9% of GDP (2016 est.)",
     "parsed": {
      "value": 69.9,
@@ -1508,7 +1508,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "7.2% (of GDP) (2018 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1517,8 +1517,8 @@
     "year": 2018
    }
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "$133.877 million (2023 est.)",
     "parsed": {
      "value": 133877000.00000001,
@@ -1526,7 +1526,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$304.966 million (2022 est.)",
     "parsed": {
      "value": 304966000,
@@ -1534,7 +1534,7 @@
      "year": 2022
     }
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "$348.215 million (2021 est.)",
     "parsed": {
      "value": 348215000,
@@ -1544,8 +1544,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$7.603 billion (2023 est.)",
     "parsed": {
      "value": 7603000000,
@@ -1553,7 +1553,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$7.453 billion (2022 est.)",
     "parsed": {
      "value": 7453000000,
@@ -1561,7 +1561,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$6.575 billion (2021 est.)",
     "parsed": {
      "value": 6575000000,
@@ -1571,16 +1571,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "UAE 45%, China 18%, South Africa 15%, Mozambique 4%, Hong Kong 2% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "gold, tobacco, nickel, minerals, diamonds (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$10.293 billion (2023 est.)",
     "parsed": {
      "value": 10293000000,
@@ -1588,7 +1588,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$9.569 billion (2022 est.)",
     "parsed": {
      "value": 9569000000,
@@ -1596,7 +1596,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$8.104 billion (2021 est.)",
     "parsed": {
      "value": 8103999999.999999,
@@ -1606,16 +1606,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "South Africa 37%, China 15%, Bahamas, The 5%, Singapore 5%, UAE 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, fertilizers, trucks, soybean oil, stone processing machines (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$484.973 million (2024 est.)",
     "parsed": {
      "value": 484973000,
@@ -1623,7 +1623,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$115.53 million (2023 est.)",
     "parsed": {
      "value": 115530000,
@@ -1631,7 +1631,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$598.622 million (2022 est.)",
     "parsed": {
      "value": 598622000,
@@ -1641,8 +1641,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$6.671 billion (2023 est.)",
     "parsed": {
      "value": 6671000000,
@@ -1652,39 +1652,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Zimbabwean dollars (ZWD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "3,266.332 (2024 est.)",
     "parsed": {
      "value": 3266.332,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "3,509.172 (2023 est.)",
     "parsed": {
      "value": 3509.172,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "374.954 (2022 est.)",
     "parsed": {
      "value": 374.954,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "88.552 (2021 est.)",
     "parsed": {
      "value": 88.552,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "51.329 (2020 est.)",
     "parsed": {
      "value": 51.329,
@@ -1694,9 +1694,9 @@
    "note": "note: ongoing hyperinflation rendered Zimbabwean dollar essentially worthless; introduction of Zimbabwe Gold (ZiG) as new currency effective April 2024"
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "50.1% (2022 est.)",
     "parsed": {
      "value": 50.1,
@@ -1704,14 +1704,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "89%",
     "parsed": {
      "value": 89,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "33.7%",
     "parsed": {
      "value": 33.7,
@@ -1719,8 +1719,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "2.491 million kW (2023 est.)",
     "parsed": {
      "value": 2491000,
@@ -1752,7 +1752,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "1.864 billion kWh (2023 est.)",
     "parsed": {
      "value": 1864000000,
@@ -1761,8 +1761,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "32.5% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 32.5,
@@ -1786,7 +1786,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "1.5% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 1.5,
@@ -1795,7 +1795,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "7.968 million metric tons (2023 est.)",
     "parsed": {
@@ -1828,7 +1828,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "502 million metric tons (2023 est.)",
     "parsed": {
      "value": 502000000,
@@ -1837,8 +1837,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "800 bbl/day (2023 est.)",
     "parsed": {
      "value": 800,
@@ -1846,7 +1846,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "34,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 34000,
@@ -1855,8 +1855,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "10.855 million Btu/person (2023 est.)",
     "parsed": {
      "value": 10855000,
@@ -1866,16 +1866,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "310,000 (2023 est.)",
     "parsed": {
      "value": 310000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "2 (2023 est.)",
     "parsed": {
      "value": 2,
@@ -1883,15 +1883,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "15.7 million (2024 est.)",
     "parsed": {
      "value": 15700000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "94 (2024 est.)",
     "parsed": {
      "value": 94,
@@ -1899,14 +1899,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "government owns all local radio and TV stations; foreign shortwave broadcasts and satellite TV available; in rural areas, access to TV broadcasts is extremely limited; analog TV only, no digital service (2017)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".zw"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "38% (2023 est.)",
     "parsed": {
      "value": 38,
@@ -1915,7 +1915,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "269,000 (2023 est.)",
     "parsed": {
@@ -1923,7 +1923,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "2 (2023 est.)",
     "parsed": {
      "value": 2,
@@ -1932,25 +1932,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "Z"
   },
-  "Airports": {
+  "airports": {
    "text": "144 (2025)",
    "parsed": {
     "value": 144,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "5 (2025)",
    "parsed": {
     "value": 5,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "3,427 km (2014)",
     "parsed": {
@@ -1959,7 +1959,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "3,427 km (2014) 1.067-m gauge (313 km electrified)",
     "parsed": {
      "value": 3427,
@@ -1969,12 +1969,12 @@
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Zimbabwe Defense Forces (ZDF): Zimbabwe National Army (ZNA), Air Force of Zimbabwe (AFZ)\n\nMinistry of Home Affairs: Zimbabwe Republic Police (2025)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.4% of GDP (2024 est.)",
     "parsed": {
      "value": 0.4,
@@ -1982,7 +1982,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.3% of GDP (2023 est.)",
     "parsed": {
      "value": 0.3,
@@ -1990,7 +1990,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.9% of GDP (2022 est.)",
     "parsed": {
      "value": 0.9,
@@ -1998,7 +1998,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.4% of GDP (2021 est.)",
     "parsed": {
      "value": 1.4,
@@ -2006,7 +2006,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1% of GDP (2020 est.)",
     "parsed": {
      "value": 1,
@@ -2015,33 +2015,33 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 30,000 active Zimbabwe Defense Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the ZDF inventory is comprised mostly of Russian/Soviet-era and Chinese armaments with smaller quantities of older or obsolescent material from countries such as Brazil, France, Italy, South Africa, the UK, and the US (2025)",
    "note": "note: since the early 2010s, Zimbabwe has been under an arms embargo from the EU, as well as targeted sanctions from Australia, Canada, New Zealand, the UK, and the US"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-22 years of age for voluntary military service for men and women (enlisted personnel); 18-24 for officer cadets; 18-30 for technical/specialist personnel; no conscription (2025)",
    "parsed": {
     "value": 18,
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the primary responsibilities of the Zimbabwe Defense Forces (ZDF) are protecting the country’s sovereignty and territory and securing its borders; it also has a role in domestic security and socio-economic development projects and has continued to be active in the country’s politics since the 2017 military-assisted political transition;\nthe ZDF is part of the Southern Africa Development Community (SADC) Standby Force and provided troops for the SADC military deployment to Mozambique from 2021-2024; Zimbabwe has defense ties with China and Russia\n\nthe ZDF was formed after independence from the former Rhodesian Army and the two guerrilla forces that opposed it during the Rhodesian Civil War (aka \"Bush War\") of the 1970s, the Zimbabwe African National Liberation Army (ZANLA) and the Zimbabwe People's Revolutionary Army (ZIPRA); the ZDF intervened in the Mozambique Civil War (1983-1992), the Democratic Republic of Congo during the Second Congo War (1998-2003), and the Angolan Civil War (1975-2002) during the late 1990s (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Zimbabwe National Geospatial and Space Agency (ZINGSA; established in 2019 and officially launched in 2021) (2025)",
    "note": "note: ZINGSA is under the Ministry of Higher and Tertiary Education, Science, and Technology Development"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a nascent program with the goal of using space technologies in economic development, including remote sensing capabilities to assist with monitoring or managing agriculture, food security, climate change, disease outbreaks, environmental hazards and disasters, and natural resources, as well as weather forecasting; has cooperated with Japan and Russia (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "2020 - began a program (BIRDS-5) sponsored by Japan to promote the development of a domestic space program by designing, building, testing, launching, and operating the first satellites for participating countries \n\n2021 - established satellite ground communications station and completed national wetlands mapping project\n\n2022 - first nano-sized remote sensing/educational satellite (ZIMSAT-1) built with Japan’s assistance and launched by Japan under the BIRDs-5 program\n\n2024 - second RS satellite (ZIMSAT-2) built with Russian assistance and launched by Russia",
    "parsed": {
     "value": 2020,
@@ -2049,8 +2049,8 @@
    }
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "22,432 (2024 est.)",
     "parsed": {
@@ -2058,7 +2058,7 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "32,675 (2024 est.)",
     "parsed": {
      "value": 32675,
@@ -2066,8 +2066,8 @@
     }
    }
   },
-  "Trafficking in persons": {
-   "tier rating": {
+  "trafficking_in_persons": {
+   "tier_rating": {
     "text": "Tier 2 Watch List — the government did not demonstrate overall increasing efforts to eliminate trafficking compared with the previous reporting period, therefore Zimbabwe remained on Tier 2 Watch List for the second consecutive year; for more details, go to: https://www.state.gov/reports/2025-trafficking-in-persons-report/zimbabwe/"
    }
   }

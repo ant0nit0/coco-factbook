@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Algeria has known many empires and dynasties, including the ancient Numidians (3rd century B.C.), Phoenicians, Carthaginians, Romans, Vandals, Byzantines, over a dozen different Arab and Amazigh dynasties, Spaniards, and Ottoman Turks. Under the Turks, the Barbary pirates operated from North Africa and preyed on shipping, from about 1500 until the French captured Algiers in 1830. The French southward conquest of Algeria proceeded throughout the 19th century and was marked by many atrocities. A bloody eight-year struggle culminated in Algerian independence in 1962. \n\nAlgeria's long-dominant political party, the National Liberation Front (FLN), was established in 1954 as part of the struggle for independence and has since played a large role in politics, though it is falling out of favor with the youth and current President Abdelmadjid TEBBOUNE. The Government of Algeria in 1988 instituted a multi-party system in response to public unrest, but the surprising first-round success of the Islamic Salvation Front (FIS) in the 1991 legislative election led the Algerian military to intervene and postpone the second round of elections to prevent what the secular elite feared would be an extremist-led government from assuming power. An army crackdown on the FIS escalated into an FIS insurgency and intense violence from 1992-98 that resulted in over 100,000 deaths, many of which were attributed to extremist groups massacring villagers. The government gained the upper hand by the late 1990s, and FIS’s armed wing, the Islamic Salvation Army, disbanded in 2000. FIS membership is now illegal.\n\nIn 1999, Abdelaziz BOUTEFLIKA won the presidency with the backing of the military, in an election that was boycotted by several candidates protesting alleged fraud.  He won subsequent elections in 2004, 2009, and 2014. Widespread protests against his decision to seek a fifth term broke out in early 2019. BOUTEFLIKA resigned in April 2019, and in December 2019, Algerians elected former Prime Minister Abdelmadjid TEBBOUNE as the country’s new president. A longtime FLN member, TEBBOUNE ran for president as an independent. In 2020, Algeria held a constitutional referendum on governmental reforms, which TEBBOUNE enacted in 2021. Subsequent reforms to the national electoral law introduced open-list voting to curb corruption. The new law also eliminated gender quotas in Parliament, and the 2021 legislative elections saw female representation plummet. The referendum, parliamentary elections, and local elections saw record-low voter turnout."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Northern Africa, bordering the Mediterranean Sea, between Morocco and Tunisia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "28 00 N, 3 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "2,381,740 sq km",
     "parsed": {
      "value": 2381740,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly less than 3.5 times the size of Texas"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "6,734 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Libya 989 km; Mali 1,359 km; Mauritania 460 km; Morocco 1,941 km; Niger 951 km; Tunisia 1,034 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "998 km",
    "parsed": {
     "value": 998,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "32-52 nm",
     "parsed": {
      "value": 32,
@@ -82,20 +82,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "arid to semiarid; mild, wet winters with hot, dry summers along coast; drier with cold winters and hot summers on high plateau; sirocco is a hot, dust/sand-laden wind especially common in summer"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly high plateau and desert; Atlas Mountains in the far north and Hoggar Mountains in the south; narrow, discontinuous coastal plain"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Tahat 2,908 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Chott Melrhir -40 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "800 m",
     "parsed": {
      "value": 800,
@@ -103,11 +103,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "petroleum, natural gas, iron ore, phosphates, uranium, lead, zinc"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "17.4% (2023 est.)",
     "parsed": {
      "value": 17.4,
@@ -115,13 +115,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 3.2% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.4% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 13.8% (2023 est.)"
    },
    "forest": {
@@ -141,7 +141,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "13,819 sq km (2019)",
    "parsed": {
     "value": 13819,
@@ -149,29 +149,29 @@
     "year": 2019
    }
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Niger (2,261,741 sq km)"
    },
-   "Internal (endorheic basin) drainage": {
+   "internal_endorheic_basin_drainage": {
     "text": "Lake Chad (2,497,738 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Lullemeden-Irhazer Aquifer System, Murzuk-Djado Basin, North Western Sahara Aquifer, Taoudeni-Tanezrouft Basin"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the vast majority of the populace is found in the extreme northern part of the country along the Mediterranean Coast"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "mountainous areas subject to severe earthquakes; mudslides and floods in rainy season; droughts"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "largest country in Africa but 80% desert; canyons and caves in the southern Hoggar Mountains and in the barren Tassili n'Ajjer area in the southeast of the country contain numerous examples of prehistoric art -- rock paintings and carvings depicting human activities and wild and domestic animals (elephants, giraffes, cattle) -- that date to the African Humid Period, roughly 5,000 to 11,000 years ago, when the region was completely vegetated"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "47,735,685 (2025 est.)",
     "parsed": {
@@ -192,7 +192,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Algerian(s)"
    },
@@ -200,37 +200,37 @@
     "text": "Algerian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Arab-Amazigh 99%, European less than 1%",
    "note": "note: although almost all Algerians are Amazigh in origin and not Arab, only a minority identify themselves as primarily Amazigh, about 15% of the total population; these people live mostly in the mountainous region of Kabylie east of Algiers and in several other communities; the Amazigh are also Muslim but identify with their Amazigh rather than Arab cultural heritage; some Amazigh have long agitated, sometimes violently, for autonomy; the government is unlikely to grant autonomy but has officially recognized Amazigh languages and introduced them into public schools"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Arabic (official), French (lingua franca), Tamazight (official) (dialects include Kabyle (Taqbaylit), Shawiya (Tacawit), Mzab, Tuareg (Tamahaq))"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "كتاب حقائق العالم، المصدر الذي لا يمكن الاستغناء عنه للمعلومات الأساسية (Arabic)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim (official; predominantly Sunni) 99%, other (includes Christian, Jewish, Ahmadi Muslim, Shia Muslim, Ibadi Muslim) <1% (2012 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "30.8% (male 7,411,337/female 7,062,794)",
     "parsed": {
      "value": 30.8,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "62.3% (male 14,846,102/female 14,441,034)",
     "parsed": {
      "value": 62.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "6.9% (2024 est.) (male 1,597,382/female 1,663,824)",
     "parsed": {
      "value": 6.9,
@@ -239,29 +239,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "60.5 (2025 est.)",
     "parsed": {
      "value": 60.5,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "48.9 (2025 est.)",
     "parsed": {
      "value": 48.9,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "11.5 (2025 est.)",
     "parsed": {
      "value": 11.5,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "8.7 (2025 est.)",
     "parsed": {
      "value": 8.7,
@@ -269,7 +269,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "29.3 years (2025 est.)",
     "parsed": {
@@ -293,7 +293,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.47% (2025 est.)",
    "parsed": {
     "value": 1.47,
@@ -301,7 +301,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "19.62 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 19.62,
@@ -309,7 +309,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "4.39 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.39,
@@ -317,7 +317,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.52 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.52,
@@ -325,11 +325,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the vast majority of the populace is found in the extreme northern part of the country along the Mediterranean Coast"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "75.3% of total population (2023)",
     "parsed": {
      "value": 75.3,
@@ -337,7 +337,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.99% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.99,
@@ -345,7 +345,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "2.902 million ALGIERS (capital), 936,000 Oran (2022)",
    "parsed": {
     "value": 2902000,
@@ -353,36 +353,36 @@
     "year": 2022
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.96 male(s)/female",
     "parsed": {
      "value": 0.96,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.03 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.03,
@@ -391,7 +391,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "62 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 62,
@@ -399,7 +399,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "18.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -423,8 +423,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "77.9 years (2024 est.)",
     "parsed": {
      "value": 77.9,
@@ -447,7 +447,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.91 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.91,
@@ -455,35 +455,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.42 (2025 est.)",
    "parsed": {
     "value": 1.42,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 96.1% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 90.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 94.7% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 3.9% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 9.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 5.3% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "5.5% of GDP (2021)",
     "parsed": {
      "value": 5.5,
@@ -491,7 +491,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "5.4% of national budget (2022 est.)",
     "parsed": {
      "value": 5.4,
@@ -500,7 +500,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.66 physicians/1,000 population (2022)",
    "parsed": {
     "value": 1.66,
@@ -508,7 +508,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "1.6 beds/1,000 population (2017 est.)",
    "parsed": {
     "value": 1.6,
@@ -516,27 +516,27 @@
     "year": 2017
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 98.3% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 91.7% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 96.6% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.7% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 8.3% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 3.4% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "27.4% (2016)",
    "parsed": {
     "value": 27.4,
@@ -544,7 +544,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "0.59 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -577,7 +577,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -586,7 +586,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "21.4% (2025 est.)",
     "parsed": {
@@ -612,7 +612,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "2.7% (2019 est.)",
    "parsed": {
     "value": 2.7,
@@ -620,7 +620,7 @@
     "year": 2019
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "55.5% (2019 est.)",
    "parsed": {
     "value": 55.5,
@@ -628,8 +628,8 @@
     "year": 2019
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "0% (2019)",
     "parsed": {
      "value": 0,
@@ -637,7 +637,7 @@
      "year": 2019
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "3.8% (2019)",
     "parsed": {
      "value": 3.8,
@@ -646,8 +646,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.6% of GDP (2023 est.)",
     "parsed": {
      "value": 5.6,
@@ -655,7 +655,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "15.5% national budget (2025 est.)",
     "parsed": {
      "value": 15.5,
@@ -664,7 +664,7 @@
     }
    }
   },
-  "Literacy": {
+  "literacy": {
    "female": {
     "text": "74.2% (2019 est.)",
     "parsed": {
@@ -674,7 +674,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "15 years (2023 est.)",
     "parsed": {
@@ -701,23 +701,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution in major cities; soil erosion from overgrazing and other poor farming practices; desertification; river and coastal pollution from dumping of raw sewage, petroleum refining wastes, and other industrial effluents; pollution in Mediterranean Sea from oil wastes, soil erosion, and fertilizer runoff; inadequate potable water"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Nuclear Test Ban"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "arid to semiarid; mild, wet winters with hot, dry summers along coast; drier with cold winters and hot summers on high plateau; sirocco is a hot, dust/sand-laden wind especially common in summer"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "17.4% (2023 est.)",
     "parsed": {
      "value": 17.4,
@@ -725,13 +725,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 3.2% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.4% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 13.8% (2023 est.)"
    },
    "forest": {
@@ -751,8 +751,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "75.3% of total population (2023)",
     "parsed": {
      "value": 75.3,
@@ -760,7 +760,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.99% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.99,
@@ -768,8 +768,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "163.661 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 163661000,
@@ -777,7 +777,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "741,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 741000,
@@ -785,7 +785,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "57.795 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 57795000,
@@ -793,7 +793,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "105.125 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 105125000,
@@ -802,7 +802,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "22.4 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 22.4,
@@ -810,7 +810,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "2,561.1 kt (2022-2024 est.)",
     "parsed": {
@@ -840,8 +840,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "12.379 million tons (2024 est.)",
     "parsed": {
      "value": 12379000,
@@ -849,7 +849,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "11% (2022 est.)",
     "parsed": {
      "value": 11,
@@ -858,7 +858,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "3.389 billion cubic meters (2022)",
     "parsed": {
@@ -884,7 +884,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "11.667 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 11667000000,
@@ -893,73 +893,73 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "People's Democratic Republic of Algeria"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Algeria"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Al Jumhuriyah al Jaza'iriyah ad Dimuqratiyah ash Sha'biyah"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Al Jaza'ir"
    },
    "etymology": {
     "text": "the country name derives from the capital city of Algiers"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Algiers"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "36 45 N, 3 03 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "name derives from the Arabic al-jazair, meaning \"the islands,\" and refers to the four islands formerly off the coast of the capital but joined to the mainland since 1525"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "58 provinces (wilayas, singular - wilaya); Adrar, Ain Defla, Ain Temouchent, Alger (Algiers), Annaba, Batna, Bechar, Bejaia, Beni Abbes, Biskra, Blida, Bordj Badji Mokhtar, Bordj Bou Arreridj, Bouira, Boumerdes, Chlef, Constantine, Djanet, Djelfa, El Bayadh, El Meghaier, El Meniaa, El Oued, El Tarf, Ghardaia, Guelma, Illizi, In Guezzam, In Salah, Jijel, Khenchela, Laghouat, Mascara, Medea, Mila, Mostaganem, M'Sila, Naama, Oran, Ouargla, Ouled Djellal, Oum el Bouaghi, Relizane, Saida, Setif, Sidi Bel Abbes, Skikda, Souk Ahras, Tamanrasset, Tebessa, Tiaret, Timimoun, Tindouf, Tipaza, Tissemsilt, Tizi Ouzou, Tlemcen, Touggourt",
    "parsed": {
     "value": 58,
     "unit": "provinces"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of French civil law and Islamic law; judicial review of legislative acts in ad hoc Constitutional Council composed of various public officials including several Supreme Court justices"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest approved by referendum 1 November 2020"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the president of the republic or through the president with the support of three fourths of the members of both houses of Parliament in joint session; passage requires approval by both houses, approval by referendum, and promulgation by the president; the president can forego a referendum if the Constitutional Council determines the proposed amendment does not conflict with basic constitutional principles; articles including the republican form of government, the integrity and unity of the country, and fundamental citizens’ liberties and rights cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "the mother must be a citizen of Algeria"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "7 years",
     "parsed": {
      "value": 7,
@@ -967,154 +967,154 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Abdelmadjid TEBBOUNE (since 12 December 2019)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Sifi GHRIEB (since 28 August 2025)"
    },
    "cabinet": {
     "text": "Cabinet of Ministers appointed by the president"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute majority popular vote in two rounds if needed for a 5-year term (eligible for a second term); prime minister nominated by the president after consultation with the majority party in Parliament"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "7 September 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: Abdelmadjid TEBBOUNE (NLF) 94.7%, Abdelaali Hassani CHERIF (MSP) 3.2%, Youcef AOUCHICHE (FFS) 2.2%\n\n2019: (FLN) 58.1%, Abdelkader BENGRINA (El-Bina) 17.4%, Ali BENFLIS (Talaie El Hurriyet) 10.6%, Azzedine MIHOUBI (RND) 7.3%, Abdelaziz BELAID (Future Front) 6.7%",
     "parsed": {
      "value": 2024,
      "unit": ": Abdelmadjid TEBBOUNE"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2029",
     "parsed": {
      "value": 2029
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Barlaman)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "National People's Assembly (Al-Majlis Al-Chaabi Al-Watani)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "407 (all directly elected)",
     "parsed": {
      "value": 407
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "6/12/2021",
     "parsed": {
      "value": 6,
      "unit": "/12/2021"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "National Liberation Front (FLN) (98); Movement of Society for Peace (MSP) (65); National Democratic Rally (RND) (58); El-Moustakbel Front (Future\", FM) (48); El Binaa Movement (39); Independents (84); Other (15)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "7.9%",
     "parsed": {
      "value": 7.9,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "June 2026"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Council of the Nation (Majlis al-Oumma)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "174 (116 indirectly elected; 58 appointed)",
     "parsed": {
      "value": 174
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "partial renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "6 years",
     "parsed": {
      "value": 6,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/9/2025",
     "parsed": {
      "value": 3,
      "unit": "/9/2025"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "2.5%",
     "parsed": {
      "value": 2.5,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "January 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court or Le Cour Suprême, (consists of 150 judges organized into 8 chambers: Civil, Commercial and Maritime, Criminal, House of Offenses and Contraventions, House of Petitions, Land, Personal Status, and Social; Constitutional Council (consists of 12 members including the court chairman and deputy chairman)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court judges appointed by the High Council of Magistracy, an administrative body presided over by the president of the republic, and includes the republic vice-president and several members; judges appointed for life; Constitutional Council members - 4 appointed by the president of the republic, 2 each by the 2 houses of Parliament, 2 by the Supreme Court, and 2 by the Council of State; Council president and members appointed for single 6-year terms with half the membership renewed every 3 years"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "appellate or wilaya courts; first instance or daira tribunals"
    },
    "note": "note: Algeria's judicial system does not include sharia courts"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Algerian National Front or FNA\nAlgerian Popular Movement or MPA\nAlgeria's Hope Rally or TAJ\nDignity or El Karama\nEl-Infitah\nEl Mostakbal (Future Front)\nEnnour El Djazairi Party (Algerian Radiance Party) or PED\nEquity and Proclamation Party or PEP\nIslamic Renaissance Movement or Ennahda Movement\nJustice and Development Front or FJD\nMovement for National Reform or El Islah\nMovement of Society for Peace or MSP\nNational Construction Movement or El-Bina (Harakat El-Binaa El-Watani)\nNational Democratic Rally (Rassemblement National Democratique) or RND\nNational Front for Social Justice or FNJS\nNational Liberation Front or FLN\nNational Militancy Front or FMN\nNational Party for Solidarity and Development or PNSD\nNational Republican Alliance or ANR\nNew Dawn Party (El-Fajr El-Jadid)\nNew Generation (Jil Jadid)\nOath of 1954 or Ahd 54\nParty of Justice and Liberty or PLJ\nRally for Culture and Democracy or RCD\nSocialist Forces Front or FFS\nUnion for Change and Progress or UCP\nUnion of Democratic and Social Forces or UFDS\nVanguard of Liberties (Talaie El Hurriyet)\nWorkers Party or PT\nYouth Party or PJ",
    "note": "note: a law banning political parties based on religion was enacted in 1997"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Sabri BOUKADOUM (since 27 February 2024)"
    },
    "chancery": {
@@ -1127,18 +1127,18 @@
    "telephone": {
     "text": "[1] (202) 265-2800"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 986-5906"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "mail@algerianembassy.org\n\nhttps://www.algerianembassy.org/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Elizabeth Moore AUBIN (since 9 February 2022)"
    },
    "embassy": {
@@ -1148,7 +1148,7 @@
      "unit": "Chemin Cheikh Bachir"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "6030 Algiers Place, Washington DC  20521-6030",
     "parsed": {
      "value": 6030,
@@ -1158,60 +1158,60 @@
    "telephone": {
     "text": "[213] (0) 770-08-2000"
    },
-   "FAX": {
+   "fax": {
     "text": "[213] (0) 770-08-2299"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "algierspd@state.gov\n\nhttps://dz.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ABEDA, AfDB, AFESD, AMF, AMU, AU, BIS, CAEU, CD, FAO, G-15, G-24, G-77, IAEA, IBRD, ICAO, ICC (national committees), ICRM, IDA, IDB, IFAD, IFC, IFRCS, IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), LAS, MIGA, MONUSCO, NAM, OAPEC, OAS (observer), OIC, OPCW, OPEC, OSCE (partner), UN, UNCTAD, UNESCO, UNHCR, UNIDO, UNITAR, UNOOSA, UNWTO, UPU, WCO, WHO, WIPO, WMO, WTO (observer)"
   },
-  "Independence": {
+  "independence": {
    "text": "5 July 1962 (from France)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 5 July (1962); Revolution Day, 1 November (1954)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two equal vertical bands of green (left) and white; a red, five-pointed star inside a red crescent, centered over the two-color boundary \n\nmeaning: the colors represent Islam (green), purity and peace (white), and liberty (red); the crescent and star are also Islamic symbols, but the crescent is more closed than those of other Muslim countries because Algerians believe the long crescent horns bring happiness"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "five-pointed star between the extended horns of a crescent moon; fennec fox"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "green, white, red"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Kassaman\" (We Pledge)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Mufdi ZAKARIAH/Mohamed FAWZI"
    },
    "history": {
     "text": "adopted 1962; ZAKARIAH wrote \"Kassaman\" as a poem while imprisoned in Algiers by French colonial forces"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "7 (6 cultural, 1 mixed)",
     "parsed": {
      "value": 7
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Beni Hammad Fort (c); Djémila (c); Casbah of Algiers (c); M'zab Valley (c); Tassili n'Ajjer (m); Timgad (c); Tipasa (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "suffering oil and gas economy; lack of sector and market diversification; political instability chilling domestic consumption; poor credit access and declines in business confidence; COVID-19 austerity policies; delayed promised socio-economic reforms"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$722.912 billion (2024 est.)",
     "parsed": {
      "value": 722912000000,
@@ -1219,7 +1219,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$699.818 billion (2023 est.)",
     "parsed": {
      "value": 699818000000,
@@ -1227,7 +1227,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$672.256 billion (2022 est.)",
     "parsed": {
      "value": 672256000000,
@@ -1237,8 +1237,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "3.3% (2024 est.)",
     "parsed": {
      "value": 3.3,
@@ -1246,7 +1246,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "4.1% (2023 est.)",
     "parsed": {
      "value": 4.1,
@@ -1254,7 +1254,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "3.6% (2022 est.)",
     "parsed": {
      "value": 3.6,
@@ -1264,8 +1264,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$15,400 (2024 est.)",
     "parsed": {
      "value": 15400,
@@ -1273,7 +1273,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$15,200 (2023 est.)",
     "parsed": {
      "value": 15200,
@@ -1281,7 +1281,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$14,800 (2022 est.)",
     "parsed": {
      "value": 14800,
@@ -1291,7 +1291,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$263.62 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1300,8 +1300,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "4% (2024 est.)",
     "parsed": {
      "value": 4,
@@ -1309,7 +1309,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "9.3% (2023 est.)",
     "parsed": {
      "value": 9.3,
@@ -1317,7 +1317,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "9.3% (2022 est.)",
     "parsed": {
      "value": 9.3,
@@ -1327,7 +1327,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "13.1% (2023 est.)",
     "parsed": {
@@ -1354,8 +1354,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "40.8% (2023 est.)",
     "parsed": {
      "value": 40.8,
@@ -1363,7 +1363,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "17.9% (2023 est.)",
     "parsed": {
      "value": 17.9,
@@ -1371,7 +1371,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "32.8% (2023 est.)",
     "parsed": {
      "value": 32.8,
@@ -1379,7 +1379,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "4.9% (2023 est.)",
     "parsed": {
      "value": 4.9,
@@ -1387,7 +1387,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "23.6% (2023 est.)",
     "parsed": {
      "value": 23.6,
@@ -1395,7 +1395,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-20.1% (2023 est.)",
     "parsed": {
      "value": -20.1,
@@ -1405,14 +1405,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "potatoes, watermelons, wheat, milk, onions, tomatoes, vegetables, oranges, dates, barley (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "petroleum, natural gas, light industries, mining, electrical, petrochemical, food processing"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "3.9% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1421,7 +1421,7 @@
     "year": 2023
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "13.294 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1429,8 +1429,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "11.5% (2024 est.)",
     "parsed": {
      "value": 11.5,
@@ -1438,7 +1438,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "11.8% (2023 est.)",
     "parsed": {
      "value": 11.8,
@@ -1446,7 +1446,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "12.4% (2022 est.)",
     "parsed": {
      "value": 12.4,
@@ -1456,7 +1456,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "29.8% (2024 est.)",
     "parsed": {
@@ -1483,8 +1483,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "37.2% of household expenditures (2023 est.)",
     "parsed": {
      "value": 37.2,
@@ -1492,7 +1492,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "1% of household expenditures (2023 est.)",
     "parsed": {
      "value": 1,
@@ -1501,8 +1501,8 @@
     }
    }
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "0.8% of GDP (2023 est.)",
     "parsed": {
      "value": 0.8,
@@ -1510,7 +1510,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.8% of GDP (2022 est.)",
     "parsed": {
      "value": 0.8,
@@ -1518,7 +1518,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "1% of GDP (2021 est.)",
     "parsed": {
      "value": 1,
@@ -1528,7 +1528,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$55.185 billion (2019 est.)",
     "parsed": {
@@ -1546,8 +1546,8 @@
     }
    }
   },
-  "Public debt": {
-   "Public debt 2017": {
+  "public_debt": {
+   "public_debt_2017": {
     "text": "27.5% of GDP (2017 est.)",
     "parsed": {
      "value": 27.5,
@@ -1557,8 +1557,8 @@
    },
    "note": "note: data cover central government debt as well as debt issued by subnational entities and intra-governmental debt"
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "$6.359 billion (2023 est.)",
     "parsed": {
      "value": 6359000000,
@@ -1566,7 +1566,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$19.433 billion (2022 est.)",
     "parsed": {
      "value": 19433000000,
@@ -1574,13 +1574,13 @@
      "year": 2022
     }
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$4.513 billion (2021 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$59.426 billion (2023 est.)",
     "parsed": {
      "value": 59426000000,
@@ -1588,7 +1588,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$69.226 billion (2022 est.)",
     "parsed": {
      "value": 69226000000,
@@ -1596,7 +1596,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$41.846 billion (2021 est.)",
     "parsed": {
      "value": 41846000000,
@@ -1606,16 +1606,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Italy 29%, France 14%, Spain 13%, USA 6%, Netherlands 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "natural gas, crude petroleum, refined petroleum, fertilizers, iron bars (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$51.131 billion (2023 est.)",
     "parsed": {
      "value": 51131000000,
@@ -1623,7 +1623,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$46.613 billion (2022 est.)",
     "parsed": {
      "value": 46613000000,
@@ -1631,7 +1631,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$44.287 billion (2021 est.)",
     "parsed": {
      "value": 44287000000,
@@ -1641,16 +1641,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 24%, France 12%, Italy 8%, Turkey 7%, Brazil 6% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "wheat, plastics, cars, milk, corn (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$83.007 billion (2024 est.)",
     "parsed": {
      "value": 83007000000,
@@ -1658,7 +1658,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$81.217 billion (2023 est.)",
     "parsed": {
      "value": 81217000000,
@@ -1666,7 +1666,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$71.852 billion (2022 est.)",
     "parsed": {
      "value": 71852000000,
@@ -1676,8 +1676,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$4.764 billion (2023 est.)",
     "parsed": {
      "value": 4764000000,
@@ -1687,39 +1687,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Algerian dinars (DZD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "134.053 (2024 est.)",
     "parsed": {
      "value": 134.053,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "135.843 (2023 est.)",
     "parsed": {
      "value": 135.843,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "141.995 (2022 est.)",
     "parsed": {
      "value": 141.995,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "135.064 (2021 est.)",
     "parsed": {
      "value": 135.064,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "126.777 (2020 est.)",
     "parsed": {
      "value": 126.777,
@@ -1728,9 +1728,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1738,14 +1738,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "99.3%",
     "parsed": {
      "value": 99.3,
@@ -1753,8 +1753,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "22.591 million kW (2023 est.)",
     "parsed": {
      "value": 22591000,
@@ -1786,7 +1786,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "9.237 billion kWh (2023 est.)",
     "parsed": {
      "value": 9237000000,
@@ -1795,8 +1795,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "98.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 98.1,
@@ -1821,7 +1821,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "3,000 metric tons (2023 est.)",
     "parsed": {
@@ -1838,7 +1838,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "223 million metric tons (2023 est.)",
     "parsed": {
      "value": 223000000,
@@ -1847,8 +1847,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "1.443 million bbl/day (2023 est.)",
     "parsed": {
      "value": 1443000,
@@ -1856,7 +1856,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "446,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 446000,
@@ -1864,7 +1864,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "12.2 billion barrels (2021 est.)",
     "parsed": {
      "value": 12200000000,
@@ -1873,7 +1873,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "104.896 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1898,7 +1898,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "4.504 trillion cubic meters (2021 est.)",
     "parsed": {
      "value": 4504000000000,
@@ -1907,8 +1907,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "61.843 million Btu/person (2023 est.)",
     "parsed": {
      "value": 61843000,
@@ -1918,16 +1918,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "6.93 million (2024 est.)",
     "parsed": {
      "value": 6930000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "15 (2024 est.)",
     "parsed": {
      "value": 15,
@@ -1935,15 +1935,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "54.1 million (2024 est.)",
     "parsed": {
      "value": 54100000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "115 (2024 est.)",
     "parsed": {
      "value": 115,
@@ -1951,14 +1951,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "Radio Algérienne is the state-run radio broadcast; the National Company of Television (Entreprise Nationale de Télévision (ENTV)) is the primary state-run public TV station (2024)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".dz"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "77% (2023 est.)",
     "parsed": {
      "value": 77,
@@ -1967,7 +1967,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "5.54 million (2023 est.)",
     "parsed": {
@@ -1975,7 +1975,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "12 (2023 est.)",
     "parsed": {
      "value": 12,
@@ -1984,29 +1984,29 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "7T",
    "parsed": {
     "value": 7,
     "unit": "T"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "95 (2025)",
    "parsed": {
     "value": 95,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "11 (2025)",
    "parsed": {
     "value": 11,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "4,020 km (2019)",
     "parsed": {
@@ -2016,7 +2016,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "119 (2022)",
     "parsed": {
@@ -2024,12 +2024,12 @@
      "year": 2022
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 1, container ship 4, general cargo 11, oil tanker 14, other 89"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "17 (2024)",
     "parsed": {
      "value": 17,
@@ -2054,30 +2054,30 @@
      "value": 6
     }
    },
-   "very small": {
+   "very_small": {
     "text": "8",
     "parsed": {
      "value": 8
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "3",
     "parsed": {
      "value": 3
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Alger, Annaba, Arzew, Arzew El Djedid, Bejaia, Mers El Kebir, Oran, Port Methanier, Skikda"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Algerian People's National Army (ANP): Land Forces, Naval Forces (includes Coast Guard), Air Forces, Territorial Air Defense Forces, Republican Guard, National Gendarmerie\n\nMinistry of Interior: General Directorate of National Security (national police) (2025)",
    "note": "note: the Republican Guard is subordinate to the ANP, but responsible to the President; the National Gendarmerie performs police functions outside urban areas under the auspices of the Ministry of National Defense and shares responsibility with the General Directorate of National Security for maintaining law and order; it is comprised of territorial, intervention/mobile, border guard, railway, riot control, and air support units"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "8% of GDP (2024 est.)",
     "parsed": {
      "value": 8,
@@ -2085,7 +2085,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "8% of GDP (2023 est.)",
     "parsed": {
      "value": 8,
@@ -2093,7 +2093,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "4.8% of GDP (2022 est.)",
     "parsed": {
      "value": 4.8,
@@ -2101,7 +2101,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "5.6% of GDP (2021 est.)",
     "parsed": {
      "value": 5.6,
@@ -2109,7 +2109,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "6.7% of GDP (2020 est.)",
     "parsed": {
      "value": 6.7,
@@ -2118,34 +2118,34 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "information varies; estimated 200,000 active ANP, including the National Gendarmerie (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the Algerian military has traditionally been armed mostly with Russian and Soviet-era weapons systems and equipment; over the past decade, it has made investments in acquiring more modern armored vehicles, air defense systems, fighter aircraft, missiles, unmanned aerial vehicles, and warships, largely from Russia, its traditional supplier, but also China and Western European suppliers such as Germany (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18 years of age for voluntary military service for men and women; 19 years of age for mandatory national service for men (all Algerian men must register at age 17); 12 months national service obligation (2025)",
    "parsed": {
     "value": 18,
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the ANP is responsible for external defense but also has some internal security responsibilities; key areas of concern include border and maritime security, terrorism, regional instability, and tensions with Morocco; Algeria supports the pro-independence Polisario Front in Western Sahara and accuses Morocco of supporting the Algerian separatist Movement for the Autonomy of Kabylie (MAK); border security and counterterrorism have received additional focus since the Arab Spring events of 2011 and the rise of terrorist threats emanating from Libya and the Sahel; the Army and Ministry of Defense (MND) paramilitary forces of the Gendarmerie and the border guards have beefed up their presence along the frontiers with Tunisia, Libya, Niger, and Mali to interdict and deter cross-border attacks by Islamist militant groups; the ANP and MND paramilitary forces have also increased counterterrorism cooperation with some neighboring countries, particularly Tunisia, including joint operations\n\nthe ANP has also played a large role in the country’s politics since independence in 1962, including coups in 1965 and 1991; it was a key backer of BOUTEFLIKA’s election in 1999 and remained a center of power during his 20-year rule; the military was instrumental in BOUTEFLIKA’s resignation in 2019, when it withdrew support and called for him to be removed from office (2024)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Algerian Space Agency (Agence Spatiale Algérienne, ASAL; established 2002) (2025)"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "none; note - in 1947, Algeria began hosting a French military rocket test site known as  the Centre Interarmées d’Essais d’Engins Spéciaux (CIEES or Interarmy Special Vehicles Test Center); it was the continent of Africa's first rocket launch site and was in service until 1967"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a national space policy and space research program with stated goals of supporting internal development, managing resources, mastering space technology, and reinforcing national sovereignty; builds and operates communications and remote sensing (RS) satellites; researching and developing a range of space-related capabilities, including satellites and satellite payloads, communications, RS, instrumentation, image processing, and geo-spatial information; works with a variety of foreign space agencies and industries, including Argentina, China, France, Germany, India, Russia, Slovenia, Ukraine, the UK, and other African countries; member of the African Space Agency and the Arab Space Coordination Group (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "2002 - first remote sensing (RS) satellite (Alsat-1A) built jointly with the UK and launched by Russia\n\n2006 - announced a national space program\n\n2010 and 2016 - first Algerian-designed and -built RS satellites (Alsat-2A and 2B) launched by India\n\n2017 - first communications satellite (Alcomsat-1) built jointly with and launched by China; announced a 2040 national space plan\n\n2026 - RS satellite (AlSat-3A) launched by China",
    "parsed": {
     "value": 2002,
@@ -2153,14 +2153,14 @@
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "al-Qa'ida in the Islamic Maghreb (AQIM); Islamic State of Iraq and ash-Sham (ISIS) – Algeria; al-Mulathamun Battalion (al-Mourabitoun)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "188,206 (2024 est.)",
     "parsed": {
@@ -2168,7 +2168,7 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "25 (2024 est.)",
     "parsed": {
      "value": 25,
@@ -2176,8 +2176,8 @@
     }
    }
   },
-  "Trafficking in persons": {
-   "tier rating": {
+  "trafficking_in_persons": {
+   "tier_rating": {
     "text": "Tier 2 Watch List — Algeria did not demonstrate overall increasing efforts to eliminate trafficking compared with the previous reporting period, therefore Algeria remained on Tier 2 Watch List for the second consecutive year; for more details, go to: https://www.state.gov/reports/2025-trafficking-in-persons-report/algeria/"
    }
   }

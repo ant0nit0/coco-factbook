@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Each of the four states that compose the Federated States of Micronesia (FSM) -- Chuuk, Kosrae, Pohnpei, and Yap -- has its own unique history and cultural traditions. The first humans arrived in what is now the FSM in the second millennium B.C. In the 800s A.D., construction of the artificial islets at the Nan Madol complex in Pohnpei began, with the main architecture being built around 1200. At its height, Nan Madol united the approximately 25,000 people of Pohnpei under the Saudeleur Dynasty. By 1250, Kosrae was united in a kingdom centered in Leluh. Yap’s society became strictly hierarchical, with chiefs receiving tributes from islands up to 1,100 km (700 mi) away. Widespread human settlement in Chuuk began in the 1300s, and the different islands in the Chuuk Lagoon were frequently at war with one another.\n\nPortuguese and Spanish explorers visited a few of the islands in the 1500s, and Spain began exerting nominal, but not day-to-day, control over some of the islands -- which they named the Caroline Islands -- in the 1600s. In 1899, Spain sold all of the FSM to Germany. Japan seized the islands in 1914 and was granted a League of Nations mandate to administer them in 1920. During WWII, Japan built military bases across most of the islands and headquartered their Pacific naval operations in Chuuk. The US bombed Chuuk in 1944 but largely bypassed the other islands in its leapfrog campaign across the Pacific. \n\nIn 1947, the FSM came under US administration as part of the Trust Territory of the Pacific Islands, which comprised six districts: Chuuk, the Marshall Islands, the Northern Mariana Islands, Palau, Pohnpei, and Yap; Kosrae was separated from Pohnpei into a separate district in 1977. In 1979, Chuuk, Kosrae, Pohnpei, and Yap ratified the FSM Constitution and declared independence while the other three districts opted to pursue separate political status. There are significant inter-island rivalries stemming from their different histories and cultures. Chuuk, the most populous but poorest state, has pushed for secession, but an independence referendum has been repeatedly postponed."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Oceania, island group in the North Pacific Ocean, about three-quarters of the way from Hawaii to Indonesia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "6 55 N, 158 15 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Oceania"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "702 sq km",
     "parsed": {
      "value": 702,
@@ -38,10 +38,10 @@
    },
    "note": "note: includes Pohnpei (Ponape), Chuuk (Truk) Islands, Yap Islands, and Kosrae (Kosaie)"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "four times the size of Washington, D.C. (land area only)"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -50,22 +50,22 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "6,112 km",
    "parsed": {
     "value": 6112,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -73,25 +73,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; heavy year-round rainfall, especially in the eastern islands; located on southern edge of the typhoon belt with occasionally severe damage"
   },
-  "Terrain": {
+  "terrain": {
    "text": "islands vary geologically from high mountainous islands to low, coral atolls; volcanic outcroppings on Pohnpei, Kosrae, and Chuuk"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Nanlaud on Pohnpei 782 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Pacific Ocean 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "timber, marine products, deep-seabed minerals, phosphate"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "7.1% (2023 est.)",
     "parsed": {
      "value": 7.1,
@@ -99,13 +99,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 2.9% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 4.3% (2023 est.)"
    },
    "forest": {
@@ -125,7 +125,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0 sq km (2022)",
    "parsed": {
     "value": 0,
@@ -133,18 +133,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the majority of the population lives in the coastal areas of the high islands; the mountainous interior is largely uninhabited; less than half of the population lives in urban areas"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "typhoons (June to December)"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "composed of four major island groups totaling 607 islands"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "99,603 (2024 est.)",
     "parsed": {
@@ -165,7 +165,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Micronesian(s)"
    },
@@ -173,31 +173,31 @@
     "text": "Micronesian; Chuukese, Kosraen(s), Pohnpeian(s), Yapese"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Chuukese/Mortlockese 49.3%, Pohnpeian 29.8%, Kosraean 6.3%, Yapese 5.7%, Yap outer islanders 5.1%, Polynesian 1.6%, Asian 1.4%, other 0.8% (2010 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "English (official and common language), Chuukese, Kosrean, Pohnpeian, Yapese, Ulithian, Woleaian, Nukuoro, Kapingamarangi"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 54.7%, Protestant 41.1% (includes Congregational 38.5%, Baptist 1.1%, Seventh Day Adventist 0.8%, Assembly of God 0.7%), Church of Jesus Christ 1.5%, other 1.9%, none 0.7%, unspecified 0.1% (2010 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "27% (male 13,673/female 13,239)",
     "parsed": {
      "value": 27,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "67.3% (male 32,527/female 34,487)",
     "parsed": {
      "value": 67.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "5.7% (2024 est.) (male 2,508/female 3,169)",
     "parsed": {
      "value": 5.7,
@@ -206,29 +206,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "48.6 (2024 est.)",
     "parsed": {
      "value": 48.6,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "40.2 (2024 est.)",
     "parsed": {
      "value": 40.2,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "8.5 (2024 est.)",
     "parsed": {
      "value": 8.5,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "11.8 (2024 est.)",
     "parsed": {
      "value": 11.8,
@@ -236,7 +236,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "28.7 years (2025 est.)",
     "parsed": {
@@ -260,7 +260,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "-0.77% (2025 est.)",
    "parsed": {
     "value": -0.77,
@@ -268,7 +268,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "17.55 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 17.55,
@@ -276,7 +276,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "4.23 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.23,
@@ -284,7 +284,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-20.98 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -20.98,
@@ -292,11 +292,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the majority of the population lives in the coastal areas of the high islands; the mountainous interior is largely uninhabited; less than half of the population lives in urban areas"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "23.4% of total population (2023)",
     "parsed": {
      "value": 23.4,
@@ -304,7 +304,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.52% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.52,
@@ -312,7 +312,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "7,000 PALIKIR (capital) (2018)",
    "parsed": {
     "value": 7000,
@@ -320,36 +320,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.94 male(s)/female",
     "parsed": {
      "value": 0.94,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.79 male(s)/female",
     "parsed": {
      "value": 0.79,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.96 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.96,
@@ -358,7 +358,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "129 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 129,
@@ -366,7 +366,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "20.4 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -390,8 +390,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "75 years (2024 est.)",
     "parsed": {
      "value": 75,
@@ -414,7 +414,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.17 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.17,
@@ -422,15 +422,15 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.06 (2025 est.)",
    "parsed": {
     "value": 1.06,
     "year": 2025
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "11% of GDP (2021)",
     "parsed": {
      "value": 11,
@@ -438,7 +438,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "1.9% of national budget (2022 est.)",
     "parsed": {
      "value": 1.9,
@@ -447,7 +447,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.97 physicians/1,000 population (2020)",
    "parsed": {
     "value": 0.97,
@@ -455,12 +455,12 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: total": {
+  "sanitation_facility_access": {
+   "improved_total": {
     "text": "total: 88.3% of population"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "45.8% (2016)",
    "parsed": {
     "value": 45.8,
@@ -468,7 +468,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "1.59 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -501,7 +501,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.01 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.01,
@@ -510,7 +510,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "51.7% (2023 est.)",
    "parsed": {
     "value": 51.7,
@@ -518,8 +518,8 @@
     "year": 2023
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "11.6% of GDP (2020 est.)",
     "parsed": {
      "value": 11.6,
@@ -527,7 +527,7 @@
      "year": 2020
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "18.6% national budget (2020 est.)",
     "parsed": {
      "value": 18.6,
@@ -537,23 +537,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "overfishing; sea-level rise; water and toxic pollution from mining; solid waste disposal"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Hazardous Wastes, Law of the Sea, Ozone Layer Protection"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; heavy year-round rainfall, especially in the eastern islands; located on southern edge of the typhoon belt with occasionally severe damage"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "7.1% (2023 est.)",
     "parsed": {
      "value": 7.1,
@@ -561,13 +561,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 2.9% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 4.3% (2023 est.)"
    },
    "forest": {
@@ -587,8 +587,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "23.4% of total population (2023)",
     "parsed": {
      "value": 23.4,
@@ -596,7 +596,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.52% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.52,
@@ -604,8 +604,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "121,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 121000,
@@ -613,7 +613,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "121,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 121000,
@@ -622,7 +622,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "8.1 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 8.1,
@@ -630,8 +630,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "26,000 tons (2024 est.)",
     "parsed": {
      "value": 26000,
@@ -639,7 +639,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "15.2% (2022 est.)",
     "parsed": {
      "value": 15.2,
@@ -649,18 +649,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Federated States of Micronesia"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "none"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Federated States of Micronesia"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "none"
    },
    "former": {
@@ -673,57 +673,57 @@
     "text": "the name is a 19th-century construct of two Greek words, mikros (small) and nesoi (islands), and refers to its thousands of small islands in the western Pacific Ocean"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "federal republic in free association with the US"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Palikir"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "6 55 N, 158 09 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+11 (16 hours ahead of Washington, DC, during Standard Time)"
    },
-   "time zone note": {
+   "time_zone_note": {
     "text": "Micronesia has two time zones"
    },
    "note": "note: Palikir became the new capital of the country in 1989, three years after independence; Kolonia, the former capital, remains the site for many foreign embassies; it also serves as the Pohnpei state capital"
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "4 states; Chuuk (Truk), Kosrae (Kosaie), Pohnpei (Ponape), Yap",
    "parsed": {
     "value": 4,
     "unit": "states"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of common and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "drafted June 1975, ratified 1 October 1978, entered into force 10 May 1979"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by Congress, by a constitutional convention, or by public petition; passage requires approval by at least three-fourths majority vote in at least three fourths of the states"
    },
    "note": "note: at least every ten years, voters are asked as part of a general or special election whether to hold a constitution convention; a majority of affirmative votes is required to proceed"
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of FSM"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -731,30 +731,30 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Wesley W. SIMINA (since 12 May 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Wesley W. SIMINA (since 12 May 2023)"
    },
    "cabinet": {
     "text": "Cabinet includes the vice president and the heads of the 8 executive departments"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president and vice president indirectly elected by Congress from among the 4 'at large' senators for a 4-year term (eligible for a second term)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "12 May 2023"
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2027",
     "parsed": {
      "value": 2027
@@ -762,66 +762,66 @@
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Congress"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "14 (all directly elected)",
     "parsed": {
      "value": 14
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "partial renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "2 years",
     "parsed": {
      "value": 2,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/4/2025",
     "parsed": {
      "value": 3,
      "unit": "/4/2025"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "21.4%",
     "parsed": {
      "value": 21.4,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "March 2027"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Federated States of Micronesia Supreme Court (consists of the chief justice and not more than 5 associate justices and organized into appellate and criminal divisions)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices appointed by the FSM president with the approval of two-thirds of Congress; justices appointed for life"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "the highest state-level courts are: Chuuk Supreme Court; Korsae State Court; Pohnpei State Court; Yap State Court"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "no formal parties"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Jackson T. SORAM (since 27 February 2024)"
    },
    "chancery": {
@@ -834,18 +834,18 @@
    "telephone": {
     "text": "[1] (202) 223-4383"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 223-4391"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "dcmission@fsmembassy.fm\n\nhttps://fsmembassy.fm/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Honolulu, Portland (OR), Tamuning (Guam)"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Jennifer L. JOHNSON (since 13 September 2023)"
    },
    "embassy": {
@@ -855,7 +855,7 @@
      "unit": "US Embassy Place"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "4120 Kolonia Place, Washington, D.C. 20521-4120",
     "parsed": {
      "value": 4120,
@@ -865,60 +865,60 @@
    "telephone": {
     "text": "[691] 320-2187"
    },
-   "FAX": {
+   "fax": {
     "text": "[691] 320-2186"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "koloniaacs@state.gov\n\nhttps://fm.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, ADB, AOSIS, FAO, G-77, IBRD, ICAO, ICRM, IDA, IFC, IFRCS, IMF, IOC, IOM, IPU, ITSO, ITU, MIGA, OPCW, PIF, Sparteca, SPC, UN, UNCTAD, UNESCO, WHO, WMO"
   },
-  "Independence": {
+  "independence": {
    "text": "3 November 1986 (from the US-administered UN trusteeship)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Constitution Day, 10 May (1979)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: light blue with four five-pointed white stars centered and arranged in a diamond pattern\n\nmeaning: blue stands for the Pacific Ocean, and the stars for the four island groups of Chuuk, Kosrae, Pohnpei, and Yap"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "four five-pointed white stars on a light blue field, hibiscus flower"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "light blue, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Patriots of Micronesia\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
     "text": "adopted 1991"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (cultural)",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Nan Madol: Ceremonial Center of Eastern Micronesia"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "lower middle-income Pacific island economy; US aid reliance, sunsetting in 2024; low entrepreneurship; mostly fishing and farming; US dollar user; no patent laws; tourism remains underdeveloped; significant corruption"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$432.679 million (2024 est.)",
     "parsed": {
      "value": 432679000,
@@ -926,7 +926,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$429.59 million (2023 est.)",
     "parsed": {
      "value": 429590000,
@@ -934,7 +934,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$427.529 million (2022 est.)",
     "parsed": {
      "value": 427529000,
@@ -944,8 +944,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "0.7% (2024 est.)",
     "parsed": {
      "value": 0.7,
@@ -953,7 +953,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "0.5% (2023 est.)",
     "parsed": {
      "value": 0.5,
@@ -961,7 +961,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "-2.9% (2022 est.)",
     "parsed": {
      "value": -2.9,
@@ -971,8 +971,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$3,800 (2024 est.)",
     "parsed": {
      "value": 3800,
@@ -980,7 +980,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$3,800 (2023 est.)",
     "parsed": {
      "value": 3800,
@@ -988,7 +988,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$3,800 (2022 est.)",
     "parsed": {
      "value": 3800,
@@ -998,7 +998,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$471.425 million (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1007,8 +1007,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "5.4% (2022 est.)",
     "parsed": {
      "value": 5.4,
@@ -1016,7 +1016,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "3.2% (2021 est.)",
     "parsed": {
      "value": 3.2,
@@ -1024,7 +1024,7 @@
      "year": 2021
     }
    },
-   "Inflation rate (consumer prices) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "0.6% (2020 est.)",
     "parsed": {
      "value": 0.6,
@@ -1034,7 +1034,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "23.3% (2023 est.)",
     "parsed": {
@@ -1061,14 +1061,14 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "coconuts, cassava, vegetables, sweet potatoes, bananas, pork, plantains, fruits, beef, eggs (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, construction; specialized aquaculture, craft items (shell and wood)"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "0.8% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1077,8 +1077,8 @@
     "year": 2023
    }
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "5.3% of GDP (2023 est.)",
     "parsed": {
      "value": 5.3,
@@ -1086,7 +1086,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "5.6% of GDP (2022 est.)",
     "parsed": {
      "value": 5.6,
@@ -1094,7 +1094,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "6% of GDP (2021 est.)",
     "parsed": {
      "value": 6,
@@ -1104,7 +1104,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$137.795 million (2020 est.)",
     "parsed": {
@@ -1123,8 +1123,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2020": {
+  "public_debt": {
+   "public_debt_2020": {
     "text": "27.8% of GDP (2020 est.)",
     "parsed": {
      "value": 27.8,
@@ -1134,7 +1134,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "7% (of GDP) (2020 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1143,8 +1143,8 @@
     "year": 2020
    }
   },
-  "Current account balance": {
-   "Current account balance 2017": {
+  "current_account_balance": {
+   "current_account_balance_2017": {
     "text": "$12 million (2017 est.)",
     "parsed": {
      "value": 12000000,
@@ -1152,7 +1152,7 @@
      "year": 2017
     }
    },
-   "Current account balance 2016": {
+   "current_account_balance_2016": {
     "text": "$11 million (2016 est.)",
     "parsed": {
      "value": 11000000,
@@ -1160,7 +1160,7 @@
      "year": 2016
     }
    },
-   "Current account balance 2014": {
+   "current_account_balance_2014": {
     "text": "$22.408 million (2014 est.)",
     "parsed": {
      "value": 22408000,
@@ -1170,8 +1170,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$129.5 million (2024 est.)",
     "parsed": {
      "value": 129500000,
@@ -1179,7 +1179,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$125.789 million (2023 est.)",
     "parsed": {
      "value": 125789000,
@@ -1187,7 +1187,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$90.466 million (2022 est.)",
     "parsed": {
      "value": 90466000,
@@ -1197,16 +1197,16 @@
    },
    "note": "note: GDP expenditure basis - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Thailand 64%, China 16%, Philippines 11%, Japan 5%, Ecuador 1% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "fish, diamonds, garments (2023)",
    "note": "note: top export commodities based on value in dollars over $500,000"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$325.9 million (2024 est.)",
     "parsed": {
      "value": 325900000,
@@ -1214,7 +1214,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$310.669 million (2023 est.)",
     "parsed": {
      "value": 310669000,
@@ -1222,7 +1222,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$274.334 million (2022 est.)",
     "parsed": {
      "value": 274334000,
@@ -1232,16 +1232,16 @@
    },
    "note": "note: GDP expenditure basis - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "USA 35%, China 20%, Japan 13%, Taiwan 6%, Philippines 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "poultry, fish, plastic products, cars, prepared meat (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2021": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2021": {
     "text": "$497.434 million (2021 est.)",
     "parsed": {
      "value": 497434000,
@@ -1249,7 +1249,7 @@
      "year": 2021
     }
    },
-   "Reserves of foreign exchange and gold 2020": {
+   "reserves_of_foreign_exchange_and_gold_2020": {
     "text": "$451.913 million (2020 est.)",
     "parsed": {
      "value": 451913000,
@@ -1257,7 +1257,7 @@
      "year": 2020
     }
    },
-   "Reserves of foreign exchange and gold 2019": {
+   "reserves_of_foreign_exchange_and_gold_2019": {
     "text": "$397.158 million (2019 est.)",
     "parsed": {
      "value": 397158000,
@@ -1267,13 +1267,13 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
+  "exchange_rates": {
    "text": "the US dollar is used"
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "85.3% (2022 est.)",
     "parsed": {
      "value": 85.3,
@@ -1281,14 +1281,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "98.6%",
     "parsed": {
      "value": 98.6,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "79.4%",
     "parsed": {
      "value": 79.4,
@@ -1296,8 +1296,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "800 bbl/day (2023 est.)",
     "parsed": {
      "value": 800,
@@ -1307,16 +1307,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "7,000 (2021 est.)",
     "parsed": {
      "value": 7000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "6 (2022 est.)",
     "parsed": {
      "value": 6,
@@ -1324,15 +1324,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "22,000 (2021 est.)",
     "parsed": {
      "value": 22000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "19 (2021 est.)",
     "parsed": {
      "value": 19,
@@ -1340,14 +1340,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "no TV broadcast stations; each state has a multi-channel cable service with TV transmissions carrying roughly 95% imported programming and 5% local programming; about half a dozen radio stations (2009)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".fm"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "41% (2022 est.)",
     "parsed": {
      "value": 41,
@@ -1356,7 +1356,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "7,000 (2022 est.)",
     "parsed": {
@@ -1364,7 +1364,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "6 (2022 est.)",
     "parsed": {
      "value": 6,
@@ -1373,18 +1373,18 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "V6"
   },
-  "Airports": {
+  "airports": {
    "text": "7 (2025)",
    "parsed": {
     "value": 7,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "38 (2023)",
     "parsed": {
@@ -1392,12 +1392,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 17, oil tanker 4, other 17"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "4 (2024)",
     "parsed": {
      "value": 4,
@@ -1422,30 +1422,30 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "3",
     "parsed": {
      "value": 3
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "3",
     "parsed": {
      "value": 3
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Colonia, Lele Harbor, Moen, Pohnpei Harbor"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "no military forces; Federated States of Micronesia National Police (includes a maritime wing)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "defense is the responsibility of the US; in 1982, the FSM signed a Compact of Free Association (COFA) with the US, which granted the FSM financial assistance and access to many US domestic programs in exchange for exclusive US military access and defense responsibilities; the COFA entered into force in 1986; Micronesians can serve in the US armed forces\n\nthe FSM has a \"shiprider\" agreement with the US, which allows local maritime law enforcement officers to embark on US Coast Guard (USCG) and US Navy (USN) vessels, including to board and search vessels suspected of violating laws or regulations within the FSM's designated exclusive economic zone (EEZ) or on the high seas; \"shiprider\" agreements also enable USCG personnel and USN vessels with embarked USCG law enforcement personnel to work with host nations to protect critical regional resources (2025)"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

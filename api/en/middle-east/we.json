@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The landlocked West Bank -- the larger of the two Palestinian territories -- is home to some three million Palestinians. Inhabited since at least the 15th century B.C., the area currently known as the West Bank has been dominated by a succession of different powers. In the early 16th century, it was incorporated into the Ottoman Empire. The West Bank fell to British forces during World War I, becoming part of the British Mandate of Palestine. After the 1948 Arab-Israeli War, Transjordan (later renamed Jordan) captured the West Bank and annexed it in 1950; Israel then captured it in the Six-Day War in 1967. Under the Oslo Accords -- a series of agreements that were signed between 1993 and 1999 -- Israel transferred to the newly created Palestinian Authority (PA) security and civilian responsibility for the many Palestinian-populated areas of the West Bank, as well as the Gaza Strip.\n\nIn addition to establishing the PA as an interim government, the Oslo Accords divided the West Bank into three areas, with one fully managed by the PA (Area A), another fully managed by Israel (Area C), and a third with shared control (Area B) until a permanent agreement could be reached between the Palestine Liberation Organization (PLO) and Israel. In 2000, a violent intifada, or uprising, began across the Palestinian territories, and in 2001, negotiations for a permanent agreement between the PLO and Israel on final status issues stalled. Subsequent attempts to re-start direct negotiations have not resulted in progress toward determining final status of the area. \n\nThe PA last held national elections in 2006, when the Islamic Resistance Movement (HAMAS) won a majority of seats in the Palestinian Legislative Council (PLC). Fatah, the dominant Palestinian political faction in the West Bank, and HAMAS failed to maintain a unity government, leading to violent clashes between their respective supporters and to HAMAS's violent seizure of all PA military and governmental institutions in the Gaza Strip in 2007. In 2018, the Palestinian Constitutional Court dissolved the PLC. In recent years, Fatah and HAMAS have made several attempts at reconciliation, but the factions have been unable to implement agreements."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Middle East, west of Jordan, east of Israel"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "32 00 N, 35 15 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Middle East"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "5,860 sq km",
     "parsed": {
      "value": 5860,
@@ -38,10 +38,10 @@
    },
    "note": "note: includes West Bank, Latrun Salient, and the northwest quarter of the Dead Sea, but excludes Mt. Scopus; East Jerusalem and Jerusalem No Man's Land are also included only as a means of depicting the entire area occupied by Israel in 1967"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than Delaware"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "478 km",
     "parsed": {
@@ -49,39 +49,39 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Israel 330 km; Jordan 148 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; temperature and precipitation vary with altitude, warm to hot summers, cool to mild winters"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly rugged, dissected upland in west, flat plains descending to Jordan River Valley to the east"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Khallat al Batrakh 1,020 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Dead Sea -431 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "64.9% (2023 est.)",
     "parsed": {
      "value": 64.9,
@@ -89,13 +89,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 11.8% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 46.1% (2023 est.)"
    },
    "forest": {
@@ -116,26 +116,26 @@
    },
    "note": "note: includes Gaza Strip"
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "(2013) 151 sq km; note - includes Gaza Strip"
   },
-  "Major lakes (area sq km)": {
-   "salt water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "salt_water_lake_s": {
     "text": "Dead Sea (shared with Jordan and Israel) - 1,020 sq km\nnote - endorheic hypersaline lake; 9.6 times saltier than the ocean; lake shore is 431 meters below sea level"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the most populous Palestinian communities in the West Bank are located in the central ridge and western half of its territory; Jewish settlements are located throughout the West Bank, the most populous in the Seam Zone -- between the 1949 Armistice Line and the separation barrier -- and around Jerusalem"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "droughts"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "landlocked; highlands are main recharge area for Israel's coastal aquifers (2017)"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "3,310,554 (2025 est.)",
     "parsed": {
@@ -157,36 +157,36 @@
    },
    "note": "note: approximately 468,300 Israeli settlers live in the West Bank (2022); approximately 236,600 Israeli settlers live in East Jerusalem (2021)"
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Palestinian Arab, Jewish, other"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Arabic, Hebrew (spoken by Israeli settlers and many Palestinians), English (widely understood)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "كتاب حقائق العالم، المصدر الذي لا يمكن الاستغناء عنه للمعلومات الأساسية (Arabic)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim 80-85% (predominantly Sunni), Jewish 12-14%, Christian 1-2.5% (mainly Greek Orthodox), other, unaffiliated, unspecified <1% (2012 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "36.7% (male 609,497/female 579,227)",
     "parsed": {
      "value": 36.7,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "59.5% (male 979,719/female 949,746)",
     "parsed": {
      "value": 59.5,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "3.9% (2024 est.) (male 59,234/female 65,946)",
     "parsed": {
      "value": 3.9,
@@ -195,29 +195,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "68.2 (2025 est.)",
     "parsed": {
      "value": 68.2,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "61.4 (2025 est.)",
     "parsed": {
      "value": 61.4,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "6.8 (2025 est.)",
     "parsed": {
      "value": 6.8,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "14.8 (2025 est.)",
     "parsed": {
      "value": 14.8,
@@ -225,7 +225,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "22 years (2025 est.)",
     "parsed": {
@@ -249,7 +249,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "2.03% (2025 est.)",
    "parsed": {
     "value": 2.03,
@@ -257,7 +257,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "27.24 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 27.24,
@@ -265,7 +265,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "3.2 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 3.2,
@@ -273,7 +273,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-3.71 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -3.71,
@@ -281,11 +281,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the most populous Palestinian communities in the West Bank are located in the central ridge and western half of its territory; Jewish settlements are located throughout the West Bank, the most populous in the Seam Zone -- between the 1949 Armistice Line and the separation barrier -- and around Jerusalem"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "77.6% of total population (2023)",
     "parsed": {
      "value": 77.6,
@@ -293,7 +293,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.85% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.85,
@@ -302,36 +302,36 @@
    },
    "note": "note: data represent Gaza Strip and the West Bank"
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.9 male(s)/female",
     "parsed": {
      "value": 0.9,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.03 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.03,
@@ -340,7 +340,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "16 deaths/100,000 live births (2023 est.)",
    "note": "note: data represent Gaza Strip and the West Bank",
    "parsed": {
@@ -349,7 +349,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "14.2 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -373,8 +373,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "76.5 years (2024 est.)",
     "parsed": {
      "value": 76.5,
@@ -397,7 +397,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "3.44 children born/woman (2025 est.)",
    "parsed": {
     "value": 3.44,
@@ -405,32 +405,32 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.67 (2025 est.)",
    "parsed": {
     "value": 1.67,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 98% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 98.4% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 1.6% of population (2022 est.)"
    },
    "note": "note: includes Gaza Strip and the West Bank"
   },
-  "Health expenditure": {
+  "health_expenditure": {
    "text": "13.5% of national budget (2022 est.)",
    "note": "note: includes Gaza Strip and the West Bank",
    "parsed": {
@@ -439,7 +439,7 @@
     "year": 2022
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "3.25 physicians/1,000 population (2020)",
    "parsed": {
     "value": 3.25,
@@ -447,7 +447,7 @@
     "year": 2020
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "1.3 beds/1,000 population (2019 est.)",
    "parsed": {
     "value": 1.3,
@@ -455,28 +455,28 @@
     "year": 2019
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.8% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.2% of population (2022 est.)"
    },
    "note": "note: includes Gaza Strip and the West Bank"
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "2.1% (2020 est.)",
    "note": "note: estimate is for Gaza Strip and the West Bank",
    "parsed": {
@@ -485,7 +485,7 @@
     "year": 2020
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "62.4% (2020 est.)",
    "note": "note: data includes Gaza and the West Bank",
    "parsed": {
@@ -494,8 +494,8 @@
     "year": 2020
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "0.7% (2020)",
     "parsed": {
      "value": 0.7,
@@ -503,7 +503,7 @@
      "year": 2020
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "13.4% (2020)",
     "parsed": {
      "value": 13.4,
@@ -513,7 +513,7 @@
    },
    "note": "note: includes both the Gaza Strip and the West Bank"
   },
-  "Education expenditure": {
+  "education_expenditure": {
    "text": "5.4% of GDP (2021 est.)",
    "note": "note: includes Gaza Strip and the West Bank",
    "parsed": {
@@ -522,8 +522,8 @@
     "year": 2021
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "98% (2022 est.)",
     "parsed": {
      "value": 98,
@@ -549,7 +549,7 @@
    },
    "note": "note: estimates are for Gaza and the West Bank"
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "13 years (2023 est.)",
     "parsed": {
@@ -577,15 +577,15 @@
    "note": "note: data represent Gaza Strip and the West Bank"
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "adequacy of freshwater supply; sewage treatment"
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; temperature and precipitation vary with altitude, warm to hot summers, cool to mild winters"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "64.9% (2023 est.)",
     "parsed": {
      "value": 64.9,
@@ -593,13 +593,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 11.8% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 46.1% (2023 est.)"
    },
    "forest": {
@@ -620,8 +620,8 @@
    },
    "note": "note: includes Gaza Strip"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "77.6% of total population (2023)",
     "parsed": {
      "value": 77.6,
@@ -629,7 +629,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.85% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.85,
@@ -638,8 +638,8 @@
    },
    "note": "note: data represent Gaza Strip and the West Bank"
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "3.913 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3913000,
@@ -647,7 +647,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "3.913 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3913000,
@@ -657,7 +657,7 @@
    },
    "note": "note: includes the West Bank and the Gaza Strip"
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "31.3 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 31.3,
@@ -665,8 +665,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "1.387 million tons (2024 est.)",
     "parsed": {
      "value": 1387000,
@@ -676,7 +676,7 @@
    },
    "note": "note: data represent combined total from the Gaza Strip and the West Bank."
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "251 million cubic meters (2022)",
     "parsed": {
@@ -703,7 +703,7 @@
    },
    "note": "note: data represent combined total from the Gaza Strip and the West Bank."
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "837 million cubic meters (2022 est.)",
    "note": "note: data represent combined total from the Gaza Strip and the West Bank.",
    "parsed": {
@@ -713,33 +713,33 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "West Bank"
    },
    "etymology": {
     "text": "name refers to the location of the British Mandate of Palestine that was occupied and administered by Jordan in 1948, on the west bank of the Jordan River; the designation was retained after the 1967 Six-Day War and subsequent changes in administration"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "4 (all cultural)",
     "parsed": {
      "value": 4
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Ancient Jericho/Tell es-Sultan; Birthplace of Jesus: Church of the Nativity and the Pilgrimage Route, Bethlehem; Hebron/Al-Khalil Old Town; Land of Olives and Vines – Cultural Landscape of Southern Jerusalem, Battir"
    }
   }
  },
- "Economy": {
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+ "economy": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$20.339 billion (2024 est.)",
     "parsed": {
      "value": 20339000000,
@@ -747,7 +747,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$27.694 billion (2023 est.)",
     "parsed": {
      "value": 27694000000,
@@ -755,7 +755,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$29.016 billion (2022 est.)",
     "parsed": {
      "value": 29016000000,
@@ -765,8 +765,8 @@
    },
    "note": "note: data in 2021 dollars; entry includes West Bank and Gaza Strip"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "-26.6% (2024 est.)",
     "parsed": {
      "value": -26.6,
@@ -774,7 +774,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "-4.6% (2023 est.)",
     "parsed": {
      "value": -4.6,
@@ -782,7 +782,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "4.1% (2022 est.)",
     "parsed": {
      "value": 4.1,
@@ -792,8 +792,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency; entry includes West Bank and Gaza Strip"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$3,800 (2024 est.)",
     "parsed": {
      "value": 3800,
@@ -801,7 +801,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$5,400 (2023 est.)",
     "parsed": {
      "value": 5400,
@@ -809,7 +809,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$5,800 (2022 est.)",
     "parsed": {
      "value": 5800,
@@ -819,7 +819,7 @@
    },
    "note": "note: data in 2021 dollars; entry includes West Bank and Gaza Strip"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$13.711 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate; entry includes West Bank and Gaza Strip",
    "parsed": {
@@ -828,8 +828,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "53.7% (2024 est.)",
     "parsed": {
      "value": 53.7,
@@ -837,7 +837,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "5.9% (2023 est.)",
     "parsed": {
      "value": 5.9,
@@ -845,7 +845,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "3.7% (2022 est.)",
     "parsed": {
      "value": 3.7,
@@ -855,7 +855,7 @@
    },
    "note": "note: annual % change based on consumer prices; entry includes West Bank and Gaza Strip"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "5.7% (2022 est.)",
     "parsed": {
@@ -882,8 +882,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "95.5% (2024 est.)",
     "parsed": {
      "value": 95.5,
@@ -891,7 +891,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "20.7% (2024 est.)",
     "parsed": {
      "value": 20.7,
@@ -899,7 +899,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "24.7% (2023 est.)",
     "parsed": {
      "value": 24.7,
@@ -907,7 +907,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "1.7% (2024 est.)",
     "parsed": {
      "value": 1.7,
@@ -915,7 +915,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "21% (2024 est.)",
     "parsed": {
      "value": 21,
@@ -923,7 +923,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-60.3% (2024 est.)",
     "parsed": {
      "value": -60.3,
@@ -933,13 +933,13 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "tomatoes, cucumbers, olives, poultry, milk, potatoes, sheep milk, eggplants, gourds"
   },
-  "Industries": {
+  "industries": {
    "text": "small-scale manufacturing, quarrying, textiles, soap, olive-wood carvings, and mother-of-pearl souvenirs"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-32.2% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency; entry includes West Bank and Gaza Strip",
    "parsed": {
@@ -948,7 +948,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "1.391 million (2022 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work; entry includes West Bank and Gaza Strip",
    "parsed": {
@@ -956,8 +956,8 @@
     "year": 2022
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2022": {
+  "unemployment_rate": {
+   "unemployment_rate_2022": {
     "text": "24.5% (2022 est.)",
     "parsed": {
      "value": 24.5,
@@ -965,7 +965,7 @@
      "year": 2022
     }
    },
-   "Unemployment rate 2021": {
+   "unemployment_rate_2021": {
     "text": "26.4% (2021 est.)",
     "parsed": {
      "value": 26.4,
@@ -973,7 +973,7 @@
      "year": 2021
     }
    },
-   "Unemployment rate 2020": {
+   "unemployment_rate_2020": {
     "text": "25.9% (2020 est.)",
     "parsed": {
      "value": 25.9,
@@ -983,7 +983,7 @@
    },
    "note": "note: % of labor force seeking employment; entry includes West Bank and Gaza Strip"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "36.1% (2022 est.)",
     "parsed": {
@@ -1010,7 +1010,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "29.2% (2016 est.)",
    "note": "note: % of population with income below national poverty line; entry includes West Bank and Gaza Strip",
    "parsed": {
@@ -1019,8 +1019,8 @@
     "year": 2016
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2023": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2023": {
     "text": "36.4 (2023 est.)",
     "parsed": {
      "value": 36.4,
@@ -1029,8 +1029,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality; entry includes West Bank and Gaza Strip"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.5% (2023 est.)",
     "parsed": {
      "value": 2.5,
@@ -1038,7 +1038,7 @@
      "year": 2023
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "27.1% (2023 est.)",
     "parsed": {
      "value": 27.1,
@@ -1048,8 +1048,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population; entry includes West Bank and Gaza Strip"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "5.4% of GDP (2024 est.)",
     "parsed": {
      "value": 5.4,
@@ -1057,7 +1057,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "18.2% of GDP (2023 est.)",
     "parsed": {
      "value": 18.2,
@@ -1065,7 +1065,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "24% of GDP (2022 est.)",
     "parsed": {
      "value": 24,
@@ -1075,7 +1075,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities; entry includes West Bank and Gaza Strip"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$1.409 billion (2021 est.)",
     "parsed": {
@@ -1094,8 +1094,8 @@
    },
    "note": "note: central government revenues and expenditures (excluding grants and social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2013": {
+  "public_debt": {
+   "public_debt_2013": {
     "text": "23.8% of GDP (2013 est.)",
     "parsed": {
      "value": 23.8,
@@ -1104,7 +1104,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "21.5% (of GDP) (2021 est.)",
    "note": "note: central government tax revenue as a % of GDP; entry includes West Bank and Gaza Strip",
    "parsed": {
@@ -1113,20 +1113,20 @@
     "year": 2021
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$2.899 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$2.895 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$2.037 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars; entry includes West Bank and Gaza Strip"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$2.885 billion (2024 est.)",
     "parsed": {
      "value": 2885000000,
@@ -1134,7 +1134,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$3.413 billion (2023 est.)",
     "parsed": {
      "value": 3413000000,
@@ -1142,7 +1142,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$3.533 billion (2022 est.)",
     "parsed": {
      "value": 3533000000,
@@ -1152,16 +1152,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars; entry includes West Bank and Gaza Strip"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Jordan 51%, Turkey 12%, UAE 8%, Saudi Arabia 5%, UK 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports; entry includes the West Bank and the Gaza Strip"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "scrap iron, tropical fruits, olive oil, building stone, prepared meat (2023)",
    "note": "note: top five export commodities based on value in dollars; entry includes the West Bank and the Gaza Strip"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$8.264 billion (2024 est.)",
     "parsed": {
      "value": 8263999999.999999,
@@ -1169,7 +1169,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$11.637 billion (2023 est.)",
     "parsed": {
      "value": 11637000000,
@@ -1177,7 +1177,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$12.257 billion (2022 est.)",
     "parsed": {
      "value": 12257000000,
@@ -1187,16 +1187,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars; entry includes West Bank and Gaza Strip"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Egypt 25%, Jordan 17%, China 8%, Germany 7%, UAE 7% (2023)",
    "note": "note: top five import partners based on percentage share of imports; entry includes the West Bank and the Gaza Strip"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "cement, raw sugar, cars, baked goods, perfumes (2023)",
    "note": "note: top five import commodities based on value in dollars; entry includes the West Bank and the Gaza Strip"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$1.328 billion (2024 est.)",
     "parsed": {
      "value": 1328000000,
@@ -1204,7 +1204,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$1.323 billion (2023 est.)",
     "parsed": {
      "value": 1323000000,
@@ -1212,7 +1212,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$896.9 million (2022 est.)",
     "parsed": {
      "value": 896900000,
@@ -1222,39 +1222,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars; entry includes West Bank and Gaza Strip"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "new Israeli shekels (ILS) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "3.7 (2024 est.)",
     "parsed": {
      "value": 3.7,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "3.67 (2023 est.)",
     "parsed": {
      "value": 3.67,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "3.36 (2022 est.)",
     "parsed": {
      "value": 3.36,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "3.23 (2021 est.)",
     "parsed": {
      "value": 3.23,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "3.442 (2020 est.)",
     "parsed": {
      "value": 3.442,
@@ -1263,9 +1263,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1275,8 +1275,8 @@
    },
    "note": "note: includes the West Bank and the Gaza Strip"
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "352,000 kW (2023 est.)",
     "parsed": {
      "value": 352000,
@@ -1300,7 +1300,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "988 million kWh (2023 est.)",
     "parsed": {
      "value": 988000000,
@@ -1310,8 +1310,8 @@
    },
    "note": "note: includes the West Bank and the Gaza Strip"
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "66.5% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 66.5,
@@ -1329,7 +1329,7 @@
    },
    "note": "note: includes the West Bank and the Gaza Strip"
   },
-  "Coal": {
+  "coal": {
    "exports": {
     "text": "1 metric tons (2023 est.)",
     "parsed": {
@@ -1340,8 +1340,8 @@
    },
    "note": "note: includes the West Bank and the Gaza Strip"
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "29,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 29000,
@@ -1351,8 +1351,8 @@
    },
    "note": "note: includes the West Bank and the Gaza Strip"
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "14.991 million Btu/person (2023 est.)",
     "parsed": {
      "value": 14991000,
@@ -1363,16 +1363,16 @@
    "note": "note: includes the West Bank and the Gaza Strip"
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "383,653 (2023 est.)",
     "parsed": {
      "value": 383653,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "7 (2023 est.)",
     "parsed": {
      "value": 7,
@@ -1381,15 +1381,15 @@
    },
    "note": "note: entry includes the West Bank and the Gaza Strip"
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "4,148,420 (2023 est.)",
     "parsed": {
      "value": 4148420,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "77 (2023 est.)",
     "parsed": {
      "value": 77,
@@ -1398,15 +1398,15 @@
    },
    "note": "note: entry includes the West Bank and the Gaza Strip"
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "the Palestinian Authority operates 1 TV and 1 radio station; about 20 private TV and 40 radio stations; Jordanian TV and satellite TV accessible"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".ps",
    "note": "note: IANA has designated .ps for the West Bank, same as Gaza Strip"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "87% (2023 est.)",
     "parsed": {
      "value": 87,
@@ -1416,7 +1416,7 @@
    },
    "note": "note: includes the Gaza Strip"
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "431,000 (2023 est.)",
     "parsed": {
@@ -1424,7 +1424,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "8 (2023 est.)",
     "parsed": {
      "value": 8,
@@ -1434,15 +1434,15 @@
    "note": "note: includes the Gaza Strip"
   }
  },
- "Transportation": {
-  "Airports": {
+ "transportation": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
@@ -1450,30 +1450,30 @@
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "per the Oslo Accords, the Palestinian Authority (PA) is not permitted a conventional military but maintains security and police forces; PA security personnel have operated exclusively in the West Bank since HAMAS seized power in the Gaza Strip in 2007; PA forces include the Palestinian National Security Forces, Presidential Guard, Civil Police, Civil Defense, Preventive Security Organization, the General Intelligence Organization, and the Military Intelligence Organization (2024)",
    "note": "note: the National Security Forces conduct gendarmerie-style security operations in circumstances that exceed the capabilities of the Civil Police; it is the largest branch of the PA security services and acts as the internal Palestinian security force; the Presidential Guard protects facilities and provides dignitary protection; the Preventive Security Organization is responsible for internal intelligence gathering and investigations related to internal security cases, including political dissent"
   },
-  "Military expenditures": {
+  "military_expenditures": {
    "text": "not available"
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "the PA police and security forces have approximately 28,000 active personnel, including about 11,500 National Security Forces (2024)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "Palestinian Authority security forces maintain security control of 17.5% (called Area A) of the West Bank, as agreed by the Palestine Liberation Organization and Israel in the Oslo Accords, although Israeli security forces frequently conducted security operations there; Israeli security forces maintain responsibility for the remaining 82.5% of the West Bank, including Area B (22.5%), where the Palestinian Authority has administrative control, and Area C (60%), where Israel maintains administrative control (2024)"
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Al-Aqsa Martyrs Brigade; HAMAS; Palestine Islamic Jihad; Palestine Liberation Front; Popular Front for the Liberation of Palestine",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
-   "IDPs": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "idps": {
     "text": "2,032,011 (2024 est.)",
     "parsed": {
      "value": 2032011,

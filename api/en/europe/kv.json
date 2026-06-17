@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The Ottoman Empire took control of Kosovo in 1389 after defeating Serbian forces. Large numbers of Turks and Albanians moved to the region, and by the end of the 19th century, Albanians had replaced Serbs as the majority ethnic group in Kosovo. Serbia reacquired control of Kosovo during the First Balkan War of 1912, and after World War II, Kosovo became an autonomous province of Serbia in the Socialist Federal Republic of Yugoslavia (SFRY). Increasing Albanian nationalism in the 1980s led to riots and calls for Kosovo's independence, but in 1989, Belgrade -- which has in turn served as the capital of Serbia and Yugoslavia -- revoked Kosovo's autonomous status. When the SFRY broke up in 1991, Kosovo Albanian leaders organized an independence referendum, and Belgrade's repressive response led to an insurgency. Kosovo remained part of Serbia, which joined with Montenegro to declare a new Federal Republic of Yugoslavia (FRY) in 1992. \n\nIn 1998, Belgrade launched a brutal counterinsurgency campaign, with some 800,000 ethnic Albanians expelled from their homes in Kosovo. After international mediation failed, a NATO military operation began in March 1999 and forced Belgrade to withdraw its forces from Kosovo. UN Security Council Resolution 1244 (1999) placed Kosovo under the temporary control of the UN Interim Administration Mission in Kosovo (UNMIK). Negotiations in 2006-07 ended without agreement between Serbia and Kosovo, though the UN issued a comprehensive report that endorsed independence. On 17 February 2008, the Kosovo Assembly declared Kosovo independent. \n\nSerbia continues to reject Kosovo's independence, but the two countries began EU-facilitated discussions in 2013 to normalize relations, which resulted in several agreements. Additional agreements were reached in 2015 and 2023, but implementation remains incomplete. In 2022, Kosovo formally applied for membership in the EU, which is contingent on fulfillment of accession criteria, and the Council of Europe. Kosovo is also seeking UN and NATO memberships."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southeastern Europe, between Serbia and Macedonia"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "42 35 N, 21 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "10,887 sq km",
     "parsed": {
      "value": 10887,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than Delaware"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "714 km",
     "parsed": {
@@ -48,34 +48,34 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Albania 112 km; North Macedonia 160 km; Montenegro 76 km; Serbia 366 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "influenced by continental air masses resulting in relatively cold winters with heavy snowfall and hot, dry summers and autumns; Mediterranean and alpine influences create regional variation; maximum rainfall between October and December"
   },
-  "Terrain": {
+  "terrain": {
    "text": "flat fluvial basin at an elevation of 400-700 m above sea level surrounded by several high mountain ranges with elevations of 2,000 to 2,500 m"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Gjeravica/Deravica 2,656 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Drini i Bardhe/Beli Drim (located on the border with Albania) 297 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "450 m",
     "parsed": {
      "value": 450,
@@ -83,11 +83,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "nickel, lead, zinc, magnesium, lignite, kaolin, chrome, bauxite"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "52.8% (2018 est.)",
     "parsed": {
      "value": 52.8,
@@ -95,13 +95,13 @@
      "year": 2018
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 27.4% (2018 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.9% (2018 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 23.5% (2018 est.)"
    },
    "forest": {
@@ -121,23 +121,23 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "NA"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "(Black Sea) Danube (795,656 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population clusters exist throughout the country, with the largest in the east in and around the capital of Pristina"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "the 41-km (25-mi) Nerodimka River divides into two branches, each of which flows into a different sea: the northern branch flows into the Sitnica River, which via the Ibar, Morava, and Danube Rivers ultimately flows into the Black Sea; the southern branch flows via the Lepenac and Vardar Rivers into the Aegean Sea"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "1,977,093 (2024 est.)",
     "parsed": {
@@ -158,7 +158,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Kosovan"
    },
@@ -167,39 +167,39 @@
    },
    "note": "note: Kosovo, a neutral term, is sometimes also used as a noun or adjective as in Kosovo Albanian, Kosovo Serb, Kosovo minority, or Kosovo citizen"
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Albanians 92.9%, Bosniaks 1.6%, Serbs 1.5%, Turk 1.1%, Ashkali 0.9%, Egyptian 0.7%, Gorani 0.6%, Romani 0.5%, other/unspecified 0.2% (2011 est.)",
    "note": "note: these estimates may under-represent Serb, Romani, and some other ethnic minorities because they are based on the 2011 Kosovo national census, which excluded northern Kosovo (a largely Serb-inhabited region) and was partially boycotted by Serb and Romani communities in southern Kosovo"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Albanian (official) 94.5%, Bosnian 1.7%, Serbian (official) 1.6%, Turkish 1.1%, other 0.9% (includes Romani), unspecified 0.1% (2011 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Libri i fakteve boterore, burimi i pazevendesueshem per informacione elementare (Albanian)\n\nKnjiga svetskih činjenica, neophodan izvor osnovnih informacija. (Serbian)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note: these estimates may under-represent Serb, Romani, and other ethnic minority languages because they are based on the 2011 Kosovo national census, which excluded northern Kosovo (a largely Serb-inhabited region) and was partially boycotted by Serb and Romani communities in southern Kosovo"
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim 95.6%, Roman Catholic 2.2%, Orthodox 1.5%, other 0.1%, none 0.1%, unspecified 0.6% (2011 est.)",
    "note": "note: these estimates may under-represent Serb, Romani, and some other ethnic minorities because they are based on the 2011 Kosovo national census, which excluded northern Kosovo (a largely Serb-inhabited region) and was partially boycotted by Serb and Romani communities in southern Kosovo"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "22.7% (male 233,010/female 216,304)",
     "parsed": {
      "value": 22.7,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "68.9% (male 712,403/female 649,932)",
     "parsed": {
      "value": 68.9,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "8.4% (2024 est.) (male 72,579/female 92,865)",
     "parsed": {
      "value": 8.4,
@@ -208,29 +208,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "45.1 (2024 est.)",
     "parsed": {
      "value": 45.1,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "33 (2024 est.)",
     "parsed": {
      "value": 33,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "12.1 (2024 est.)",
     "parsed": {
      "value": 12.1,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "8.2 (2024 est.)",
     "parsed": {
      "value": 8.2,
@@ -238,7 +238,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "32.3 years (2025 est.)",
     "parsed": {
@@ -262,7 +262,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.73% (2025 est.)",
    "parsed": {
     "value": 0.73,
@@ -270,7 +270,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "14.16 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 14.16,
@@ -278,7 +278,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.88 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.88,
@@ -286,7 +286,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "0 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 0,
@@ -294,10 +294,10 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population clusters exist throughout the country, with the largest in the east in and around the capital of Pristina"
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "218,782 PRISTINA (capital) (2020)",
    "parsed": {
     "value": 218782,
@@ -305,36 +305,36 @@
     "year": 2020
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.08 male(s)/female",
     "parsed": {
      "value": 1.08,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.08 male(s)/female",
     "parsed": {
      "value": 1.08,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.1 male(s)/female",
     "parsed": {
      "value": 1.1,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.78 male(s)/female",
     "parsed": {
      "value": 0.78,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.06 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.06,
@@ -343,7 +343,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "21 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -367,8 +367,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "73.1 years (2024 est.)",
     "parsed": {
      "value": 73.1,
@@ -391,7 +391,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.85 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.85,
@@ -399,14 +399,14 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.89 (2025 est.)",
    "parsed": {
     "value": 0.89,
     "year": 2025
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.2 physicians/1,000 population (2015)",
    "parsed": {
     "value": 0.2,
@@ -414,7 +414,7 @@
     "year": 2015
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "61.6% (2020 est.)",
    "parsed": {
     "value": 61.6,
@@ -423,15 +423,15 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution from power plants and lignite mines; water scarcity and pollution; land degradation"
   },
-  "Climate": {
+  "climate": {
    "text": "influenced by continental air masses resulting in relatively cold winters with heavy snowfall and hot, dry summers and autumns; Mediterranean and alpine influences create regional variation; maximum rainfall between October and December"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "52.8% (2018 est.)",
     "parsed": {
      "value": 52.8,
@@ -439,13 +439,13 @@
      "year": 2018
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 27.4% (2018 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.9% (2018 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 23.5% (2018 est.)"
    },
    "forest": {
@@ -465,8 +465,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "7.444 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 7444000,
@@ -474,7 +474,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "5.005 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 5005000,
@@ -482,7 +482,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "2.439 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 2439000,
@@ -491,8 +491,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "319,000 tons (2024 est.)",
     "parsed": {
      "value": 319000,
@@ -502,76 +502,76 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Kosovo"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Kosovo"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republika e Kosoves (Albanian)/ Republika Kosovo (Serbian)"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Kosove (Albanian)/ Kosovo (Serbian)"
    },
    "etymology": {
     "text": "name may derive from the Serbian word kos, meaning \"blackbird,\" or from a personal name"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Pristina (Prishtine, Prishtina)"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "42 40 N, 21 10 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
     "text": "the town takes its name from the river; the origin of the river's name is unclear but could come from a pre-Slavic language"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "38 municipalities (komunat, singular - komuna (Albanian); opstine, singular - opstina (Serbian)); Decan (Decani), Dragash (Dragas), Ferizaj (Urosevac), Fushe Kosove (Kosovo Polje), Gjakove (Dakovica), Gjilan (Gnjilane), Gllogovc (Glogovac), Gracanice (Gracanica), Hani i Elezit (Deneral Jankovic), Istog (Istok), Junik, Kacanik, Kamenice (Kamenica), Kline (Klina), Kllokot (Klokot), Leposaviq (Leposavic), Lipjan (Lipljan), Malisheve (Malisevo), Mamushe (Mamusa), Mitrovice e Jugut (Juzna Mitrovica) [South Mitrovica], Mitrovice e Veriut (Severna Mitrovica) [North Mitrovica], Novoberde (Novo Brdo), Obiliq (Obilic), Partesh (Partes), Peje (Pec), Podujeve (Podujevo), Prishtine (Pristina), Prizren, Rahovec (Orahovac), Ranillug (Ranilug), Shterpce (Strpce), Shtime (Stimlje), Skenderaj (Srbica), Suhareke (Suva Reka), Viti (Vitina), Vushtrri (Vucitrn), Zubin Potok, Zvecan",
    "parsed": {
     "value": 38,
     "unit": "municipalities"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1974, 1990; latest (post-independence) draft finalized 2 April 2008, signed 7 April 2008, ratified 9 April 2008, entered into force 15 June 2008"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the government, by the president of the republic, or by one fourth of Assembly deputies; passage requires two-thirds majority vote of the Assembly, including two-thirds majority vote of deputies representing non-majority communities, followed by a favorable Constitutional Court assessment"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Kosovo"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -579,40 +579,40 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Vjosa OSMANI-Sadriu (since 4 April 2021)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Acting Prime Minister Albin KURTI (since 15 April 2025)"
    },
    "cabinet": {
     "text": "Cabinet elected by the Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president indirectly elected for a 5-year term (eligible for a second term) by at least two-thirds majority vote of the Assembly; if a candidate does not reach this threshold in the first two ballots, the candidate winning a simple majority vote in the third ballot is elected; prime minister indirectly elected by the Assembly"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3-4 April 2021",
     "parsed": {
      "value": 3,
      "unit": "-4 April 2021"
     }
    },
-   "election results": {
+   "election_results": {
     "text": "2021:  Vjosa OSMANI-Sadriu elected president in third ballot; Assembly vote - Vjosa OSMANI-Sadriu (Guxo!) 71 votes; Albin KURTI (LVV) elected prime minister; Assembly vote - 67 for, 30 against\n\n2017: Ramush HARADINAJ (AAK) elected prime minister; Assembly vote - 61 for, 1 abstention, 0 against (opposition boycott)\n\n2016: Hashim THACI elected president in third ballot; Assembly vote - Hashim THACI (PDK) 71 votes",
     "parsed": {
      "value": 2021
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2026",
     "parsed": {
      "value": 2026
@@ -620,50 +620,50 @@
    },
    "note": "note: Prime Minister Albin KURTI resigned on 15 April 2025; a replacement has not yet been selected"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Assembly (Kuvendi i Kosoves/Skupstina Kosova)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "120 (all directly elected)",
     "parsed": {
      "value": 120
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "2/14/2021",
     "parsed": {
      "value": 2,
      "unit": "/14/2021"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Self-Determination Movement (LVV) (58), Democratic Party of Kosovo (PDK) (19), Democratic League of Kosovo (LDK) (15), Serb List (10), Alliance for the Future of Kosovo (AAK) (8), other (10)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "34%",
     "parsed": {
      "value": 34,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2025",
     "parsed": {
      "value": 2025
@@ -671,23 +671,23 @@
    },
    "note": "note: 20 seats reserved for ethnic minorities -- 10 for Serbs and 10 for other minorities"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the court president and 18 judges and organized into Appeals Panel of the Kosovo Property Agency and Special Chamber); Constitutional Court (consists of the court president, vice president, and 7 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court judges nominated by the Kosovo Judicial Council, a 13-member independent body staffed by judges and lay members, and also responsible for overall administration of Kosovo's judicial system; judges appointed by the president of the Republic of Kosovo; judges appointed until mandatory retirement age; Constitutional Court judges nominated by the Kosovo Assembly and appointed by the president of the republic to serve single, 9-year terms"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Court of Appeals (organized into 4 departments: General, Serious Crime, Commercial Matters, and Administrative Matters); Basic Court (located in 7 municipalities, each with several branches)"
    },
    "note": "note: in 2015, the Kosovo Assembly approved a constitutional amendment that established the Kosovo Relocated Specialist Judicial Institution, also referred to as the Kosovo Specialist Chambers or \"Special Court\"; the court, located at the Hague in the Netherlands, began operating in 2016 and has jurisdiction to try crimes against humanity, war crimes, and other crimes under Kosovo law that occurred in the 1998-2000 period"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Alliance for the Future of Kosovo or AAK\nAshkali Party for Integration or PAI\nCivic Initiative for Freedom, Justice, and Survival\nDemocratic League of Kosovo or LDK\nDemocratic Party of Kosovo or PDK\nNew Democratic Initiative of Kosovo or IRDK\nNew Democratic Party or NDS \nProgressive Movement of Kosovar Roma or LPRK\nRomani Initiative\nSelf-Determination Movement (Lëvizja Vetevendosje or Vetevendosie) or LVV or VV\nSerb List or SL\nSocial Democratic Union or SDU\nTurkish Democratic Party of Kosovo or KDTP\nUnique Gorani Party or JGP\nVakat Coalition or VAKAT"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Ilir DUGOLLI (since 13 January 2022)"
    },
    "chancery": {
@@ -700,27 +700,27 @@
    "telephone": {
     "text": "[1] (202) 450-2130"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 735-0609"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "embassy.usa@rks-gov.net\n\nU.S. Embassies of the Republic of Kosovo (ambasadat.net)"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "New York"
    },
-   "consulate(s)": {
+   "consulate_s": {
     "text": "Des Moines (IA)"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant); Chargé d'Affaires Anu PRATTIPATI (since January 2025)"
    },
    "embassy": {
     "text": "Arberia/Dragodan, Rr.  4 KORRIKU Nr. 25, Pristina"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "9520 Pristina Place, Washington DC  20521-9520",
     "parsed": {
      "value": 9520,
@@ -730,64 +730,64 @@
    "telephone": {
     "text": "[383] 38-59-59-3000"
    },
-   "FAX": {
+   "fax": {
     "text": "[383] 38-604-890"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "PristinaACS@state.gov\n\nhttps://xk.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "FIFA, IBRD, IDA, IFC, IMF, IOC, ITUC (NGOs), MIGA, OIF (observer)"
   },
-  "Independence": {
+  "independence": {
    "text": "17 February 2008 (from Serbia)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 17 February (2008)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: a dark blue field with a gold-colored silhouette of Kosovo in the center, with six five-pointed white stars in a slight arc over it\n\nmeaning: each star represents one of the major ethnic groups of Kosovo: Albanians, Serbs, Turks, Gorani, Roma, and Bosniaks",
    "note": "note: one of two national flags that uses a map as a design element; the flag of Cyprus is the other"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "six five-pointed white stars"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, gold, white"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "uses the national colors of blue, gold, and white, and is featured on the country’s flag; the golden map symbolizes a rich and peaceful Kosovo, with a blue background that represents the country’s aspirations for Euro-Atlantic integration; the six white stars stand for the major ethnic groups in Kosovo: Albanians, Serbs, Bosniaks, Turks, Roma (including Ashkali and Egyptians), and Gorani"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Europe\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "no lyrics/Mendi MENGJIQI"
    },
    "history": {
     "text": "adopted 2008; Kosovo chose not to include lyrics in its anthem to avoid offending the country's minority ethnic groups"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (cultural)",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Medieval Monuments in Kosovo"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "small-but-growing European economy; non-EU member but unilateral euro user; very high unemployment, especially youth; vulnerable reliance on diaspora tourism services, curtailed by COVID-19 disruptions; unclear public loan portfolio health"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$25.019 billion (2024 est.)",
     "parsed": {
      "value": 25019000000,
@@ -795,7 +795,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$23.962 billion (2023 est.)",
     "parsed": {
      "value": 23962000000,
@@ -803,7 +803,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$23.025 billion (2022 est.)",
     "parsed": {
      "value": 23025000000,
@@ -813,8 +813,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "4.4% (2024 est.)",
     "parsed": {
      "value": 4.4,
@@ -822,7 +822,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "4.1% (2023 est.)",
     "parsed": {
      "value": 4.1,
@@ -830,7 +830,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "4.3% (2022 est.)",
     "parsed": {
      "value": 4.3,
@@ -840,8 +840,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$16,400 (2024 est.)",
     "parsed": {
      "value": 16400,
@@ -849,7 +849,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$14,200 (2023 est.)",
     "parsed": {
      "value": 14200,
@@ -857,7 +857,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$13,000 (2022 est.)",
     "parsed": {
      "value": 13000,
@@ -867,7 +867,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$11.149 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -876,8 +876,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "1.6% (2024 est.)",
     "parsed": {
      "value": 1.6,
@@ -885,7 +885,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "4.9% (2023 est.)",
     "parsed": {
      "value": 4.9,
@@ -893,7 +893,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "11.6% (2022 est.)",
     "parsed": {
      "value": 11.6,
@@ -903,7 +903,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "6.9% (2024 est.)",
     "parsed": {
@@ -930,8 +930,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "84.3% (2024 est.)",
     "parsed": {
      "value": 84.3,
@@ -939,7 +939,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "12.3% (2024 est.)",
     "parsed": {
      "value": 12.3,
@@ -947,7 +947,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "33.8% (2024 est.)",
     "parsed": {
      "value": 33.8,
@@ -955,7 +955,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2024 est.)",
     "parsed": {
      "value": 0,
@@ -963,7 +963,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "41.9% (2024 est.)",
     "parsed": {
      "value": 41.9,
@@ -971,7 +971,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-72.3% (2024 est.)",
     "parsed": {
      "value": -72.3,
@@ -981,13 +981,13 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "wheat, corn, berries, potatoes, peppers, fruit; dairy, livestock; fish"
   },
-  "Industries": {
+  "industries": {
    "text": "mineral mining, construction materials, base metals, leather, machinery, appliances, foodstuffs and beverages, textiles"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "4% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -996,7 +996,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "500,300 (2017 est.)",
    "note": "note: includes those estimated to be employed in the gray economy",
    "parsed": {
@@ -1004,7 +1004,7 @@
     "year": 2017
    }
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "17.6% (2015 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1013,8 +1013,8 @@
     "year": 2015
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2021": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
     "text": "49.4 (2021 est.)",
     "parsed": {
      "value": 49.4,
@@ -1023,8 +1023,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "0.4% (2021 est.)",
     "parsed": {
      "value": 0.4,
@@ -1032,7 +1032,7 @@
      "year": 2021
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "32.9% (2021 est.)",
     "parsed": {
      "value": 32.9,
@@ -1042,8 +1042,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "17.5% of GDP (2023 est.)",
     "parsed": {
      "value": 17.5,
@@ -1051,7 +1051,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "17.2% of GDP (2022 est.)",
     "parsed": {
      "value": 17.2,
@@ -1059,7 +1059,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "18% of GDP (2021 est.)",
     "parsed": {
      "value": 18,
@@ -1069,7 +1069,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$1.951 billion (2020 est.)",
     "parsed": {
@@ -1087,8 +1087,8 @@
     }
    }
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "19.4% of GDP (2016 est.)",
     "parsed": {
      "value": 19.4,
@@ -1097,20 +1097,20 @@
     }
    }
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "-$785.09 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$983.283 million (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "-$818.351 million (2021 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$4.156 billion (2023 est.)",
     "parsed": {
      "value": 4155999999.9999995,
@@ -1118,7 +1118,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$3.579 billion (2022 est.)",
     "parsed": {
      "value": 3579000000,
@@ -1126,7 +1126,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$3.138 billion (2021 est.)",
     "parsed": {
      "value": 3138000000,
@@ -1136,15 +1136,15 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "United States 16%, Albania 15%, North Macedonia 12%, Germany 8%, Italy 8% (2021)"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "mattress materials, iron alloys, metal piping, scrap iron, building plastics (2021)",
    "note": "top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$7.362 billion (2023 est.)",
     "parsed": {
      "value": 7362000000,
@@ -1152,7 +1152,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$6.661 billion (2022 est.)",
     "parsed": {
      "value": 6661000000,
@@ -1160,7 +1160,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$6.128 billion (2021 est.)",
     "parsed": {
      "value": 6128000000,
@@ -1170,14 +1170,14 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Germany 13%, Turkey 13%, China 10%, Serbia 7%, Italy 6% (2021)"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, cars, iron rods, electricity, cigars, packaged medicines (2021)"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$1.31 billion (2024 est.)",
     "parsed": {
      "value": 1310000000,
@@ -1185,7 +1185,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$1.245 billion (2023 est.)",
     "parsed": {
      "value": 1245000000,
@@ -1193,7 +1193,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$1.248 billion (2022 est.)",
     "parsed": {
      "value": 1248000000,
@@ -1203,8 +1203,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$785.739 million (2023 est.)",
     "parsed": {
      "value": 785739000,
@@ -1214,39 +1214,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "euros (EUR) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.924 (2024 est.)",
     "parsed": {
      "value": 0.924,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.925 (2023 est.)",
     "parsed": {
      "value": 0.925,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.951 (2022 est.)",
     "parsed": {
      "value": 0.951,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.845 (2021 est.)",
     "parsed": {
      "value": 0.845,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.877 (2020 est.)",
     "parsed": {
      "value": 0.877,
@@ -1256,9 +1256,9 @@
    "note": "note: Kosovo, which is neither an EU member state nor a party to a formal EU monetary agreement, uses the euro as its de facto currency"
   }
  },
- "Energy": {
-  "Electricity": {
-   "installed generating capacity": {
+ "energy": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "1.555 million kW (2023 est.)",
     "parsed": {
      "value": 1555000,
@@ -1290,7 +1290,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "789.167 million kWh (2023 est.)",
     "parsed": {
      "value": 789167000,
@@ -1299,8 +1299,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "87.3% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 87.3,
@@ -1333,7 +1333,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "6.924 million metric tons (2023 est.)",
     "parsed": {
@@ -1366,7 +1366,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "1.564 billion metric tons (2023 est.)",
     "parsed": {
      "value": 1564000000,
@@ -1375,8 +1375,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "16,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 16000,
@@ -1385,8 +1385,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "52.085 million Btu/person (2023 est.)",
     "parsed": {
      "value": 52085000,
@@ -1396,16 +1396,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "383,763 (2022 est.)",
     "parsed": {
      "value": 383763,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "7 (2022 est.)",
     "parsed": {
      "value": 7,
@@ -1413,15 +1413,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "593,000 (2022 est.)",
     "parsed": {
      "value": 593000,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "35 (2022 est.)",
     "parsed": {
      "value": 35,
@@ -1429,12 +1429,12 @@
     }
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".xk",
    "note": "note: assigned as a temporary code under UN Security Council resolution 1244/99"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "89% (2018 est.)",
     "parsed": {
      "value": 89,
@@ -1444,25 +1444,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "Z6"
   },
-  "Airports": {
+  "airports": {
    "text": "2 (2025)",
    "parsed": {
     "value": 2,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "11 (2025)",
    "parsed": {
     "value": 11,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "437 km (2020)",
     "parsed": {
@@ -1473,13 +1473,13 @@
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Kosovo Security Force (KSF; Forca e Sigurisë së Kosovës or FSK): Land Force, National Guard (2025)",
    "note": "note: the Kosovo Police are under the Ministry of Internal Affairs"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "1.5% of GDP (2024 est.)",
     "parsed": {
      "value": 1.5,
@@ -1487,7 +1487,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.3% of GDP (2023 est.)",
     "parsed": {
      "value": 1.3,
@@ -1495,7 +1495,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.1% of GDP (2022 est.)",
     "parsed": {
      "value": 1.1,
@@ -1503,7 +1503,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.1% of GDP (2021 est.)",
     "parsed": {
      "value": 1.1,
@@ -1511,7 +1511,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1% of GDP (2020 est.)",
     "parsed": {
      "value": 1,
@@ -1520,28 +1520,28 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 3,300 Kosovo Security Forces, including about 800 reserves (2024)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the KSF is equipped with small arms and light vehicles and has relied on limited amounts of donated equipment from several countries, particularly Türkiye and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "any citizen of Kosovo over the age of 18 is eligible to serve in the Kosovo Security Force; upper age for enlisting is 30 for officers, 25 for other ranks, although these may be waived for recruits with key skills considered essential for the KSF\n (2025)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Kosovo Security Force (KSF) was established in 2009 as a small (1,500 personnel), lightly armed disaster response force; the NATO-led Kosovo Force (KFOR) was charged with assisting in the development of the KSF and bringing it up to standards designated by NATO; the KSF was certified as fully operational by the North Atlantic Council in 2013, indicating the then 2,200-strong KSF was entirely capable of performing the tasks assigned under its mandate, which included non-military security functions that were not appropriate for the police, plus missions such as search and rescue, explosive ordnance disposal, control and clearance of hazardous materials, firefighting, and other humanitarian assistance tasks\n\nin 2019, Kosovo approved legislation that began a process to transition the KSF by 2028 into a professional military (the Kosovo Armed Forces) led by a General Staff and comprised of a Land Force, a National Guard, a Logistics Command, and a Doctrine and Training Command; it would have a strength of up to 5,000 with about 3,000 reserves; at the same time, the KSF’s mission was expanded to include traditional military functions, such as territorial defense and international peacekeeping; the KSF’s first international mission was the deployment of a small force to Kuwait in 2021 \n\nthe NATO-led KFOR has operated in the country as a peace support force since 1999; in addition to assisting in the development of the KSF, KFOR is responsible for providing a safe and secure environment and ensuring freedom of movement for all citizens; as of 2025, it had approximately 4,700 troops from more than 30 countries (2025)"
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Islamic State of Iraq and ash-Sham (ISIS)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
-   "IDPs": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "idps": {
     "text": "15,582 (2024 est.)",
     "parsed": {
      "value": 15582,

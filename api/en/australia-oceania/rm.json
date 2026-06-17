@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Humans arrived in the Marshall Islands in the first millennium B.C. and gradually created permanent settlements on the various atolls. The early inhabitants were skilled navigators who frequently traveled between atolls using stick charts to map the islands. Society became organized under two paramount chiefs, one each for the Ratak (Sunrise) Chain and the Ralik (Sunset) Chain. Spain formally claimed the islands in 1592. Germany established a supply station on Jaluit Atoll and bought the islands from Spain in 1884, although paramount chiefs continued to rule. \n\nJapan seized the Marshall Islands in 1914 and was granted a League of Nations Mandate to administer the islands in 1920. The US captured the islands in heavy fighting during World War II, and the islands came under US administration as part of the Trust Territory of the Pacific Islands (TTPI) in 1947. Between 1946 and 1958, the US resettled populations from Bikini and Enewetak Atolls and conducted 67 nuclear tests; people from Ailinginae, Rongelap, and Utrik Atolls were also evacuated because of nuclear fallout, and Bikini and Rongelap remain largely uninhabited. In 1979, the Marshall Islands drafted a constitution separate from the rest of the TTPI and declared independence under President Amata KABUA, a paramount chief. In 2000, Kessai NOTE became the first commoner elected president. In 2016, Hilda HEINE was the first woman elected president."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Oceania, consists of 29 atolls and five isolated islands in the North Pacific Ocean, about halfway between Hawaii and Australia; the atolls and islands are situated in two, almost-parallel island chains - the Ratak (Sunrise) group and the Ralik (Sunset) group; the total number of islands and islets is about 1,225; 22 of the atolls and four of the islands are uninhabited"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "9 00 N, 168 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Oceania"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "181 sq km",
     "parsed": {
      "value": 181,
@@ -38,10 +38,10 @@
    },
    "note": "note: the archipelago includes 11,673 sq km (4,507 sq mi) of lagoon and encompasses the atolls of Bikini, Enewetak, Kwajalein, Majuro, Rongelap, and Utirik"
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -50,29 +50,29 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "370.4 km",
    "parsed": {
     "value": 370.4,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -80,20 +80,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot and humid; wet season May to November; islands border typhoon belt"
   },
-  "Terrain": {
+  "terrain": {
    "text": "low coral limestone and sand islands"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "East-central Airik Island, Maloelap Atoll 14 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Pacific Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "2 m",
     "parsed": {
      "value": 2,
@@ -101,11 +101,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "coconut products, marine products, deep seabed minerals"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "38.9% (2023 est.)",
     "parsed": {
      "value": 38.9,
@@ -113,13 +113,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 2.8% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 36.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2022 est.)"
    },
    "forest": {
@@ -139,7 +139,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0 sq km (2022)",
    "parsed": {
     "value": 0,
@@ -147,18 +147,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most people live in urban clusters on many of the country's islands; more than two thirds of the population lives on the atolls of Majuro and Ebeye"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "infrequent typhoons"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "Kwajalein atoll surrounds the world's largest lagoon; the island city of Ebeye is the second largest settlement in the Marshall Islands, after the capital of Majuro, and one of the most densely populated locations in the Pacific"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "82,011 (2024 est.)",
     "parsed": {
@@ -179,7 +179,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Marshallese (singular and plural)"
    },
@@ -187,37 +187,37 @@
     "text": "Marshallese"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Marshallese 95.6%, Filipino 1.1%, other 3.3% (2021 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Marshallese (official) 98.2%, other languages 1.8% (1999)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Bok eo an Lalin kin Melele ko Rejimwe ej jikin ebōk melele ko raurōk. (Marshallese)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note: English (official), widely spoken as a second language"
   },
-  "Religions": {
+  "religions": {
    "text": "Protestant 79.3% (United Church of Christ 47.9%, Assembly of God 14.1%, Full Gospel 5%, Bukot Nan Jesus 3%, Salvation Army 2.3%, Reformed Congressional Church 2.2%, Seventh Day Adventist 1.7%, New Beginning Church 1.4%, other Protestant 1.6%), Roman Catholic 9.3%, Church of Jesus Christ 5.7%, Jehovah's Witness 1.3%, other 3.3%, none 1.1% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "30% (male 12,538/female 12,072)",
     "parsed": {
      "value": 30,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "64.3% (male 26,750/female 25,944)",
     "parsed": {
      "value": 64.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "5.7% (2024 est.) (male 2,293/female 2,414)",
     "parsed": {
      "value": 5.7,
@@ -226,29 +226,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "55.6 (2024 est.)",
     "parsed": {
      "value": 55.6,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "46.7 (2024 est.)",
     "parsed": {
      "value": 46.7,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "8.9 (2024 est.)",
     "parsed": {
      "value": 8.9,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "11.2 (2024 est.)",
     "parsed": {
      "value": 11.2,
@@ -256,7 +256,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "25.9 years (2025 est.)",
     "parsed": {
@@ -280,7 +280,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.22% (2025 est.)",
    "parsed": {
     "value": 1.22,
@@ -288,7 +288,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "20.81 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 20.81,
@@ -296,7 +296,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "4.37 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.37,
@@ -304,7 +304,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-4.2 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -4.2,
@@ -312,11 +312,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most people live in urban clusters on many of the country's islands; more than two thirds of the population lives on the atolls of Majuro and Ebeye"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "78.9% of total population (2023)",
     "parsed": {
      "value": 78.9,
@@ -324,7 +324,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.61% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.61,
@@ -332,7 +332,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "31,000 MAJURO (capital) (2018)",
    "parsed": {
     "value": 31000,
@@ -340,36 +340,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.95 male(s)/female",
     "parsed": {
      "value": 0.95,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.03 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.03,
@@ -378,7 +378,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "155 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 155,
@@ -386,7 +386,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "20.1 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -410,8 +410,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "75.2 years (2024 est.)",
     "parsed": {
      "value": 75.2,
@@ -434,7 +434,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.62 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.62,
@@ -442,35 +442,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.28 (2025 est.)",
    "parsed": {
     "value": 1.28,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 84.5% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 87.2% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 85.1% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 15.5% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 12.8% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 14.9% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "12.5% of GDP (2021)",
     "parsed": {
      "value": 12.5,
@@ -478,7 +478,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "6.7% of national budget (2022 est.)",
     "parsed": {
      "value": 6.7,
@@ -487,7 +487,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.47 physicians/1,000 population (2012)",
    "parsed": {
     "value": 0.47,
@@ -495,27 +495,27 @@
     "year": 2012
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 92.8% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 70.4% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 88% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 7.2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 29.6% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 12% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "52.9% (2016)",
    "parsed": {
     "value": 52.9,
@@ -523,7 +523,7 @@
     "year": 2016
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "30.9% (2025 est.)",
     "parsed": {
@@ -549,7 +549,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "11.9% (2017 est.)",
    "parsed": {
     "value": 11.9,
@@ -557,7 +557,7 @@
     "year": 2017
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "68.3% (2022 est.)",
    "parsed": {
     "value": 68.3,
@@ -565,8 +565,8 @@
     "year": 2022
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "7.7% of GDP (2022 est.)",
     "parsed": {
      "value": 7.7,
@@ -574,7 +574,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "11.3% national budget (2022 est.)",
     "parsed": {
      "value": 11.3,
@@ -583,8 +583,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "95.8% (2021 est.)",
     "parsed": {
      "value": 95.8,
@@ -609,7 +609,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "14 years (2022 est.)",
     "parsed": {
@@ -636,23 +636,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "inadequate potable water; pollution of Majuro lagoon from household waste and discharges from fishing vessels; sea-level rise"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Protocol, Ozone Layer Protection, Ship Pollution, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; hot and humid; wet season May to November; islands border typhoon belt"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "38.9% (2023 est.)",
     "parsed": {
      "value": 38.9,
@@ -660,13 +660,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 2.8% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 36.1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2022 est.)"
    },
    "forest": {
@@ -686,8 +686,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "78.9% of total population (2023)",
     "parsed": {
      "value": 78.9,
@@ -695,7 +695,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.61% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.61,
@@ -703,7 +703,7 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
+  "carbon_dioxide_emissions": {
    "text": "293,700 metric tonnes of CO2 (2017 est.)",
    "parsed": {
     "value": 293700,
@@ -711,7 +711,7 @@
     "year": 2017
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "7.2 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 7.2,
@@ -719,8 +719,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "8,600 tons (2024 est.)",
     "parsed": {
      "value": 8600,
@@ -728,7 +728,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "39.7% (2022 est.)",
     "parsed": {
      "value": 39.7,
@@ -738,18 +738,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of the Marshall Islands"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Marshall Islands"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republic of the Marshall Islands"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Marshall Islands"
    },
    "former": {
@@ -762,17 +762,17 @@
     "text": "named after British Captain John MARSHALL, who charted many of the islands in 1788"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "mixed presidential-parliamentary system in free association with the US"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Majuro"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "7 06 N, 171 23 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+12 (17 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
@@ -780,38 +780,38 @@
    },
    "note": "note: the capital is an atoll of 64 islands; governmental buildings are housed on three fused islands on the eastern side of the atoll: Djarrit, Uliga, and Delap"
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "24 municipalities; Ailinglaplap, Ailuk, Arno, Aur, Bikini & Kili, Ebon, Enewetak & Ujelang, Jabat, Jaluit, Kwajalein, Lae, Lib, Likiep, Majuro, Maloelap, Mejit, Mili, Namorik, Namu, Rongelap, Ujae, Utrik, Wotho, Wotje",
    "parsed": {
     "value": 24,
     "unit": "municipalities"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of US and English common law, customary law, and local statutes"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "effective 1 May 1979"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the National Parliament or by a constitutional convention; passage by Parliament requires at least two-thirds majority vote of the total membership in each of two readings and approval by a majority of votes in a referendum; amendments submitted by a constitutional convention require approval of at least two thirds of votes in a referendum"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of the Marshall Islands"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -819,37 +819,37 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Hilda C. HEINE (since 3 January 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Hilda C. HEINE (since 3 January 2023)"
    },
    "cabinet": {
     "text": "Cabinet nominated by the president from among members of the Nitijela, appointed by Nitijela speaker"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president indirectly elected by the Nitijela from among its members for a 4-year term (no term limits)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "2 January 2023"
    },
-   "election results": {
+   "election_results": {
     "text": "2023: Hilda C. HEINE elected president; National Parliament vote - Hilda C. HEINE (independent) 17, David KABUA (independent) 16\n\n2020: David KABUA elected president; National Parliament vote - David KABUA (independent) 20, Hilda C. HEINE (independent) 12",
     "parsed": {
      "value": 2023,
      "unit": ": Hilda C. HEINE elected president"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2027",
     "parsed": {
      "value": 2027
@@ -857,67 +857,67 @@
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Nitijela)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "33 (all directly elected)",
     "parsed": {
      "value": 33
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/20/2023",
     "parsed": {
      "value": 11,
      "unit": "/20/2023"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "12.1%",
     "parsed": {
      "value": 12.1,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2027"
    },
    "note": "note: the Council of Iroij is a 12-member consultative group of tribal leaders that advises the Presidential Cabinet and reviews legislation affecting customary law or any traditional practice"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the chief justice and 2 associate justices)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judges appointed by the Cabinet on the recommendation of the Judicial Service Commission (consists of the chief justice of the High Court, the attorney general and a private citizen selected by the Cabinet) and upon approval of the Nitijela; the current chief justice, appointed in 2013, serves for 10 years; Marshallese citizens appointed as justices serve until retirement at age 72"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "High Court; District Courts; Traditional Rights Court; Community Courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "traditionally there have been no formally organized political parties; what has existed more closely resembles factions or interest groups because they do not have party headquarters, formal platforms, or party structures"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Charles Rudolph PAUL (since 27 February 2024)"
    },
    "chancery": {
@@ -930,24 +930,24 @@
    "telephone": {
     "text": "[1] (202) 234-5414"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 232-3236"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info@rmiembassyus.org"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Honolulu, Springdale (AR)"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Laura M. STONE (since 12 July 2024)"
    },
    "embassy": {
     "text": "Mejen Weto, Ocean Side, Majuro"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "4380 Majuro Place, Washington DC  20521-4380",
     "parsed": {
      "value": 4380,
@@ -957,60 +957,60 @@
    "telephone": {
     "text": "[692] 247-4011"
    },
-   "FAX": {
+   "fax": {
     "text": "[692] 247-4012"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "MAJConsular@state.gov\n\nhttps://mh.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, ADB, AOSIS, FAO, G-77, IAEA, IBRD, ICAO, ICCt, IDA, IFAD, IFC, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, ITU, OPCW, PIF, Sparteca, SPC, UN, UNCTAD, UNESCO, UNHRC, WHO"
   },
-  "Independence": {
+  "independence": {
    "text": "21 October 1986 (from the US-administered UN trusteeship)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Constitution Day, 1 May (1979)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: blue with an orange stripe and a white stripe radiating from the lower-left corner to the upper-right corner; a white star with four large rays and 20 small rays appears on the left side above the two stripes\n\nmeaning: blue stands for the Pacific Ocean, orange for the Ralik Chain (or sunset and courage), and white for the Ratak Chain (or sunrise and peace); the star symbolizes the Christian cross, with a small ray for each electoral district and a larger ray for the principal cultural centers of Majuro, Jaluit, Wotje, and Ebeye; the diagonal stripes can also be interpreted as representing the equator, with the star showing the archipelago's position"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "a 24-rayed star"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, white, orange"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Forever Marshall Islands\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Amata KABUA"
    },
    "history": {
     "text": "adopted 1981; words and music written by the first president of the Marshall Islands"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (cultural)",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Bikini Atoll Nuclear Test Site"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper middle-income Pacific island economy; US aid reliance; large public sector; coconut oil production as diesel fuel substitute; growing offshore banking locale; fishing rights seller; import-dependent"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$270.809 million (2024 est.)",
     "parsed": {
      "value": 270809000,
@@ -1018,7 +1018,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$263.507 million (2023 est.)",
     "parsed": {
      "value": 263507000,
@@ -1026,7 +1026,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$274.3 million (2022 est.)",
     "parsed": {
      "value": 274300000,
@@ -1036,8 +1036,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "2.8% (2024 est.)",
     "parsed": {
      "value": 2.8,
@@ -1045,7 +1045,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "-3.9% (2023 est.)",
     "parsed": {
      "value": -3.9,
@@ -1053,7 +1053,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "-1.1% (2022 est.)",
     "parsed": {
      "value": -1.1,
@@ -1063,8 +1063,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$7,200 (2024 est.)",
     "parsed": {
      "value": 7200,
@@ -1072,7 +1072,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$6,800 (2023 est.)",
     "parsed": {
      "value": 6800,
@@ -1080,7 +1080,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$6,800 (2022 est.)",
     "parsed": {
      "value": 6800,
@@ -1090,7 +1090,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$280.358 million (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1099,8 +1099,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "6.2% (2022 est.)",
     "parsed": {
      "value": 6.2,
@@ -1108,7 +1108,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "2.6% (2021 est.)",
     "parsed": {
      "value": 2.6,
@@ -1116,7 +1116,7 @@
      "year": 2021
     }
    },
-   "Inflation rate (consumer prices) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "-0.7% (2020 est.)",
     "parsed": {
      "value": -0.7,
@@ -1126,7 +1126,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "19.5% (2023 est.)",
     "parsed": {
@@ -1153,8 +1153,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "70.7% (2023 est.)",
     "parsed": {
      "value": 70.7,
@@ -1162,7 +1162,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "53.5% (2023 est.)",
     "parsed": {
      "value": 53.5,
@@ -1170,7 +1170,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "20.2% (2023 est.)",
     "parsed": {
      "value": 20.2,
@@ -1178,7 +1178,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "-0.5% (2023 est.)",
     "parsed": {
      "value": -0.5,
@@ -1186,7 +1186,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "38.9% (2023 est.)",
     "parsed": {
      "value": 38.9,
@@ -1194,7 +1194,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-71.2% (2023 est.)",
     "parsed": {
      "value": -71.2,
@@ -1204,14 +1204,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "coconuts (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "copra, tuna processing, tourism, craft items (from seashells, wood, and pearls)"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-2.8% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1220,7 +1220,7 @@
     "year": 2023
    }
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "7.2% (2019 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1229,8 +1229,8 @@
     "year": 2019
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2019": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2019": {
     "text": "35.5 (2019 est.)",
     "parsed": {
      "value": 35.5,
@@ -1239,8 +1239,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.8% (2019 est.)",
     "parsed": {
      "value": 2.8,
@@ -1248,7 +1248,7 @@
      "year": 2019
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "27.5% (2019 est.)",
     "parsed": {
      "value": 27.5,
@@ -1258,8 +1258,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "13.3% of GDP (2023 est.)",
     "parsed": {
      "value": 13.3,
@@ -1267,7 +1267,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "13.6% of GDP (2022 est.)",
     "parsed": {
      "value": 13.6,
@@ -1275,7 +1275,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "13.3% of GDP (2021 est.)",
     "parsed": {
      "value": 13.3,
@@ -1285,7 +1285,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$171.267 million (2020 est.)",
     "parsed": {
@@ -1304,8 +1304,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2019": {
+  "public_debt": {
+   "public_debt_2019": {
     "text": "41.6% of GDP (2019 est.)",
     "parsed": {
      "value": 41.6,
@@ -1315,7 +1315,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "17.2% (of GDP) (2020 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1324,8 +1324,8 @@
     "year": 2020
    }
   },
-  "Current account balance": {
-   "Current account balance 2021": {
+  "current_account_balance": {
+   "current_account_balance_2021": {
     "text": "$76.263 million (2021 est.)",
     "parsed": {
      "value": 76263000,
@@ -1333,7 +1333,7 @@
      "year": 2021
     }
    },
-   "Current account balance 2020": {
+   "current_account_balance_2020": {
     "text": "$90.281 million (2020 est.)",
     "parsed": {
      "value": 90281000,
@@ -1341,7 +1341,7 @@
      "year": 2020
     }
    },
-   "Current account balance 2019": {
+   "current_account_balance_2019": {
     "text": "$86.133 million (2019 est.)",
     "parsed": {
      "value": 86133000,
@@ -1351,8 +1351,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2021": {
+  "exports": {
+   "exports_2021": {
     "text": "$130.016 million (2021 est.)",
     "parsed": {
      "value": 130015999.99999999,
@@ -1360,7 +1360,7 @@
      "year": 2021
     }
    },
-   "Exports 2020": {
+   "exports_2020": {
     "text": "$88.042 million (2020 est.)",
     "parsed": {
      "value": 88042000,
@@ -1368,7 +1368,7 @@
      "year": 2020
     }
    },
-   "Exports 2019": {
+   "exports_2019": {
     "text": "$91.394 million (2019 est.)",
     "parsed": {
      "value": 91394000,
@@ -1378,16 +1378,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "UK 16%, Germany 13%, Denmark 10%, Ghana 9%, Cyprus 9% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "ships, refined petroleum, fish, natural gas, stone processing machines (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2021": {
+  "imports": {
+   "imports_2021": {
     "text": "$206.025 million (2021 est.)",
     "parsed": {
      "value": 206025000,
@@ -1395,7 +1395,7 @@
      "year": 2021
     }
    },
-   "Imports 2020": {
+   "imports_2020": {
     "text": "$132.845 million (2020 est.)",
     "parsed": {
      "value": 132845000,
@@ -1403,7 +1403,7 @@
      "year": 2020
     }
    },
-   "Imports 2019": {
+   "imports_2019": {
     "text": "$129.682 million (2019 est.)",
     "parsed": {
      "value": 129681999.99999999,
@@ -1413,21 +1413,21 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 47%, Japan 15%, Germany 5%, Brazil 4%, Cyprus 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "ships, refined petroleum, additive manufacturing machines, iron structures, crude petroleum (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
+  "exchange_rates": {
    "text": "the US dollar is used"
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1435,14 +1435,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "96.1%",
     "parsed": {
      "value": 96.1,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
@@ -1451,16 +1451,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "2,000 (2014 est.)",
     "parsed": {
      "value": 2000,
      "year": 2014
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "5 (2022 est.)",
     "parsed": {
      "value": 5,
@@ -1468,15 +1468,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "16,000 (2021 est.)",
     "parsed": {
      "value": 16000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "38 (2021 est.)",
     "parsed": {
      "value": 38,
@@ -1484,14 +1484,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "no TV broadcast station; a cable network is available on Majuro with programming via videotape replay and satellite relays; 4 radio broadcast stations; US Armed Forces Radio and Television Service (AFRTS) provides satellite radio and TV service to Kwajalein Atoll (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".mh"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "66% (2023 est.)",
     "parsed": {
      "value": 66,
@@ -1500,7 +1500,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "1,000 (2022 est.)",
     "parsed": {
@@ -1508,7 +1508,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "2 (2022 est.)",
     "parsed": {
      "value": 2,
@@ -1517,18 +1517,18 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "V7"
   },
-  "Airports": {
+  "airports": {
    "text": "33 (2025)",
    "parsed": {
     "value": 33,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "4,180 (2023)",
     "parsed": {
@@ -1536,12 +1536,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 1,939, container ship 277, general cargo 66, oil tanker 1039, other 859"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "3 (2024)",
     "parsed": {
      "value": 3,
@@ -1566,34 +1566,34 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "3",
     "parsed": {
      "value": 3
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Enitwetak Island, Kwajalein, Majuro Atoll"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Marshall Islands Police Department (includes a Sea Patrol Division)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "defense is the responsibility of the US; in 1982, the Marshall Islands signed a Compact of Free Association (COFA) with the US, which granted the Marshall Islands financial assistance and access to many US domestic programs in exchange for exclusive US military access and defense responsibilities; the COFA entered into force in 1986; the Marshall Islands hosts a US Army missile test site \n\nthe Marshall Islands has a \"shiprider\" agreement with the US, which allows local maritime law enforcement officers to embark on US Coast Guard (USCG) and US Navy (USN) vessels, including to board and search vessels suspected of violating laws or regulations within its designated exclusive economic zone (EEZ) or on the high seas; \"shiprider\" agreements also enable USCG personnel and USN vessels with embarked USCG law enforcement personnel to work with host nations to protect critical regional resources (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
-   "IDPs": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "idps": {
     "text": "35 (2024 est.)",
     "parsed": {
      "value": 35,

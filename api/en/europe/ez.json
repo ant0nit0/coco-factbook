@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "At the close of World War I, the Czechs and Slovaks of the former Austro-Hungarian Empire merged to form Czechoslovakia, a parliamentarian democracy. During the interwar years, having rejected a federal system, the new country's predominantly Czech leaders were frequently preoccupied with meeting the increasingly strident demands of other ethnic minorities within the republic, most notably the Slovaks, the Sudeten Germans, and the Ruthenians (Ukrainians). On the eve of World War II, Nazi Germany occupied the territory that today comprises Czechia, and Slovakia became an independent state allied with Germany. After the war, a reunited but truncated Czechoslovakia (less Ruthenia) fell within the Soviet sphere of influence when the pro-Soviet Communist party staged a coup in February 1948. In 1968, an invasion by fellow Warsaw Pact troops ended the efforts of the country's leaders to liberalize communist rule and create \"socialism with a human face,\" ushering in a period of repression known as \"normalization.\" The peaceful \"Velvet Revolution\" swept the Communist Party from power at the end of 1989 and inaugurated a return to democratic rule and a market economy. On 1 January 1993, the country underwent a nonviolent \"velvet divorce\" into its two national components, the Czech Republic and Slovakia. The Czech Republic joined NATO in 1999 and the European Union in 2004. The country formally added the short-form name Czechia in 2016, while also continuing to use the full form name, the Czech Republic."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Central Europe, between Germany, Poland, Slovakia, and Austria"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "49 45 N, 15 30 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "78,867 sq km",
     "parsed": {
      "value": 78867,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about two-thirds the size of Pennsylvania; slightly smaller than South Carolina"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "2,046 km",
     "parsed": {
@@ -48,34 +48,34 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Austria 402 km; Germany 704 km; Poland 699 km; Slovakia 241 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; cool summers; cold, cloudy, humid winters"
   },
-  "Terrain": {
+  "terrain": {
    "text": "Bohemia in the west consists of rolling plains, hills, and plateaus surrounded by low mountains; Moravia in the east consists of very hilly country"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Snezka 1,602 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Labe (Elbe) River 115 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "433 m",
     "parsed": {
      "value": 433,
@@ -83,11 +83,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "hard coal, soft coal, kaolin, clay, graphite, timber, arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "45.8% (2023 est.)",
     "parsed": {
      "value": 45.8,
@@ -95,13 +95,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 32.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.5% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 12.5% (2023 est.)"
    },
    "forest": {
@@ -121,7 +121,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "220 sq km (2022)",
    "parsed": {
     "value": 220,
@@ -129,26 +129,26 @@
     "year": 2022
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Labe (Elbe) river source (shared with Germany [m]) - 1,252 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "(Black Sea) Danube (795,656 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a fairly even distribution throughout most of the country, but the northern and eastern regions tend to have larger urban concentrations"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "flooding"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "note 1: landlocked; strategically located on some of oldest and most significant land routes in Europe; Moravian Gate is a traditional military corridor between the North European Plain and the Danube in central Europe\n\nnote 2: the Hranice Abyss in Czechia is the world's deepest surveyed freshwater cave at 519 m (1,703 ft); its survey is not complete, and it may be up to 800-1,200 m (2,625-3,937 ft) deep"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "10,838,703 (2025 est.)",
     "parsed": {
@@ -169,7 +169,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Czech(s)"
    },
@@ -177,38 +177,38 @@
     "text": "Czech"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Czech 57.3%, Moravian 3.4%, other 7.7%, unspecified 31.6% (2021 est.)",
    "note": "note: includes only persons with one ethnicity"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Czech (official) 88.4%, Slovak 1.5%, other 2.6%, unspecified 7.2% (2021 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "World Factbook, nepostradatelný zdroj základních informací. (Czech)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note: includes only persons with one mother tongue"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 7%, other believers belonging to a church or religious society 6% (includes Evangelical United Brethren Church and Czechoslovak Hussite Church), believers unaffiliated with a religious society 9.1%, none 47.8%, unspecified 30.1% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "15.7% (male 871,303/female 826,896)",
     "parsed": {
      "value": 15.7,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "63.8% (male 3,542,298/female 3,373,127)",
     "parsed": {
      "value": 63.8,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "20.5% (2024 est.) (male 922,136/female 1,302,130)",
     "parsed": {
      "value": 20.5,
@@ -217,29 +217,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "56.5 (2025 est.)",
     "parsed": {
      "value": 56.5,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "24.3 (2025 est.)",
     "parsed": {
      "value": 24.3,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "32.2 (2025 est.)",
     "parsed": {
      "value": 32.2,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "3.1 (2025 est.)",
     "parsed": {
      "value": 3.1,
@@ -247,7 +247,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "44.4 years (2025 est.)",
     "parsed": {
@@ -271,7 +271,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "-0.02% (2025 est.)",
    "parsed": {
     "value": -0.02,
@@ -279,7 +279,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "9.56 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 9.56,
@@ -287,7 +287,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "11.82 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 11.82,
@@ -295,7 +295,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "2.02 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 2.02,
@@ -303,11 +303,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "a fairly even distribution throughout most of the country, but the northern and eastern regions tend to have larger urban concentrations"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "74.6% of total population (2023)",
     "parsed": {
      "value": 74.6,
@@ -315,7 +315,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.2% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.2,
@@ -323,7 +323,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "1.323 million PRAGUE (capital) (2023)",
    "parsed": {
     "value": 1323000,
@@ -331,36 +331,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.71 male(s)/female",
     "parsed": {
      "value": 0.71,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.97 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.97,
@@ -369,7 +369,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "28.5 years (2020 est.)",
    "parsed": {
     "value": 28.5,
@@ -377,7 +377,7 @@
     "year": 2020
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "3 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 3,
@@ -385,7 +385,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "2.5 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -409,8 +409,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "78.6 years (2024 est.)",
     "parsed": {
      "value": 78.6,
@@ -433,7 +433,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.73 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.73,
@@ -441,35 +441,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.84 (2025 est.)",
    "parsed": {
     "value": 0.84,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99.9% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.8% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.1% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.1% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "9.5% of GDP (2021)",
     "parsed": {
      "value": 9.5,
@@ -477,7 +477,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "16.7% of national budget (2022 est.)",
     "parsed": {
      "value": 16.7,
@@ -486,7 +486,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "4.35 physicians/1,000 population (2022)",
    "parsed": {
     "value": 4.35,
@@ -494,7 +494,7 @@
     "year": 2022
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "6.6 beds/1,000 population (2020 est.)",
    "parsed": {
     "value": 6.6,
@@ -502,27 +502,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "26% (2016)",
    "parsed": {
     "value": 26,
@@ -530,7 +530,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "12.73 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -563,7 +563,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -572,7 +572,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "26.8% (2025 est.)",
     "parsed": {
@@ -598,7 +598,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "53.7% (2021 est.)",
    "parsed": {
     "value": 53.7,
@@ -606,8 +606,8 @@
     "year": 2021
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.3% of GDP (2022 est.)",
     "parsed": {
      "value": 4.3,
@@ -615,7 +615,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "10% national budget (2022 est.)",
     "parsed": {
      "value": 10,
@@ -624,7 +624,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "17 years (2022 est.)",
     "parsed": {
@@ -651,23 +651,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air and water pollution (including acid rain) in areas of northwest Bohemia and in northern Moravia around Ostrava; pollution from industry, mining, and agriculture"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Air Pollution, Air Pollution-Heavy Metals, Air Pollution-Multi-effect Protocol, Air Pollution-Nitrogen Oxides, Air Pollution-Persistent Organic Pollutants, Air Pollution-Sulphur 85, Air Pollution-Sulphur 94, Air Pollution-Volatile Organic Compounds, Antarctic-Environmental Protection, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; cool summers; cold, cloudy, humid winters"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "45.8% (2023 est.)",
     "parsed": {
      "value": 45.8,
@@ -675,13 +675,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 32.7% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0.5% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 12.5% (2023 est.)"
    },
    "forest": {
@@ -701,8 +701,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "74.6% of total population (2023)",
     "parsed": {
      "value": 74.6,
@@ -710,7 +710,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.2% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.2,
@@ -718,8 +718,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "79.901 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 79901000,
@@ -727,7 +727,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "41.667 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 41667000,
@@ -735,7 +735,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "25.707 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 25707000,
@@ -743,7 +743,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "12.527 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 12527000,
@@ -752,7 +752,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "15 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 15,
@@ -760,8 +760,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "5.335 million tons (2024 est.)",
     "parsed": {
      "value": 5335000,
@@ -769,7 +769,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "37.3% (2022 est.)",
     "parsed": {
      "value": 37.3,
@@ -778,7 +778,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "626 million cubic meters (2022)",
     "parsed": {
@@ -804,7 +804,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "13.15 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 13150000000,
@@ -812,88 +812,88 @@
     "year": 2022
    }
   },
-  "Geoparks": {
-   "total global geoparks and regional networks": {
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "global geoparks and regional networks": {
+   "global_geoparks_and_regional_networks": {
     "text": "Bohemian Paradise (2023)"
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Czech Republic"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Czechia"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Ceska republika"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Cesko"
    },
    "etymology": {
     "text": "name derives from the Czechs, a West Slavic tribe who rose to prominence in the late 9th century A.D.; the tribal name is said to come from an ancestral chief"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Prague"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "50 05 N, 14 28 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+1 (6 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
     "text": "the name may derive from the old Slavic word \"praga\" or \"prah,\" meaning \"threshold;\" it could also be related to the same Slavic root word as the modern Czech \"pražiti,\" a term for woodland cleared by burning"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "13 regions (kraje, singular - kraj) and 1 capital city* (hlavni mesto); Jihocesky (South Bohemia), Jihomoravsky (South Moravia), Karlovarsky (Karlovy Vary), Kralovehradecky (Hradec Kralove), Liberecky (Liberec), Moravskoslezsky (Moravia-Silesia), Olomoucky (Olomouc), Pardubicky (Pardubice), Plzensky (Pilsen), Praha (Prague)*, Stredocesky (Central Bohemia), Ustecky (Usti), Vysocina (Highlands), Zlinsky (Zlin)",
    "parsed": {
     "value": 13,
     "unit": "regions"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "new civil code enacted in 2014, replacing civil code of 1964 based on former Austro-Hungarian civil codes and socialist theory"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1960; latest ratified 16 December 1992, effective 1 January 1993"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "passage requires at least three-fifths concurrence of members present in both houses of Parliament"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Czechia"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -901,156 +901,156 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Petr PAVEL (since 9 March 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Andrej BABIS (since 9 December 2025)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president on the recommendation of the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (limited to 2 consecutive terms); prime minister appointed by the president for a 4-year term"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "13-14 January 2023, with a second round on 27-28 January 2023",
     "parsed": {
      "value": 13,
      "unit": "-14 January 2023"
     }
    },
-   "election results": {
+   "election_results": {
     "text": "2023: Petr PAVEL elected in the second round; percent of vote in the first round - Petr PAVEL (independent) 35.4%, Andrej BABIS (ANO) 35%, Danuse NERUDOVA (Mayors and Independents) 13.9%, Pavel FISCHER (independent) 6.8%; percent of vote in the second round - Petr PAVEL 58.3%, Andrej BABIS 41.6%\n\n2018: Milos ZEMAN reelected president in the second round; percent of vote - Milos ZEMAN (SPO) 51.4%, Jiri DRAHOS (independent) 48.6%",
     "parsed": {
      "value": 2023,
      "unit": ": Petr PAVEL elected in the second round"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "by January 2028"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Parlament)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "Chamber of Deputies (Poslanecka Snemovna)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "200 (all directly elected)",
     "parsed": {
      "value": 200
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "10/3/2025 to 10/4/2025",
     "parsed": {
      "value": 10,
      "unit": "/3/2025 to 10/4/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "ANO (80); SPOLU (52); Mayors and independents (STAN) (22); Czech Pirate Party (18); Freedom and Direct Democracy (SPD) (15); Motoristé sobě (AUTO) (13)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "33.5%",
     "parsed": {
      "value": 33.5,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2029"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate (Senat)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "81 (all directly elected)",
     "parsed": {
      "value": 81
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "partial renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "6 years",
     "parsed": {
      "value": 6,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "9/20/2024 to 9/28/2024",
     "parsed": {
      "value": 9,
      "unit": "/20/2024 to 9/28/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Civic Democratic Party (ODS) (8); Christian Democratic Union - Czechoslovak People's Party (KDU - CSL) (7); TOP 09 (3); ANO 2011 (3); Independents (2); Other (4)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "21.3%",
     "parsed": {
      "value": 21.3,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "September 2026"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (organized into Civil Law and Commercial Division, and Criminal Division each with a court chief justice, vice justice, and several judges); Constitutional Court (consists of 15 justices); Supreme Administrative Court (consists of 36 judges, including the court president and vice president, and organized into 6-, 7-, and 9-member chambers)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court judges proposed by the Chamber of Deputies and appointed by the president; judges appointed for life; Constitutional Court judges appointed by the president and confirmed by the Senate; judges appointed for 10-year, renewable terms; Supreme Administrative Court judges selected by the president of the Court; unlimited terms"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "High Court; regional and district courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Action of Dissatisfied Citizens or ANO (Akce nespokojených občanů)\nChristian and Democratic Union - Czechoslovak People's Party or KDU-ČSL\nCivic Democratic Party or ODS\nCommunist Party of Bohemia and Moravia or KSČM\nCzech Pirate Party or Piráti\nForMOST or ProMOST\nFreedom and Direct Democracy or SPD\nIndependents or NEZ\nMayors and Independents or STAN\nMayors for the Liberec Region or SLK\nPřísaha\nSenator 21 or SEN 21\nSocial Democracy SOCDEM\nSvobodni\nTradition Responsibility Prosperity 09 or TOP 09\nTábor 2020 or T2020\nUnited Democrats - Association of Independents or SD-SN"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Miloslav STAŠEK (since 16 September 2022)"
    },
    "chancery": {
@@ -1063,24 +1063,24 @@
    "telephone": {
     "text": "[1] (202) 274-9100"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 966-8540"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "washington@embassy.mzv.cz\n\nhttps://www.mzv.cz/washington/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Chicago, Los Angeles, New York"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Nicholas MERRICK (since 23 October 2025)"
    },
    "embassy": {
     "text": "Trziste 15, 118 01 Praha 1 - Mala Strana"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "5630 Prague Place, Washington DC  20521-5630",
     "parsed": {
      "value": 5630,
@@ -1090,62 +1090,62 @@
    "telephone": {
     "text": "[420] 257-022-000"
    },
-   "FAX": {
+   "fax": {
     "text": "[420] 257-022-809"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ACSPrg@state.gov\n\nhttps://cz.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "Australia Group, BIS, BSEC (observer), CD, CE, CEI, CERN, EAPC, EBRD, ECB, EIB, ESA, EU, FAO, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IEA, IFC, IFRCS, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, MONUSCO, NATO, NEA, NSG, OAS (observer), OECD, OIF (observer), OPCW, OSCE, PCA, Schengen Convention, SELEC, UN, UNCTAD, UNESCO, UNHCR, UNIDO, UNOOSA, UNWTO, UPU, Wassenaar Arrangement, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO, ZC"
   },
-  "Independence": {
+  "independence": {
    "text": "1 January 1993 (Czechoslovakia split into the Czech Republic and Slovakia)",
    "note": "note: although 1 January is the day the Czech Republic came into being, the Czechs commemorate 28 October 1918, the day the former Czechoslovakia declared its independence from the Austro-Hungarian Empire, as their independence day"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Czechoslovak Founding Day, 28 October (1918)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two equal horizontal bands of white (top) and red with a blue isosceles triangle based on the left side",
    "note": "note: combines the white and red of Bohemia with blue from the arms of Moravia; identical to the flag of the former Czechoslovakia"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "silver (or white) double-tailed rampant lion"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "white, red, blue"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Kde domov muj?\" (Where is My Home?)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Josef Kajetan TYL/Frantisek Jan SKROUP"
    },
    "history": {
     "text": "adopted 1993; the anthem was originally written as incidental music for the play \"Fidlovacka\" (1834), but it soon became popular as an unofficial anthem of the Czech nation; its first verse served as the official Czechoslovak anthem beginning in 1918, and the second verse (Slovak) was dropped after Czechoslovakia was dissolved in 1993"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "17 (16 cultural, 1 natural)",
     "parsed": {
      "value": 17
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Historic Prague (c); Historic Telč (c); Historic Český Krumlov (c); Lednice-Valtice Cultural Landscape (c); Historic Kutná Hora (c); Holy Trinity Column, Olomouc (c); Karlovy Vary Spa (c); Zatec and the Landscape of Saaz Hops; Žatec and the Landscape of Saaz Hops (n)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, diversified EU economy; manufacturing-oriented exporter led by automotive industry; moderate growth driven by household consumption and investments, despite negative contribution from net exports; tight labor market with low unemployment; gained energy independence from Russian oil in April 2025"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$521.928 billion (2024 est.)",
     "parsed": {
      "value": 521928000000,
@@ -1153,7 +1153,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$516.145 billion (2023 est.)",
     "parsed": {
      "value": 516145000000,
@@ -1161,7 +1161,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$516.431 billion (2022 est.)",
     "parsed": {
      "value": 516431000000.00006,
@@ -1171,8 +1171,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "1.1% (2024 est.)",
     "parsed": {
      "value": 1.1,
@@ -1180,7 +1180,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "-0.1% (2023 est.)",
     "parsed": {
      "value": -0.1,
@@ -1188,7 +1188,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "2.8% (2022 est.)",
     "parsed": {
      "value": 2.8,
@@ -1198,8 +1198,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$48,000 (2024 est.)",
     "parsed": {
      "value": 48000,
@@ -1207,7 +1207,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$47,500 (2023 est.)",
     "parsed": {
      "value": 47500,
@@ -1215,7 +1215,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$48,400 (2022 est.)",
     "parsed": {
      "value": 48400,
@@ -1225,7 +1225,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$345.037 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1234,8 +1234,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2.4% (2024 est.)",
     "parsed": {
      "value": 2.4,
@@ -1243,7 +1243,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "10.7% (2023 est.)",
     "parsed": {
      "value": 10.7,
@@ -1251,7 +1251,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "15.1% (2022 est.)",
     "parsed": {
      "value": 15.1,
@@ -1261,7 +1261,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "1.5% (2024 est.)",
     "parsed": {
@@ -1288,8 +1288,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "44% (2023 est.)",
     "parsed": {
      "value": 44,
@@ -1297,7 +1297,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "19.7% (2023 est.)",
     "parsed": {
      "value": 19.7,
@@ -1305,7 +1305,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "27.3% (2023 est.)",
     "parsed": {
      "value": 27.3,
@@ -1313,7 +1313,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0.7% (2023 est.)",
     "parsed": {
      "value": 0.7,
@@ -1321,7 +1321,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "69% (2023 est.)",
     "parsed": {
      "value": 69,
@@ -1329,7 +1329,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-64% (2023 est.)",
     "parsed": {
      "value": -64,
@@ -1339,14 +1339,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "wheat, sugar beets, milk, barley, rapeseed, potatoes, maize, triticale, pork, chicken (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "motor vehicles, metallurgy, machinery and equipment, glass, armaments"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-1% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1355,7 +1355,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "5.541 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1363,8 +1363,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "2.6% (2024 est.)",
     "parsed": {
      "value": 2.6,
@@ -1372,7 +1372,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "2.6% (2023 est.)",
     "parsed": {
      "value": 2.6,
@@ -1380,7 +1380,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "2.3% (2022 est.)",
     "parsed": {
      "value": 2.3,
@@ -1390,7 +1390,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "8.4% (2024 est.)",
     "parsed": {
@@ -1417,7 +1417,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "10.2% (2021 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1426,8 +1426,8 @@
     "year": 2021
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2022": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
     "text": "25.9 (2022 est.)",
     "parsed": {
      "value": 25.9,
@@ -1436,8 +1436,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "15.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 15.7,
@@ -1445,7 +1445,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "7.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 7.7,
@@ -1454,8 +1454,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3.8% (2022 est.)",
     "parsed": {
      "value": 3.8,
@@ -1463,7 +1463,7 @@
      "year": 2022
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "21.8% (2022 est.)",
     "parsed": {
      "value": 21.8,
@@ -1473,8 +1473,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "1.2% of GDP (2024 est.)",
     "parsed": {
      "value": 1.2,
@@ -1482,7 +1482,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "1.2% of GDP (2023 est.)",
     "parsed": {
      "value": 1.2,
@@ -1490,7 +1490,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "1.4% of GDP (2022 est.)",
     "parsed": {
      "value": 1.4,
@@ -1500,7 +1500,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$94.01 billion (2022 est.)",
     "parsed": {
@@ -1519,8 +1519,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "36.8% of GDP (2016 est.)",
     "parsed": {
      "value": 36.8,
@@ -1529,7 +1529,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "12.6% (of GDP) (2022 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1538,8 +1538,8 @@
     "year": 2022
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$6.047 billion (2024 est.)",
     "parsed": {
      "value": 6047000000,
@@ -1547,16 +1547,16 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$432.727 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$13.644 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$239.259 billion (2024 est.)",
     "parsed": {
      "value": 239259000000,
@@ -1564,7 +1564,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$236.103 billion (2023 est.)",
     "parsed": {
      "value": 236103000000,
@@ -1572,7 +1572,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$219.419 billion (2022 est.)",
     "parsed": {
      "value": 219419000000,
@@ -1582,16 +1582,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Germany 29%, Slovakia 7%, Poland 6%, France 5%, UK 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "cars, vehicle parts/accessories, broadcasting equipment, computers, plastic products (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$216.741 billion (2024 est.)",
     "parsed": {
      "value": 216741000000,
@@ -1599,7 +1599,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$219.09 billion (2023 est.)",
     "parsed": {
      "value": 219090000000,
@@ -1607,7 +1607,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$216.042 billion (2022 est.)",
     "parsed": {
      "value": 216042000000,
@@ -1617,16 +1617,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Germany 22%, China 17%, Poland 8%, Slovakia 5%, Italy 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "broadcasting equipment, vehicle parts/accessories, cars, plastic products, computers (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$146.281 billion (2024 est.)",
     "parsed": {
      "value": 146281000000,
@@ -1634,7 +1634,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$148.379 billion (2023 est.)",
     "parsed": {
      "value": 148379000000,
@@ -1642,7 +1642,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$139.981 billion (2022 est.)",
     "parsed": {
      "value": 139981000000,
@@ -1652,39 +1652,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "koruny (CZK) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "23.217 (2024 est.)",
     "parsed": {
      "value": 23.217,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "22.198 (2023 est.)",
     "parsed": {
      "value": 22.198,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "23.357 (2022 est.)",
     "parsed": {
      "value": 23.357,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "21.678 (2021 est.)",
     "parsed": {
      "value": 21.678,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "23.21 (2020 est.)",
     "parsed": {
      "value": 23.21,
@@ -1693,9 +1693,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1704,8 +1704,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "21.802 million kW (2023 est.)",
     "parsed": {
      "value": 21802000,
@@ -1737,7 +1737,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "3.012 billion kWh (2023 est.)",
     "parsed": {
      "value": 3012000000,
@@ -1746,8 +1746,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "45.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 45.1,
@@ -1787,7 +1787,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "7% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 7,
@@ -1796,15 +1796,15 @@
     }
    }
   },
-  "Nuclear energy": {
-   "Number of operational nuclear reactors": {
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
     "text": "6 (2025)",
     "parsed": {
      "value": 6,
      "year": 2025
     }
    },
-   "Net capacity of operational nuclear reactors": {
+   "net_capacity_of_operational_nuclear_reactors": {
     "text": "3.96GW (2025 est.)",
     "parsed": {
      "value": 3.96,
@@ -1812,7 +1812,7 @@
      "year": 2025
     }
    },
-   "Percent of total electricity production": {
+   "percent_of_total_electricity_production": {
     "text": "40% (2023 est.)",
     "parsed": {
      "value": 40,
@@ -1821,7 +1821,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "31.946 million metric tons (2023 est.)",
     "parsed": {
@@ -1854,7 +1854,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "3.595 billion metric tons (2023 est.)",
     "parsed": {
      "value": 3595000000,
@@ -1863,8 +1863,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "4,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 4000,
@@ -1872,7 +1872,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "219,000 bbl/day (2024 est.)",
     "parsed": {
      "value": 219000,
@@ -1880,7 +1880,7 @@
      "year": 2024
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "15 million barrels (2021 est.)",
     "parsed": {
      "value": 15000000,
@@ -1889,7 +1889,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "163.333 million cubic meters (2023 est.)",
     "parsed": {
@@ -1914,7 +1914,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "3.964 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 3964000000,
@@ -1923,8 +1923,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "136.306 million Btu/person (2023 est.)",
     "parsed": {
      "value": 136306000,
@@ -1934,16 +1934,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "1.16 million (2024 est.)",
     "parsed": {
      "value": 1160000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "11 (2024 est.)",
     "parsed": {
      "value": 11,
@@ -1951,15 +1951,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "13.6 million (2024 est.)",
     "parsed": {
      "value": 13600000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "127 (2024 est.)",
     "parsed": {
      "value": 127,
@@ -1967,7 +1967,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "22 national TV stations, with 17 privately owned; publicly operated Czech Television has 5 national channels; over 350 TV channels, many through cable, satellite, and IPTV subscription services; 63 radio broadcasters operate over 80 radio stations, including 7 multiregional radio stations or networks; publicly owned broadcaster Czech Radio operates 4 national, 14 regional, and 4 Internet stations; both Czech Radio and Czech Television are partly financed through a license fee (2019)",
    "parsed": {
     "value": 22,
@@ -1975,11 +1975,11 @@
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".cz"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "86% (2023 est.)",
     "parsed": {
      "value": 86,
@@ -1988,7 +1988,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "4.1 million (2023 est.)",
     "parsed": {
@@ -1996,7 +1996,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "38 (2023 est.)",
     "parsed": {
      "value": 38,
@@ -2005,25 +2005,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "OK"
   },
-  "Airports": {
+  "airports": {
    "text": "252 (2025)",
    "parsed": {
     "value": 252,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "107 (2025)",
    "parsed": {
     "value": 107,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "9,548 km (2020) 3,242 km electrified",
     "parsed": {
@@ -2034,12 +2034,12 @@
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Czech Armed Forces: Land Forces, Air Force, Special Forces (2025)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2025": {
+  "military_expenditures": {
+   "military_expenditures_2025": {
     "text": "2% of GDP (2025 est.)",
     "parsed": {
      "value": 2,
@@ -2047,7 +2047,7 @@
      "year": 2025
     }
    },
-   "Military Expenditures 2024": {
+   "military_expenditures_2024": {
     "text": "2.1% of GDP (2024 est.)",
     "parsed": {
      "value": 2.1,
@@ -2055,7 +2055,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.5% of GDP (2023 est.)",
     "parsed": {
      "value": 1.5,
@@ -2063,7 +2063,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.3% of GDP (2022 est.)",
     "parsed": {
      "value": 1.3,
@@ -2071,7 +2071,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.4% of GDP (2021 est.)",
     "parsed": {
      "value": 1.4,
@@ -2080,14 +2080,14 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 28,000 active-duty military personnel (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the Czech military has a mix of domestically produced, Soviet-era, and more recently acquired modern weapons and equipment from such suppliers as France, Germany, Italy, Sweden, and the US; its domestic defense industry produces such items as armored combat vehicles and light attack aircraft (2025)",
    "note": "note 1: in 2019, Czechia announced a modernization plan to acquire more Western equipment that was compliant with NATO standards, including armored vehicles, fighter aircraft, and helicopters\n\nnote 2: during the Cold War, Czechoslovakia was a major producer of armored personnel carriers, military trucks, tanks, and trainer aircraft"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-28 years of age for voluntary military service for men and women; conscription abolished 2004 (2025)",
    "note": "note: as of 2023, women comprised nearly 14% of the military's full-time personnel",
    "parsed": {
@@ -2095,15 +2095,15 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "up to 130 Lithuania (NATO); 130 Slovakia (NATO) (2024)"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Czech military is responsible for national and territorial defense, assisting civil authorities during natural disasters or other emergencies, boosting border security alongside the police, participating in international peacekeeping operations, and supporting its collective security commitments to the EU and NATO, both of which Czechia considers pillars of its national security strategy; Czechia is a member of the Organization for Security and Cooperation in Europe, contributes to UN peacekeeping operations, and actively participates in EU military and security missions under the EU Common Security and Defense Policy; the Czech military has been an active member of NATO since the country joined in 2009 and participates in a variety of NATO’s collective defense missions, including contributing to the Enhanced Forward Presence in Eastern Europe, Baltic Air Policing operations, rapid response forces, and operations in Kosovo; it also exercises regularly with NATO partners and maintains close bilateral ties to a number of militaries particularly partner members of the Visegrad Group (Hungary, Poland, and Slovakia) and Germany\n\nthe military has commands for its land, air, cyber/information operations, and territorial forces, as well as a joint operations command and a separate special forces directorate; the Territorial Command is responsible for the active reserves and regional military commands that align with each of Czechia’s 13 regions and the capital, Prague (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "392,198 (2024 est.)",
     "parsed": {
@@ -2111,14 +2111,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "5 (2024 est.)",
     "parsed": {
      "value": 5,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "588 (2024 est.)",
     "parsed": {
      "value": 588,

@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The Tajik people came under Russian imperial rule in the 1860s and 1870s, but Russia's hold on Central Asia weakened following the Revolution of 1917. At that time, bands of indigenous guerrillas (known as \"basmachi\") fiercely contested Bolshevik control of the area, which was not fully reestablished until 1925. Tajikistan was first established as an autonomous Soviet Socialist Republic within the Uzbek Soviet Socialist Republic in 1924, but in 1929 the Soviet Union made Tajikistan as a separate republic and transferred to it much of present-day Sughd Province. Ethnic Uzbeks form a substantial minority in Tajikistan, and ethnic Tajiks an even larger minority in Uzbekistan. Tajikistan became independent in 1991 after the breakup of the Soviet Union, and the country experienced a civil war among political, regional, and religious factions from 1992 to 1997.\n\nDespite Tajikistan's general elections for both the presidency (once every seven years) and legislature (once every five years), observers note an electoral system rife with irregularities and abuse, and results that are neither free nor fair. President Emomali RAHMON, who came to power in 1992 during the civil war and was first elected president in 1994, used an attack planned by a disaffected deputy defense minister in 2015 to ban the last major opposition party in Tajikistan. RAHMON further strengthened his position by having himself declared \"Founder of Peace and National Unity, Leader of the Nation,\" with limitless terms and lifelong immunity through constitutional amendments ratified in a referendum. The referendum also lowered the minimum age required to run for president from 35 to 30, which made RAHMON's first-born son Rustam EMOMALI, the mayor of the capital city of Dushanbe, eligible to run for president in 2020. RAHMON orchestrated EMOMALI's selection in 2020 as chairman of the Majlisi Milli (the upper chamber of Tajikistan's parliament), positioning EMOMALI as next in line of succession for the presidency. RAHMON opted to run in the presidential election later that year and received 91% of the vote.\n\nThe country remains the poorest of the former Soviet republics. Tajikistan became a member of the WTO in 2013, but its economy continues to face major challenges, including dependence on remittances from Tajikistani migrant laborers in Russia and Kazakhstan, pervasive corruption, the opiate trade, and destabilizing violence emanating from neighboring Afghanistan. Tajikistan has endured several domestic security incidents since 2010, including armed conflict between government forces and local strongmen in the Rasht Valley and between government forces and informal leaders in Gorno-Badakhshan Autonomous Oblast. Tajikistan suffered its first ISIS-claimed attack in 2018, when assailants attacked a group of Western bicyclists, killing four. Friction between forces on the border between Tajikistan and the Kyrgyz Republic flared up in 2021, culminating in fatal clashes between border forces in 2021 and 2022."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Central Asia, west of China, south of Kyrgyzstan"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "39 00 N, 71 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Asia"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "144,100 sq km",
     "parsed": {
      "value": 144100,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than Wisconsin"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "4,130 km",
     "parsed": {
@@ -48,34 +48,34 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Afghanistan 1,357 km; China 477 km; Kyrgyzstan 984 km; Uzbekistan 1,312 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "mid-latitude continental, hot summers, mild winters; semiarid to polar in Pamir Mountains"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mountainous region dominated by the Alay Mountains in the north and the Pamirs in the southeast; western Fergana Valley in north, Kofirnihon and Vakhsh Valleys in southwest"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Qullai Somoniyon 7,495 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Syr Darya (Sirdaryo) 300 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "3,186 m",
     "parsed": {
      "value": 3186,
@@ -83,11 +83,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "hydropower, some petroleum, uranium, mercury, brown coal, lead, zinc, antimony, tungsten, silver, gold"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "27.9% (2023 est.)",
     "parsed": {
      "value": 27.9,
@@ -95,13 +95,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 6.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.5% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 20.4% (2023 est.)"
    },
    "forest": {
@@ -121,7 +121,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "5,681 sq km (2022)",
    "parsed": {
     "value": 5681,
@@ -129,26 +129,26 @@
     "year": 2022
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Syr Darya (shared with Kyrgyzstan [s], Uzbekistan, and Kazakhstan [m]) - 3,078 km; Amu Darya river source (shared with Turkmenistan, Afghanistan, and Uzbekistan [m]) - 2,620 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Internal (endorheic basin) drainage": {
+  "major_watersheds_area_sq_km": {
+   "internal_endorheic_basin_drainage": {
     "text": "Tarim Basin (1,152,448 sq km), (Aral Sea Basin) Amu Darya (534,739 sq km), Syr Darya (782,617 sq km)"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the population is concentrated at lower elevations, with perhaps as many as 90% living in valleys; overall density increases from east to west"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "earthquakes; floods"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "landlocked; highest point, Qullai Ismoili Somoni (formerly Communism Peak), was the tallest mountain in the former USSR"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "10,593,876 (2025 est.)",
     "parsed": {
@@ -169,7 +169,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Tajikistani(s)"
    },
@@ -177,37 +177,37 @@
     "text": "Tajikistani"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Tajik 84.3% (includes Pamiri and Yagnobi), Uzbek 13.8%, other 2% (includes Kyrgyz, Russian, Turkmen, Tatar, Arab) (2014 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Tajik (official) 84.4%, Uzbek 11.9%, Kyrgyz 0.8%, Russian 0.5%, other 2.4% (2010 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "Китоби Фактҳои Ҷаҳонӣ, манбаи бебадали маълумоти асосӣ (Tajik)\n\nThe World Factbook, the indispensable source for basic information."
    },
    "note": "note: Russian widely used in government and business"
   },
-  "Religions": {
+  "religions": {
    "text": "Muslim 98% (Sunni 95%, Shia 3%) other 2% (2014 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "36.9% (male 1,953,472/female 1,877,192)",
     "parsed": {
      "value": 36.9,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "59.3% (male 3,086,964/female 3,071,642)",
     "parsed": {
      "value": 59.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "3.9% (2024 est.) (male 181,382/female 223,411)",
     "parsed": {
      "value": 3.9,
@@ -216,29 +216,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "68.5 (2025 est.)",
     "parsed": {
      "value": 68.5,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "61.5 (2025 est.)",
     "parsed": {
      "value": 61.5,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "6.9 (2025 est.)",
     "parsed": {
      "value": 6.9,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "14.5 (2025 est.)",
     "parsed": {
      "value": 14.5,
@@ -246,7 +246,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "22.8 years (2025 est.)",
     "parsed": {
@@ -270,7 +270,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.89% (2025 est.)",
    "parsed": {
     "value": 1.89,
@@ -278,7 +278,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "25.31 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 25.31,
@@ -286,7 +286,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "4.45 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.45,
@@ -294,7 +294,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-1.94 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -1.94,
@@ -302,11 +302,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "the population is concentrated at lower elevations, with perhaps as many as 90% living in valleys; overall density increases from east to west"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "28.2% of total population (2023)",
     "parsed": {
      "value": 28.2,
@@ -314,7 +314,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.73% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.73,
@@ -322,7 +322,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "987,000 DUSHANBE (capital) (2023)",
    "parsed": {
     "value": 987000,
@@ -330,36 +330,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1 male(s)/female",
     "parsed": {
      "value": 1,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.81 male(s)/female",
     "parsed": {
      "value": 0.81,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.01 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.01,
@@ -368,7 +368,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "23.2 years (2017 est.)",
    "parsed": {
     "value": 23.2,
@@ -376,7 +376,7 @@
     "year": 2017
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "14 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 14,
@@ -384,7 +384,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "20.3 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -408,8 +408,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "71.9 years (2024 est.)",
     "parsed": {
      "value": 71.9,
@@ -432,7 +432,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "3.52 children born/woman (2025 est.)",
    "parsed": {
     "value": 3.52,
@@ -440,35 +440,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.71 (2025 est.)",
    "parsed": {
     "value": 1.71,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 95.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 76.6% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 81.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 4.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 23.4% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 18.1% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "8% of GDP (2021)",
     "parsed": {
      "value": 8,
@@ -476,7 +476,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "6.4% of national budget (2022 est.)",
     "parsed": {
      "value": 6.4,
@@ -485,7 +485,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.87 physicians/1,000 population (2023)",
    "parsed": {
     "value": 1.87,
@@ -493,7 +493,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "4.3 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 4.3,
@@ -501,27 +501,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 98.9% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.6% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.4% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.1% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.4% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.6% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "14.2% (2016)",
    "parsed": {
     "value": 14.2,
@@ -529,7 +529,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "0.85 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -562,7 +562,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -571,7 +571,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "5.2% (2023 est.)",
    "parsed": {
     "value": 5.2,
@@ -579,7 +579,7 @@
     "year": 2023
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "68% (2020 est.)",
    "parsed": {
     "value": 68,
@@ -587,8 +587,8 @@
     "year": 2020
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "0.1% (2017)",
     "parsed": {
      "value": 0.1,
@@ -596,7 +596,7 @@
      "year": 2017
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "8.7% (2017)",
     "parsed": {
      "value": 8.7,
@@ -605,8 +605,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.4% of GDP (2023 est.)",
     "parsed": {
      "value": 5.4,
@@ -614,7 +614,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "19.3% national budget (2024 est.)",
     "parsed": {
      "value": 19.3,
@@ -623,7 +623,7 @@
     }
    }
   },
-  "Literacy": {
+  "literacy": {
    "female": {
     "text": "94.6% (2017 est.)",
     "parsed": {
@@ -633,7 +633,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "12 years (2024 est.)",
     "parsed": {
@@ -660,23 +660,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution from motor vehicles and industry; water pollution from agricultural runoff and untreated industrial waste and sewage; poor management of water resources; soil erosion; increasing levels of soil salinity"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "mid-latitude continental, hot summers, mild winters; semiarid to polar in Pamir Mountains"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "27.9% (2023 est.)",
     "parsed": {
      "value": 27.9,
@@ -684,13 +684,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 6.1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1.5% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 20.4% (2023 est.)"
    },
    "forest": {
@@ -710,8 +710,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "28.2% of total population (2023)",
     "parsed": {
      "value": 28.2,
@@ -719,7 +719,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.73% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.73,
@@ -727,8 +727,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "8.616 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 8616000,
@@ -736,7 +736,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "4.676 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 4676000,
@@ -744,7 +744,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "3.855 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3855000,
@@ -752,7 +752,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "86,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 86000,
@@ -761,7 +761,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "53.8 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 53.8,
@@ -769,8 +769,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "1.787 million tons (2024 est.)",
     "parsed": {
      "value": 1787000,
@@ -778,7 +778,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "13.9% (2022 est.)",
     "parsed": {
      "value": 13.9,
@@ -787,7 +787,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "912 million cubic meters (2022 est.)",
     "parsed": {
@@ -813,7 +813,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "21.91 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 21910000000,
@@ -822,18 +822,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Tajikistan"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Tajikistan"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Jumhurii Tojikiston"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Tojikiston"
    },
    "former": {
@@ -843,24 +843,24 @@
     "text": "the Persian suffix -ostan means \"land,\" so the country name means \"Land of the Tajik [people];\" the name Tajik comes from the Sanskrit tajika, a name originally used to distinguish Arabs from Turks and derived from the Tay, an Arab people"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Dushanbe"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "38 33 N, 68 46 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+5 (10 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name means Monday in Persian; today's city was originally at the crossroads where a large bazaar was held on Mondays, or the second day (du) after Saturday (shambe)"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "2 provinces (viloyatho, singular - viloyat), 1 autonomous province* (viloyati mukhtor), 1 capital region** (viloyati poytakht), and 1 area referred to as Districts Under Republic Administration***; Dushanbe**, Khatlon (Bokhtar), Kuhistoni Badakhshon [Gorno-Badakhshan]* (Khorugh), Nohiyahoi Tobei Jumhuri***, Sughd (Khujand)",
    "note": "note: the administrative center name follows in parentheses",
    "parsed": {
@@ -868,180 +868,180 @@
     "unit": "provinces"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest adopted 6 November 1994"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by the president of the republic or by at least one third of the total membership of both houses of the Supreme Assembly; adoption of any amendment requires a referendum, which includes approval of the president or approval by at least two-thirds majority of the Assembly of Representatives; passage in a referendum requires participation of an absolute majority of eligible voters and an absolute majority of votes; constitutional articles, including Tajikistan’s form of government, its territory, and its democratic nature, cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Tajikistan"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years or 3 years of continuous residence prior to application",
     "parsed": {
      "value": 5
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Emomali RAHMON (since 16 November 1994; head of state and Supreme Assembly Chairman since 20 November 1992)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Qohir RASULZODA (since 23 November 2013)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by the president, approved by the Supreme Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by simple-majority popular vote for a 7-year term (two-term limit), but as the \"Leader of the Nation,\" president has no term limit; prime minister appointed by the president"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11 October 2020"
    },
-   "election results": {
+   "election_results": {
     "text": "2020: Emomali RAHMON reelected president; percent of vote - Emomali RAHMON (PDPT) 92.1%, Rustam LATIFZODA (APT) 3.1%, other 4.8%\n\n2013: Emomali RAHMON reelected president; percent of vote - Emomali RAHMON (PDPT) 84%, Ismoil TALBAKOV CPT) 5%, other 11%",
     "parsed": {
      "value": 2020,
      "unit": ": Emomali RAHMON reelected president"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2027",
     "parsed": {
      "value": 2027
     }
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Supreme Council (Majlisi Oli)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Representatives (Majlisi namoyandogon)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "63 (all directly elected)",
     "parsed": {
      "value": 63
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "mixed system"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/2/2025",
     "parsed": {
      "value": 3,
      "unit": "/2/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "People's Democratic Party of Tajikistan (PDPT) (49); Agrarian Party of Tajikistan (APT) (7); Party of Economic Reforms of Tajikistan (PERT) (5); Other (2)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "28.6%",
     "parsed": {
      "value": 28.6,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "March 2030"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "National Assembly (Majlisi milli)"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "33 (25 indirectly elected; 8 appointed)",
     "parsed": {
      "value": 33
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "3/28/2025",
     "parsed": {
      "value": 3,
      "unit": "/28/2025"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "30.3%",
     "parsed": {
      "value": 30.3,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "March 2030"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the chairman, deputy chairmen, and 34 judges organized into civil, family, criminal, administrative offense, and military chambers); Constitutional Court (consists of the court chairman, deputy chairman, and 5 judges); High Economic Court (consists of 16 judicial positions)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Supreme Court, Constitutional Court, and High Economic Court judges nominated by the president and approved by the National Assembly; judges of all 3 courts appointed for 10-year renewable terms with no term limits, but the last appointment must occur before the age of 65"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "regional and district courts; Dushanbe City Court; viloyat (province-level) courts; Court of Gorno-Badakhshan Autonomous Region"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Agrarian Party of Tajikistan or APT\nDemocratic Party or DPT\nParty of Economic Reforms or PERT\nPeople's Democratic Party of Tajikistan or PDPT\nSocialist Party of Tajikistan or SPT"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador-designate Zavqi ZAVQIZODA (since 14 November 2025)"
    },
    "chancery": {
@@ -1054,15 +1054,15 @@
    "telephone": {
     "text": "[1] (202) 223-6090"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 223-6091"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "tajemus@mfa.tj\n\nhttps://mfa.tj/en/washington"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Manuel P. MICALLER Jr. (since 9 March 2023)"
    },
    "embassy": {
@@ -1072,7 +1072,7 @@
      "unit": "-A Ismoili Somoni Avenue"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "7090 Dushanbe Place, Washington DC  20521-7090",
     "parsed": {
      "value": 7090,
@@ -1082,60 +1082,60 @@
    "telephone": {
     "text": "[992] (37) 229-20-00"
    },
-   "FAX": {
+   "fax": {
     "text": "[992] (37) 229-20-50"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "DushanbeConsular@state.gov\n\nhttps://tj.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB, CICA, CIS, CSTO, EAEC, EAPC, EBRD, ECO, EITI (candidate country), FAO, G-77, GCTU, IAEA, IBRD, ICAO, ICC (NGOs), ICCt, ICRM, IDA, IDB, IFAD, IFC, IFRCS, ILO, IMF, Interpol, IOC, IOM, IPU, ISO (correspondent), ITSO, ITU, MIGA, NAM (observer), OIC, OPCW, OSCE, PFP, SCO, UN, UNCTAD, UNESCO, UNIDO, UNISFA, UNWTO, UPU, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "9 September 1991 (from the Soviet Union)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day (or National Day), 9 September (1991)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three horizontal stripes of red (top), a wider stripe of white, and green; a gold crown under seven five-pointed gold stars is in the center of the white stripe\n\nmeaning: red stands for the sun, victory, and the unity of the nation; white for purity, cotton, and mountain snows; green for Islam and nature's bounty; the crown symbolizes the Tajik people; the stars represent the number seven, which is considered a symbol of perfection and the embodiment of happiness"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "arc of seven five-pointed stars over a crown, Marco Polo sheep"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white, green"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Surudi milli\" (National Anthem)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Gulnazar KELDI/Sulaimon YUDAKOV"
    },
    "history": {
     "text": "adopted 1994; after the fall of the Soviet Union, Tajikistan kept the music of its Soviet-era anthem, but adopted new lyrics"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "5 (3 cultural, 2 natural)",
     "parsed": {
      "value": 5
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Proto-urban Site of Sarazm (c); Tajik National Park (Mountains of the Pamirs) (n); Silk Roads: Zarafshan-Karakum Corridor (c); Tugay forests of the Tigrovaya Balka Nature Reserve (n); Cultural Heritage Sites of Ancient Khuttal (c)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "lower-middle-income Central Asian economy; large infrastructure projects, including Rogun Dam, and a push towards green development and digitalization driving growth; strong metal mining, electricity, and manufacturing industries; challenges include land scarcity, climate vulnerability, and complex bureaucratic processes for investors"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$50.37 billion (2024 est.)",
     "parsed": {
      "value": 50370000000,
@@ -1143,7 +1143,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$46.467 billion (2023 est.)",
     "parsed": {
      "value": 46467000000,
@@ -1151,7 +1151,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$42.905 billion (2022 est.)",
     "parsed": {
      "value": 42905000000,
@@ -1161,8 +1161,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "8.4% (2024 est.)",
     "parsed": {
      "value": 8.4,
@@ -1170,7 +1170,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "8.3% (2023 est.)",
     "parsed": {
      "value": 8.3,
@@ -1178,7 +1178,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "8% (2022 est.)",
     "parsed": {
      "value": 8,
@@ -1188,8 +1188,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$4,800 (2024 est.)",
     "parsed": {
      "value": 4800,
@@ -1197,7 +1197,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$4,500 (2023 est.)",
     "parsed": {
      "value": 4500,
@@ -1205,7 +1205,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$4,200 (2022 est.)",
     "parsed": {
      "value": 4200,
@@ -1215,7 +1215,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$14.205 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1224,8 +1224,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2019": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2019": {
     "text": "7.7% (2019 est.)",
     "parsed": {
      "value": 7.7,
@@ -1233,7 +1233,7 @@
      "year": 2019
     }
    },
-   "Inflation rate (consumer prices) 2018": {
+   "inflation_rate_consumer_prices_2018": {
     "text": "3.9% (2018 est.)",
     "parsed": {
      "value": 3.9,
@@ -1241,7 +1241,7 @@
      "year": 2018
     }
    },
-   "Inflation rate (consumer prices) 2017": {
+   "inflation_rate_consumer_prices_2017": {
     "text": "7.3% (2017 est.)",
     "parsed": {
      "value": 7.3,
@@ -1251,7 +1251,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "22.9% (2023 est.)",
     "parsed": {
@@ -1278,8 +1278,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "89.6% (2023 est.)",
     "parsed": {
      "value": 89.6,
@@ -1287,7 +1287,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "10.7% (2023 est.)",
     "parsed": {
      "value": 10.7,
@@ -1295,7 +1295,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "28.3% (2023 est.)",
     "parsed": {
      "value": 28.3,
@@ -1303,7 +1303,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "3.4% (2023 est.)",
     "parsed": {
      "value": 3.4,
@@ -1311,7 +1311,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "17.2% (2023 est.)",
     "parsed": {
      "value": 17.2,
@@ -1319,7 +1319,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-48.4% (2023 est.)",
     "parsed": {
      "value": -48.4,
@@ -1329,14 +1329,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "potatoes, milk, wheat, watermelons, onions, tomatoes, carrots/turnips, cotton, vegetables, grapes (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "aluminum, cement, coal, gold, silver, antimony, textile, vegetable oil"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "9.9% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1345,7 +1345,7 @@
     "year": 2023
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "2.78 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1353,8 +1353,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "11.7% (2024 est.)",
     "parsed": {
      "value": 11.7,
@@ -1362,7 +1362,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "11.6% (2023 est.)",
     "parsed": {
      "value": 11.6,
@@ -1370,7 +1370,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "11.7% (2022 est.)",
     "parsed": {
      "value": 11.7,
@@ -1380,7 +1380,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "27.1% (2024 est.)",
     "parsed": {
@@ -1407,7 +1407,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "20.4% (2023 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1416,8 +1416,8 @@
     "year": 2023
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2015": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2015": {
     "text": "34 (2015 est.)",
     "parsed": {
      "value": 34,
@@ -1426,8 +1426,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3% (2015 est.)",
     "parsed": {
      "value": 3,
@@ -1435,7 +1435,7 @@
      "year": 2015
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "26.4% (2015 est.)",
     "parsed": {
      "value": 26.4,
@@ -1445,8 +1445,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "47.9% of GDP (2024 est.)",
     "parsed": {
      "value": 47.9,
@@ -1454,7 +1454,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "37.8% of GDP (2023 est.)",
     "parsed": {
      "value": 37.8,
@@ -1462,7 +1462,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "49.9% of GDP (2022 est.)",
     "parsed": {
      "value": 49.9,
@@ -1472,7 +1472,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$2.911 billion (2023 est.)",
     "parsed": {
@@ -1491,8 +1491,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "42% of GDP (2016 est.)",
     "parsed": {
      "value": 42,
@@ -1501,7 +1501,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "10.8% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1510,8 +1510,8 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$887.016 million (2024 est.)",
     "parsed": {
      "value": 887016000,
@@ -1519,7 +1519,7 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$584.022 million (2023 est.)",
     "parsed": {
      "value": 584022000,
@@ -1527,7 +1527,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$1.635 billion (2022 est.)",
     "parsed": {
      "value": 1635000000,
@@ -1537,8 +1537,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$1.618 billion (2024 est.)",
     "parsed": {
      "value": 1618000000,
@@ -1546,7 +1546,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$2.105 billion (2023 est.)",
     "parsed": {
      "value": 2105000000,
@@ -1554,7 +1554,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$1.753 billion (2022 est.)",
     "parsed": {
      "value": 1753000000,
@@ -1564,16 +1564,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Switzerland 31%, Kazakhstan 18%, China 17%, Uzbekistan 10%, Turkey 8% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "gold, precious metal ore, aluminum, lead ore, antimony (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$6.907 billion (2024 est.)",
     "parsed": {
      "value": 6907000000,
@@ -1581,7 +1581,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$5.931 billion (2023 est.)",
     "parsed": {
      "value": 5931000000,
@@ -1589,7 +1589,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$5.261 billion (2022 est.)",
     "parsed": {
      "value": 5261000000,
@@ -1599,16 +1599,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 57%, Kazakhstan 13%, Uzbekistan 8%, Turkey 6%, UAE 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "garments, footwear, cars, wheat, vehicle parts/accessories (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2023": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$3.304 billion (2023 est.)",
     "parsed": {
      "value": 3304000000,
@@ -1616,7 +1616,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$3.847 billion (2022 est.)",
     "parsed": {
      "value": 3847000000,
@@ -1624,7 +1624,7 @@
      "year": 2022
     }
    },
-   "Reserves of foreign exchange and gold 2021": {
+   "reserves_of_foreign_exchange_and_gold_2021": {
     "text": "$2.499 billion (2021 est.)",
     "parsed": {
      "value": 2499000000,
@@ -1634,8 +1634,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$3.024 billion (2023 est.)",
     "parsed": {
      "value": 3024000000,
@@ -1645,39 +1645,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Tajikistani somoni (TJS) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "10.799 (2024 est.)",
     "parsed": {
      "value": 10.799,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "10.845 (2023 est.)",
     "parsed": {
      "value": 10.845,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "11.031 (2022 est.)",
     "parsed": {
      "value": 11.031,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "11.309 (2021 est.)",
     "parsed": {
      "value": 11.309,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "10.322 (2020 est.)",
     "parsed": {
      "value": 10.322,
@@ -1686,9 +1686,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1696,14 +1696,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "99%",
     "parsed": {
      "value": 99,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "100%",
     "parsed": {
      "value": 100,
@@ -1711,8 +1711,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "6.481 million kW (2023 est.)",
     "parsed": {
      "value": 6481000,
@@ -1744,7 +1744,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "3.94 billion kWh (2023 est.)",
     "parsed": {
      "value": 3940000000,
@@ -1753,8 +1753,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "7.4% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 7.4,
@@ -1771,7 +1771,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "2.394 million metric tons (2023 est.)",
     "parsed": {
@@ -1804,7 +1804,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "4.075 billion metric tons (2023 est.)",
     "parsed": {
      "value": 4075000000,
@@ -1813,8 +1813,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "300 bbl/day (2023 est.)",
     "parsed": {
      "value": 300,
@@ -1822,7 +1822,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "31,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 31000,
@@ -1830,7 +1830,7 @@
      "year": 2023
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "12 million barrels (2021 est.)",
     "parsed": {
      "value": 12000000,
@@ -1839,7 +1839,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "18.476 million cubic meters (2023 est.)",
     "parsed": {
@@ -1864,7 +1864,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "5.663 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 5663000000,
@@ -1873,8 +1873,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "16.192 million Btu/person (2023 est.)",
     "parsed": {
      "value": 16192000,
@@ -1884,16 +1884,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "502,000 (2021 est.)",
     "parsed": {
      "value": 502000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "5 (2022 est.)",
     "parsed": {
      "value": 5,
@@ -1901,15 +1901,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "7.92 million (2023 est.)",
     "parsed": {
      "value": 7920000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "119 (2023 est.)",
     "parsed": {
      "value": 119,
@@ -1917,14 +1917,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-run broadcaster has 9 national TV and 10 radio stations, and 4 regional stations; 31 independent TV and 20 independent radio stations broadcast locally and regionally; Russian and other foreign stations available via cable and satellite (2016)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".tj"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "57% (2023 est.)",
     "parsed": {
      "value": 57,
@@ -1933,7 +1933,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "6,000 (2022 est.)",
     "parsed": {
@@ -1941,30 +1941,30 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2022 est.) less than 1"
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "EY"
   },
-  "Airports": {
+  "airports": {
    "text": "19 (2025)",
    "parsed": {
     "value": 19,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "680 km (2014)",
     "parsed": {
@@ -1973,7 +1973,7 @@
      "year": 2014
     }
    },
-   "broad gauge": {
+   "broad_gauge": {
     "text": "680 km (2014) 1.520-m gauge",
     "parsed": {
      "value": 680,
@@ -1983,13 +1983,13 @@
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Armed Forces of the Republic of Tajikistan: Ground Forces, Mobile Forces, Air and Air Defense Forces\n\nTajik National Guard (TNG); Ministry of Internal Affairs: Internal Troops of Tajikistan; State Committee on National Security: Border Troops (aka Tajik Border Service) (2025)",
    "note": "note 1: the Mobile Forces are the airborne, air assault, mountain, and rapid reaction troops of the Armed Forces\n\nnote 2: the Tajik National Guard, formerly the Presidential Guard, is a paramilitary force under direct authority of the President; it is tasked with ensuring public safety and security, similar to the tasks of the Internal Troops; it also has ceremonial duties"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "1.8% of GDP (2024 est.)",
     "parsed": {
      "value": 1.8,
@@ -1997,7 +1997,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "2% of GDP (2023 est.)",
     "parsed": {
      "value": 2,
@@ -2005,7 +2005,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.9% of GDP (2022 est.)",
     "parsed": {
      "value": 1.9,
@@ -2013,7 +2013,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.2% of GDP (2021 est.)",
     "parsed": {
      "value": 1.2,
@@ -2021,7 +2021,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.1% of GDP (2020 est.)",
     "parsed": {
      "value": 1.1,
@@ -2030,13 +2030,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "estimated 10,000 active Armed Forces; estimated 5-10,000 active paramilitary National Guard, Border Service, and Internal Troops personnel (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the military is equipped with mostly older Russian and Soviet-era armaments; it also has smaller amounts of items from suppliers such as China, Türkiye, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-27 years of age for compulsory (men only) or voluntary (men and women) military service; up to a 24-month service obligation for conscripts based on education level (2025)",
    "note": "note 1: in addition to the Armed Forces, conscripts are assigned to Tajikistan's other security agencies \n\nnote 2: those called up to perform military service can participate in just one month of military training instead of fulfilling the full service obligation for a fee of about the equivalent of $2,200 USD",
    "parsed": {
@@ -2045,18 +2045,18 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the military's primary concerns are terrorism, border security, territorial defense, and regional security, particularly in neighboring Afghanistan; Russia is traditionally Tajikistan’s most important security partner and thousands of Russian troops are stationed in the country, primarily at the 201st military base, which Moscow has leased until at least 2042; Russia and Tajikistan have a joint air defense system, and they conduct periodic joint exercises; Tajikistan has been a member of the Russian-led Collective Security Treaty Organization (CSTO) since 1994 and contributes troops to CSTO's rapid reaction force; Tajikistan also cooperates on security matters with China, including joint military training\n\nTajikistan is the only former Soviet republic that did not form its armed forces from old Soviet Army units following the collapse of the USSR in 1991; rather, Russia retained command of the Soviet units there while the Tajik government raised a military from scratch; the first ground forces were officially created in 1993 from groups that fought for the government during the Tajik Civil War (2025)"
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Islamic State of Iraq and ash-Sham (ISIS)",
    "note": "note 1: US-designated foreign terrorist groups such as the Islamic Jihad Union, the Islamic Movement of Uzbekistan, and the Islamic State of Iraq and ash-Sham-Khorasan Province have operated in the area where the Uzbek, Kyrgyz, and Tajik borders converge and ill-defined and porous borders allow for the relatively free movement of people and illicit goods \n\nnote 2: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "15,191 (2024 est.)",
     "parsed": {
@@ -2064,14 +2064,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "238 (2024 est.)",
     "parsed": {
      "value": 238,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "4,466 (2024 est.)",
     "parsed": {
      "value": 4466,

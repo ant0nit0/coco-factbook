@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "By 1000 B.C., Micronesian and Polynesian settlers inhabited Nauru, and the island was divided among 12 clans. Nauru developed in relative isolation because ocean currents made landfall on the island difficult. As a result, the Nauruan language does not clearly resemble any other in the Pacific region. In 1798, a British mariner was the first European to spot the island and by 1830, European whalers used Nauru as a supply stop, trading firearms for food. A civil war in 1878 reduced the population by more than a third. Germany forcibly annexed Nauru in 1888 by holding the 12 chiefs under house arrest until they consented to the annexation. Phosphate was discovered in 1900 and was heavily mined, although Nauru and Nauruans earned about one tenth of one percent of the profits from the phosphate deposits.\n\nAustralian forces captured Nauru from Germany during World War I, and in 1919, it was placed under a joint Australian-British-New Zealand mandate with Australian administration. Japan occupied Nauru during World War II and used its residents as forced labor elsewhere in the Pacific while destroying much of the infrastructure on the island. After the war, Nauru became a UN trust territory under Australian administration. In 1962, recognizing the phosphate stocks would eventually be depleted, Australian Prime Minister Robert MENZIES offered to resettle all Nauruans on Curtis Island in Queensland, but Nauruans rejected that plan and opted for independence, which was achieved in 1968. In 1970, Nauru purchased the phosphate mining assets, and income from the mines made Nauruans among the richest people in the world. However, a series of unwise investments led to near bankruptcy by 2000. Widespread phosphate mining officially ceased in 2006. \n\nAs its economy faltered, Nauru briefly tried to rebrand itself as an offshore banking haven, an initiative that ended in 2005, and the country made a successful bid for Russian humanitarian aid in 2008. In 2001, Australia set up the Nauru Regional Processing Center (NRPC), an offshore refugee detention facility, paying Nauru per person at the center. The NRPC closed in 2008 but reopened in 2012. The number of refugees steadily declined after 2014, and in 2020, the remaining people were moved to Brisbane, Australia, effectively shuttering the NRPC. However, in 2023, Australia agreed to continue funding NRPC for two years and restarted settling asylees in the center in mid-2023. The center remains the Government of Nauru’s largest source of income."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Oceania, island in the South Pacific Ocean, south of the Marshall Islands"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "0 32 S, 166 55 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Oceania"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "21 sq km",
     "parsed": {
      "value": 21,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about 0.1 times the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,29 +49,29 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "30 km",
    "parsed": {
     "value": 30,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -79,25 +79,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical with a monsoonal pattern; rainy season (November to February)"
   },
-  "Terrain": {
+  "terrain": {
    "text": "sandy beach rises to fertile ring around raised coral reefs with phosphate plateau in center"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Command Ridge 70 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Pacific Ocean 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "phosphates, fish"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "20% (2023 est.)",
     "parsed": {
      "value": 20,
@@ -105,13 +105,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0% (2022 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 20% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2022 est.)"
    },
    "forest": {
@@ -131,7 +131,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0 sq km (2022)",
    "parsed": {
     "value": 0,
@@ -139,18 +139,18 @@
     "year": 2022
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most people live in the fertile coastal areas, especially along the southwest coast"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "periodic droughts"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "Nauru is the third-smallest country in the world behind the Holy See (Vatican City) and Monaco; it is the smallest country in the Pacific Ocean, the smallest country outside Europe, the world's smallest island country, and the world's smallest independent republic; situated just 53 km south of the equator, Nauru is one of the three great phosphate rock islands in the Pacific Ocean -- the others are Banaba (Ocean Island) in Kiribati and Makatea in French Polynesia"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "9,930 (2025 est.)",
     "parsed": {
@@ -171,7 +171,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Nauruan(s)"
    },
@@ -179,32 +179,32 @@
     "text": "Nauruan"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Nauruan 94.6%, I-Kiribati 2.2%, Fijian 1.3%, other 1.9% (2021 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "Nauruan 93% (official, a distinct Pacific Island language), English 2% (widely understood, spoken, and used for most government and commercial purposes), other 5% (includes Gilbertese 2% and Chinese 2%) (2011 est.)",
    "note": "note: data represent main language spoken at home; Nauruan is spoken by 95% of the population, English by 66%, and other languages by 12%"
   },
-  "Religions": {
+  "religions": {
    "text": "Protestant 60.4% (Nauruan Congregational 34.7%, Assemblies of God 11.6%, Pacific Light House 6.3%, Nauru Independent 3.6%, Baptist 1.5, Seventh Day Adventist 1.3%, other Protestant 1.4%), Roman Catholic 33.9%, other 4.2%, none 1.3%, no answer 0.3% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "29.6% (male 1,493/female 1,433)",
     "parsed": {
      "value": 29.6,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "66% (male 3,220/female 3,309)",
     "parsed": {
      "value": 66,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "4.4% (2024 est.) (male 143/female 294)",
     "parsed": {
      "value": 4.4,
@@ -213,29 +213,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "50.7 (2025 est.)",
     "parsed": {
      "value": 50.7,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "43.7 (2025 est.)",
     "parsed": {
      "value": 43.7,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "7 (2025 est.)",
     "parsed": {
      "value": 7,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "14.4 (2025 est.)",
     "parsed": {
      "value": 14.4,
@@ -243,7 +243,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "28.2 years (2025 est.)",
     "parsed": {
@@ -267,7 +267,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.37% (2025 est.)",
    "parsed": {
     "value": 0.37,
@@ -275,7 +275,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "19.64 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 19.64,
@@ -283,7 +283,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.55 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.55,
@@ -291,7 +291,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-9.37 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -9.37,
@@ -299,11 +299,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most people live in the fertile coastal areas, especially along the southwest coast"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "100% of total population (2023)",
     "parsed": {
      "value": 100,
@@ -311,7 +311,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.18% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.18,
@@ -319,36 +319,36 @@
     }
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.97 male(s)/female",
     "parsed": {
      "value": 0.97,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.49 male(s)/female",
     "parsed": {
      "value": 0.49,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.96 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.96,
@@ -357,7 +357,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "273 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 273,
@@ -365,7 +365,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "7.5 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -389,8 +389,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "68.6 years (2024 est.)",
     "parsed": {
      "value": 68.6,
@@ -413,7 +413,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.52 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.52,
@@ -421,26 +421,26 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.24 (2025 est.)",
    "parsed": {
     "value": 1.24,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: total": {
+  "drinking_water_source": {
+   "improved_total": {
     "text": "total: 100% of population"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2020 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "13.1% of GDP (2021)",
     "parsed": {
      "value": 13.1,
@@ -448,7 +448,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "11.8% of national budget (2022 est.)",
     "parsed": {
      "value": 11.8,
@@ -457,7 +457,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.27 physicians/1,000 population (2015)",
    "parsed": {
     "value": 1.27,
@@ -465,7 +465,7 @@
     "year": 2015
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "61% (2016)",
    "parsed": {
     "value": 61,
@@ -473,7 +473,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "2.44 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -506,7 +506,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -515,7 +515,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "47.7% (2025 est.)",
     "parsed": {
@@ -541,7 +541,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "3.8% (2023 est.)",
    "parsed": {
     "value": 3.8,
@@ -549,7 +549,7 @@
     "year": 2023
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "57.7% (2021 est.)",
    "parsed": {
     "value": 57.7,
@@ -557,8 +557,8 @@
     "year": 2021
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.7% of GDP (2023 est.) NA",
     "parsed": {
      "value": 5.7,
@@ -566,7 +566,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "6.6% national budget (2025 est.)",
     "parsed": {
      "value": 6.6,
@@ -575,8 +575,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "96.6% (2023 est.)",
     "parsed": {
      "value": 96.6,
@@ -602,23 +602,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "limited natural freshwater resources; effects of intensive phosphate mining that left the central 90% of Nauru a wasteland; air and water pollution from cadmium residue, phosphate dust, and other contaminants; rising sea levels"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Ozone Layer Protection, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical with a monsoonal pattern; rainy season (November to February)"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "20% (2023 est.)",
     "parsed": {
      "value": 20,
@@ -626,13 +626,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0% (2022 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 20% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2022 est.)"
    },
    "forest": {
@@ -652,8 +652,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "100% of total population (2023)",
     "parsed": {
      "value": 100,
@@ -661,7 +661,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.18% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.18,
@@ -669,8 +669,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "86,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 86000,
@@ -678,7 +678,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "86,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 86000,
@@ -687,7 +687,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "7.4 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 7.4,
@@ -695,8 +695,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "6,200 tons (2024 est.)",
     "parsed": {
      "value": 6200,
@@ -705,7 +705,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "10 million cubic meters (2022 est.)",
    "parsed": {
     "value": 10000000,
@@ -714,18 +714,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Nauru"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Nauru"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republic of Nauru"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Nauru"
    },
    "former": {
@@ -735,69 +735,69 @@
     "text": "the island name may derive from the Nauruan word \"anaoero\" meaning \"I go to the beach\"; the former name, Pleasant Island, came from British navigator John Frean, who visited in 1798"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "no official capital; government offices in the Yaren District"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+12 (17 hours ahead of Washington, DC, during Standard Time)"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "14 districts; Aiwo, Anabar, Anetan, Anibare, Baitsi, Boe, Buada, Denigomodu, Ewa, Ijuw, Meneng, Nibok, Uaboe, Yaren",
    "parsed": {
     "value": 14,
     "unit": "districts"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of common law based on the English model and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "effective 29 January 1968"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by Parliament; passage requires two-thirds majority vote of Parliament; amendments to constitutional articles, such as the republican form of government, protection of fundamental rights and freedoms, the structure and authorities of the executive and legislative branches, also require two-thirds majority of votes in a referendum"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "20 years of age; universal and compulsory",
    "parsed": {
     "value": 20,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President David ADEANG (since 30 October 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President David ADEANG (since 30 October 2023)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president from among members of Parliament"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president indirectly elected by Parliament for 3-year term (eligible for a second term)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "14 October 2025"
    },
-   "election results": {
+   "election_results": {
     "text": "2025:  David ADEAGN elected president (unopposed)\n\n2023: David ADEAGN elected president over Delvin THOMA, 10-8",
     "parsed": {
      "value": 2025,
      "unit": ":  David ADEAGN elected president"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2028",
     "parsed": {
      "value": 2028
@@ -805,67 +805,67 @@
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "19 (all directly elected)",
     "parsed": {
      "value": 19
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "Full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "3 years",
     "parsed": {
      "value": 3,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "10/11/2025",
     "parsed": {
      "value": 10,
      "unit": "/11/2025"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "10.5%",
     "parsed": {
      "value": 10.5,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the chief justice and several justices)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judges appointed by the president to serve until age 65"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "District Court, Family Court"
    },
    "note": "note: in 2017, the Nauruan Government revoked the 1976 High Court Appeals Act, which had allowed appeals beyond the Nauruan Supreme Court, and in 2018, the government formed its own appeals court"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Nauru does not have formal political parties; alliances within the government are often formed based on extended family ties"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Lara Erab DANIEL (since 13 January 2025); note - also Permanent Representative to the UN"
    },
    "chancery": {
@@ -874,41 +874,41 @@
    "telephone": {
     "text": "[1] (212) 937-0074"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (212) 937-0079"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "nauru@onecommonwealth.org\n\nhttps://www.un.int/nauru/"
    }
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "the US does not have an embassy in Nauru; the US Ambassador to Fiji is accredited to Nauru"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, ADB, AOSIS, C, FAO, G-77, ICAO, ICCt, IFAD, Interpol, IOC, IOM, ITU, OPCW, PIF, Sparteca, SPC, UN, UNCTAD, UNESCO, UPU, WHO, WMO"
   },
-  "Independence": {
+  "independence": {
    "text": "31 January 1968 (from the Australia-, NZ-, and UK-administered UN trusteeship)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 31 January (1968)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: blue with a narrow horizontal gold stripe across the center and a large white 12-pointed star below the stripe on the left side\n\nmeaning: blue stands for the Pacific Ocean; the star indicates the country's location in relation to the equator (the gold stripe), and the 12 points stand for the original tribes of Nauru; the star's white color represents phosphate, the basis of the island's wealth"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "frigatebird, calophyllum flower"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, yellow, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Nauru Bwiema\" (Nauru, Our Homeland)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Margaret HENDRIE/Laurence Henry HICKS"
    },
    "history": {
@@ -916,12 +916,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper-middle-income Pacific island country; phosphate resource exhaustion made island interior uninhabitable; licenses fishing rights; houses Australia’s Regional Processing Centre; former tax haven; largely dependent on foreign subsidies"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$150.581 million (2024 est.)",
     "parsed": {
      "value": 150581000,
@@ -929,7 +929,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$147.976 million (2023 est.)",
     "parsed": {
      "value": 147976000,
@@ -937,7 +937,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$147.026 million (2022 est.)",
     "parsed": {
      "value": 147026000,
@@ -947,8 +947,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "1.8% (2024 est.)",
     "parsed": {
      "value": 1.8,
@@ -956,7 +956,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "0.6% (2023 est.)",
     "parsed": {
      "value": 0.6,
@@ -964,7 +964,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "3% (2022 est.)",
     "parsed": {
      "value": 3,
@@ -974,8 +974,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$12,600 (2024 est.)",
     "parsed": {
      "value": 12600,
@@ -983,7 +983,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$12,500 (2023 est.)",
     "parsed": {
      "value": 12500,
@@ -991,7 +991,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$12,500 (2022 est.)",
     "parsed": {
      "value": 12500,
@@ -1001,7 +1001,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$160.351 million (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1010,8 +1010,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "2.6% (2022 est.)",
     "parsed": {
      "value": 2.6,
@@ -1019,7 +1019,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "2.4% (2021 est.)",
     "parsed": {
      "value": 2.4,
@@ -1027,7 +1027,7 @@
      "year": 2021
     }
    },
-   "Inflation rate (consumer prices) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "1.8% (2020 est.)",
     "parsed": {
      "value": 1.8,
@@ -1037,15 +1037,15 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "coconuts, tropical fruits, pork, eggs, pork offal, pork fat, chicken, papayas, vegetables, cabbages (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "phosphate mining, offshore banking, coconut products"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "0.6% of GDP (2023 est.)",
     "parsed": {
      "value": 0.6,
@@ -1053,7 +1053,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.6% of GDP (2022 est.)",
     "parsed": {
      "value": 0.6,
@@ -1061,7 +1061,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "0.7% of GDP (2021 est.)",
     "parsed": {
      "value": 0.7,
@@ -1071,7 +1071,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$199.74 million (2020 est.)",
     "parsed": {
@@ -1090,8 +1090,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "65% of GDP (2016 est.)",
     "parsed": {
      "value": 65,
@@ -1100,7 +1100,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "44.4% (of GDP) (2020 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1109,8 +1109,8 @@
     "year": 2020
    }
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "$1.923 million (2023 est.)",
     "parsed": {
      "value": 1923000,
@@ -1118,7 +1118,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$2.966 million (2022 est.)",
     "parsed": {
      "value": 2966000,
@@ -1126,7 +1126,7 @@
      "year": 2022
     }
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "$6.597 million (2021 est.)",
     "parsed": {
      "value": 6597000,
@@ -1136,8 +1136,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$64.931 million (2023 est.)",
     "parsed": {
      "value": 64931000,
@@ -1145,7 +1145,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$78.383 million (2022 est.)",
     "parsed": {
      "value": 78383000,
@@ -1153,7 +1153,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$54.403 million (2021 est.)",
     "parsed": {
      "value": 54403000,
@@ -1163,16 +1163,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Thailand 78%, Philippines 11%, NZ 5%, Japan 1%, Canada 1% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "fish, phosphates (2023)",
    "note": "note: top export commodities based on value in dollars over $500,000"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$150.193 million (2023 est.)",
     "parsed": {
      "value": 150193000,
@@ -1180,7 +1180,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$165.371 million (2022 est.)",
     "parsed": {
      "value": 165371000,
@@ -1188,7 +1188,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$141.185 million (2021 est.)",
     "parsed": {
      "value": 141185000,
@@ -1198,47 +1198,47 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Australia 50%, Japan 11%, Fiji 9%, Senegal 9%, China 9% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "ships, titanium ore, refined petroleum, plastic products, other foods (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Australian dollars (AUD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "1.515 (2024 est.)",
     "parsed": {
      "value": 1.515,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "1.505 (2023 est.)",
     "parsed": {
      "value": 1.505,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "1.442 (2022 est.)",
     "parsed": {
      "value": 1.442,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "1.331 (2021 est.)",
     "parsed": {
      "value": 1.331,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "1.453 (2020 est.)",
     "parsed": {
      "value": 1.453,
@@ -1247,9 +1247,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1258,8 +1258,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "19,000 kW (2023 est.)",
     "parsed": {
      "value": 19000,
@@ -1275,7 +1275,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "3.922 million kWh (2023 est.)",
     "parsed": {
      "value": 3922000,
@@ -1284,8 +1284,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "88% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 88,
@@ -1302,8 +1302,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "500 bbl/day (2023 est.)",
     "parsed": {
      "value": 500,
@@ -1313,28 +1313,28 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "0 (2019 est.) 0",
     "parsed": {
      "value": 0,
      "year": 2019
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "(2022 est.) less than 1"
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "10,300 (2022 est.)",
     "parsed": {
      "value": 10300,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "87 (2022 est.)",
     "parsed": {
      "value": 87,
@@ -1342,18 +1342,18 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "1 state-owned TV station broadcasting programs from New Zealand; 1 state-owned radio station, broadcasting on AM and FM, uses Australian and British programs (2019)",
    "parsed": {
     "value": 1,
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".nr"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "82% (2020 est.)",
     "parsed": {
      "value": 82,
@@ -1362,7 +1362,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "1,000 (2022 est.)",
     "parsed": {
@@ -1370,7 +1370,7 @@
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "10 (2022 est.)",
     "parsed": {
      "value": 10,
@@ -1379,18 +1379,18 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "C2"
   },
-  "Airports": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "6 (2023)",
     "parsed": {
@@ -1398,12 +1398,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "other 6"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
@@ -1428,33 +1428,33 @@
      "value": 0
     }
    },
-   "very small": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Nauru"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "no regular military forces; Nauru Police Force"
   },
-  "Military - note": {
+  "military_note": {
    "text": "under the terms of a security deal signed in December 2024, Australia and Nauru agreed to “deepen and expand security cooperation” and “consult and consider” in the event of threats; Nauru pledged to seek Australia’s agreement before it signed any bilateral accords on maritime security, defense, and policing, and would receive Australian financial assistance in support of Nauru's police and security needs\n\nNauru has a \"shiprider\" agreement with the US, which allows local maritime law enforcement officers to embark on US Coast Guard (USCG) and US Navy (USN) vessels, including to board and search vessels suspected of violating laws or regulations within Nauru's designated exclusive economic zone (EEZ) or on the high seas; \"shiprider\" agreements also enable USCG personnel and USN vessels with embarked USCG law enforcement personnel to work with host nations to protect critical regional resources (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "95 (2024 est.)",
     "parsed": {

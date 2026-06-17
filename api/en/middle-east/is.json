@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Israel has become a regional economic and military powerhouse, leveraging its prosperous high-tech sector, large defense industry, and concerns about Iran to foster partnerships around the world. The State of Israel was established in 1948. The UN General Assembly proposed in 1947 partitioning the British Mandate for Palestine into an Arab and Jewish state. The Jews accepted the proposal, but the local Arabs and the Arab states rejected the UN plan and launched a war. The Arabs were subsequently defeated in the 1947-1949 war that followed the UN proposal and the British withdrawal. Israel joined the UN in 1949 and saw rapid population growth, primarily due to Jewish refugee migration from Europe and the Middle East. Israel and its Arab neighbors fought wars in 1956, 1967, and 1973, and Israel signed peace treaties with Egypt in 1979 and Jordan in 1994. Israel took control of the West Bank, the eastern part of Jerusalem, the Gaza Strip, the Sinai Peninsula, and the Golan Heights in the course of the 1967 war. It ceded the Sinai back to Egypt in the 1979-1982 period but has continued to administer the other territories through military authorities. Israel and Palestinian officials signed interim agreements in the 1990s that created a period of Palestinian self-rule in parts of the West Bank and Gaza. Israel withdrew from Gaza in 2005. The most recent formal efforts between Israel and the Palestinian Authority to negotiate final status issues occurred in 2013 and 2014, and the US continues its efforts to advance peace. Israel signed the US-brokered normalization agreements (the Abraham Accords) with Bahrain, the UAE, and Morocco in 2020 and reached an agreement with Sudan in 2021. Immigration to Israel continues, with more than 44,000 estimated new immigrants, mostly Jewish, in the first 11 months of 2023.\n\nFormer Prime Minister Benjamin NETANYAHU returned to office in 2022, continuing his dominance of Israel's political landscape at the head of Israel's most rightwing and religious government. NETANYAHU previously served as premier from 1996 to 1999 and from 2009 to 2021, becoming Israel's longest serving prime minister.\n\nOn 7 October 2023, HAMAS militants launched a combined unguided rocket and ground terrorist attack from Gaza into southern Israel. The same day Israel’s Air Force launched air strikes inside Gaza and initiated a sustained air campaign against HAMAS targets across the Gaza Strip. The following day, NETANYAHU formally declared war on HAMAS, and on 28 October, the Israel Defense Forces launched a large-scale ground assault inside Gaza.\n\nThe Israeli economy has undergone a dramatic transformation in the last 30 years, led by cutting-edge high-tech sectors. Offshore gas discoveries in the Mediterranean place Israel at the center of a potential regional natural gas market. In 2022, a US-brokered agreement between Israel and Lebanon established their maritime boundary, allowing Israel to begin production on additional gas fields in the Mediterranean. However, Israel's economic development has been uneven. Structural issues such as low labor-force participation among religious and minority populations, low workforce productivity, high costs for housing and consumer staples, and high income inequality concern both economists and the general population. The current war with Hamas disrupted Israel’s solid economic fundamentals, but it is not likely to have long-term structural implications for the economy."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Middle East, bordering the Mediterranean Sea, between Egypt and Lebanon"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "31 30 N, 34 45 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Middle East"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "21,937 sq km",
     "parsed": {
      "value": 21937,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than New Jersey"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "1,068 km",
     "parsed": {
@@ -48,43 +48,43 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Egypt 208 km; Gaza Strip 59 km; Jordan 327 km (20 km are within the Dead Sea); Lebanon 81 km; Syria 83 km; West Bank 330 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "273 km",
    "parsed": {
     "value": 273,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "to depth of exploitation"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; hot and dry in southern and eastern desert areas"
   },
-  "Terrain": {
+  "terrain": {
    "text": "Negev desert in the south; low coastal plain; central mountains; Jordan Rift Valley"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Mitspe Shlagim 2,224 m; note - this is the highest named point, the actual highest point is an unnamed dome slightly to the west of Mitspe Shlagim at 2,236 m; both points are on the northeastern border of Israel, along the southern end of the Anti-Lebanon mountain range"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Dead Sea -431 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "508 m",
     "parsed": {
      "value": 508,
@@ -92,11 +92,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "timber, potash, copper ore, natural gas, phosphate rock, magnesium bromide, clays, sand"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "24.8% (2023 est.)",
     "parsed": {
      "value": 24.8,
@@ -104,13 +104,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 12.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 4.7% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 7.6% (2023 est.)"
    },
    "forest": {
@@ -130,7 +130,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "1,927 sq km (2022)",
    "parsed": {
     "value": 1927,
@@ -138,23 +138,23 @@
     "year": 2022
    }
   },
-  "Major lakes (area sq km)": {
-   "salt water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "salt_water_lake_s": {
     "text": "Dead Sea (shared with Jordan and West Bank) - 1,020 sq km\nnote - endorheic hypersaline lake; 9.6 times saltier than the ocean; lake shore is 431 meters below sea level"
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population concentrated in and around Tel-Aviv, as well as around the Sea of Galilee; the south remains sparsely populated, with the exception of the shore of the Gulf of Aqaba"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "sandstorms may occur during spring and summer; droughts; periodic earthquakes"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "note 1: Lake Tiberias (Sea of Galilee) is an important freshwater source; the Dead Sea is the second saltiest body of water in the world (after Lake Assal in Djibouti)\n\nnote 2: the Malham Cave in Mount Sodom is the world's longest salt cave at 10 km (6 mi); Mount Sodom is a hill about 220 m (722 ft) high that is 80% salt, with multiple salt layers covered by a veneer of rock"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "9,402,617 (2024 est.)",
     "parsed": {
@@ -176,7 +176,7 @@
    },
    "note": "note: approximately 236,600 Israeli settlers live in East Jerusalem (2021); following the March 2019 US recognition of the Golan Heights as being part of Israel, The World Factbook no longer includes Israeli settler population of the Golan Heights (estimated at 23,400 in 2019) in its overall Israeli settler total"
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Israeli(s)"
    },
@@ -184,36 +184,36 @@
     "text": "Israeli"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Jewish 73.5% (of which Israel-born 79.7%, Europe/America/Oceania-born 14.3%, Africa-born 3.9%, Asia-born 2.1%), Arab 21.1%, other 5.4% (2022 est.)"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "Hebrew (official), Arabic (special status under Israeli law), English (most commonly used foreign language)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "ספר עובדות העולם, המקור החיוני למידע בסיסי (Hebrew)\n\nThe World Factbook, the indispensable source for basic information."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Jewish 73.5%, Muslim 18.1%, Christian 1.9%, Druze 1.6%, other 4.9% (2022 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "27.5% (male 1,320,629/female 1,260,977)",
     "parsed": {
      "value": 27.5,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "60.3% (male 2,885,485/female 2,781,777)",
     "parsed": {
      "value": 60.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "12.3% (2024 est.) (male 525,161/female 628,588)",
     "parsed": {
      "value": 12.3,
@@ -222,29 +222,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "65.9 (2024 est.)",
     "parsed": {
      "value": 65.9,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "45.6 (2024 est.)",
     "parsed": {
      "value": 45.6,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "20.4 (2024 est.)",
     "parsed": {
      "value": 20.4,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "4.9 (2024 est.)",
     "parsed": {
      "value": 4.9,
@@ -252,7 +252,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "30.2 years (2025 est.)",
     "parsed": {
@@ -276,7 +276,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.59% (2025 est.)",
    "parsed": {
     "value": 1.59,
@@ -284,7 +284,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "18.89 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 18.89,
@@ -292,7 +292,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "4.89 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.89,
@@ -300,7 +300,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "1.88 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 1.88,
@@ -308,11 +308,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population concentrated in and around Tel-Aviv, as well as around the Sea of Galilee; the south remains sparsely populated, with the exception of the shore of the Gulf of Aqaba"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "92.9% of total population (2023)",
     "parsed": {
      "value": 92.9,
@@ -320,7 +320,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.51% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.51,
@@ -328,7 +328,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "4.421 million Tel Aviv-Yafo, 1.174 million Haifa, 970,000 JERUSALEM (capital) (2023)",
    "parsed": {
     "value": 4421000,
@@ -336,36 +336,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.04 male(s)/female",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.84 male(s)/female",
     "parsed": {
      "value": 0.84,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "1.01 male(s)/female (2024 est.)",
     "parsed": {
      "value": 1.01,
@@ -374,7 +374,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "27.7 years (2019 est.)",
    "parsed": {
     "value": 27.7,
@@ -382,7 +382,7 @@
     "year": 2019
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "2 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 2,
@@ -390,7 +390,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "2.6 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -414,8 +414,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "83.1 years (2024 est.)",
     "parsed": {
      "value": 83.1,
@@ -438,7 +438,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.89 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.89,
@@ -446,35 +446,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.41 (2025 est.)",
    "parsed": {
     "value": 1.41,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 100% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 100% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "7.9% of GDP (2021)",
     "parsed": {
      "value": 7.9,
@@ -482,7 +482,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "13% of national budget (2022 est.)",
     "parsed": {
      "value": 13,
@@ -491,7 +491,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "3.8 physicians/1,000 population (2023)",
    "parsed": {
     "value": 3.8,
@@ -499,7 +499,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "3.1 beds/1,000 population (2021 est.)",
    "parsed": {
     "value": 3.1,
@@ -507,27 +507,27 @@
     "year": 2021
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 100% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.1% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "26.1% (2016)",
    "parsed": {
     "value": 26.1,
@@ -535,7 +535,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "3.07 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -568,7 +568,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.04 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.04,
@@ -577,7 +577,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "18.6% (2025 est.)",
     "parsed": {
@@ -603,7 +603,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "50.4% (2021 est.)",
    "parsed": {
     "value": 50.4,
@@ -611,8 +611,8 @@
     "year": 2021
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "5.9% of GDP (2022 est.)",
     "parsed": {
      "value": 5.9,
@@ -620,7 +620,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "16.1% national budget (2022 est.)",
     "parsed": {
      "value": 16.1,
@@ -629,7 +629,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "15 years (2022 est.)",
     "parsed": {
@@ -656,23 +656,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "limited arable land and restricted natural freshwater resources; desertification; air pollution from industrial and vehicle emissions; groundwater pollution from industrial and domestic waste, chemical fertilizers, and pesticides"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Desertification, Endangered Species, Hazardous Wastes, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Wetlands, Whaling"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Comprehensive Nuclear Test Ban, Marine Life Conservation"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; hot and dry in southern and eastern desert areas"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "24.8% (2023 est.)",
     "parsed": {
      "value": 24.8,
@@ -680,13 +680,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 12.5% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 4.7% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 7.6% (2023 est.)"
    },
    "forest": {
@@ -706,8 +706,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "92.9% of total population (2023)",
     "parsed": {
      "value": 92.9,
@@ -715,7 +715,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.51% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.51,
@@ -723,8 +723,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "64.401 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 64400999.99999999,
@@ -732,7 +732,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "11.542 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 11542000,
@@ -740,7 +740,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "28.793 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 28793000,
@@ -748,7 +748,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "24.066 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 24066000,
@@ -757,7 +757,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "20.4 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 20.4,
@@ -765,7 +765,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "29.2 kt (2022-2024 est.)",
     "parsed": {
@@ -795,8 +795,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "5.4 million tons (2024 est.)",
     "parsed": {
      "value": 5400000,
@@ -804,7 +804,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "30.4% (2022 est.)",
     "parsed": {
      "value": 30.4,
@@ -813,7 +813,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "1 billion cubic meters (2022 est.)",
     "parsed": {
@@ -839,7 +839,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "1.78 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 1780000000,
@@ -848,18 +848,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "State of Israel"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Israel"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Medinat Yisra'el"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Yisra'el"
    },
    "former": {
@@ -869,20 +869,20 @@
     "text": "named after the ancient Kingdom of Israel; according to Biblical tradition, the Jewish patriarch Jacob received the name Israel (meaning \"He who struggles with God\") after he wrestled with an angel of the Lord"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Jerusalem"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "31 46 N, 35 14 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+2 (7 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, Friday before the last Sunday in March; ends the last Sunday in October"
    },
    "etymology": {
@@ -890,38 +890,38 @@
    },
    "note": "note: the US recognized Jerusalem as Israel’s capital in 2017, without taking a position on the specific boundaries of Israeli sovereignty"
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "6 districts (mehozot, singular - mehoz); Central, Haifa, Jerusalem, Northern, Southern, Tel Aviv",
    "parsed": {
     "value": 6,
     "unit": "districts"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of English common law, British Mandate regulations, and Jewish, Christian, and Muslim religious laws"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "no formal constitution; some functions of a constitution are filled by the Declaration of Establishment (1948), the Basic Laws, and the Law of Return (as amended)"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by Government of Israel ministers or by the Knesset; passage requires a majority vote of Knesset members and subject to Supreme Court judicial review"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; withdrew acceptance of ICCt jurisdiction in 2002"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Israel"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes, but naturalized citizens are not allowed to maintain dual citizenship"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "3 out of the 5 years preceding the application for naturalization",
     "parsed": {
      "value": 3
@@ -929,104 +929,104 @@
    },
    "note": "note: Israeli law (Law of Return, 5 July 1950) provides for the granting of citizenship to any Jew - defined as a person being born to a Jewish mother or having converted to Judaism while renouncing any other religion - who immigrates to and expresses a desire to settle in Israel on the basis of the Right of aliyah; the 1970 amendment of this act extended the right to family members including the spouse of a Jew, any child or grandchild, and the spouses of children and grandchildren"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal; 17 years of age for municipal elections",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Isaac HERZOG (since 7 July 2021)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Benyamin NETANYAHU (since 29 December 2022)"
    },
    "cabinet": {
     "text": "Cabinet selected by prime minister and approved by the Knesset"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president indirectly elected by the Knesset for a single 7-year term; following legislative elections, the president, in consultation with party leaders, tasks a Knesset member (usually the member of the largest party) with forming a new government"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "2 June 2021"
    },
-   "election results": {
+   "election_results": {
     "text": "2021: Isaac HERZOG elected president; Knesset vote in first round - Isaac HERZOG (independent) 87, Miriam PERETZ (independent) 26, invalid/blank 7\n\n2014: Reuven RIVLIN elected president in second round; Knesset vote - Reuven RIVLIN (Likud) 63, Meir SHEETRIT (The Movement) 53, other/invalid 4",
     "parsed": {
      "value": 2021,
      "unit": ": Isaac HERZOG elected president"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "June 2028"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Knesset)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "120 (all directly elected)",
     "parsed": {
      "value": 120
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/1/2022",
     "parsed": {
      "value": 11,
      "unit": "/1/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Likud (32); Yesh Atid (24); Religious Zionism (14); National Unity (12); Shas (11); United Torah Judaism (Yahadut Hatorah) (7); Yisrael Beiteinu (6); Other (14)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "24.2%",
     "parsed": {
      "value": 24.2,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2026"
    },
    "note": "note 1: a 3.25% vote threshold is required to gain representation\n\nnote 2: following the 1 November 2022 election, the Religious Zionism Alliance split into its three constituent parties in the Knesset:  Religious Zionism 7 seats, Jewish Power (Otzma Yehudit) 6, and Noam 1"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the president, deputy president, 13 justices, and 2 registrars) and normally sits in panels of 3 justices; in special cases, the panel is expanded with an uneven number of justices"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judges selected by the 9-member Judicial Selection Committee, consisting of the Minister of Justice (chair), the president of the Supreme Court, two other Supreme Court justices, 1 other Cabinet minister, 2 Knesset members, and 2 representatives of the Israel Bar Association; judges can serve up to mandatory retirement at age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "district and magistrate courts; national and regional labor courts; family and juvenile courts; special and Rabbinical courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Balad\nBlue and White\nHadash\nLabor Party or HaAvoda\nLikud\nMeretz\nNational Unity (alliance includes Blue and White and New Hope)\nNew Hope\nNoam\nOtzma Yehudit\nReligious Zionist Party\nShas\nTa'al\nUnited Arab List\nUnited Torah Judaism or UTJ (alliance includes Agudat Israel and Degel HaTorah)\nYesh Atid\nYisrael Beiteinu"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Yechiel (Michael) LEITER (since 4 February 2025)"
    },
    "chancery": {
@@ -1039,18 +1039,18 @@
    "telephone": {
     "text": "[1] (202) 364-5500"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 364-5607"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "consular@washington.mfa.gov.il\n\nhttps://embassies.gov.il/washington/Pages/default.aspx"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Atlanta, Boston, Chicago, Houston, Los Angeles, Miami, New York, San Francisco"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Mike HUCKABEE (21 April 2025)"
    },
    "embassy": {
@@ -1060,7 +1060,7 @@
      "unit": "David Flusser Street"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "6350 Jerusalem Place, Washington DC  20521-6350",
     "parsed": {
      "value": 6350,
@@ -1070,66 +1070,66 @@
    "telephone": {
     "text": "[972] (2) 630-4000"
    },
-   "FAX": {
+   "fax": {
     "text": "[972] (2) 630-4070"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "JerusalemACS@state.gov\n\nhttps://il.usembassy.gov/"
    },
-   "branch office(s)": {
+   "branch_office_s": {
     "text": "Tel Aviv"
    },
    "note": "note: on 14 May 2018, the US Embassy relocated to Jerusalem from Tel Aviv; on 4 March 2019, Consulate General Jerusalem merged into US Embassy Jerusalem to form a single diplomatic mission"
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "BIS, BSEC (observer), CE (observer), CERN, CICA, EBRD, FAO, IADB, IAEA, IBRD, ICAO, ICC (national committees), ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, OAS (observer), OECD, OPCW (signatory), OSCE (partner), Pacific Alliance (observer), Paris Club, PCA, SELEC (observer), UN, UNCTAD, UNESCO, UNHCR, UNIDO, UNOOSA, UNWTO, UPU, WCO, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "14 May 1948 (following League of Nations mandate under British administration)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 14 May (1948)",
    "note": "note: Israel declared independence on 14 May 1948, but the Jewish calendar is lunar, so the holiday can occur in April or May"
   },
-  "Flag": {
+  "flag": {
    "text": "description: white with a blue hexagram (six-pointed linear star) known as the Magen David (Star of David or Shield of David) centered between two equal horizontal blue bands near the top and bottom edges of the flag\n\nhistory: the design resembles a traditional Jewish prayer shawl (tallit), which is white with blue stripes; the hexagram as a Jewish symbol dates back to medieval times",
    "note": "note: the Israeli flag proclamation states that the flag colors are sky blue and white, but the exact shade of blue has never been set and can vary"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Star of David (Magen David), menorah (seven-branched lampstand)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Hatikvah\" (The Hope)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Naftali Herz IMBER/traditional, arranged by Samuel COHEN"
    },
    "history": {
     "text": "adopted 2004, unofficial since 1948; used as the anthem of the Zionist movement since 1897; the 1888 arrangement by Samuel COHEN is thought to be based on the Romanian folk song \"Carul cu boi\" (The Ox-Driven Cart)"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "9 (all cultural)",
     "parsed": {
      "value": 9
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Masada; Old City of Acre; White City of Tel-Aviv - the Modern Movement; Biblical Tels - Megiddo, Hazor, Beer Sheba; Incense Route - Desert Cities in the Negev; Bahá’i Holy Places; Sites of Human Evolution at Mount Carmel; Caves of Maresha and Bet-Guvrin; Necropolis of Bet She’arim"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income, technology- and industrial-based economy; economic contraction and fiscal deficits resulting from war in Gaza; labor force stabilizing following military reservist mobilization; high-tech industry remains resilient while construction and tourism among hardest-hit sectors"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$472.177 billion (2024 est.)",
     "parsed": {
      "value": 472177000000,
@@ -1137,7 +1137,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$468.095 billion (2023 est.)",
     "parsed": {
      "value": 468095000000,
@@ -1145,7 +1145,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$459.698 billion (2022 est.)",
     "parsed": {
      "value": 459698000000,
@@ -1155,8 +1155,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "0.9% (2024 est.)",
     "parsed": {
      "value": 0.9,
@@ -1164,7 +1164,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "1.8% (2023 est.)",
     "parsed": {
      "value": 1.8,
@@ -1172,7 +1172,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "6.3% (2022 est.)",
     "parsed": {
      "value": 6.3,
@@ -1182,8 +1182,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$47,300 (2024 est.)",
     "parsed": {
      "value": 47300,
@@ -1191,7 +1191,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$47,500 (2023 est.)",
     "parsed": {
      "value": 47500,
@@ -1199,7 +1199,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$48,100 (2022 est.)",
     "parsed": {
      "value": 48100,
@@ -1209,7 +1209,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$540.38 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1218,8 +1218,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "3.1% (2024 est.)",
     "parsed": {
      "value": 3.1,
@@ -1227,7 +1227,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "4.2% (2023 est.)",
     "parsed": {
      "value": 4.2,
@@ -1235,7 +1235,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "4.4% (2022 est.)",
     "parsed": {
      "value": 4.4,
@@ -1245,7 +1245,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "1.3% (2024 est.)",
     "parsed": {
@@ -1272,8 +1272,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "48% (2023 est.)",
     "parsed": {
      "value": 48,
@@ -1281,7 +1281,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "22.3% (2023 est.)",
     "parsed": {
      "value": 22.3,
@@ -1289,7 +1289,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "24.4% (2023 est.)",
     "parsed": {
      "value": 24.4,
@@ -1297,7 +1297,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "1.7% (2023 est.)",
     "parsed": {
      "value": 1.7,
@@ -1305,7 +1305,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "30.4% (2023 est.)",
     "parsed": {
      "value": 30.4,
@@ -1313,7 +1313,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-27.6% (2023 est.)",
     "parsed": {
      "value": -27.6,
@@ -1323,14 +1323,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "milk, chicken, potatoes, tomatoes, tangerines/mandarins, bananas, eggs, avocados, beef, carrots/turnips (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "high-technology products (including aviation, communications, computer-aided design and manufactures, medical electronics, fiber optics), wood and paper products, potash and phosphates, food, beverages, and tobacco, caustic soda, cement, pharmaceuticals, construction, metal products, chemical products, plastics, cut diamonds, textiles, footwear"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "-4.2% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1339,7 +1339,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "4.71 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1347,8 +1347,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "3.2% (2024 est.)",
     "parsed": {
      "value": 3.2,
@@ -1356,7 +1356,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "3.6% (2023 est.)",
     "parsed": {
      "value": 3.6,
@@ -1364,7 +1364,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "3.7% (2022 est.)",
     "parsed": {
      "value": 3.7,
@@ -1374,7 +1374,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "6.1% (2024 est.)",
     "parsed": {
@@ -1401,8 +1401,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2021": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
     "text": "37.9 (2021 est.)",
     "parsed": {
      "value": 37.9,
@@ -1411,8 +1411,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "15.8% of household expenditures (2023 est.)",
     "parsed": {
      "value": 15.8,
@@ -1420,7 +1420,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "2.6% of household expenditures (2023 est.)",
     "parsed": {
      "value": 2.6,
@@ -1429,8 +1429,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2% (2021 est.)",
     "parsed": {
      "value": 2,
@@ -1438,7 +1438,7 @@
      "year": 2021
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "26.6% (2021 est.)",
     "parsed": {
      "value": 26.6,
@@ -1448,8 +1448,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "0.2% of GDP (2024 est.)",
     "parsed": {
      "value": 0.2,
@@ -1457,7 +1457,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "0.2% of GDP (2023 est.)",
     "parsed": {
      "value": 0.2,
@@ -1465,7 +1465,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.2% of GDP (2022 est.)",
     "parsed": {
      "value": 0.2,
@@ -1475,7 +1475,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$162.524 billion (2023 est.)",
     "parsed": {
@@ -1494,8 +1494,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2019": {
+  "public_debt": {
+   "public_debt_2019": {
     "text": "59.6% of GDP (2019 est.)",
     "parsed": {
      "value": 59.6,
@@ -1504,7 +1504,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "22.1% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1513,8 +1513,8 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$16.713 billion (2024 est.)",
     "parsed": {
      "value": 16713000000.000002,
@@ -1522,7 +1522,7 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "$18.604 billion (2023 est.)",
     "parsed": {
      "value": 18604000000,
@@ -1530,7 +1530,7 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "$17.104 billion (2022 est.)",
     "parsed": {
      "value": 17104000000,
@@ -1540,8 +1540,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$153.248 billion (2024 est.)",
     "parsed": {
      "value": 153248000000,
@@ -1549,7 +1549,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$154.638 billion (2023 est.)",
     "parsed": {
      "value": 154638000000,
@@ -1557,7 +1557,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$164.407 billion (2022 est.)",
     "parsed": {
      "value": 164407000000,
@@ -1567,16 +1567,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 29%, China 10%, Ireland 6%, Germany 4%, Hong Kong 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "integrated circuits, diamonds, broadcasting equipment, medical instruments, refined petroleum (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$140.438 billion (2024 est.)",
     "parsed": {
      "value": 140438000000,
@@ -1584,7 +1584,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$140.432 billion (2023 est.)",
     "parsed": {
      "value": 140432000000,
@@ -1592,7 +1592,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$153.388 billion (2022 est.)",
     "parsed": {
      "value": 153388000000,
@@ -1602,16 +1602,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "China 17%, USA 12%, Germany 7%, Turkey 6%, Italy 4% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "cars, diamonds, crude petroleum, broadcasting equipment, garments (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$214.544 billion (2024 est.)",
     "parsed": {
      "value": 214544000000,
@@ -1619,7 +1619,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$204.661 billion (2023 est.)",
     "parsed": {
      "value": 204661000000,
@@ -1627,7 +1627,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$194.231 billion (2022 est.)",
     "parsed": {
      "value": 194231000000,
@@ -1637,39 +1637,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "new Israeli shekels (ILS) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "3.7 (2024 est.)",
     "parsed": {
      "value": 3.7,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "3.667 (2023 est.)",
     "parsed": {
      "value": 3.667,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "3.36 (2022 est.)",
     "parsed": {
      "value": 3.36,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "3.23 (2021 est.)",
     "parsed": {
      "value": 3.23,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "3.442 (2020 est.)",
     "parsed": {
      "value": 3.442,
@@ -1678,9 +1678,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1689,8 +1689,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "22.612 million kW (2023 est.)",
     "parsed": {
      "value": 22612000,
@@ -1714,7 +1714,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "3.51 billion kWh (2023 est.)",
     "parsed": {
      "value": 3510000000,
@@ -1723,8 +1723,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "89.5% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 89.5,
@@ -1748,7 +1748,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "0.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 0.1,
@@ -1757,7 +1757,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "5.297 million metric tons (2023 est.)",
     "parsed": {
@@ -1783,8 +1783,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "15,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 15000,
@@ -1792,7 +1792,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "219,000 bbl/day (2024 est.)",
     "parsed": {
      "value": 219000,
@@ -1800,7 +1800,7 @@
      "year": 2024
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "12.73 million barrels (2021 est.)",
     "parsed": {
      "value": 12730000,
@@ -1809,7 +1809,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "24.186 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1842,7 +1842,7 @@
      "year": 2022
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "176.018 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 176018000000,
@@ -1851,8 +1851,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "112.437 million Btu/person (2023 est.)",
     "parsed": {
      "value": 112437000,
@@ -1862,16 +1862,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "2.905 million (2023 est.)",
     "parsed": {
      "value": 2905000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "31 (2023 est.)",
     "parsed": {
      "value": 31,
@@ -1879,15 +1879,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "13.8 million (2022 est.)",
     "parsed": {
      "value": 13800000,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "152 (2022 est.)",
     "parsed": {
      "value": 152,
@@ -1895,14 +1895,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "the Israel Broadcasting Corporation (IBC) has 3 channels, two in Hebrew and one in Arabic; multi-channel satellite and cable TV packages provide access to foreign channels; IBC broadcasts on 8 radio networks with multiple repeaters, and Israel Defense Forces Radio broadcasts over multiple stations; about 15 privately owned radio stations (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".il"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "87% (2023 est.)",
     "parsed": {
      "value": 87,
@@ -1911,7 +1911,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "2.76 million (2023 est.)",
     "parsed": {
@@ -1919,7 +1919,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "30 (2023 est.)",
     "parsed": {
      "value": 30,
@@ -1928,29 +1928,29 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "4X",
    "parsed": {
     "value": 4,
     "unit": "X"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "40 (2025)",
    "parsed": {
     "value": 40,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "13 (2025)",
    "parsed": {
     "value": 13,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "1,497 km (2021) (2019)",
     "parsed": {
@@ -1959,7 +1959,7 @@
      "year": 2021
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "1,497 km (2021) 1.435-m gauge",
     "parsed": {
      "value": 1497,
@@ -1968,7 +1968,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "41 (2023)",
     "parsed": {
@@ -1976,12 +1976,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "container ship 4, general cargo 1, oil tanker 4, other 32"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "5 (2024)",
     "parsed": {
      "value": 5,
@@ -2006,29 +2006,29 @@
      "value": 2
     }
    },
-   "very small": {
+   "very_small": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "4",
     "parsed": {
      "value": 4
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Ashdod, Ashqelon, Elat, Hadera, Haifa"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Israel Defense Forces (IDF): Ground Forces, Israel Naval Force (IN, includes commandos), Israel Air Force (IAF, includes air defense)\n\nMinistry of National Security: Israeli Police (2025)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "8% of GDP (2024 est.)",
     "parsed": {
      "value": 8,
@@ -2036,7 +2036,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "5% of GDP (2023 est.)",
     "parsed": {
      "value": 5,
@@ -2044,7 +2044,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "4.5% of GDP (2022 est.)",
     "parsed": {
      "value": 4.5,
@@ -2052,7 +2052,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "5% of GDP (2021 est.)",
     "parsed": {
      "value": 5,
@@ -2060,7 +2060,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "5% of GDP (2020 est.)",
     "parsed": {
      "value": 5,
@@ -2069,34 +2069,34 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 170,000 active-duty Defense Forces (130,000 Ground Forces; 10,000 Naval; 30,000 Air Force); more than 400,000 reserves (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the majority of the IDF's inventory is comprised of weapons that are domestically produced or imported from Europe and the US; the US has been the leading supplier of arms in recent years; Israel's defense industry can develop, produce, support, and sustain a wide variety of weapons systems for both domestic use and export, particularly armored vehicles, unmanned aerial systems, air defense, and guided missiles (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-28 years of age for voluntary military service; 18 months service for men, 12 months for women; 18-21 years of age for compulsory military service for men and women; Jews and Druze can be conscripted; Christians, Circassians, and Muslims may volunteer; conscript service obligation is up to 36 months for enlisted personnel (depending on sex, marital status, and military occupation); officers serve 48 months; Air Force pilots commit to 9 years of service (2024)",
    "parsed": {
     "value": 18,
     "year": 2024
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the IDF is responsible for external defense but also has some domestic security responsibilities; its primary operational focuses include the threat posed by Iran, instability in Syria, and terrorist organizations, including HAMAS, Hizballah, and Palestine Islamic Jihad; since its creation from armed Jewish militias during the First Arab-Israeli War in 1948-49, the IDF, particularly the Ground Force, has been guided by a requirement to rapidly mobilize and defend the country’s territory from numerically superior neighboring countries; the active-duty military is backed up by a large force of trained reserves--approximately 300-400,000 personnel--that can be mobilized rapidly \n\nIsrael’s primary security partner is the US; consistent with a 10-year (2019-2028) Memorandum of Understanding, the US annually provides over $3 billion in military financing and cooperative military programs, such as missile defense; the US also provides Israel access to US-produced military weapons systems including advanced fighter aircraft; Israel has Major Non-NATO Ally status with the US, a designation under US law that provides foreign partners with certain benefits in the areas of defense trade and security cooperation\n\nthe United Nations Disengagement Observer Force (UNDOF) has operated in the Golan between Israel and Syria since 1974 to monitor the ceasefire following the 1973 Arab-Israeli War and supervise the areas of separation between the two countries; UNDOF consists of about 1,300 total personnel (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Israel Space Agency (ISA; established 1983 under the Ministry of Science and Technology; origins go back to the creation of a National Committee for Space Research, established 1960); Ministry of Defense Space Department (2025)"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "Palmachim Airbase (Central district) (2025)"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has an ambitious space program that is one of the most advanced in the region; designs, builds, operates, and launches communications, remote sensing (RS), and scientific satellites; designs, builds, and operates orbital satellite/space launch vehicles (SLVs); researches and develops a range of other space-related capabilities, with a focus on lightweight and miniaturized technologies; has relations with a variety of foreign space agencies and industries, including those of Canada, the ESA, individual ESA member states (such as France, Germany, and Italy), India, Japan, Mexico, and the US; has a substantial commercial space sector, as well as state-owned enterprises (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1961 - first sounding rocket launched\n\n1988 - first operational launch of small-lift satellite launch vehicle (SLV) (Shavit) placed first domestically produced technology-demonstrator satellite (Ofeq-1) in orbit \n\n1995 - launched first fully operational remote sensing satellite (Ofeq-3) on Shavit SLV\n\n2007 - unveiled Shavit-2 small-lift 3-stage SLV\n\n2014 - joined ESA’s Jupiter Icy Moons Explorer (JUICE) project; domestically built lunar probe (Beresheet) launched by US (crashed on Moon’s surface)\n\n2022 - joined US Artemis Moon exploration project",
    "parsed": {
     "value": 1961,
@@ -2104,14 +2104,14 @@
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Islamic State of Iraq and ash-Sham (ISIS); Popular Front for the Liberation of Palestine (PFLP); Palestinian Islamic Jihad (PIJ); HAMAS",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "27,413 (2024 est.)",
     "parsed": {
@@ -2119,14 +2119,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "68,000 (2024 est.)",
     "parsed": {
      "value": 68000,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "35 (2024 est.)",
     "parsed": {
      "value": 35,

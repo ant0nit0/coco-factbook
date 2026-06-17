@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "A land of vast distances and rich natural resources, Canada became a self-governing dominion in 1867, while retaining ties to the British crown. Canada gained legislative independence from Britain in 1931 and formalized its constitutional independence from the UK when it passed the Canada Act in 1982. Economically and technologically, the nation has developed in parallel with the US, its neighbor to the south across the world's longest international border. Canada faces the political challenges of meeting public demands for quality improvements in health care, education, social services, and economic competitiveness, as well as responding to the particular concerns of predominantly francophone Quebec. Canada also aims to develop its diverse energy resources while maintaining its commitment to the environment."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Northern North America, bordering the North Atlantic Ocean on the east, North Pacific Ocean on the west, and the Arctic Ocean on the north, north of the conterminous US"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "60 00 N, 95 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "North America"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "9,984,670 sq km",
     "parsed": {
      "value": 9984670,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than the US"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "8,892 km",
     "parsed": {
@@ -48,11 +48,11 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "US 8,891 km (includes 2,475 km with Alaska); Denmark (Greenland) 1.3 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "202,080 km",
    "note": "note: the Canadian Arctic Archipelago -- consisting of 36,563 islands, several of them among the world's largest -- gives Canada the longest coastline in the world",
    "parsed": {
@@ -60,49 +60,49 @@
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "continental shelf": {
+   "continental_shelf": {
     "text": "200 nm or to the edge of the continental margin",
     "parsed": {
      "value": 200
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "varies from temperate in south to subarctic and arctic in north"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly plains with mountains in west, lowlands in southeast"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Mount Logan 5,959 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic/Pacific/Arctic Oceans 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "487 m",
     "parsed": {
      "value": 487,
@@ -110,11 +110,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "bauxite, iron ore, nickel, zinc, copper, gold, lead, uranium, rare earth elements, molybdenum, potash, diamonds, silver, fish, timber, wildlife, coal, petroleum, natural gas, hydropower"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "6.5% (2023 est.)",
     "parsed": {
      "value": 6.5,
@@ -122,13 +122,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 4.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 2.1% (2023 est.)"
    },
    "forest": {
@@ -148,7 +148,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "9,045 sq km (2015)",
    "parsed": {
     "value": 9045,
@@ -156,41 +156,41 @@
     "year": 2015
    }
   },
-  "Major lakes (area sq km)": {
-   "fresh water lake(s)": {
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
     "text": "Huron* - 35,972 sq km; Great Bear Lake - 31,328 sq km; Superior* - 28,754 sq km; Great Slave Lake - 28,568 sq km; Lake Winnipeg - 24,387 sq km; Erie* - 12,776 sq km; Ontario* - 9,790 sq km; Lake Athabasca - 7,935 sq km; Reindeer Lake - 6,650 sq km; Nettilling Lake - 5,542 sq km\nnote - Great Lakes* area shown as Canadian waters"
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Mackenzie - 4,241 km; Yukon river source (shared with the US [m]) - 3,185 km; Saint Lawrence river mouth (shared with US) - 3,058 km; Nelson - 2,570 km; Columbia river source (shared with the US [m]) - 1,953 km; Churchill - 1,600 km; Fraser - 1,368 km; Ottawa - 1,271 km; Athabasca - 1,231 km; North Saskatchewan - 1,220 km; Liard - 1,115 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Arctic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "arctic_ocean_drainage": {
     "text": "Mackenzie (1,706,388 sq km)"
    },
-   "Atlantic Ocean drainage": {
+   "atlantic_ocean_drainage": {
     "text": "Mississippi* (Gulf of America) (3,202,185 sq km, Canada only 32,000 sq km), Nelson (Hudson Bay) (1,093,141 sq km), Saint Lawrence* (1,049,636 sq km, Canada only 839,200 sq km)"
    },
-   "Pacific Ocean drainage": {
+   "pacific_ocean_drainage": {
     "text": "Yukon* (847,620 sq km, Canada only 823,800 sq km), Columbia* (657,501 sq km, Canada only 103,000 sq km)"
    },
    "note": "note: watersheds shared with the US shown with *"
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Northern Great Plains Aquifer"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "vast majority of the population lives in a discontinuous band within approximately 300 km (186 mi) of the southern border with the United States; the most populated province is Ontario, followed by Quebec and British Columbia"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "continuous permafrost in north is a serious obstacle to development; cyclonic storms form east of the Rocky Mountains, a result of the mixing of air masses from the Arctic, Pacific, and North American interior, and produce most of the country's rain and snow east of the mountains \n\nvolcanism: the vast majority of volcanoes in Western Canada's Coast Mountains remain dormant"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "note 1: second-largest country in the world (after Russia) and largest in the Americas; strategic location between Russia and US via north polar route; approximately 90% of the population is concentrated within 160 km (100 mi) of the US border \n\nnote 2: Canada has more fresh water than any other country, and almost 9% of Canadian territory is water; Canada has at least 2 million and possibly over 3 million lakes, more than all other countries combined"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "39,187,155 (2025 est.)",
     "parsed": {
@@ -211,7 +211,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Canadian(s)"
    },
@@ -219,37 +219,37 @@
     "text": "Canadian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Canadian 15.6%, English 14.7%, Scottish 12.1%, French 11%, Irish 12.1%, German 8.1%, Chinese 4.7%, Italian 4.3%, First Nations 1.7%, Indian 3.7%, Ukrainian 3.5%, Metis 1.5% (2021 est.)",
    "note": "note: percentages add up to more than 100% because respondents were able to identify more than one ethnic origin"
   },
-  "Languages": {
-   "Languages": {
+  "languages": {
+   "languages": {
     "text": "English (official) 87.1%, French (official) 29.1%, Chinese languages 4.2%, Spanish 3.2%, Punjabi 2.6%, Arabic 2.4%, Tagalog 2.3%, Italian 1.5% (2022 est.)"
    },
-   "major-language sample(s)": {
+   "major_language_sample_s": {
     "text": "The World Factbook, the indispensable source for basic information. (English)\n\nThe World Factbook, une source indispensable d'informations de base. (French)"
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 53.3%, Muslim 4.9%, Hindu 2.3%, Sikh 2.1%, Buddhist 1%, Jewish 0.9%, Traditional (North American Indigenous) 0.2%, other religions and traditional spirituality 0.6%, none 34.6% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "15.5% (male 3,098,478/female 2,929,148)",
     "parsed": {
      "value": 15.5,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "63.4% (male 12,382,422/female 12,227,512)",
     "parsed": {
      "value": 63.4,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "21% (2024 est.) (male 3,753,829/female 4,403,424)",
     "parsed": {
      "value": 21,
@@ -258,29 +258,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "57.7 (2025 est.)",
     "parsed": {
      "value": 57.7,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "23.8 (2025 est.)",
     "parsed": {
      "value": 23.8,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "33.9 (2025 est.)",
     "parsed": {
      "value": 33.9,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "2.9 (2025 est.)",
     "parsed": {
      "value": 2.9,
@@ -288,7 +288,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "42.8 years (2025 est.)",
     "parsed": {
@@ -312,7 +312,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.73% (2025 est.)",
    "parsed": {
     "value": 0.73,
@@ -320,7 +320,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "9.12 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 9.12,
@@ -328,7 +328,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "7.75 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.75,
@@ -336,7 +336,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "5.91 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 5.91,
@@ -344,11 +344,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "vast majority of the population lives in a discontinuous band within approximately 300 km (186 mi) of the southern border with the United States; the most populated province is Ontario, followed by Quebec and British Columbia"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "81.9% of total population (2023)",
     "parsed": {
      "value": 81.9,
@@ -356,7 +356,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.95% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.95,
@@ -364,7 +364,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "6.372 million Toronto, 4.308 million Montreal, 2.657 million Vancouver, 1.640 million Calgary, 1.544 million Edmonton, 1.437 million OTTAWA (capital) (2023)",
    "parsed": {
     "value": 6372000,
@@ -372,36 +372,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.05 male(s)/female",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.01 male(s)/female",
     "parsed": {
      "value": 1.01,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.85 male(s)/female",
     "parsed": {
      "value": 0.85,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.98 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.98,
@@ -410,7 +410,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "29.4 years (2019 est.)",
    "parsed": {
     "value": 29.4,
@@ -418,7 +418,7 @@
     "year": 2019
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "12 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 12,
@@ -426,7 +426,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "3.8 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -450,8 +450,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "84.2 years (2024 est.)",
     "parsed": {
      "value": 84.2,
@@ -474,7 +474,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.43 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.43,
@@ -482,35 +482,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.7 (2025 est.)",
    "parsed": {
     "value": 0.7,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 99.3% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 99.1% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 99.2% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 0.7% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 0.9% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 0.8% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "11.2% of GDP (2022)",
     "parsed": {
      "value": 11.2,
@@ -518,7 +518,7 @@
      "year": 2022
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "19.5% of national budget (2022 est.)",
     "parsed": {
      "value": 19.5,
@@ -527,7 +527,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "2.82 physicians/1,000 population (2023)",
    "parsed": {
     "value": 2.82,
@@ -535,7 +535,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2.6 beds/1,000 population (2020 est.)",
    "parsed": {
     "value": 2.6,
@@ -543,27 +543,27 @@
     "year": 2020
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 98.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 98.8% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 98.6% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 1.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 1.2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 1.4% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "29.4% (2016)",
    "parsed": {
     "value": 29.4,
@@ -571,7 +571,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "8 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -604,7 +604,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.4 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.4,
@@ -613,7 +613,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "10.1% (2025 est.)",
     "parsed": {
@@ -639,7 +639,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "51.6% (2021 est.)",
    "parsed": {
     "value": 51.6,
@@ -647,8 +647,8 @@
     "year": 2021
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.9% of GDP (2022 est.)",
     "parsed": {
      "value": 4.9,
@@ -656,7 +656,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "10.7% national budget (2022 est.)",
     "parsed": {
      "value": 10.7,
@@ -665,7 +665,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "16 years (2022 est.)",
     "parsed": {
@@ -692,23 +692,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "air pollution and acid rain from vehicle emissions, coal-burning, and metal smelting severely affecting lakes and forests; seawater pollution from agriculture, industry, mining, and forestry"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Air Pollution, Air Pollution-Heavy Metals, Air Pollution-Multi-effect Protocol, Air Pollution-Nitrogen Oxides, Air Pollution-Persistent Organic Pollutants, Air Pollution-Sulphur 85, Air Pollution-Sulphur 94, Antarctic-Environmental Protection, Antarctic-Marine Living Resources, Antarctic Treaty, Biodiversity, Climate Change, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "Air Pollution-Volatile Organic Compounds, Marine Life Conservation"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "varies from temperate in south to subarctic and arctic in north"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "6.5% (2023 est.)",
     "parsed": {
      "value": 6.5,
@@ -716,13 +716,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 4.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 2.1% (2023 est.)"
    },
    "forest": {
@@ -742,8 +742,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "81.9% of total population (2023)",
     "parsed": {
      "value": 81.9,
@@ -751,7 +751,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.95% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.95,
@@ -759,8 +759,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "585.853 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 585853000,
@@ -768,7 +768,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "32.486 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 32485999.999999996,
@@ -776,7 +776,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "294.196 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 294196000,
@@ -784,7 +784,7 @@
      "year": 2023
     }
    },
-   "from consumed natural gas": {
+   "from_consumed_natural_gas": {
     "text": "259.171 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 259171000,
@@ -793,7 +793,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "6.7 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 6.7,
@@ -801,7 +801,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "2,787.3 kt (2022-2024 est.)",
     "parsed": {
@@ -831,8 +831,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "25.103 million tons (2024 est.)",
     "parsed": {
      "value": 25103000,
@@ -840,7 +840,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "23.1% (2022 est.)",
     "parsed": {
      "value": 23.1,
@@ -849,7 +849,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "4.869 billion cubic meters (2022 est.)",
     "parsed": {
@@ -875,7 +875,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "2.902 trillion cubic meters (2022 est.)",
    "parsed": {
     "value": 2902000000000,
@@ -883,173 +883,173 @@
     "year": 2022
    }
   },
-  "Geoparks": {
-   "total global geoparks and regional networks": {
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
     "text": "5",
     "parsed": {
      "value": 5
     }
    },
-   "global geoparks and regional networks": {
+   "global_geoparks_and_regional_networks": {
     "text": "Perce; Stonehammer; Tumbler Ridge; Cliffs of Fundy; Discovery (2023)"
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Canada"
    },
    "etymology": {
     "text": "the name is probably derived from the Huron or Iroquois word kanata, meaning village or camp"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "federal parliamentary democracy (Parliament of Canada) under a constitutional monarchy; a Commonwealth realm; federal and state authorities and responsibilities regulated in constitution"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Ottawa"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "45 25 N, 75 42 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-5 (same time as Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins second Sunday in March; ends first Sunday in November"
    },
-   "time zone note": {
+   "time_zone_note": {
     "text": "Canada has six time zones"
    },
    "etymology": {
     "text": "the city lies on the south bank of the Ottawa River, from which it derives its name; the river name comes from the Algonquin word adawe, meaning \"to trade\""
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "10 provinces and 3 territories*; Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Northwest Territories*, Nova Scotia, Nunavut*, Ontario, Prince Edward Island, Québec, Saskatchewan, Yukon*",
    "parsed": {
     "value": 10,
     "unit": "provinces and 3 territories*"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law system except in Quebec, where civil law based on the French civil code prevails"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "consists of unwritten and written acts, customs, judicial decisions, and traditions dating from 1763; the written part of the constitution consists of the Constitution Act of 29 March 1867, which created a federation of four provinces, and the Constitution Act of 17 April 1982"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by either house of Parliament or by the provincial legislative assemblies; there are 5 methods for passage though most require approval by both houses of Parliament, approval of at least two thirds of the provincial legislative assemblies and assent and formalization as a proclamation by the governor general in council; the most restrictive method is reserved for amendments affecting fundamental sections of the constitution, such as the office of the monarch or the governor general, and the constitutional amendment procedures, which require unanimous approval by both houses and by all the provincial assemblies, and assent of the governor general in council"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "yes"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "yes"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "minimum of 3 of last 5 years resident in Canada"
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Governor General Mary SIMON (since 26 July 2021)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Mark CARNEY (since 14 March 2025)"
    },
    "cabinet": {
     "text": "Federal Ministry chosen by the prime minister usually from among members of his/her own party sitting in Parliament"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; governor general appointed by the monarch on the advice of the prime minister for a 5-year term; after legislative elections, the governor general usually designates the leader of the majority party or majority coalition in the House of Commons as prime minister"
    },
    "note": "note: the governor general position is largely ceremonial"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament of Canada - Parlement du Canada"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Commons"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "343 (all directly elected)",
     "parsed": {
      "value": 343
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4/28/2025",
     "parsed": {
      "value": 4,
      "unit": "/28/2025"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Liberal Party (169); Conservative Party (144); Bloc Québécois (BQ) (22); Other (30)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "30.3%",
     "parsed": {
      "value": 30.3,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2029"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "105 (all appointed)",
     "parsed": {
      "value": 105
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "54.8%",
     "parsed": {
      "value": 54.8,
@@ -1057,23 +1057,23 @@
     }
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of Canada (consists of the chief justice and 8 judges)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "chief justice and judges appointed by the prime minister in council; all judges appointed for life with mandatory retirement at age 75"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "federal level: Federal Court of Appeal; Federal Court; Tax Court; federal administrative tribunals; Courts Martial; provincial/territorial level: provincial superior, appeals, first instance, and specialized courts"
    },
    "note": "note: in 1999, the Nunavut Court -- a circuit court with the power of a provincial superior court, as well as a territorial court -- was established to serve isolated settlements"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Bloc Québécois\nConservative Party of Canada or CPC\nGreen Party of Canada\nLiberal Party of Canada\nNew Democratic Party"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Kirsten HILLMAN (since 17 July 2020)"
    },
    "chancery": {
@@ -1086,21 +1086,21 @@
    "telephone": {
     "text": "[1] (844) 880-6519"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 682-7738"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ccs.scc@international.gc.ca\n\nhttps://www.international.gc.ca/country-pays/us-eu/washington.aspx?lang=eng"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Atlanta, Boston, Chicago, Dallas, Denver, Detroit, Los Angeles, Miami, Minneapolis, New York, San Francisco, Seattle"
    },
-   "trade office(s)": {
+   "trade_office_s": {
     "text": "Houston, Palo Alto (CA), San Diego; note - there are trade offices in the Consulates General"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Pete HOEKSTRA (since 29 April 2025)"
    },
    "embassy": {
@@ -1110,7 +1110,7 @@
      "unit": "Sussex Drive"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "5480 Ottawa Place, Washington DC  20521-5480",
     "parsed": {
      "value": 5480,
@@ -1120,70 +1120,70 @@
    "telephone": {
     "text": "[1] (613) 688-5335"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (613) 241-7845"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "OttawaNIV@state.gov\n\nhttps://ca.usembassy.gov/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Calgary, Halifax, Montreal, Quebec City, Toronto, Vancouver"
    },
-   "consulate(s)": {
+   "consulate_s": {
     "text": "Winnipeg"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ADB (nonregional member), AfDB (nonregional member), APEC, Arctic Council, ARF, ASEAN (dialogue partner), Australia Group, BIS, C, CD, CDB, CE (observer), EAPC, EBRD, EITI (implementing country), FAO, FATF, G-7, G-8, G-10, G-20, IADB, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IEA, IFAD, IFC, IFRCS, IGAD (partners), IHO, ILO, IMF, IMO, IMSO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, MINUSTAH, MONUSCO, NAFTA, NATO, NEA, NSG, OAS, OECD, OIF, OPCW, OSCE, Pacific Alliance (observer), Paris Club, PCA, PIF (partner), UN, UNCTAD, UNESCO, UNFICYP, UNHCR, UNMISS, UNOOSA, UNRWA, UNTSO, UPU, USMCA, Wassenaar Arrangement, WCO, WFTU (NGOs), WHO, WIPO, WMO, WTO, ZC"
   },
-  "Independence": {
+  "independence": {
    "text": "1 July 1867 (union of British North American colonies); 11 December 1931 (recognized by UK per Statute of Westminster)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Canada Day, 1 July (1867)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: two vertical bands of red on each side, with a white square between them; a large 11-pointed red maple leaf is centered in the white square\n\nmeaning: the maple leaf is a national symbol"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "maple leaf, beaver"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "The current design of the Royal Coat of Arms of Canada was adopted in 1921 and references the four nations that helped found Canada. England is represented with royal lions, a union flag, and a rose, and Scotland with a royal lion, a unicorn, and a thistle. Ireland’s symbols include a harp and a shamrock, and France’s symbols are a royal fleur-de-lis and a royal flag. The maple leaves are the Canadian national symbol. A red circle displays the motto Desiderantes Meliorem Patriam (Desiring a Better Country), and a blue ribbon displays A Mari usque ad Mare (From Sea to Sea)."
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
     "text": "royal anthem, as a Commonwealth country"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "22 (10 cultural, 11 natural, 1 mixed) (2021)",
     "parsed": {
      "value": 22,
      "year": 2021
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "L'Anse aux Meadows (c); Canadian Rocky Mountain Parks (n); Dinosaur Provincial Park (n); Historic District of Old Quebec (c); Old Town Lunenburg (c); Wood Buffalo National Park (n); Head-Smashed-In Buffalo Jump (c); Gros Morne National Park (n); Pimachiowin Aki (m)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "high-income economy and second-largest US trading partner; key timber, oil, and gas industries; trade uncertainties and weak business investments contributing to economic slowdown; high and growing public debt; inflation moderating but remains above target range"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$2.341 trillion (2024 est.)",
     "parsed": {
      "value": 2341000000000,
@@ -1191,7 +1191,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$2.305 trillion (2023 est.)",
     "parsed": {
      "value": 2305000000000,
@@ -1199,7 +1199,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$2.271 trillion (2022 est.)",
     "parsed": {
      "value": 2271000000000,
@@ -1209,8 +1209,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "1.5% (2024 est.)",
     "parsed": {
      "value": 1.5,
@@ -1218,7 +1218,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "1.5% (2023 est.)",
     "parsed": {
      "value": 1.5,
@@ -1226,7 +1226,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "4.2% (2022 est.)",
     "parsed": {
      "value": 4.2,
@@ -1236,8 +1236,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$56,700 (2024 est.)",
     "parsed": {
      "value": 56700,
@@ -1245,7 +1245,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$57,500 (2023 est.)",
     "parsed": {
      "value": 57500,
@@ -1253,7 +1253,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$58,300 (2022 est.)",
     "parsed": {
      "value": 58300,
@@ -1263,7 +1263,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$2.241 trillion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1272,8 +1272,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "2.4% (2024 est.)",
     "parsed": {
      "value": 2.4,
@@ -1281,7 +1281,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "3.9% (2023 est.)",
     "parsed": {
      "value": 3.9,
@@ -1289,7 +1289,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "6.8% (2022 est.)",
     "parsed": {
      "value": 6.8,
@@ -1299,7 +1299,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "1.6% (2021 est.)",
     "parsed": {
@@ -1326,8 +1326,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "54.4% (2023 est.)",
     "parsed": {
      "value": 54.4,
@@ -1335,7 +1335,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "20.9% (2023 est.)",
     "parsed": {
      "value": 20.9,
@@ -1343,7 +1343,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "22.9% (2023 est.)",
     "parsed": {
      "value": 22.9,
@@ -1351,7 +1351,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "1% (2023 est.)",
     "parsed": {
      "value": 1,
@@ -1359,7 +1359,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "33.3% (2023 est.)",
     "parsed": {
      "value": 33.3,
@@ -1367,7 +1367,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-33.3% (2023 est.)",
     "parsed": {
      "value": -33.3,
@@ -1377,14 +1377,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "wheat, rapeseed, maize, milk, barley, soybeans, potatoes, peas, oats, pork (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "transportation equipment, chemicals, processed and unprocessed minerals, food products, wood and paper products, fish products, petroleum, natural gas"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "0% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1393,7 +1393,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "22.868 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1401,8 +1401,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "6.5% (2024 est.)",
     "parsed": {
      "value": 6.5,
@@ -1410,7 +1410,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "5.5% (2023 est.)",
     "parsed": {
      "value": 5.5,
@@ -1418,7 +1418,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "5.3% (2022 est.)",
     "parsed": {
      "value": 5.3,
@@ -1428,7 +1428,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "13% (2024 est.)",
     "parsed": {
@@ -1455,8 +1455,8 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2020": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2020": {
     "text": "29.9 (2020 est.)",
     "parsed": {
      "value": 29.9,
@@ -1465,8 +1465,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Average household expenditures": {
-   "on food": {
+  "average_household_expenditures": {
+   "on_food": {
     "text": "9.7% of household expenditures (2023 est.)",
     "parsed": {
      "value": 9.7,
@@ -1474,7 +1474,7 @@
      "year": 2023
     }
    },
-   "on alcohol and tobacco": {
+   "on_alcohol_and_tobacco": {
     "text": "3.5% of household expenditures (2023 est.)",
     "parsed": {
      "value": 3.5,
@@ -1483,8 +1483,8 @@
     }
    }
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "3.5% (2020 est.)",
     "parsed": {
      "value": 3.5,
@@ -1492,7 +1492,7 @@
      "year": 2020
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "23.4% (2020 est.)",
     "parsed": {
      "value": 23.4,
@@ -1502,8 +1502,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "0% of GDP (2024 est.)",
     "parsed": {
      "value": 0,
@@ -1511,7 +1511,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "0% of GDP (2023 est.)",
     "parsed": {
      "value": 0,
@@ -1519,7 +1519,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0% of GDP (2022 est.)",
     "parsed": {
      "value": 0,
@@ -1529,7 +1529,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$428.312 billion (2023 est.)",
     "parsed": {
@@ -1548,8 +1548,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2023": {
+  "public_debt": {
+   "public_debt_2023": {
     "text": "61.3% of GDP (2023 est.)",
     "parsed": {
      "value": 61.3,
@@ -1559,7 +1559,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "13.8% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1568,20 +1568,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$10.349 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$13.764 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$6.318 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$727.831 billion (2024 est.)",
     "parsed": {
      "value": 727831000000,
@@ -1589,7 +1589,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$724.754 billion (2023 est.)",
     "parsed": {
      "value": 724754000000,
@@ -1597,7 +1597,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$743.782 billion (2022 est.)",
     "parsed": {
      "value": 743782000000,
@@ -1607,16 +1607,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "USA 71%, China 5%, UK 3%, Japan 2%, Mexico 2% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "crude petroleum, cars, gold, natural gas, refined petroleum (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$733.778 billion (2024 est.)",
     "parsed": {
      "value": 733778000000,
@@ -1624,7 +1624,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$723.399 billion (2023 est.)",
     "parsed": {
      "value": 723399000000,
@@ -1632,7 +1632,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$731.058 billion (2022 est.)",
     "parsed": {
      "value": 731058000000,
@@ -1642,16 +1642,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "USA 51%, China 11%, Mexico 6%, Germany 3%, Japan 3% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "cars, trucks, vehicle parts/accessories, refined petroleum, crude petroleum (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$119.778 billion (2024 est.)",
     "parsed": {
      "value": 119778000000,
@@ -1659,7 +1659,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$117.551 billion (2023 est.)",
     "parsed": {
      "value": 117551000000,
@@ -1667,7 +1667,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$106.952 billion (2022 est.)",
     "parsed": {
      "value": 106952000000,
@@ -1677,39 +1677,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Canadian dollars (CAD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "1.369 (2024 est.)",
     "parsed": {
      "value": 1.369,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "1.35 (2023 est.)",
     "parsed": {
      "value": 1.35,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "1.302 (2022 est.)",
     "parsed": {
      "value": 1.302,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "1.254 (2021 est.)",
     "parsed": {
      "value": 1.254,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "1.341 (2020 est.)",
     "parsed": {
      "value": 1.341,
@@ -1718,9 +1718,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1729,8 +1729,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "161.988 million kW (2023 est.)",
     "parsed": {
      "value": 161988000,
@@ -1762,7 +1762,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "31.784 billion kWh (2023 est.)",
     "parsed": {
      "value": 31784000000,
@@ -1771,8 +1771,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "18.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 18.9,
@@ -1812,7 +1812,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "1.4% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 1.4,
@@ -1821,15 +1821,15 @@
     }
    }
   },
-  "Nuclear energy": {
-   "Number of operational nuclear reactors": {
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
     "text": "17 (2025)",
     "parsed": {
      "value": 17,
      "year": 2025
     }
    },
-   "Net capacity of operational nuclear reactors": {
+   "net_capacity_of_operational_nuclear_reactors": {
     "text": "12.71GW (2025 est.)",
     "parsed": {
      "value": 12.71,
@@ -1837,7 +1837,7 @@
      "year": 2025
     }
    },
-   "Percent of total electricity production": {
+   "percent_of_total_electricity_production": {
     "text": "13.7% (2023 est.)",
     "parsed": {
      "value": 13.7,
@@ -1845,7 +1845,7 @@
      "year": 2023
     }
    },
-   "Number of nuclear reactors permanently shut down": {
+   "number_of_nuclear_reactors_permanently_shut_down": {
     "text": "8 (2025)",
     "parsed": {
      "value": 8,
@@ -1853,7 +1853,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "50.687 million metric tons (2023 est.)",
     "parsed": {
@@ -1886,7 +1886,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "6.582 billion metric tons (2023 est.)",
     "parsed": {
      "value": 6582000000,
@@ -1895,8 +1895,8 @@
     }
    }
   },
-  "Petroleum": {
-   "total petroleum production": {
+  "petroleum": {
+   "total_petroleum_production": {
     "text": "5.688 million bbl/day (2023 est.)",
     "parsed": {
      "value": 5688000,
@@ -1904,7 +1904,7 @@
      "year": 2023
     }
    },
-   "refined petroleum consumption": {
+   "refined_petroleum_consumption": {
     "text": "2.377 million bbl/day (2024 est.)",
     "parsed": {
      "value": 2377000,
@@ -1912,7 +1912,7 @@
      "year": 2024
     }
    },
-   "crude oil estimated reserves": {
+   "crude_oil_estimated_reserves": {
     "text": "170.3 billion barrels (2021 est.)",
     "parsed": {
      "value": 170300000000,
@@ -1921,7 +1921,7 @@
     }
    }
   },
-  "Natural gas": {
+  "natural_gas": {
    "production": {
     "text": "194.105 billion cubic meters (2023 est.)",
     "parsed": {
@@ -1954,7 +1954,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "2.067 trillion cubic meters (2021 est.)",
     "parsed": {
      "value": 2067000000000.0002,
@@ -1963,8 +1963,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "311.599 million Btu/person (2023 est.)",
     "parsed": {
      "value": 311599000,
@@ -1974,16 +1974,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "11 million (2024 est.)",
     "parsed": {
      "value": 11000000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "28 (2024 est.)",
     "parsed": {
      "value": 28,
@@ -1991,15 +1991,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "37.4 million (2024 est.)",
     "parsed": {
      "value": 37400000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "94 (2024 est.)",
     "parsed": {
      "value": 94,
@@ -2007,7 +2007,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "2 public TV broadcasting networks, 1 in English and 1 in French, each with a large number of network affiliates; several private commercial networks, also with multiple network affiliates; a total of about 150 TV stations, accessible via multi-channel satellite and cable systems; mix of public and commercial radio, with over 1,000 licensed stations; public broadcaster Canadian Broadcasting Corporation (CBC) provides 4 radio networks, Radio Canada International, and radio services to ethnic populations in the north (2016)",
    "parsed": {
     "value": 2,
@@ -2015,11 +2015,11 @@
     "year": 2016
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".ca"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "94% (2023 est.)",
     "parsed": {
      "value": 94,
@@ -2028,7 +2028,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "17 million (2023 est.)",
     "parsed": {
@@ -2036,7 +2036,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "43 (2023 est.)",
     "parsed": {
      "value": 43,
@@ -2045,25 +2045,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "C"
   },
-  "Airports": {
+  "airports": {
    "text": "1,459 (2025)",
    "parsed": {
     "value": 1459,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "506 (2025)",
    "parsed": {
     "value": 506,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "49,422 km (2021) note: 129 km electrified (2021)",
     "parsed": {
@@ -2072,7 +2072,7 @@
      "year": 2021
     }
    },
-   "standard gauge": {
+   "standard_gauge": {
     "text": "49,422 km (2021) 1.435-m gauge",
     "parsed": {
      "value": 49422,
@@ -2081,7 +2081,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "716 (2023)",
     "parsed": {
@@ -2089,12 +2089,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "bulk carrier 22, container ship 1, general cargo 78, oil tanker 15, other 600"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "284 (2024)",
     "parsed": {
      "value": 284,
@@ -2119,36 +2119,36 @@
      "value": 58
     }
    },
-   "very small": {
+   "very_small": {
     "text": "149",
     "parsed": {
      "value": 149
     }
    },
-   "size unknown": {
+   "size_unknown": {
     "text": "59",
     "parsed": {
      "value": 59
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "59",
     "parsed": {
      "value": 59
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Argentia, Canaport (St. John), Halifax, Hamilton, Montreal, New Westminster, Pond Inlet, Prince Rupert, Quebec, Sept Iles, St. John, Sydney, Thunder Bay, Toronto, Trois Rivieres, Vancouver, Victoria Harbor, Windsor"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Canadian Forces: Canadian Army, Royal Canadian Navy, Royal Canadian Air Force (2025)",
    "note": "note 1: the CAF is comprised of both a Regular Force and a Reserve Force; the Reserve Force is comprised of the Primary Reserve, Canadian Rangers, Cadet Organizations Administration and Training Service, and the Supplementary Reserve; the Canadian Rangers are part of the Army Reserve Force and provide a limited presence in Canada's northern, coastal, and isolated areas for sovereignty, public safety, and surveillance roles \n\nnote 2: the Royal Canadian Mounted Police (RCMP or \"Mounties\") are under the Department of Public Safety; the Coast Guard is under the Department of Fisheries and Oceans"
   },
-  "Military expenditures": {
-   "Military Expenditures 2025": {
+  "military_expenditures": {
+   "military_expenditures_2025": {
     "text": "2% of GDP (2025 est.)",
     "parsed": {
      "value": 2,
@@ -2156,7 +2156,7 @@
      "year": 2025
     }
    },
-   "Military Expenditures 2024": {
+   "military_expenditures_2024": {
     "text": "1.5% of GDP (2024 est.)",
     "parsed": {
      "value": 1.5,
@@ -2164,7 +2164,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.3% of GDP (2023 est.)",
     "parsed": {
      "value": 1.3,
@@ -2172,7 +2172,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.2% of GDP (2022 est.)",
     "parsed": {
      "value": 1.2,
@@ -2180,7 +2180,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.3% of GDP (2021 est.)",
     "parsed": {
      "value": 1.3,
@@ -2189,13 +2189,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "approximately 75,000 active-duty military personnel (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the CAF's inventory is a mix of domestically produced and imported weapons systems from Australia, Europe, Israel, the UK, and the US; in recent years, the leading supplier has been the US; Canada's defense industry develops, maintains, and produces a range of equipment, including aircraft, combat vehicles, naval vessels, and associated components; it also collaborates with the defense industries of allied countries such as the UK (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "17 years of age for men and women for voluntary military service (with parental consent); 16 years of age for Reserve and Military College applicants; Canadian citizenship or permanent residence status required; service obligation 3-9 years depending on the position (2025)",
    "note": "note 1: Canada opened up all military occupations to women in 2001; women in 2024 comprised about 16% of the CAF\n\nnote 2: the CAF offers waivers to foreign nationals applying for military service only in exceptional cases — to individuals on international military exchanges, for example, or to candidates who have specialized skills in high demand",
    "parsed": {
@@ -2203,40 +2203,40 @@
     "year": 2025
    }
   },
-  "Military deployments": {
+  "military_deployments": {
    "text": "approximately 2,000 Latvia (NATO); the CAF also has air and naval assets supporting NATO missions (2025)",
    "note": "note: in 2024, Canada announced plans to have a full 2,000-person brigade deployed to Latvia by 2026"
   },
-  "Military - note": {
+  "military_note": {
    "text": "the Canadian Armed Forces (CAF) are responsible for external security; the CAF’s core missions include detecting, deterring, and defending against threats to or attacks on Canada; the military also provides assistance to civil authorities and law enforcement as needed for such missions as counterterrorism, search and rescue, and responding to natural disasters or other major emergencies; it regularly participates in bilateral and multinational training exercises with a variety of partners, including NATO (Canada is one of the original members) and the US; the CAF also contributes to international peacekeeping, stability, humanitarian, combat, and capacity building operations, principally through NATO, but also with the UN and other security partners\n\nCanada is part of the North American Aerospace Defense Command (NORAD; established 1958); NORAD is a Canada/US bi-national military command responsible for monitoring and defending North American airspace; traditionally, a CAF officer has served as the deputy commander of NORAD; Canada’s defense relationship with the US extends back to the Ogdensburg Declaration of 1940, when the two countries formally agreed on military cooperation, including the establishment of the Permanent Joint Board on Defense (PJBD), which continues to be the highest-level bilateral defense forum between Canada and the US\n\nBritish troops withdrew from Canada in 1871 as part of the US-UK Treaty of Washington; following the withdrawal, the first Canadian militia, known as the Royal Canadian Regiment, was organized in 1883 to protect Canadian territory and defend British interests abroad, which it did in the South African War (1899-1902), Canada’s first overseas conflict; militia units formed the backbone of the more than 425,000 Canadian soldiers that went to Europe during World War I in what was called the Canadian Expeditionary Force; the Royal Canadian Navy was created in 1910, while the Canadian Air Force was established in 1920 and became the Royal Canadian Air Force in 1924; the Canadian Army was officially founded in 1942; a unified Canadian Armed Forces was created in 1968 (2025)"
   }
  },
- "Space": {
-  "Space agency/agencies": {
+ "space": {
+  "space_agency_agencies": {
    "text": "Canadian Space Agency (CSA; established 1989) (2025)"
   },
-  "Space launch site(s)": {
+  "space_launch_site_s": {
    "text": "developing commercial space port sites in Nova Scotia and Newfoundland (2025)",
    "note": "note: the Churchill Rocket Research Range in Manitoba was used for rocket testing from 1956-1985"
   },
-  "Space program overview": {
+  "space_program_overview": {
    "text": "has a national space strategy and a long history of developing space-related technologies; designs, builds, operates, and tracks communications, remote sensing (RS), multi-mission, and scientific/testing satellites; has an astronaut program; involved in the development and production of advanced communications systems, lunar rovers, planetary probes, robotics, sensors, and space telescopes; participates in international space programs, including the International Space Station, the Hubble Space Telescope, the Square Kilometer Array radio telescope, and the James Webb Space Telescope; Cooperating State of the ESA since 1979 and participates in a variety of ESA programs, such as the Copernicus Earth observation project; works with numerous foreign space agencies and commercial entities, including those of Argentina, Brazil, individual ESA and EU member states, Japan, India, and particularly the US; has an active commercial space sector (2025)"
   },
-  "Key space-program milestones": {
+  "key_space_program_milestones": {
    "text": "1959-1962 - launched first domestically built sounding rocket (Black Brant 1); first domestically designed and built satellite (Alouette) launched by US\n\n1972-1973 - first domestic communications satellites (Anik A-1 and Anik A-2) launched by US, making Canada first country to employ satellites for domestic communications\n\n1970s - began participating in US Space Shuttle (first Canadian in space on Shuttle in 1984) and US Mars probe/exploration programs\n\n1995 - first Canadian-built, radar-capable remote sensing satellite (Radarsat-1) launched by US\n\n2019 - began participating in US/NASA Lunar Gateway orbital station program; launched constellation of remote sensing satellites (RADARSAT Constellation Mission)\n\n2020 - signed the US-led Artemis Accords for space exploration (active participant in planned Moon missions under the Artemis program)",
    "parsed": {
     "value": 1959
    }
   }
  },
- "Terrorism": {
-  "Terrorist group(s)": {
+ "terrorism": {
+  "terrorist_group_s": {
    "text": "Hizballah; Islamic State of Iraq and ash-Sham (ISIS)",
    "note": "note: details about the history, aims, leadership, organization, areas of operation, tactics, targets, weapons, size, and sources of support of the group(s) appear(s) in the Terrorism reference guide"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "561,551 (2024 est.)",
     "parsed": {
@@ -2244,14 +2244,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "1,981 (2024 est.)",
     "parsed": {
      "value": 1981,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "8,166 (2024 est.)",
     "parsed": {
      "value": 8166,
@@ -2259,8 +2259,8 @@
     }
    }
   },
-  "Illicit drugs": {
-   "USG identification": {
+  "illicit_drugs": {
+   "usg_identification": {
     "text": "major precursor-chemical producer (2025)"
    }
   }

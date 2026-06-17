@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "A Swazi kingdom was founded in the mid-18th century and ruled by a series of kings, including MSWATI II, a 19th century ruler whose name was adopted for the country and its predominant ethnic group. European countries defined the kingdom’s modern borders during the late-19th century, and Swaziland (as it became known) was administered as a UK high commission territory from 1903 until its independence in 1968. A new constitution that came into effect in 2005 included provisions for a more independent parliament and judiciary, but the legal status of political parties remains unclear, and the kingdom is still considered an absolute monarchy. King MSWATI III renamed the country from Swaziland to Eswatini in 2018 to reflect the name most commonly used by its citizens. \n\nIn 2021, MSWATI III used security forces to suppress prodemocracy protests. A national dialogue and reconciliation process agreed to in the wake of violence has not materialized. In November 2023, King MSWATI III appointed a new prime minister following peaceful national elections.  Despite its classification as a lower-middle income country, Eswatini suffers from severe poverty, corruption, and high unemployment. Eswatini has the world's highest HIV/AIDS prevalence rate, although recent years have shown marked declines in new infections. Eswatini is the only country in Africa that recognizes Taiwan."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southern Africa, between Mozambique and South Africa"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "26 30 S, 31 30 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "17,364 sq km",
     "parsed": {
      "value": 17364,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly smaller than New Jersey"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "546 km",
     "parsed": {
@@ -48,34 +48,34 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Mozambique 108 km; South Africa 438 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "0 km (landlocked)",
    "parsed": {
     "value": 0,
     "unit": "km"
    }
   },
-  "Maritime claims": {
+  "maritime_claims": {
    "text": "none (landlocked)"
   },
-  "Climate": {
+  "climate": {
    "text": "varies from tropical to near temperate"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly mountains and hills; some moderately sloping plains"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Emlembe 1,862 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Great Usutu River 21 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "305 m",
     "parsed": {
      "value": 305,
@@ -83,11 +83,11 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "asbestos, coal, clay, cassiterite, hydropower, forests, small gold and diamond deposits, quarry stone, and talc"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "69.5% (2023 est.)",
     "parsed": {
      "value": 69.5,
@@ -95,13 +95,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 10.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 58.1% (2023 est.)"
    },
    "forest": {
@@ -121,7 +121,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "500 sq km (2012)",
    "parsed": {
     "value": 500,
@@ -129,18 +129,18 @@
     "year": 2012
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "because of its mountainous terrain, the population distribution is uneven throughout the country, concentrating primarily in valleys and plains as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "drought"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "landlocked; almost completely surrounded by South Africa"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "1,137,268 (2025 est.)",
     "parsed": {
@@ -161,7 +161,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "liSwati (singular), emaSwati (plural); note - former term, Swazi(s), still used among English speakers"
    },
@@ -169,31 +169,31 @@
     "text": "Swati; note - former term, Swazi, still used among English speakers"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "predominantly Swazi; smaller populations of other African ethnic groups, including the Zulu, as well as people of European ancestry"
   },
-  "Languages": {
+  "languages": {
    "text": "English (official, used for government business), siSwati (official)"
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 90% (Zionist - a blend of Christianity and traditional African religions - 40%, Roman Catholic 20%, other Christian 30% - includes Anglican, Methodist, Church of Jesus Christ, Jehovah's Witness), Muslim 2%, other 8% (includes Baha'i, Buddhist, Hindu, indigenous, Jewish) (2015 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "31.6% (male 180,328/female 179,840)",
     "parsed": {
      "value": 31.6,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "64.3% (male 341,298/female 390,884)",
     "parsed": {
      "value": 64.3,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "4% (2024 est.) (male 16,974/female 28,765)",
     "parsed": {
      "value": 4,
@@ -202,29 +202,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "52.2 (2025 est.)",
     "parsed": {
      "value": 52.2,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "44.7 (2025 est.)",
     "parsed": {
      "value": 44.7,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "7.5 (2025 est.)",
     "parsed": {
      "value": 7.5,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "13.3 (2025 est.)",
     "parsed": {
      "value": 13.3,
@@ -232,7 +232,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "24.8 years (2025 est.)",
     "parsed": {
@@ -256,7 +256,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.87% (2025 est.)",
    "parsed": {
     "value": 0.87,
@@ -264,7 +264,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "20.66 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 20.66,
@@ -272,7 +272,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "8.3 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 8.3,
@@ -280,7 +280,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-3.68 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -3.68,
@@ -288,11 +288,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "because of its mountainous terrain, the population distribution is uneven throughout the country, concentrating primarily in valleys and plains as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "24.8% of total population (2023)",
     "parsed": {
      "value": 24.8,
@@ -300,7 +300,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.42% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.42,
@@ -308,7 +308,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "68,000 MBABANE (capital) (2018)",
    "parsed": {
     "value": 68000,
@@ -316,36 +316,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1 male(s)/female",
     "parsed": {
      "value": 1,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.87 male(s)/female",
     "parsed": {
      "value": 0.87,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.59 male(s)/female",
     "parsed": {
      "value": 0.59,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.9 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.9,
@@ -354,7 +354,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "118 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 118,
@@ -362,7 +362,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "38 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -386,8 +386,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "60.7 years (2024 est.)",
     "parsed": {
      "value": 60.7,
@@ -410,7 +410,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.64 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.64,
@@ -418,35 +418,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.3 (2025 est.)",
    "parsed": {
     "value": 1.3,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 98% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 65.5% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 73.5% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 2% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 34.5% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 26.5% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "7% of GDP (2021)",
     "parsed": {
      "value": 7,
@@ -454,7 +454,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "11.3% of national budget (2022 est.)",
     "parsed": {
      "value": 11.3,
@@ -463,7 +463,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.56 physicians/1,000 population (2023)",
    "parsed": {
     "value": 0.56,
@@ -471,27 +471,27 @@
     "year": 2023
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 92.4% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 84.2% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 86.2% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 7.6% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 15.8% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 13.8% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "16.5% (2016)",
    "parsed": {
     "value": 16.5,
@@ -499,7 +499,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "7.68 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -532,7 +532,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "5.17 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 5.17,
@@ -541,7 +541,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "8.5% (2025 est.)",
     "parsed": {
@@ -567,7 +567,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "5% (2021 est.)",
    "parsed": {
     "value": 5,
@@ -575,7 +575,7 @@
     "year": 2021
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "36.4% (2022 est.)",
    "parsed": {
     "value": 36.4,
@@ -583,8 +583,8 @@
     "year": 2022
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "0.1% (2022)",
     "parsed": {
      "value": 0.1,
@@ -592,7 +592,7 @@
      "year": 2022
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "1.9% (2022)",
     "parsed": {
      "value": 1.9,
@@ -600,7 +600,7 @@
      "year": 2022
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "0% (2022)",
     "parsed": {
      "value": 0,
@@ -609,8 +609,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "6% of GDP (2024 est.)",
     "parsed": {
      "value": 6,
@@ -618,7 +618,7 @@
      "year": 2024
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "19.2% national budget (2025 est.)",
     "parsed": {
      "value": 19.2,
@@ -627,8 +627,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "90.8% (2022 est.)",
     "parsed": {
      "value": 90.8,
@@ -654,23 +654,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "limited supplies of potable water; overhunting depleting wildlife; population growth, deforestation, and overgrazing lead to soil erosion and soil degradation"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Nuclear Test Ban, Ozone Layer Protection, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "varies from tropical to near temperate"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "69.5% (2023 est.)",
     "parsed": {
      "value": 69.5,
@@ -678,13 +678,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 10.3% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 58.1% (2023 est.)"
    },
    "forest": {
@@ -704,8 +704,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "24.8% of total population (2023)",
     "parsed": {
      "value": 24.8,
@@ -713,7 +713,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "2.42% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 2.42,
@@ -721,8 +721,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "1.326 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 1326000,
@@ -730,7 +730,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "410,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 410000,
@@ -738,7 +738,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "916,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 916000,
@@ -747,7 +747,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "16.4 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 16.4,
@@ -755,8 +755,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "218,200 tons (2024 est.)",
     "parsed": {
      "value": 218200,
@@ -764,7 +764,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "17.3% (2022 est.)",
     "parsed": {
      "value": 17.3,
@@ -773,7 +773,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "41.3 million cubic meters (2022 est.)",
     "parsed": {
@@ -799,7 +799,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "4.51 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 4510000000,
@@ -808,18 +808,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Kingdom of Eswatini"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Eswatini"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Umbuso weSwatini"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "eSwatini"
    },
    "former": {
@@ -830,55 +830,55 @@
    },
    "note": "note: pronounced ay-swatini or eh-swatini"
   },
-  "Government type": {
+  "government_type": {
    "text": "absolute monarchy"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Mbabane (administrative capital); Lobamba (royal and legislative capital)"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "26 19 S, 31 08 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+2 (7 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the origin of the name is unclear; it may come from the Mbabane River next to the city, whose name is said to derive from the word lubabe, a type of shrub; another theory cites a local chief, Mbabane KUNENE, as the source of the name"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "4 regions; Hhohho, Lubombo, Manzini, Shiselweni",
    "parsed": {
     "value": 4,
     "unit": "regions"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of civil, common, and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1968, 1978; latest signed by the king 26 July 2005, effective 8 February 2006"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed at a joint sitting of both houses of Parliament; passage requires majority vote by both houses and/or majority vote in a referendum, and assent of the king; passage of amendments affecting \"specially entrenched\" constitutional provisions requires at least three-fourths majority vote by both houses, passage by simple majority vote in a referendum, and assent of the king; passage of \"entrenched\" provisions requires at least two-thirds majority vote of both houses, passage in a referendum, and assent of the king"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "accepts compulsory ICJ jurisdiction with reservations; non-party state to the ICCt"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "both parents must be citizens of Eswatini"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -886,132 +886,132 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King MSWATI III (since 25 April 1986)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Russell DLAMINI (since 6 November 2023)"
    },
    "cabinet": {
     "text": "Cabinet recommended by the prime minister, confirmed by the monarch; at least one-half of the cabinet membership must be appointed from among elected members of the House of Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; prime minister appointed by the monarch from among members of the House of Assembly"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament (Libandla)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "House of Assembly"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "74 (59 directly elected; 4 indirectly elected; 10 appointed)",
     "parsed": {
      "value": 74
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "9/29/2023",
     "parsed": {
      "value": 9,
      "unit": "/29/2023"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "21.6%",
     "parsed": {
      "value": 21.6,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "September 2028"
    },
    "note": "note: four women, one representing each region, elected by the members if representation of elected women is less than 30%"
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "Senate"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "30 (10 indirectly elected; 20 appointed)",
     "parsed": {
      "value": 30
     }
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/6/2023",
     "parsed": {
      "value": 11,
      "unit": "/6/2023"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "46.7%",
     "parsed": {
      "value": 46.7,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2028"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the chief justice and at least 4 justices) and the High Court (consists of the chief justice ex officio and 4 justices)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "justices of the Supreme Court and High Court appointed by the monarch on the advice of the Judicial Service Commission (JSC), a judicial advisory body consisting of the Supreme Court Chief Justice, 4 members appointed by the monarch, and the chairman of the Civil Service Commission; justices of both courts eligible for retirement at age 65 with mandatory retirement at age 75"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "magistrates' courts; National Swazi Courts for administering customary/traditional laws (jurisdiction restricted to customary law for Swazi citizens)"
    },
    "note": "note: the Supreme Court has jurisdiction in all constitutional matters"
   },
-  "Political parties": {
+  "political_parties": {
    "text": "political parties exist but conditions for their operations, particularly in elections, are undefined, legally unclear, or culturally restricted; the following are considered political associations:\nAfrican United Democratic Party or AUDP \nNgwane National Liberatory Congress or NNLC \nPeople's United Democratic Movement or PUDEMO \nSwazi Democratic Party or SWADEPA"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Kennedy Fitzgerald GROENING (7 June 2022)"
    },
    "chancery": {
@@ -1024,21 +1024,21 @@
    "telephone": {
     "text": "[1] (202) 234-5002"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 234-8254"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "swaziland@compuserve.com"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador (vacant) Chargé d’Affaires Marc WEINSTOCK (since August 2025)"
    },
    "embassy": {
     "text": "Corner of MR 103 and Cultural Center Drive, Ezulwini, P.O. Box D202, The Gables, H106"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2350 Mbabane Place, Washington DC  20521-2350",
     "parsed": {
      "value": 2350,
@@ -1048,39 +1048,39 @@
    "telephone": {
     "text": "(268) 2417-9000"
    },
-   "FAX": {
+   "fax": {
     "text": "[268] 2416-3344"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ConsularMbabane@state.gov\n\nHomepage - U.S. Embassy in Eswatini (usembassy.gov)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, AU, C, COMESA, FAO, G-77, IAEA, IBRD, ICAO, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, ISO (correspondent), ITSO, ITU, ITUC (NGOs), MIGA, NAM, OPCW, PCA, SACU, SADC, UN, UNCTAD, UNESCO, UNIDO, UNWTO, UPU, WCO, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "6 September 1968 (from the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day (Somhlolo Day), 6 September (1968)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: three horizontal bands of blue (top), red (triple-width), and blue; the red band is edged in yellow, with a large black-and-white shield in the center that covers two horizontal spears and a staff with feather tassels\n\nmeaning: blue stands for peace and stability, red for past struggles, and yellow for the mineral resources of the country; the shield, spears, and staff symbolize protection from enemies, and the shield colors stand for ethnic groups living in peaceful coexistence"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "lion, elephant"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, yellow, red"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "the national coat of arms was adopted in 1968 after independence from the United Kingdom; two national symbols, the lion (representing the king of Eswatini) and the elephant (representing the queen mother), support a traditional Nguni shield; above the shield is the king's lidlabe, or crown of feathers, and at the bottom is Eswatini's motto, Siyinqaba, or \"We are the fortress”"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Nkulunkulu Mnikati wetibusiso temaSwati\" (O God, Bestower of the Blessings of the Swazi)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Andrease Enoke Fanyana SIMELANE/David Kenneth RYCROFT"
    },
    "history": {
@@ -1088,12 +1088,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "landlocked southern African economy; South African trade dependent and currency pegging; CMA and SACU member state; COVID-19 economic slowdown; growing utilities inflation; persistent poverty and unemployment; HIV/AIDS labor force disruptions"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$12.885 billion (2024 est.)",
     "parsed": {
      "value": 12885000000,
@@ -1101,7 +1101,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$12.553 billion (2023 est.)",
     "parsed": {
      "value": 12553000000,
@@ -1109,7 +1109,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$12.135 billion (2022 est.)",
     "parsed": {
      "value": 12135000000,
@@ -1119,8 +1119,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "2.6% (2024 est.)",
     "parsed": {
      "value": 2.6,
@@ -1128,7 +1128,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.4% (2023 est.)",
     "parsed": {
      "value": 3.4,
@@ -1136,7 +1136,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "1.1% (2022 est.)",
     "parsed": {
      "value": 1.1,
@@ -1146,8 +1146,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$10,400 (2024 est.)",
     "parsed": {
      "value": 10400,
@@ -1155,7 +1155,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$10,200 (2023 est.)",
     "parsed": {
      "value": 10200,
@@ -1163,7 +1163,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$10,000 (2022 est.)",
     "parsed": {
      "value": 10000,
@@ -1173,7 +1173,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$4.892 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1182,8 +1182,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2019": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2019": {
     "text": "2.6% (2019 est.)",
     "parsed": {
      "value": 2.6,
@@ -1191,7 +1191,7 @@
      "year": 2019
     }
    },
-   "Inflation rate (consumer prices) 2018": {
+   "inflation_rate_consumer_prices_2018": {
     "text": "4.8% (2018 est.)",
     "parsed": {
      "value": 4.8,
@@ -1199,7 +1199,7 @@
      "year": 2018
     }
    },
-   "Inflation rate (consumer prices) 2017": {
+   "inflation_rate_consumer_prices_2017": {
     "text": "6.2% (2017 est.)",
     "parsed": {
      "value": 6.2,
@@ -1209,7 +1209,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "6.8% (2023 est.)",
     "parsed": {
@@ -1236,8 +1236,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "64% (2023 est.)",
     "parsed": {
      "value": 64,
@@ -1245,7 +1245,7 @@
      "year": 2023
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "19.5% (2023 est.)",
     "parsed": {
      "value": 19.5,
@@ -1253,7 +1253,7 @@
      "year": 2023
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "16.1% (2023 est.)",
     "parsed": {
      "value": 16.1,
@@ -1261,7 +1261,7 @@
      "year": 2023
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "3.1% (2023 est.)",
     "parsed": {
      "value": 3.1,
@@ -1269,7 +1269,7 @@
      "year": 2023
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "48.7% (2023 est.)",
     "parsed": {
      "value": 48.7,
@@ -1277,7 +1277,7 @@
      "year": 2023
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-51.4% (2023 est.)",
     "parsed": {
      "value": -51.4,
@@ -1287,14 +1287,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "sugarcane, maize, root vegetables, grapefruits, oranges, milk, pineapples, bananas, beef, sweet potatoes (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "soft drink concentrates, coal, forestry, sugar processing, textiles, and apparel"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "0.5% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1303,7 +1303,7 @@
     "year": 2023
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "390,600 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1311,8 +1311,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "34.4% (2024 est.)",
     "parsed": {
      "value": 34.4,
@@ -1320,7 +1320,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "35.1% (2023 est.)",
     "parsed": {
      "value": 35.1,
@@ -1328,7 +1328,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "35.4% (2022 est.)",
     "parsed": {
      "value": 35.4,
@@ -1338,7 +1338,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "58.2% (2024 est.)",
     "parsed": {
@@ -1365,7 +1365,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "58.9% (2016 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1374,8 +1374,8 @@
     "year": 2016
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2016": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2016": {
     "text": "54.6 (2016 est.)",
     "parsed": {
      "value": 54.6,
@@ -1384,8 +1384,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "1.4% (2016 est.)",
     "parsed": {
      "value": 1.4,
@@ -1393,7 +1393,7 @@
      "year": 2016
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "42.7% (2016 est.)",
     "parsed": {
      "value": 42.7,
@@ -1403,8 +1403,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2023": {
+  "remittances": {
+   "remittances_2023": {
     "text": "1.7% of GDP (2023 est.)",
     "parsed": {
      "value": 1.7,
@@ -1412,7 +1412,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "2.7% of GDP (2022 est.)",
     "parsed": {
      "value": 2.7,
@@ -1420,7 +1420,7 @@
      "year": 2022
     }
    },
-   "Remittances 2021": {
+   "remittances_2021": {
     "text": "2.8% of GDP (2021 est.)",
     "parsed": {
      "value": 2.8,
@@ -1430,7 +1430,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$1.217 billion (2021 est.)",
     "parsed": {
@@ -1449,8 +1449,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2021": {
+  "public_debt": {
+   "public_debt_2021": {
     "text": "35.9% of GDP (2021 est.)",
     "parsed": {
      "value": 35.9,
@@ -1460,7 +1460,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "24.5% (of GDP) (2021 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1469,8 +1469,8 @@
     "year": 2021
    }
   },
-  "Current account balance": {
-   "Current account balance 2023": {
+  "current_account_balance": {
+   "current_account_balance_2023": {
     "text": "$107.534 million (2023 est.)",
     "parsed": {
      "value": 107534000,
@@ -1478,10 +1478,10 @@
      "year": 2023
     }
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$140.972 million (2022 est.)"
    },
-   "Current account balance 2021": {
+   "current_account_balance_2021": {
     "text": "$125.318 million (2021 est.)",
     "parsed": {
      "value": 125318000,
@@ -1491,8 +1491,8 @@
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2023": {
+  "exports": {
+   "exports_2023": {
     "text": "$2.174 billion (2023 est.)",
     "parsed": {
      "value": 2174000000,
@@ -1500,7 +1500,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$2.095 billion (2022 est.)",
     "parsed": {
      "value": 2095000000.0000002,
@@ -1508,7 +1508,7 @@
      "year": 2022
     }
    },
-   "Exports 2021": {
+   "exports_2021": {
     "text": "$2.132 billion (2021 est.)",
     "parsed": {
      "value": 2132000000,
@@ -1518,16 +1518,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "South Africa 61%, Ireland 4%, Mozambique 4%, Kenya 4%, Nigeria 3% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "scented mixtures, raw sugar, industrial acids/oils/alcohols, garments, wood (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2023": {
+  "imports": {
+   "imports_2023": {
     "text": "$2.351 billion (2023 est.)",
     "parsed": {
      "value": 2351000000,
@@ -1535,7 +1535,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$2.288 billion (2022 est.)",
     "parsed": {
      "value": 2288000000,
@@ -1543,7 +1543,7 @@
      "year": 2022
     }
    },
-   "Imports 2021": {
+   "imports_2021": {
     "text": "$2.173 billion (2021 est.)",
     "parsed": {
      "value": 2173000000,
@@ -1553,16 +1553,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "South Africa 71%, China 8%, India 4%, USA 2%, Mozambique 1% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, electricity, plastic products, cotton fabric, garments (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2023": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$479.261 million (2023 est.)",
     "parsed": {
      "value": 479261000,
@@ -1570,7 +1570,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$452.352 million (2022 est.)",
     "parsed": {
      "value": 452352000,
@@ -1578,7 +1578,7 @@
      "year": 2022
     }
    },
-   "Reserves of foreign exchange and gold 2021": {
+   "reserves_of_foreign_exchange_and_gold_2021": {
     "text": "$572.282 million (2021 est.)",
     "parsed": {
      "value": 572282000,
@@ -1588,8 +1588,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$923.266 million (2023 est.)",
     "parsed": {
      "value": 923266000,
@@ -1599,39 +1599,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "emalangeni per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "18.318 (2024 est.)",
     "parsed": {
      "value": 18.318,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "18.454 (2023 est.)",
     "parsed": {
      "value": 18.454,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "16.362 (2022 est.)",
     "parsed": {
      "value": 16.362,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "14.783 (2021 est.)",
     "parsed": {
      "value": 14.783,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "16.47 (2020 est.)",
     "parsed": {
      "value": 16.47,
@@ -1640,9 +1640,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "82.3% (2022 est.)",
     "parsed": {
      "value": 82.3,
@@ -1650,14 +1650,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "86.1%",
     "parsed": {
      "value": 86.1,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "81.6%",
     "parsed": {
      "value": 81.6,
@@ -1665,8 +1665,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "285,000 kW (2023 est.)",
     "parsed": {
      "value": 285000,
@@ -1690,7 +1690,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "167.476 million kWh (2023 est.)",
     "parsed": {
      "value": 167476000,
@@ -1699,8 +1699,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "3.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 3.1,
@@ -1724,7 +1724,7 @@
      "year": 2023
     }
    },
-   "biomass and waste": {
+   "biomass_and_waste": {
     "text": "37.6% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 37.6,
@@ -1733,7 +1733,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "production": {
     "text": "253,000 metric tons (2023 est.)",
     "parsed": {
@@ -1766,7 +1766,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "4.644 billion metric tons (2023 est.)",
     "parsed": {
      "value": 4644000000,
@@ -1775,8 +1775,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "6,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 6000,
@@ -1785,8 +1785,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "18.823 million Btu/person (2023 est.)",
     "parsed": {
      "value": 18823000,
@@ -1796,16 +1796,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "35,600 (2024 est.)",
     "parsed": {
      "value": 35600,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "3 (2024 est.)",
     "parsed": {
      "value": 3,
@@ -1813,15 +1813,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "1.74 million (2024 est.)",
     "parsed": {
      "value": 1740000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "140 (2024 est.)",
     "parsed": {
      "value": 140,
@@ -1829,7 +1829,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "1 state-owned TV station; satellite dishes can access South African providers; state-owned radio network with 3 channels; 1 private radio station (2019)",
    "parsed": {
     "value": 1,
@@ -1837,11 +1837,11 @@
     "year": 2019
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".sz"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "58% (2023 est.)",
     "parsed": {
      "value": 58,
@@ -1850,7 +1850,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "34,000 (2023 est.)",
     "parsed": {
@@ -1858,7 +1858,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "3 (2023 est.)",
     "parsed": {
      "value": 3,
@@ -1867,29 +1867,29 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "3DC",
    "parsed": {
     "value": 3,
     "unit": "DC"
    }
   },
-  "Airports": {
+  "airports": {
    "text": "16 (2025)",
    "parsed": {
     "value": 16,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "301 km (2014)",
     "parsed": {
@@ -1898,7 +1898,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "301 km (2014) 1.067-m gauge",
     "parsed": {
      "value": 301,
@@ -1908,12 +1908,12 @@
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Umbutfo Eswatini Defense Force (UEDF): Army (includes a small air wing); the Royal Eswatini Police Service (REPS) (2025)"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "1.4% of GDP (2024 est.)",
     "parsed": {
      "value": 1.4,
@@ -1921,7 +1921,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "1.4% of GDP (2023 est.)",
     "parsed": {
      "value": 1.4,
@@ -1929,7 +1929,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "1.6% of GDP (2022 est.)",
     "parsed": {
      "value": 1.6,
@@ -1937,7 +1937,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "1.7% of GDP (2021 est.)",
     "parsed": {
      "value": 1.7,
@@ -1945,7 +1945,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "1.8% of GDP (2020 est.)",
     "parsed": {
      "value": 1.8,
@@ -1954,25 +1954,25 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "estimated 3,000 active-duty Defense Force (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the UEDF has a small inventory of mostly older light weapons and equipment originating from Europe, South Africa, Taiwan, and the US (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-35 years of age for voluntary military service for men and women; no conscription (2025)",
    "parsed": {
     "value": 18,
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the UEDF’s primary mission is external defense, which includes mostly securing the borders; it also has domestic security responsibilities, including protecting members of the royal family; the king is the UEDF commander in chief and holds the position of minister of defense, although the UEDF reports to the Army commander and principal undersecretary of defense for day-to-day operations; the Royal Eswatini Police Service (REPS) is responsible for maintaining internal security as well as migration and border crossing enforcement; it is under the prime minister, although the king is the force’s titular commissioner in chief; the UEDF was originally created in 1973 as the Royal Swaziland Defense Force (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "4,459 (2024 est.)",
     "parsed": {
@@ -1980,7 +1980,7 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "56 (2024 est.)",
     "parsed": {
      "value": 56,

@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Various ethnic groups occupied southwestern Africa prior to Germany establishing a colony over most of the territory in 1884. South Africa occupied the colony, then known as German South West Africa, in 1915 during World War I and administered it as a mandate until after World War II, when it annexed the territory. In 1966, the Marxist South-West Africa People's Organization (SWAPO) guerrilla group launched a war of independence for the area that became Namibia, but it was not until 1988 that South Africa agreed to end its administration in accordance with a UN peace plan for the entire region. Namibia gained independence in 1990, and SWAPO has governed it since, although the party has dropped much of its Marxist ideology. President Hage GEINGOB was elected in 2014 in a landslide victory, replacing Hifikepunye POHAMBA, who stepped down after serving two terms. SWAPO retained its parliamentary super majority in the 2014 elections. In 2019 elections, GEINGOB was reelected but by a substantially reduced majority, and SWAPO narrowly lost its super majority in parliament."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Southern Africa, bordering the South Atlantic Ocean, between Angola and South Africa"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "22 00 S, 17 00 E"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "824,292 sq km",
     "parsed": {
      "value": 824292,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "almost seven times the size of Pennsylvania; slightly more than half the size of Alaska"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "4,220 km",
     "parsed": {
@@ -48,33 +48,33 @@
      "unit": "km"
     }
    },
-   "border countries": {
+   "border_countries": {
     "text": "Angola 1,427 km; Botswana 1,544 km; South Africa 1,005 km; Zambia 244 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "1,572 km",
    "parsed": {
     "value": 1572,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -82,20 +82,20 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "desert; hot, dry; rainfall sparse and erratic"
   },
-  "Terrain": {
+  "terrain": {
    "text": "mostly high plateau; Namib Desert along coast; Kalahari Desert in east"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Konigstein on Brandberg 2,573 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    },
-   "mean elevation": {
+   "mean_elevation": {
     "text": "1,141 m",
     "parsed": {
      "value": 1141,
@@ -103,12 +103,12 @@
     }
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "diamonds, copper, uranium, gold, silver, lead, tin, lithium, cadmium, tungsten, zinc, salt, hydropower, fish",
    "note": "note: suspected deposits of oil, coal, and iron ore"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "47.1% (2023 est.)",
     "parsed": {
      "value": 47.1,
@@ -116,13 +116,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 46.2% (2023 est.)"
    },
    "forest": {
@@ -142,7 +142,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "80 sq km (2012)",
    "parsed": {
     "value": 80,
@@ -150,35 +150,35 @@
     "year": 2012
    }
   },
-  "Major rivers (by length in km)": {
+  "major_rivers_by_length_in_km": {
    "text": "Zambezi (shared with Zambia [s]), Angola, Botswana, Zimbabwe, and Mozambique [m]) - 2,740 km; Orange river mouth (shared with Lesotho [s], and South Africa) - 2,092 km; Okavango (shared with Angola [s], and Botswana [m]) - 1,600 km\n\nnote: [s] after country name indicates river source; [m] after country name indicates river mouth"
   },
-  "Major watersheds (area sq km)": {
-   "Atlantic Ocean drainage": {
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
     "text": "Orange (941,351 sq km)"
    },
-   "Indian Ocean drainage": {
+   "indian_ocean_drainage": {
     "text": "Zambezi (1,332,412 sq km)"
    },
-   "Internal (endorheic basin) drainage": {
+   "internal_endorheic_basin_drainage": {
     "text": "Okavango Basin (863,866 sq km)"
    }
   },
-  "Major aquifers": {
+  "major_aquifers": {
    "text": "Lower Kalahari-Stampriet Basin, Upper Kalahari-Cuvelai-Upper Zambezi Basin"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population density is very low, with the largest clusters found in the extreme north-central area along the border with Angola, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "prolonged periods of drought"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "the Namib Desert, after which the country is named, is considered to be the oldest desert in the world; some 14% of the land is protected, including virtually the entire Namib Desert coastal strip"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "2,852,777 (2025 est.)",
     "parsed": {
@@ -199,7 +199,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Namibian(s)"
    },
@@ -207,32 +207,32 @@
     "text": "Namibian"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Ovambo 50%, Kavangos 9%, Herero 7%, Damara 7%, mixed European and African ancestry 6.5%, European 6%, Nama 5%, Caprivian 4%, San 3%, Baster 2%, Tswana 0.5%"
   },
-  "Languages": {
+  "languages": {
    "text": "Oshiwambo languages 49.7%, Nama/Damara 11%, Kavango languages 10.4%, Afrikaans 9.4%, Herero languages 9.2%, Zambezi languages 4.9%, English (official) 2.3%, other African languages 1.5%, other European languages 0.7%, other 1% (2016 est.)",
    "note": "note: Namibia has 13 recognized national languages, including 10 indigenous African languages and 3 European languages"
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 97.5%, other 0.6% (includes Muslim, Baha'i, Jewish, Buddhist), unaffiliated 1.9% (2020 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "34.1% (male 482,790/female 473,306)",
     "parsed": {
      "value": 34.1,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "62% (male 846,810/female 890,099)",
     "parsed": {
      "value": 62,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "3.9% (2024 est.) (male 47,686/female 62,969)",
     "parsed": {
      "value": 3.9,
@@ -241,29 +241,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "60.5 (2025 est.)",
     "parsed": {
      "value": 60.5,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "54 (2025 est.)",
     "parsed": {
      "value": 54,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "6.5 (2025 est.)",
     "parsed": {
      "value": 6.5,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "15.5 (2025 est.)",
     "parsed": {
      "value": 15.5,
@@ -271,7 +271,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "23.1 years (2025 est.)",
     "parsed": {
@@ -295,7 +295,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.76% (2025 est.)",
    "parsed": {
     "value": 1.76,
@@ -303,7 +303,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "23.93 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 23.93,
@@ -311,7 +311,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "6.36 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 6.36,
@@ -319,7 +319,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "0 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 0,
@@ -327,11 +327,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "population density is very low, with the largest clusters found in the extreme north-central area along the border with Angola, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "54.9% of total population (2023)",
     "parsed": {
      "value": 54.9,
@@ -339,7 +339,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.64% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.64,
@@ -347,7 +347,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "477,000 WINDHOEK (capital) (2023)",
    "parsed": {
     "value": 477000,
@@ -355,36 +355,36 @@
     "year": 2023
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.02 male(s)/female",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.95 male(s)/female",
     "parsed": {
      "value": 0.95,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.76 male(s)/female",
     "parsed": {
      "value": 0.76,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.97 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.97,
@@ -393,7 +393,7 @@
     }
    }
   },
-  "Mother's mean age at first birth": {
+  "mother_s_mean_age_at_first_birth": {
    "text": "21.6 years (2013 est.)",
    "note": "note: data represents median age at first birth among women 25-49",
    "parsed": {
@@ -402,7 +402,7 @@
     "year": 2013
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "139 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 139,
@@ -410,7 +410,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "27.1 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -434,8 +434,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "65.9 years (2024 est.)",
     "parsed": {
      "value": 65.9,
@@ -458,7 +458,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.85 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.85,
@@ -466,35 +466,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.4 (2025 est.)",
    "parsed": {
     "value": 1.4,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 96.2% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 73.8% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 85.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 3.8% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 26.2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 14.1% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "9.4% of GDP (2021)",
     "parsed": {
      "value": 9.4,
@@ -502,7 +502,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "11.7% of national budget (2022 est.)",
     "parsed": {
      "value": 11.7,
@@ -511,7 +511,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.55 physicians/1,000 population (2022)",
    "parsed": {
     "value": 0.55,
@@ -519,27 +519,27 @@
     "year": 2022
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 70.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 23.6% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 49% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 29.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 76.4% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 51% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "17.2% (2016)",
    "parsed": {
     "value": 17.2,
@@ -547,7 +547,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "2.38 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -580,7 +580,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0.32 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0.32,
@@ -589,7 +589,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "11.8% (2025 est.)",
     "parsed": {
@@ -615,7 +615,7 @@
     }
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "33.7% (2018 est.)",
    "parsed": {
     "value": 33.7,
@@ -623,8 +623,8 @@
     "year": 2018
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "9.1% of GDP (2024 est.)",
     "parsed": {
      "value": 9.1,
@@ -632,7 +632,7 @@
      "year": 2024
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "24.6% national budget (2025 est.)",
     "parsed": {
      "value": 24.6,
@@ -641,8 +641,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "87.6% (2023 est.)",
     "parsed": {
      "value": 87.6,
@@ -668,23 +668,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "depletion and degradation of water and aquatic resources; desertification; land degradation; loss of biodiversity; wildlife poaching"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Antarctic-Marine Living Resources, Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "desert; hot, dry; rainfall sparse and erratic"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "47.1% (2023 est.)",
     "parsed": {
      "value": 47.1,
@@ -692,13 +692,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 1% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 46.2% (2023 est.)"
    },
    "forest": {
@@ -718,8 +718,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "54.9% of total population (2023)",
     "parsed": {
      "value": 54.9,
@@ -727,7 +727,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "3.64% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 3.64,
@@ -735,8 +735,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "3.46 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3460000,
@@ -744,7 +744,7 @@
      "year": 2023
     }
    },
-   "from coal and metallurgical coke": {
+   "from_coal_and_metallurgical_coke": {
     "text": "48,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 48000,
@@ -752,7 +752,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "3.412 million metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 3412000,
@@ -761,7 +761,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "11.8 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 11.8,
@@ -769,7 +769,7 @@
     "year": 2019
    }
   },
-  "Methane emissions": {
+  "methane_emissions": {
    "energy": {
     "text": "2.1 kt (2022-2024 est.)",
     "parsed": {
@@ -799,8 +799,8 @@
     }
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "256,700 tons (2024 est.)",
     "parsed": {
      "value": 256700,
@@ -808,7 +808,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "19.6% (2022 est.)",
     "parsed": {
      "value": 19.6,
@@ -817,7 +817,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "61.568 million cubic meters (2022 est.)",
     "parsed": {
@@ -843,7 +843,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "39.91 billion cubic meters (2022 est.)",
    "parsed": {
     "value": 39910000000,
@@ -852,18 +852,18 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Namibia"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Namibia"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republic of Namibia"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Namibia"
    },
    "former": {
@@ -873,24 +873,24 @@
     "text": "named for the coastal Namib Desert; the word namib comes from the local Nama language and means \"an area where there is nothing\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "presidential republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Windhoek"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "22 34 S, 17 05 E"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC+2 (7 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the name is an Afrikaans word meaning \"windy corner;\" a local Khoikhoin chief first used the name in the 19th century and may have derived it from the name of his childhood South African village of Winterhoek"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "14 regions; Erongo, Hardap, //Karas, Kavango East, Kavango West, Khomas, Kunene, Ohangwena, Omaheke, Omusati, Oshana, Oshikoto, Otjozondjupa, Zambezi",
    "note": "note: the Karas region was renamed //Karas in 2013 to include the alveolar lateral click of the Khoekhoegowab language",
    "parsed": {
@@ -898,31 +898,31 @@
     "unit": "regions"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "mixed system of uncodified civil law based on Roman-Dutch law and customary law"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "adopted 9 February 1990, entered into force 21 March 1990"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "passage requires majority vote of the National Assembly membership and of the National Council of Parliament and assent of the president of the republic; if the National Council fails to pass an amendment, the president can call for a referendum; passage by referendum requires two-thirds majority of votes cast; amendments that detract from or repeal constitutional articles on fundamental rights and freedoms cannot be amended, and the requisite majorities needed by Parliament to amend the constitution cannot be changed"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Namibia"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -930,147 +930,147 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Netumbo NANDI-NDAITWAH (since 21 March 2025)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "President Netumbo NANDI-NDAITWAH (since 21 March 2025)"
    },
    "cabinet": {
     "text": "Cabinet appointed by the president from among members of the National Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (eligible for a second term)"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "27 November 2024"
    },
-   "election results": {
+   "election_results": {
     "text": "2024: Netumbo NANDI-NDAITWAH elected president in the first round; percent of vote -Netumbo NANDI-NDAITWAH (SWAPO) 57%, Panduleni  ITULA (IPC) 26%, McHenry VENAANI (PDM) 5.10%, Bernadus SWARTBOOI (LPM) 4.72%, Job AMUPANDA (AR) 1.80%, Hendrik GAOBEAB (UDF) 1.16%; other 3.31%\n\n2019: Hage GEINGOB reelected president in the first round; percent of vote - Hage GEINGOB (SWAPO) 56.3%, Panduleni ITULA (independent) 29.4%, McHenry VENAANI (PDM) 5.3%, other .9%",
     "parsed": {
      "value": 2024
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2029"
    },
    "note": "note: the president is both chief of state and head of government"
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Parliament"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "bicameral"
    }
   },
-  "Legislative branch - lower chamber": {
-   "chamber name": {
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
     "text": "National Assembly"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "104 (96 directly elected; 8 appointed)",
     "parsed": {
      "value": 104
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "11/27/2024 to 11/30/2024",
     "parsed": {
      "value": 11,
      "unit": "/27/2024 to 11/30/2024"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "SWAPO Party (51); Independent Patriots of Change (IPC) (20); Affirmative Repositioning (AR) (6); Landless People's Movement (LPM) (5); Popular Democratic Movement (PDM) (5); Other (9)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "42.3%",
     "parsed": {
      "value": 42.3,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "November 2029"
    }
   },
-  "Legislative branch - upper chamber": {
-   "chamber name": {
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
     "text": "National Council"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "42 (all indirectly elected)",
     "parsed": {
      "value": 42
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "12/15/2020",
     "parsed": {
      "value": 12,
      "unit": "/15/2020"
     }
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "14.3%",
     "parsed": {
      "value": 14.3,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "December 2025"
    },
    "note": "note: the Council primarily reviews legislation passed and referred by the National Assembly"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court (consists of the chief justice and at least 3 judges in quorum sessions)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judges appointed by the president of Namibia on the recommendation of the Judicial Service Commission; judges serve until age 65, but terms can be extended by the president until age 70"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "High Court; Electoral Court, Labor Court; regional and district magistrates' courts; community courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "All People's Party or APP \nChristian Democratic Voice or CDV \nLandless People's Movement or LPM \nNational Unity Democratic Organization or NUDO \nNamibian Economic Freedom Fighters or NEFF \nPopular Democratic Movement or PDM (formerly Democratic Turnhalle Alliance or DTA) \nRally for Democracy and Progress or RDP \nRepublican Party or RP\nSouth West Africa National Union or SWANU \nSouth West Africa People's Organization or SWAPO \nUnited Democratic Front or UDF \nUnited People's Movement or UPM"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Wilbard HELLAO (since 16 December 2025)"
    },
    "chancery": {
@@ -1083,15 +1083,15 @@
    "telephone": {
     "text": "[1] (202) 986-0540"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 986-0443"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "info@namibiaembassyusa.org\n\nhttps://namibiaembassyusa.org/"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador John GIORDANO (since 29 October 2025)"
    },
    "embassy": {
@@ -1101,7 +1101,7 @@
      "unit": "Metje Street"
     }
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2540 Windhoek Place, Washington DC  20521-2540",
     "parsed": {
      "value": 2540,
@@ -1111,60 +1111,60 @@
    "telephone": {
     "text": "[264] (61) 202-5000"
    },
-   "FAX": {
+   "fax": {
     "text": "[264] (61) 202-5219"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "ConsularWindhoek@state.gov\n\nhttps://na.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, AU, C, CD, CPLP (associate observer), FAO, G-77, IAEA, IBRD, ICAO, ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ISO, ITSO, ITU, ITUC (NGOs), MIGA, NAM, OPCW, SACU, SADC, UN, UNAMID, UNCTAD, UNESCO, UNHCR, UNHRC, UNIDO, UNISFA, UNMIL, UNMISS, UNOCI, UNWTO, UPU, WCO, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "21 March 1990 (from South African mandate)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 21 March (1990)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: a wide red stripe edged with narrow white stripes divides the flag diagonally from lower-left corner to upper-right corner; the upper triangle is blue and has a golden-yellow, 12-ray sunburst, and the lower triangle is green\n\nmeaning: red stands for the heroism of the people and their determination to build a future of equal opportunity; white stands for peace, unity, tranquility, and harmony; blue stands for the sky and the Atlantic Ocean, the sun for power and existence, and green for vegetation and agricultural resources"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "oryx (antelope)"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, red, green, white, yellow"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Namibia, Land of the Brave\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Axali DOESEB"
    },
    "history": {
     "text": "adopted 1991"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "2 (1 cultural, 1 natural)",
     "parsed": {
      "value": 2
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Twyfelfontein or /Ui-//aes (c); Namib Sand Sea (n)"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "upper middle-income, export-driven Sub-Saharan economy; natural resource rich; Walvis Bay port expansion for trade; high potential for renewable power generation and energy independence; major nature-based tourist locale; natural resource rich; shortage of skilled labor"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$31.154 billion (2024 est.)",
     "parsed": {
      "value": 31154000000,
@@ -1172,7 +1172,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$30.039 billion (2023 est.)",
     "parsed": {
      "value": 30039000000,
@@ -1180,7 +1180,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$28.761 billion (2022 est.)",
     "parsed": {
      "value": 28761000000,
@@ -1190,8 +1190,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "3.7% (2024 est.)",
     "parsed": {
      "value": 3.7,
@@ -1199,7 +1199,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "4.4% (2023 est.)",
     "parsed": {
      "value": 4.4,
@@ -1207,7 +1207,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "5.4% (2022 est.)",
     "parsed": {
      "value": 5.4,
@@ -1217,8 +1217,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$10,300 (2024 est.)",
     "parsed": {
      "value": 10300,
@@ -1226,7 +1226,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$10,100 (2023 est.)",
     "parsed": {
      "value": 10100,
@@ -1234,7 +1234,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$10,000 (2022 est.)",
     "parsed": {
      "value": 10000,
@@ -1244,7 +1244,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$13.372 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1253,8 +1253,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "4.2% (2024 est.)",
     "parsed": {
      "value": 4.2,
@@ -1262,7 +1262,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "5.9% (2023 est.)",
     "parsed": {
      "value": 5.9,
@@ -1270,7 +1270,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "6.1% (2022 est.)",
     "parsed": {
      "value": 6.1,
@@ -1280,7 +1280,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "7.3% (2024 est.)",
     "parsed": {
@@ -1307,8 +1307,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "79.3% (2024 est.)",
     "parsed": {
      "value": 79.3,
@@ -1316,7 +1316,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "21.5% (2024 est.)",
     "parsed": {
      "value": 21.5,
@@ -1324,7 +1324,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "23.7% (2024 est.)",
     "parsed": {
      "value": 23.7,
@@ -1332,7 +1332,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "1.9% (2024 est.)",
     "parsed": {
      "value": 1.9,
@@ -1340,7 +1340,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "41.6% (2024 est.)",
     "parsed": {
      "value": 41.6,
@@ -1348,7 +1348,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-68% (2024 est.)",
     "parsed": {
      "value": -68,
@@ -1358,14 +1358,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "root vegetables, milk, maize, beef, grapes, onions, wheat, fruits, pulses, vegetables (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "mining, tourism, fishing, agriculture"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "1% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1374,7 +1374,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "1.131 million (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1382,8 +1382,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "19.2% (2024 est.)",
     "parsed": {
      "value": 19.2,
@@ -1391,7 +1391,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "19.4% (2023 est.)",
     "parsed": {
      "value": 19.4,
@@ -1399,7 +1399,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "19.7% (2022 est.)",
     "parsed": {
      "value": 19.7,
@@ -1409,7 +1409,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "37.3% (2024 est.)",
     "parsed": {
@@ -1436,7 +1436,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "17.4% (2015 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1445,8 +1445,8 @@
     "year": 2015
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2015": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2015": {
     "text": "59.1 (2015 est.)",
     "parsed": {
      "value": 59.1,
@@ -1455,8 +1455,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "1% (2015 est.)",
     "parsed": {
      "value": 1,
@@ -1464,7 +1464,7 @@
      "year": 2015
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "47.2% (2015 est.)",
     "parsed": {
      "value": 47.2,
@@ -1474,8 +1474,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "1.1% of GDP (2024 est.)",
     "parsed": {
      "value": 1.1,
@@ -1483,7 +1483,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "1% of GDP (2023 est.)",
     "parsed": {
      "value": 1,
@@ -1491,7 +1491,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "0.7% of GDP (2022 est.)",
     "parsed": {
      "value": 0.7,
@@ -1501,7 +1501,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$4.415 billion (2023 est.)",
     "parsed": {
@@ -1520,8 +1520,8 @@
    },
    "note": "note: central government revenues (excluding grants) and expenditures converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2019": {
+  "public_debt": {
+   "public_debt_2019": {
     "text": "4.64% of GDP (2019 est.)",
     "parsed": {
      "value": 4.64,
@@ -1531,7 +1531,7 @@
    },
    "note": "note: central government debt as a % of GDP"
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "33% (of GDP) (2023 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1540,20 +1540,20 @@
     "year": 2023
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "-$2.055 billion (2024 est.)"
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$1.893 billion (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$1.605 billion (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$5.887 billion (2024 est.)",
     "parsed": {
      "value": 5887000000,
@@ -1561,7 +1561,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$5.729 billion (2023 est.)",
     "parsed": {
      "value": 5729000000,
@@ -1569,7 +1569,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$5.361 billion (2022 est.)",
     "parsed": {
      "value": 5361000000,
@@ -1579,16 +1579,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "South Africa 27%, China 12%, Botswana 8%, Belgium 7%, France 5% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "gold, diamonds, radioactive chemicals, fish, refined petroleum (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$9.199 billion (2024 est.)",
     "parsed": {
      "value": 9199000000,
@@ -1596,7 +1596,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$8.443 billion (2023 est.)",
     "parsed": {
      "value": 8443000000,
@@ -1604,7 +1604,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$7.43 billion (2022 est.)",
     "parsed": {
      "value": 7430000000,
@@ -1614,16 +1614,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "South Africa 36%, China 9%, India 7%, UAE 4%, USA 3% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, copper ore, ships, electricity, trucks (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$3.356 billion (2024 est.)",
     "parsed": {
      "value": 3356000000,
@@ -1631,7 +1631,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$2.956 billion (2023 est.)",
     "parsed": {
      "value": 2956000000,
@@ -1639,7 +1639,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$2.803 billion (2022 est.)",
     "parsed": {
      "value": 2803000000,
@@ -1649,39 +1649,39 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Namibian dollars (NAD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "18.329 (2024 est.)",
     "parsed": {
      "value": 18.329,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "18.446 (2023 est.)",
     "parsed": {
      "value": 18.446,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "16.356 (2022 est.)",
     "parsed": {
      "value": 16.356,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "14.779 (2021 est.)",
     "parsed": {
      "value": 14.779,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "16.463 (2020 est.)",
     "parsed": {
      "value": 16.463,
@@ -1690,9 +1690,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "56.2% (2022 est.)",
     "parsed": {
      "value": 56.2,
@@ -1700,14 +1700,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "74.8%",
     "parsed": {
      "value": 74.8,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "33.2%",
     "parsed": {
      "value": 33.2,
@@ -1715,8 +1715,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "646,000 kW (2023 est.)",
     "parsed": {
      "value": 646000,
@@ -1748,7 +1748,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "747.409 million kWh (2023 est.)",
     "parsed": {
      "value": 747409000,
@@ -1757,8 +1757,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "1.9% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 1.9,
@@ -1791,7 +1791,7 @@
     }
    }
   },
-  "Coal": {
+  "coal": {
    "consumption": {
     "text": "24,000 metric tons (2023 est.)",
     "parsed": {
@@ -1816,7 +1816,7 @@
      "year": 2023
     }
    },
-   "proven reserves": {
+   "proven_reserves": {
     "text": "350 million metric tons (2023 est.)",
     "parsed": {
      "value": 350000000,
@@ -1825,8 +1825,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "23,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 23000,
@@ -1835,8 +1835,8 @@
     }
    }
   },
-  "Natural gas": {
-   "proven reserves": {
+  "natural_gas": {
+   "proven_reserves": {
     "text": "62.297 billion cubic meters (2021 est.)",
     "parsed": {
      "value": 62297000000,
@@ -1845,8 +1845,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "21.734 million Btu/person (2023 est.)",
     "parsed": {
      "value": 21734000,
@@ -1856,16 +1856,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "81,000 (2023 est.)",
     "parsed": {
      "value": 81000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "3 (2023 est.)",
     "parsed": {
      "value": 3,
@@ -1873,15 +1873,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "2.58 million (2024 est.)",
     "parsed": {
      "value": 2580000,
      "year": 2024
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "85 (2024 est.)",
     "parsed": {
      "value": 85,
@@ -1889,18 +1889,18 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "1 private and 1 state-run TV station; satellite and cable TV service available; state-run radio broadcasts in multiple languages; about a dozen private radio stations; transmissions of multiple international broadcasters available",
    "parsed": {
     "value": 1,
     "unit": "private and 1 state-run TV station"
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".na"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "64% (2023 est.)",
     "parsed": {
      "value": 64,
@@ -1909,7 +1909,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "104,000 (2023 est.)",
     "parsed": {
@@ -1917,7 +1917,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "4 (2023 est.)",
     "parsed": {
      "value": 4,
@@ -1926,25 +1926,25 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "V5"
   },
-  "Airports": {
+  "airports": {
    "text": "259 (2025)",
    "parsed": {
     "value": 259,
     "year": 2025
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Railways": {
+  "railways": {
    "total": {
     "text": "2,628 km (2014)",
     "parsed": {
@@ -1953,7 +1953,7 @@
      "year": 2014
     }
    },
-   "narrow gauge": {
+   "narrow_gauge": {
     "text": "2,628 km (2014) 1.067-m gauge",
     "parsed": {
      "value": 2628,
@@ -1962,7 +1962,7 @@
     }
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "15 (2023)",
     "parsed": {
@@ -1970,12 +1970,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 1, other 14"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "2 (2024)",
     "parsed": {
      "value": 2,
@@ -2000,30 +2000,30 @@
      "value": 2
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "2",
     "parsed": {
      "value": 2
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Luderitz Bay, Walvis Bay"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Namibian Defense Force (NDF): Namibian Army, Namibian Navy, Namibian Air Force (2025)",
    "note": "note: the Namibian Police Force is under the Ministry of Home Affairs, Immigration, Safety, and Security; it has a paramilitary Special Field Force responsible for protecting borders and government installations"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "2.8% of GDP (2024 est.)",
     "parsed": {
      "value": 2.8,
@@ -2031,7 +2031,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "2.8% of GDP (2023 est.)",
     "parsed": {
      "value": 2.8,
@@ -2039,7 +2039,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "3% of GDP (2022 est.)",
     "parsed": {
      "value": 3,
@@ -2047,7 +2047,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "3% of GDP (2021 est.)",
     "parsed": {
      "value": 3,
@@ -2055,7 +2055,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "3.4% of GDP (2020 est.)",
     "parsed": {
      "value": 3.4,
@@ -2064,25 +2064,25 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "estimated 12,000 active Namibian Defense Forces (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the NDF's inventory consists mostly of Soviet-era weapons and equipment; over the past decade, it has received a limited number of newer weapons systems from China and South Africa; Namibia has a small defense industry that produces items such as armored personnel carriers (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "18-25 years of age for men and women for voluntary military service; no conscription (2026)",
    "parsed": {
     "value": 18,
     "year": 2026
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the NDF’s primary responsibility is defending Namibia's territorial integrity and national interests; other responsibilities include support to civil authorities and participating in peace and stability missions under the African Union, Southern African Development Community, and the UN; Namibia has bilateral defense ties with several countries, including Botswana, India, South Africa, Tanzania, and Zambia\n\nthe NDF was created in 1990, largely from demobilized former members of the People's Liberation Army of Namibia (PLAN) and the South West Africa Territorial Force (SWATF); the PLAN was the armed wing of the South West Africa People’s Organization (SWAPO), while SWATF was an auxiliary of the South African Defense Force and comprised the armed forces of the former South West Africa, 1977-1989; from 1990-1995, the British military assisted with the forming and training the NDF (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
    "refugees": {
     "text": "6,575 (2024 est.)",
     "parsed": {
@@ -2090,14 +2090,14 @@
      "year": 2024
     }
    },
-   "IDPs": {
+   "idps": {
     "text": "1,399 (2024 est.)",
     "parsed": {
      "value": 1399,
      "year": 2024
     }
    },
-   "stateless persons": {
+   "stateless_persons": {
     "text": "14,796 (2024 est.)",
     "parsed": {
      "value": 14796,

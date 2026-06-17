@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "The Portuguese discovered and colonized the uninhabited islands of Cabo Verde in the 15th century; Cabo Verde subsequently became a trading center for African slaves and later an important coaling and resupply stop for whaling and transatlantic shipping. The fusing of European and various African cultural traditions is reflected in Cabo Verde’s Crioulo language, music, and pano textiles. After gaining independence in 1975, a one-party system was established and maintained until multi-party elections were held in 1990. Cabo Verde continues to sustain one of Africa's most stable democratic governments and relatively stable economies, maintaining a currency pegged first to the Portuguese escudo and then to the euro since 1998. Repeated droughts during the second half of the 20th century caused significant hardship and prompted heavy emigration. As a result, Cabo Verde's expatriate population -- concentrated in Boston, Massachusetts and Western Europe -- is greater than its domestic one. \n\nMost Cabo Verdeans have both African and Portuguese antecedents. Cabo Verde’s population descends from its first permanent inhabitants in the late 15th-century -- a preponderance of West African slaves, a small share of Portuguese colonists, and even fewer Italians and Spaniards. Among the nine inhabited islands, population distribution is varied. The islands in the east are very dry and are home to the country's growing tourism industry. The more western islands receive more precipitation and support larger populations, but agriculture and livestock grazing have damaged their soil fertility and vegetation. For centuries, the country’s overall population size has fluctuated significantly, as recurring periods of famine and epidemics have caused high death tolls and emigration."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Western Africa, group of islands in the North Atlantic Ocean, west of Senegal"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "16 00 N, 24 00 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Africa"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "4,033 sq km",
     "parsed": {
      "value": 4033,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "slightly larger than Rhode Island"
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,29 +49,29 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "965 km",
    "parsed": {
     "value": 965,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "contiguous zone": {
+   "contiguous_zone": {
     "text": "24 nm",
     "parsed": {
      "value": 24,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -80,25 +80,25 @@
    },
    "note": "note: measured from claimed archipelagic baselines"
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; warm, dry summer; precipitation meager and erratic"
   },
-  "Terrain": {
+  "terrain": {
    "text": "steep, rugged, rocky, volcanic"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Mt. Fogo (a volcano on Fogo Island) 2,829 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Atlantic Ocean 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "salt, basalt rock, limestone, kaolin, fish, clay, gypsum"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "19.6% (2023 est.)",
     "parsed": {
      "value": 19.6,
@@ -106,13 +106,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 12.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 6.2% (2023 est.)"
    },
    "forest": {
@@ -132,7 +132,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "35 sq km (2012)",
    "parsed": {
     "value": 35,
@@ -140,18 +140,18 @@
     "year": 2012
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "among the nine inhabited islands, population distribution is variable; islands in the east are very dry and are only sparsely settled; the more southerly islands receive more precipitation and support larger populations; approximately half of the population lives on Sao Tiago Island, which is the location of the capital of Praia; Mindelo, on the northern island of Sao Vicente, also has a large urban population, as shown in this population distribution map"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "prolonged droughts; seasonal harmattan wind produces obscuring dust; volcanically and seismically active \n\nvolcanism: Fogo (2,829 m), which last erupted in 1995, is Cabo Verde's only active volcano"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "strategic location 500 km from west coast of Africa near major north-south sea routes; one of four North Atlantic archipelagos that make up Macaronesia; the others are Azores (Portugal), Canary Islands (Spain), and Madeira (Portugal)"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "611,014 (2024 est.)",
     "parsed": {
@@ -172,7 +172,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Cabo Verdean(s)"
    },
@@ -180,31 +180,31 @@
     "text": "Cabo Verdean"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Creole (Mulatto) 71%, African 28%, European 1%"
   },
-  "Languages": {
+  "languages": {
    "text": "Portuguese (official), Crioulo (a Portuguese-based creole language with two main dialects)"
   },
-  "Religions": {
+  "religions": {
    "text": "Roman Catholic 72.5%, Protestant 4% (includes Adventist 1.9%, Nazarene 1.8%, Assembly of God 0.2%, God is Love 0.1%), Christian Rationalism 1.7%, Muslim 1.3%, Jehovah's Witness 1.2%, Church of Jesus Christ 1%, other Christian 1.3%, other 1.2%, none 15.6%, no response 0.4% (2021 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "26.4% (male 80,973/female 80,129)",
     "parsed": {
      "value": 26.4,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "67.2% (male 201,084/female 209,676)",
     "parsed": {
      "value": 67.2,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "6.4% (2024 est.) (male 15,049/female 24,103)",
     "parsed": {
      "value": 6.4,
@@ -213,29 +213,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "48.8 (2024 est.)",
     "parsed": {
      "value": 48.8,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "39.2 (2024 est.)",
     "parsed": {
      "value": 39.2,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "9.5 (2024 est.)",
     "parsed": {
      "value": 9.5,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "10.5 (2024 est.)",
     "parsed": {
      "value": 10.5,
@@ -243,7 +243,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "29.3 years (2025 est.)",
     "parsed": {
@@ -267,7 +267,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.12% (2025 est.)",
    "parsed": {
     "value": 1.12,
@@ -275,7 +275,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "17.51 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 17.51,
@@ -283,7 +283,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "5.73 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 5.73,
@@ -291,7 +291,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "-0.56 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": -0.56,
@@ -299,11 +299,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "among the nine inhabited islands, population distribution is variable; islands in the east are very dry and are only sparsely settled; the more southerly islands receive more precipitation and support larger populations; approximately half of the population lives on Sao Tiago Island, which is the location of the capital of Praia; Mindelo, on the northern island of Sao Vicente, also has a large urban population, as shown in this population distribution map"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "68% of total population (2023)",
     "parsed": {
      "value": 68,
@@ -311,7 +311,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.83% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.83,
@@ -319,7 +319,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "168,000 PRAIA (capital) (2018)",
    "parsed": {
     "value": 168000,
@@ -327,36 +327,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.01 male(s)/female",
     "parsed": {
      "value": 1.01,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.96 male(s)/female",
     "parsed": {
      "value": 0.96,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.62 male(s)/female",
     "parsed": {
      "value": 0.62,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.95 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.95,
@@ -365,7 +365,7 @@
     }
    }
   },
-  "Maternal mortality ratio": {
+  "maternal_mortality_ratio": {
    "text": "40 deaths/100,000 live births (2023 est.)",
    "parsed": {
     "value": 40,
@@ -373,7 +373,7 @@
     "year": 2023
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "21.9 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -397,8 +397,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "74.3 years (2024 est.)",
     "parsed": {
      "value": 74.3,
@@ -421,7 +421,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "2.08 children born/woman (2025 est.)",
    "parsed": {
     "value": 2.08,
@@ -429,35 +429,35 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "1.02 (2025 est.)",
    "parsed": {
     "value": 1.02,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: urban": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urban: 93.2% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 82.9% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 89.9% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 6.8% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 17.1% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 10.1% of population (2022 est.)"
    }
   },
-  "Health expenditure": {
-   "Health expenditure (as % of GDP)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "6.9% of GDP (2021)",
     "parsed": {
      "value": 6.9,
@@ -465,7 +465,7 @@
      "year": 2021
     }
    },
-   "Health expenditure (as % of national budget)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "16.1% of national budget (2022 est.)",
     "parsed": {
      "value": 16.1,
@@ -474,7 +474,7 @@
     }
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "0.73 physicians/1,000 population (2023)",
    "parsed": {
     "value": 0.73,
@@ -482,7 +482,7 @@
     "year": 2023
    }
   },
-  "Hospital bed density": {
+  "hospital_bed_density": {
    "text": "2 beds/1,000 population (2018 est.)",
    "parsed": {
     "value": 2,
@@ -490,27 +490,27 @@
     "year": 2018
    }
   },
-  "Sanitation facility access": {
-   "improved: urban": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urban: 95.6% of population (2022 est.)"
    },
-   "improved: rural": {
+   "improved_rural": {
     "text": "rural: 77.8% of population (2022 est.)"
    },
-   "improved: total": {
+   "improved_total": {
     "text": "total: 89.8% of population (2022 est.)"
    },
-   "unimproved: urban": {
+   "unimproved_urban": {
     "text": "urban: 4.4% of population (2022 est.)"
    },
-   "unimproved: rural": {
+   "unimproved_rural": {
     "text": "rural: 22.2% of population (2022 est.)"
    },
-   "unimproved: total": {
+   "unimproved_total": {
     "text": "total: 10.2% of population (2022 est.)"
    }
   },
-  "Obesity - adult prevalence rate": {
+  "obesity_adult_prevalence_rate": {
    "text": "11.8% (2016)",
    "parsed": {
     "value": 11.8,
@@ -518,7 +518,7 @@
     "year": 2016
    }
   },
-  "Alcohol consumption per capita": {
+  "alcohol_consumption_per_capita": {
    "total": {
     "text": "4.7 liters of pure alcohol (2019 est.)",
     "parsed": {
@@ -551,7 +551,7 @@
      "year": 2019
     }
    },
-   "other alcohols": {
+   "other_alcohols": {
     "text": "0 liters of pure alcohol (2019 est.)",
     "parsed": {
      "value": 0,
@@ -560,7 +560,7 @@
     }
    }
   },
-  "Tobacco use": {
+  "tobacco_use": {
    "total": {
     "text": "9.8% (2025 est.)",
     "parsed": {
@@ -586,7 +586,7 @@
     }
    }
   },
-  "Children under the age of 5 years underweight": {
+  "children_under_the_age_of_5_years_underweight": {
    "text": "2.2% (2018 est.)",
    "parsed": {
     "value": 2.2,
@@ -594,7 +594,7 @@
     "year": 2018
    }
   },
-  "Currently married women (ages 15-49)": {
+  "currently_married_women_ages_15_49": {
    "text": "45% (2021 est.)",
    "parsed": {
     "value": 45,
@@ -602,8 +602,8 @@
     "year": 2021
    }
   },
-  "Child marriage": {
-   "women married by age 15": {
+  "child_marriage": {
+   "women_married_by_age_15": {
     "text": "1.8% (2018)",
     "parsed": {
      "value": 1.8,
@@ -611,7 +611,7 @@
      "year": 2018
     }
    },
-   "women married by age 18": {
+   "women_married_by_age_18": {
     "text": "8.4% (2018)",
     "parsed": {
      "value": 8.4,
@@ -619,7 +619,7 @@
      "year": 2018
     }
    },
-   "men married by age 18": {
+   "men_married_by_age_18": {
     "text": "1.5% (2018)",
     "parsed": {
      "value": 1.5,
@@ -628,8 +628,8 @@
     }
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "4.3% of GDP (2023 est.)",
     "parsed": {
      "value": 4.3,
@@ -637,7 +637,7 @@
      "year": 2023
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "13.4% national budget (2024 est.)",
     "parsed": {
      "value": 13.4,
@@ -646,8 +646,8 @@
     }
    }
   },
-  "Literacy": {
-   "total population": {
+  "literacy": {
+   "total_population": {
     "text": "88.5% (2024 est.)",
     "parsed": {
      "value": 88.5,
@@ -672,7 +672,7 @@
     }
    }
   },
-  "School life expectancy (primary to tertiary education)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "13 years (2018 est.)",
     "parsed": {
@@ -699,23 +699,23 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "deforestation due to demand for firewood; water shortages; droughts;  desertification; soil erosion; illegal beach sand extraction; overfishing"
   },
-  "International environmental agreements": {
-   "party to": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Wetlands"
    },
-   "signed, but not ratified": {
+   "signed_but_not_ratified": {
     "text": "none of the selected agreements"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; warm, dry summer; precipitation meager and erratic"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "19.6% (2023 est.)",
     "parsed": {
      "value": 19.6,
@@ -723,13 +723,13 @@
      "year": 2023
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 12.4% (2023 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 1% (2023 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 6.2% (2023 est.)"
    },
    "forest": {
@@ -749,8 +749,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "68% of total population (2023)",
     "parsed": {
      "value": 68,
@@ -758,7 +758,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "1.83% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 1.83,
@@ -766,8 +766,8 @@
     }
    }
   },
-  "Carbon dioxide emissions": {
-   "total emissions": {
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
     "text": "714,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 714000,
@@ -775,7 +775,7 @@
      "year": 2023
     }
    },
-   "from petroleum and other liquids": {
+   "from_petroleum_and_other_liquids": {
     "text": "714,000 metric tonnes of CO2 (2023 est.)",
     "parsed": {
      "value": 714000,
@@ -784,7 +784,7 @@
     }
    }
   },
-  "Particulate matter emissions": {
+  "particulate_matter_emissions": {
    "text": "27.4 micrograms per cubic meter (2019 est.)",
    "parsed": {
     "value": 27.4,
@@ -792,8 +792,8 @@
     "year": 2019
    }
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "132,600 tons (2024 est.)",
     "parsed": {
      "value": 132600,
@@ -801,7 +801,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "17.4% (2022 est.)",
     "parsed": {
      "value": 17.4,
@@ -810,7 +810,7 @@
     }
    }
   },
-  "Total water withdrawal": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "155.895 million cubic meters (2022)",
     "parsed": {
@@ -836,7 +836,7 @@
     }
    }
   },
-  "Total renewable water resources": {
+  "total_renewable_water_resources": {
    "text": "300 million cubic meters (2022 est.)",
    "parsed": {
     "value": 300000000,
@@ -845,73 +845,73 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Republic of Cabo Verde"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Cabo Verde"
    },
-   "local long form": {
+   "local_long_form": {
     "text": "Republica de Cabo Verde"
    },
-   "local short form": {
+   "local_short_form": {
     "text": "Cabo Verde"
    },
    "etymology": {
     "text": "the name derives from the Cape Verde (Green Cape) peninsula on the Senegalese coast, the westernmost point of Africa and the nearest mainland to the islands"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary republic"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Praia"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "14 55 N, 23 31 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-1 (4 hours ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "the earlier Portuguese name was Villa de Praia (\"Village of the Beach\"); it was shortened to Praia in 1974"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "22 municipalities (concelhos, singular - concelho); Boa Vista, Brava, Maio, Mosteiros, Paul, Porto Novo, Praia, Ribeira Brava, Ribeira Grande, Ribeira Grande de Santiago, Sal, Santa Catarina, Santa Catarina do Fogo, Santa Cruz, São Domingos, São Filipe, São Lourenco dos Orgaos, São Miguel, São Salvador do Mundo, São Vicente, Tarrafal, Tarrafal de São Nicolau",
    "parsed": {
     "value": 22,
     "unit": "municipalities"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "civil law system of Portugal"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "previous 1981; latest effective 25 September 1992"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposals require support of at least four fifths of the active National Assembly membership; amendment drafts require sponsorship of at least one third of the active Assembly membership; passage requires at least two-thirds majority vote by the Assembly membership; constitutional sections, including those on national independence, form of government, political pluralism, suffrage, and human rights and liberties, cannot be amended"
    }
   },
-  "International law organization participation": {
+  "international_law_organization_participation": {
    "text": "has not submitted an ICJ jurisdiction declaration; accepts ICCt jurisdiction"
   },
-  "Citizenship": {
-   "citizenship by birth": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "citizenship by descent only": {
+   "citizenship_by_descent_only": {
     "text": "at least one parent must be a citizen of Cabo Verde"
    },
-   "dual citizenship recognized": {
+   "dual_citizenship_recognized": {
     "text": "yes"
    },
-   "residency requirement for naturalization": {
+   "residency_requirement_for_naturalization": {
     "text": "5 years",
     "parsed": {
      "value": 5,
@@ -919,102 +919,102 @@
     }
    }
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "President Jose Maria Pereira NEVES (since 9 November 2021)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Prime Minister Jose Ulisses CORREIA e SILVA (since 22 April 2016)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed by the president on the recommendation of the prime minister"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "president directly elected by absolute-majority popular vote in 2 rounds, if needed, for a 5-year term (eligible for a second term); prime minister nominated by the National Assembly and appointed by the president"
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "17 October 2021"
    },
-   "election results": {
+   "election_results": {
     "text": "2020: Jose Maria Pereira NEVES elected president; percent of vote - Jose Maria Pereira NEVES (PAICV) 51.7%, Carlos VEIGA (MPD) 42.4%, Casimiro DE PINA (independent) 1.8%, Fernando Rocha DELGADO (independent) 1.4%, Helio SANCHES (independent) 1.14%, Gilson ALVES (independent) 0.8%, Joaquim MONTEIRO (independent) 3.4%\n\n2016: Jorge Carlos FONSECA reelected president; percent of vote - Jorge Carlos FONSECA (MPD) 74.1%, Albertino GRACA (independent) 22.5%, other 3.4%",
     "parsed": {
      "value": 2020
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "October 2026"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "National Assembly (Assembleia Nacional)"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "72 (all directly elected)",
     "parsed": {
      "value": 72
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "proportional representation"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "4/18/2021",
     "parsed": {
      "value": 4,
      "unit": "/18/2021"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "Movement for Democracy (MpD) (38); African Party for the Independence of Cabo Verde (PAICV) (30); Union for an Independent Democratic Cape Verde (UCID) (4)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "44.4%",
     "parsed": {
      "value": 44.4,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "April 2026"
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Supreme Court of Justice (consists of the chief justice and at least 7 judges and organized into civil, criminal, and administrative sections)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "judge appointments - 1 by the president of the republic, 1 elected by the National Assembly, and 3 by the Superior Judicial Council (SJC), a 16-member independent body chaired by the chief justice and includes the attorney general, 8 private citizens, 2 judges, 2 prosecutors, the senior legal inspector of the Attorney General's office, and a representative of the Ministry of Justice; chief justice appointed by the president of the republic from among peers of the Supreme Court of Justice and in consultation with the SJC; judges appointed for life"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "appeals courts, first instance (municipal) courts; audit, military, and fiscal and customs courts"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "African Party for Independence of Cabo Verde or PAICV \nDemocratic and Independent Cabo Verdean Union or UCID \nDemocratic Christian Party or PDC \nDemocratic Renewal Party or PRD \nMovement for Democracy or MPD \nParty for Democratic Convergence or PCD \nParty of Work and Solidarity or PTS \nSocial Democratic Party or PSD"
   },
-  "Diplomatic representation in the US": {
-   "chief of mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Jose Luis do Livramento MONTEIRO ALVES DE BRITO (since 23 December 2020)"
    },
    "chancery": {
@@ -1027,24 +1027,24 @@
    "telephone": {
     "text": "[1] (202) 965-6820"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 965-1207"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "embassy.wdc@mnec.gov.cv\n\nhttps://www.embcv-usa.gov.cv/"
    },
-   "consulate(s) general": {
+   "consulate_s_general": {
     "text": "Boston"
    }
   },
-  "Diplomatic representation from the US": {
-   "chief of mission": {
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
     "text": "Ambassador Jennifer ADAMS (since 10 September 2024)"
    },
    "embassy": {
     "text": "Rua Abilio Macedo 6, Praia"
    },
-   "mailing address": {
+   "mailing_address": {
     "text": "2460 Praia Place, Washington DC  20521-2460",
     "parsed": {
      "value": 2460,
@@ -1054,63 +1054,63 @@
    "telephone": {
     "text": "[238] 260-8900"
    },
-   "FAX": {
+   "fax": {
     "text": "[238] 261-1355"
    },
-   "email address and website": {
+   "email_address_and_website": {
     "text": "PraiaConsular@state.gov\n\nhttps://cv.usembassy.gov/"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "ACP, AfDB, AOSIS, AU, CD, CPLP, ECOWAS, FAO, G-77, IAEA, IBRD, ICAO, ICCt (signatory), ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ITSO, ITU, ITUC (NGOs), MIGA, NAM, OIF, OPCW, UN, UNCTAD, UNESCO, UNIDO, Union Latina, UNWTO, UPU, WCO, WHO, WIPO, WMO, WTO"
   },
-  "Independence": {
+  "independence": {
    "text": "5 July 1975 (from Portugal)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Independence Day, 5 July (1975)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: five unequal horizontal bands; the top band of blue is half the height of the flag; under it are three narrow bands of white, red, and white, and a bottom stripe of blue; a circle of 10 five-pointed yellow stars is centered on the red stripe and sits toward the left side of the flag\n\nmeaning: blue stands for the sea and sky; the stripes symbolize the country's formation through peace (white) and effort (red); the stars represent the 10 major islands"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "ten five-pointed yellow stars"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "blue, white, red, yellow"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "adopted in 1992, the coat of arms features the national symbol of ten stars that represent the country’s islands; the stylized torch and triangle at the center of the circle symbolize freedom and national unity, and the three blue lines represent the ocean and sky; the name of the country is written in Portuguese, the official language; the plumbob at the top of the circle -- used in construction to make accurate vertical lines -- represents justice, righteousness, and truth; the chain links symbolize a commitment to the people and their well-being"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"Cantico da Liberdade\" (Song of Freedom)"
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "Amilcar Spencer LOPES/Adalberto Higino Tavares SILVA"
    },
    "history": {
     "text": "adopted 1996"
    }
   },
-  "National heritage": {
-   "total World Heritage Sites": {
+  "national_heritage": {
+   "total_world_heritage_sites": {
     "text": "1 (cultural)",
     "parsed": {
      "value": 1
     }
    },
-   "selected World Heritage Site locales": {
+   "selected_world_heritage_site_locales": {
     "text": "Cidade Velha; Historic Center of Ribeira Grande"
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "stable, middle-income, developing island economy; strong GDP growth led by tourism sector recovery; sustained poverty reduction through PEDS II development plan; high reliance on foreign remittances and aid to finance external debt"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$5.2 billion (2024 est.)",
     "parsed": {
      "value": 5200000000,
@@ -1118,7 +1118,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$4.848 billion (2023 est.)",
     "parsed": {
      "value": 4848000000,
@@ -1126,7 +1126,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$4.6 billion (2022 est.)",
     "parsed": {
      "value": 4600000000,
@@ -1136,8 +1136,8 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2024": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
     "text": "7.3% (2024 est.)",
     "parsed": {
      "value": 7.3,
@@ -1145,7 +1145,7 @@
      "year": 2024
     }
    },
-   "Real GDP growth rate 2023": {
+   "real_gdp_growth_rate_2023": {
     "text": "5.4% (2023 est.)",
     "parsed": {
      "value": 5.4,
@@ -1153,7 +1153,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "15.8% (2022 est.)",
     "parsed": {
      "value": 15.8,
@@ -1163,8 +1163,8 @@
    },
    "note": "note: annual GDP % growth based on constant local currency"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$9,900 (2024 est.)",
     "parsed": {
      "value": 9900,
@@ -1172,7 +1172,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$9,300 (2023 est.)",
     "parsed": {
      "value": 9300,
@@ -1180,7 +1180,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$8,900 (2022 est.)",
     "parsed": {
      "value": 8900,
@@ -1190,7 +1190,7 @@
    },
    "note": "note: data in 2021 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$2.768 billion (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -1199,8 +1199,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2024": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
     "text": "1% (2024 est.)",
     "parsed": {
      "value": 1,
@@ -1208,7 +1208,7 @@
      "year": 2024
     }
    },
-   "Inflation rate (consumer prices) 2023": {
+   "inflation_rate_consumer_prices_2023": {
     "text": "3.7% (2023 est.)",
     "parsed": {
      "value": 3.7,
@@ -1216,7 +1216,7 @@
      "year": 2023
     }
    },
-   "Inflation rate (consumer prices) 2022": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "7.9% (2022 est.)",
     "parsed": {
      "value": 7.9,
@@ -1226,7 +1226,7 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "4.7% (2024 est.)",
     "parsed": {
@@ -1253,8 +1253,8 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "GDP - composition, by end use": {
-   "household consumption": {
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
     "text": "74.7% (2024 est.)",
     "parsed": {
      "value": 74.7,
@@ -1262,7 +1262,7 @@
      "year": 2024
     }
    },
-   "government consumption": {
+   "government_consumption": {
     "text": "20.7% (2024 est.)",
     "parsed": {
      "value": 20.7,
@@ -1270,7 +1270,7 @@
      "year": 2024
     }
    },
-   "investment in fixed capital": {
+   "investment_in_fixed_capital": {
     "text": "16% (2024 est.)",
     "parsed": {
      "value": 16,
@@ -1278,7 +1278,7 @@
      "year": 2024
     }
    },
-   "investment in inventories": {
+   "investment_in_inventories": {
     "text": "0% (2024 est.)",
     "parsed": {
      "value": 0,
@@ -1286,7 +1286,7 @@
      "year": 2024
     }
    },
-   "exports of goods and services": {
+   "exports_of_goods_and_services": {
     "text": "41.9% (2024 est.)",
     "parsed": {
      "value": 41.9,
@@ -1294,7 +1294,7 @@
      "year": 2024
     }
    },
-   "imports of goods and services": {
+   "imports_of_goods_and_services": {
     "text": "-53.2% (2024 est.)",
     "parsed": {
      "value": -53.2,
@@ -1304,14 +1304,14 @@
    },
    "note": "note: figures may not total 100% due to rounding or gaps in data collection"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "sugarcane, tomatoes, coconuts, pulses, goat milk, milk, vegetables, bananas, cabbages, onions (2023)",
    "note": "note: top ten agricultural products based on tonnage"
   },
-  "Industries": {
+  "industries": {
    "text": "food and beverages, fish processing, shoes and garments, salt mining, ship repair"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "4.4% (2024 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency",
    "parsed": {
@@ -1320,7 +1320,7 @@
     "year": 2024
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "224,500 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work",
    "parsed": {
@@ -1328,8 +1328,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "11.9% (2024 est.)",
     "parsed": {
      "value": 11.9,
@@ -1337,7 +1337,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "12% (2023 est.)",
     "parsed": {
      "value": 12,
@@ -1345,7 +1345,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "12.3% (2022 est.)",
     "parsed": {
      "value": 12.3,
@@ -1355,7 +1355,7 @@
    },
    "note": "note: % of labor force seeking employment"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "28.2% (2024 est.)",
     "parsed": {
@@ -1382,7 +1382,7 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Population below poverty line": {
+  "population_below_poverty_line": {
    "text": "35.2% (2015 est.)",
    "note": "note: % of population with income below national poverty line",
    "parsed": {
@@ -1391,8 +1391,8 @@
     "year": 2015
    }
   },
-  "Gini Index coefficient - distribution of family income": {
-   "Gini Index coefficient - distribution of family income 2015": {
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2015": {
     "text": "42.4 (2015 est.)",
     "parsed": {
      "value": 42.4,
@@ -1401,8 +1401,8 @@
    },
    "note": "note: index (0-100) of income distribution; higher values represent greater inequality"
   },
-  "Household income or consumption by percentage share": {
-   "lowest 10%": {
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
     "text": "2.2% (2015 est.)",
     "parsed": {
      "value": 2.2,
@@ -1410,7 +1410,7 @@
      "year": 2015
     }
    },
-   "highest 10%": {
+   "highest_10": {
     "text": "32.3% (2015 est.)",
     "parsed": {
      "value": 32.3,
@@ -1420,8 +1420,8 @@
    },
    "note": "note: % share of income accruing to lowest and highest 10% of population"
   },
-  "Remittances": {
-   "Remittances 2024": {
+  "remittances": {
+   "remittances_2024": {
     "text": "12.1% of GDP (2024 est.)",
     "parsed": {
      "value": 12.1,
@@ -1429,7 +1429,7 @@
      "year": 2024
     }
    },
-   "Remittances 2023": {
+   "remittances_2023": {
     "text": "12.5% of GDP (2023 est.)",
     "parsed": {
      "value": 12.5,
@@ -1437,7 +1437,7 @@
      "year": 2023
     }
    },
-   "Remittances 2022": {
+   "remittances_2022": {
     "text": "14% of GDP (2022 est.)",
     "parsed": {
      "value": 14,
@@ -1447,7 +1447,7 @@
    },
    "note": "note: personal transfers and compensation between resident and non-resident individuals/households/entities"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$453.182 million (2020 est.)",
     "parsed": {
@@ -1466,8 +1466,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2016": {
+  "public_debt": {
+   "public_debt_2016": {
     "text": "127.6% of GDP (2016 est.)",
     "parsed": {
      "value": 127.6,
@@ -1476,7 +1476,7 @@
     }
    }
   },
-  "Taxes and other revenues": {
+  "taxes_and_other_revenues": {
    "text": "18.4% (of GDP) (2020 est.)",
    "note": "note: central government tax revenue as a % of GDP",
    "parsed": {
@@ -1485,8 +1485,8 @@
     "year": 2020
    }
   },
-  "Current account balance": {
-   "Current account balance 2024": {
+  "current_account_balance": {
+   "current_account_balance_2024": {
     "text": "$101.072 million (2024 est.)",
     "parsed": {
      "value": 101072000,
@@ -1494,16 +1494,16 @@
      "year": 2024
     }
    },
-   "Current account balance 2023": {
+   "current_account_balance_2023": {
     "text": "-$64.439 million (2023 est.)"
    },
-   "Current account balance 2022": {
+   "current_account_balance_2022": {
     "text": "-$78.271 million (2022 est.)"
    },
    "note": "note: balance of payments - net trade and primary/secondary income in current dollars"
   },
-  "Exports": {
-   "Exports 2024": {
+  "exports": {
+   "exports_2024": {
     "text": "$1.158 billion (2024 est.)",
     "parsed": {
      "value": 1158000000,
@@ -1511,7 +1511,7 @@
      "year": 2024
     }
    },
-   "Exports 2023": {
+   "exports_2023": {
     "text": "$972.636 million (2023 est.)",
     "parsed": {
      "value": 972636000,
@@ -1519,7 +1519,7 @@
      "year": 2023
     }
    },
-   "Exports 2022": {
+   "exports_2022": {
     "text": "$851.907 million (2022 est.)",
     "parsed": {
      "value": 851907000,
@@ -1529,16 +1529,16 @@
    },
    "note": "note: balance of payments - exports of goods and services in current dollars"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Spain 46%, Portugal 9%, Togo 7%, Italy 7%, India 6% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "fish, refined petroleum, railway cargo containers, shellfish, garments (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports": {
-   "Imports 2024": {
+  "imports": {
+   "imports_2024": {
     "text": "$1.473 billion (2024 est.)",
     "parsed": {
      "value": 1473000000,
@@ -1546,7 +1546,7 @@
      "year": 2024
     }
    },
-   "Imports 2023": {
+   "imports_2023": {
     "text": "$1.428 billion (2023 est.)",
     "parsed": {
      "value": 1428000000,
@@ -1554,7 +1554,7 @@
      "year": 2023
     }
    },
-   "Imports 2022": {
+   "imports_2022": {
     "text": "$1.31 billion (2022 est.)",
     "parsed": {
      "value": 1310000000,
@@ -1564,16 +1564,16 @@
    },
    "note": "note: balance of payments - imports of goods and services in current dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Portugal 29%, Saudi Arabia 11%, Netherlands 9%, Spain 8%, China 7% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "refined petroleum, aircraft, cars, fish, railway cargo containers (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Reserves of foreign exchange and gold": {
-   "Reserves of foreign exchange and gold 2024": {
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
     "text": "$783.106 million (2024 est.)",
     "parsed": {
      "value": 783106000,
@@ -1581,7 +1581,7 @@
      "year": 2024
     }
    },
-   "Reserves of foreign exchange and gold 2023": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
     "text": "$837.881 million (2023 est.)",
     "parsed": {
      "value": 837881000,
@@ -1589,7 +1589,7 @@
      "year": 2023
     }
    },
-   "Reserves of foreign exchange and gold 2022": {
+   "reserves_of_foreign_exchange_and_gold_2022": {
     "text": "$729.566 million (2022 est.)",
     "parsed": {
      "value": 729566000,
@@ -1599,8 +1599,8 @@
    },
    "note": "note: holdings of gold (year-end prices)/foreign exchange/special drawing rights in current dollars"
   },
-  "Debt - external": {
-   "Debt - external 2023": {
+  "debt_external": {
+   "debt_external_2023": {
     "text": "$1.385 billion (2023 est.)",
     "parsed": {
      "value": 1385000000,
@@ -1610,39 +1610,39 @@
    },
    "note": "note: present value of external debt in current US dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Cabo Verdean escudos (CVE) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "101.922 (2024 est.)",
     "parsed": {
      "value": 101.922,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "101.805 (2023 est.)",
     "parsed": {
      "value": 101.805,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "104.863 (2022 est.)",
     "parsed": {
      "value": 104.863,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "93.218 (2021 est.)",
     "parsed": {
      "value": 93.218,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "96.796 (2020 est.)",
     "parsed": {
      "value": 96.796,
@@ -1651,9 +1651,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "97.1% (2022 est.)",
     "parsed": {
      "value": 97.1,
@@ -1661,14 +1661,14 @@
      "year": 2022
     }
    },
-   "electrification - urban areas": {
+   "electrification_urban_areas": {
     "text": "95.3%",
     "parsed": {
      "value": 95.3,
      "unit": "%"
     }
    },
-   "electrification - rural areas": {
+   "electrification_rural_areas": {
     "text": "96.9%",
     "parsed": {
      "value": 96.9,
@@ -1676,8 +1676,8 @@
     }
    }
   },
-  "Electricity": {
-   "installed generating capacity": {
+  "electricity": {
+   "installed_generating_capacity": {
     "text": "200,000 kW (2023 est.)",
     "parsed": {
      "value": 200000,
@@ -1693,7 +1693,7 @@
      "year": 2023
     }
    },
-   "transmission/distribution losses": {
+   "transmission_distribution_losses": {
     "text": "106 million kWh (2023 est.)",
     "parsed": {
      "value": 106000000,
@@ -1702,8 +1702,8 @@
     }
    }
   },
-  "Electricity generation sources": {
-   "fossil fuels": {
+  "electricity_generation_sources": {
+   "fossil_fuels": {
     "text": "71.1% of total installed capacity (2023 est.)",
     "parsed": {
      "value": 71.1,
@@ -1728,8 +1728,8 @@
     }
    }
   },
-  "Petroleum": {
-   "refined petroleum consumption": {
+  "petroleum": {
+   "refined_petroleum_consumption": {
     "text": "5,000 bbl/day (2023 est.)",
     "parsed": {
      "value": 5000,
@@ -1738,8 +1738,8 @@
     }
    }
   },
-  "Energy consumption per capita": {
-   "Total energy consumption per capita 2023": {
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
     "text": "19.999 million Btu/person (2023 est.)",
     "parsed": {
      "value": 19999000,
@@ -1749,16 +1749,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "60,000 (2023 est.)",
     "parsed": {
      "value": 60000,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "12 (2023 est.)",
     "parsed": {
      "value": 12,
@@ -1766,15 +1766,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "590,354 (2023 est.)",
     "parsed": {
      "value": 590354,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "112 (2024 est.)",
     "parsed": {
      "value": 112,
@@ -1782,14 +1782,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "state-run TV and radio network, plus a growing number of private broadcasters; Portuguese public TV and radio services for Africa are available; transmissions of a few international broadcasters are available (2019)"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".cv"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "74% (2023 est.)",
     "parsed": {
      "value": 74,
@@ -1798,7 +1798,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "38,000 (2023 est.)",
     "parsed": {
@@ -1806,7 +1806,7 @@
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "7 (2023 est.)",
     "parsed": {
      "value": 7,
@@ -1815,18 +1815,18 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "D4"
   },
-  "Airports": {
+  "airports": {
    "text": "10 (2025)",
    "parsed": {
     "value": 10,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "44 (2023)",
     "parsed": {
@@ -1834,12 +1834,12 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "general cargo 14, oil tanker 2, other 28"
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "2 (2024)",
     "parsed": {
      "value": 2,
@@ -1864,30 +1864,30 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Porto da Praia, Porto Grande"
    }
   }
  },
- "Military and Security": {
-  "Military and security forces": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "Cabo Verdean Armed Forces (FACV): National Guard (GN), Cabo Verde Coast Guard (Guardia Costeira de Cabo Verde, GCCV) (2025)",
    "note": "note:  the National Police are under the Ministry of Internal Affairs"
   },
-  "Military expenditures": {
-   "Military Expenditures 2024": {
+  "military_expenditures": {
+   "military_expenditures_2024": {
     "text": "0.6% of GDP (2024 est.)",
     "parsed": {
      "value": 0.6,
@@ -1895,7 +1895,7 @@
      "year": 2024
     }
    },
-   "Military Expenditures 2023": {
+   "military_expenditures_2023": {
     "text": "0.6% of GDP (2023 est.)",
     "parsed": {
      "value": 0.6,
@@ -1903,7 +1903,7 @@
      "year": 2023
     }
    },
-   "Military Expenditures 2022": {
+   "military_expenditures_2022": {
     "text": "0.5% of GDP (2022 est.)",
     "parsed": {
      "value": 0.5,
@@ -1911,7 +1911,7 @@
      "year": 2022
     }
    },
-   "Military Expenditures 2021": {
+   "military_expenditures_2021": {
     "text": "0.5% of GDP (2021 est.)",
     "parsed": {
      "value": 0.5,
@@ -1919,7 +1919,7 @@
      "year": 2021
     }
    },
-   "Military Expenditures 2020": {
+   "military_expenditures_2020": {
     "text": "0.5% of GDP (2020 est.)",
     "parsed": {
      "value": 0.5,
@@ -1928,13 +1928,13 @@
     }
    }
   },
-  "Military and security service personnel strengths": {
+  "military_and_security_service_personnel_strengths": {
    "text": "the FACV has approximately 1,000-1,500 active personnel (2025)"
   },
-  "Military equipment inventories and acquisitions": {
+  "military_equipment_inventories_and_acquisitions": {
    "text": "the FACV has a limited amount of mostly dated or secondhand equipment, largely from China, some European countries, and the former Soviet Union (2025)"
   },
-  "Military service age and obligation": {
+  "military_service_age_and_obligation": {
    "text": "17 years of age for voluntary service (with parental consent); 18-35 years of age for selective compulsory service (14-month service obligation) (2025)",
    "parsed": {
     "value": 17,
@@ -1942,13 +1942,13 @@
     "year": 2025
    }
   },
-  "Military - note": {
+  "military_note": {
    "text": "the FACV is responsible for external defense; it also has an internal security role in collaboration with the police if required; its duties include monitoring and patrolling the country's air and maritime spaces, participating in training exercises, conducting search and rescue, countering narcotics and other forms of illicit trafficking, and supporting the police and civil society (2025)"
   }
  },
- "Transnational Issues": {
-  "Refugees and internally displaced persons": {
-   "stateless persons": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "stateless_persons": {
     "text": "115 (2024 est.)",
     "parsed": {
      "value": 115,
@@ -1956,8 +1956,8 @@
     }
    }
   },
-  "Trafficking in persons": {
-   "tier rating": {
+  "trafficking_in_persons": {
+   "tier_rating": {
     "text": "Tier 2 Watch List — Cabo Verde did not demonstrate overall increasing efforts to eliminate trafficking compared with the previous reporting period and was downgraded to Tier 2 Watch List; for more details, go to: https://www.state.gov/reports/2025-trafficking-in-persons-report/cabo-verde/"
    }
   }

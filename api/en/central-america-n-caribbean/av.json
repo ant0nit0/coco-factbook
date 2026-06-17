@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "English settlers from Saint Kitts first colonized Anguilla in 1650. Great Britain administered the island until the early 19th century, when -- against the wishes of the inhabitants -- Anguilla was incorporated into a single British dependency along with Saint Kitts and Nevis. Several attempts at separation failed. In 1971, two years after a revolt, Anguilla was finally allowed to secede; this arrangement was formally recognized in 1980, when Anguilla became a separate British dependency. In 2017, Hurricane Irma caused extensive damage on the island, particularly to communications and residential and business infrastructure."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Caribbean, islands between the Caribbean Sea and North Atlantic Ocean, east of Puerto Rico"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "18 15 N, 63 10 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Central America and the Caribbean"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "91 sq km",
     "parsed": {
      "value": 91,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about one-half the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,29 +49,29 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "61 km",
    "parsed": {
     "value": 61,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive economic zone": {
+   "exclusive_economic_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
      "unit": "nm"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "200 nm",
     "parsed": {
      "value": 200,
@@ -79,25 +79,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; moderated by northeast trade winds"
   },
-  "Terrain": {
+  "terrain": {
    "text": "flat and low-lying island of coral and limestone"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Crocus Hill 73 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "Caribbean Sea 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "salt, fish, lobster"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2022 est.)",
     "parsed": {
      "value": 0,
@@ -105,13 +105,13 @@
      "year": 2022
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0% (2018 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2018 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2018 est.)"
    },
    "forest": {
@@ -131,7 +131,7 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "0 sq km (2020)",
    "parsed": {
     "value": 0,
@@ -139,18 +139,18 @@
     "year": 2020
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population is concentrated in The Valley in the center of the island; settlement is fairly uniform in the southwest, but rather sparse in the northeast"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "frequent hurricanes and other tropical storms (July to October)"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "the most northerly of the Leeward Islands in the Lesser Antilles"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "19,416 (2024 est.)",
     "parsed": {
@@ -171,7 +171,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Anguillan(s)"
    },
@@ -179,32 +179,32 @@
     "text": "Anguillan"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "African/Black 85.3%, Hispanic 4.9%, mixed 3.8%, White 3.2%, East Indian/Indian 1%, other 1.6%, unspecified 0.3% (2011 est.)",
    "note": "note: data represent population by ethnic origin"
   },
-  "Languages": {
+  "languages": {
    "text": "English (official)"
   },
-  "Religions": {
+  "religions": {
    "text": "Protestant 73.2% (includes Anglican 22.7%, Methodist 19.4%, Pentecostal 10.5%, Seventh Day Adventist 8.3%, Baptist 7.1%, Church of God 4.9%, Presbyterian 0.2%, Brethren 0.1%), Roman Catholic 6.8%, Jehovah's Witness 1.1%, other Christian 10.9%, other 3.2%, unspecified 0.3%, none 4.5% (2011 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "20.8% (male 2,056/female 1,992)",
     "parsed": {
      "value": 20.8,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "67.5% (male 5,958/female 7,147)",
     "parsed": {
      "value": 67.5,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "11.7% (2024 est.) (male 1,093/female 1,170)",
     "parsed": {
      "value": 11.7,
@@ -213,29 +213,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "48.2 (2024 est.)",
     "parsed": {
      "value": 48.2,
      "year": 2024
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "30.9 (2024 est.)",
     "parsed": {
      "value": 30.9,
      "year": 2024
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "17.3 (2024 est.)",
     "parsed": {
      "value": 17.3,
      "year": 2024
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "5.8 (2024 est.)",
     "parsed": {
      "value": 5.8,
@@ -243,7 +243,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "37.5 years (2025 est.)",
     "parsed": {
@@ -267,7 +267,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "1.71% (2025 est.)",
    "parsed": {
     "value": 1.71,
@@ -275,7 +275,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "11.69 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 11.69,
@@ -283,7 +283,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "4.76 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 4.76,
@@ -291,7 +291,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "10.13 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 10.13,
@@ -299,11 +299,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "most of the population is concentrated in The Valley in the center of the island; settlement is fairly uniform in the southwest, but rather sparse in the northeast"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "100% of total population (2023)",
     "parsed": {
      "value": 100,
@@ -311,7 +311,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.47% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.47,
@@ -319,7 +319,7 @@
     }
    }
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "1,000 THE VALLEY (capital) (2018)",
    "parsed": {
     "value": 1000,
@@ -327,36 +327,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "0.83 male(s)/female",
     "parsed": {
      "value": 0.83,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.93 male(s)/female",
     "parsed": {
      "value": 0.93,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.88 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.88,
@@ -365,7 +365,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "2.9 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -389,8 +389,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "82.6 years (2024 est.)",
     "parsed": {
      "value": 82.6,
@@ -413,7 +413,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.72 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.72,
@@ -421,19 +421,19 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.85 (2025 est.)",
    "parsed": {
     "value": 0.85,
     "year": 2025
    }
   },
-  "Drinking water source": {
-   "improved: total": {
+  "drinking_water_source": {
+   "improved_total": {
     "text": "total: 97.5% of population"
    }
   },
-  "Physician density": {
+  "physician_density": {
    "text": "1.51 physicians/1,000 population (2018)",
    "parsed": {
     "value": 1.51,
@@ -441,8 +441,8 @@
     "year": 2018
    }
   },
-  "Education expenditure": {
-   "Education expenditure (% GDP)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "2.5% of GDP (2022 est.)",
     "parsed": {
      "value": 2.5,
@@ -450,7 +450,7 @@
      "year": 2022
     }
    },
-   "Education expenditure (% national budget)": {
+   "education_expenditure_national_budget": {
     "text": "10.3% national budget (2024 est.)",
     "parsed": {
      "value": 10.3,
@@ -460,15 +460,15 @@
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "inadequate potable water"
   },
-  "Climate": {
+  "climate": {
    "text": "tropical; moderated by northeast trade winds"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2022 est.)",
     "parsed": {
      "value": 0,
@@ -476,13 +476,13 @@
      "year": 2022
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 0% (2018 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2018 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 0% (2018 est.)"
    },
    "forest": {
@@ -502,8 +502,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "100% of total population (2023)",
     "parsed": {
      "value": 100,
@@ -511,7 +511,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.47% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.47,
@@ -520,107 +520,107 @@
    }
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "none"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Anguilla"
    },
    "etymology": {
     "text": "in 1493, Christopher COLUMBUS named the island Anguilla, meaning \"eel\" in Spanish, because of the island's elongated shape"
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy (House of Assembly); self-governing overseas territory of the UK"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "overseas territory of the UK"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "The Valley"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "18 13 N, 63 03 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC-4 (1 hour ahead of Washington, DC, during Standard Time)"
    },
    "etymology": {
     "text": "name may derive from the capital's location among several hills"
    }
   },
-  "Legal system": {
+  "legal_system": {
    "text": "common law based on the English model"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "several previous; latest 1 April 1982"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see United Kingdom"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "18 years of age; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Governor Julia CROUCH (since 11 September 2023)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Premier Cora RICHARDSON-HODGE (since 27 February 2025)"
    },
    "cabinet": {
     "text": "Executive Council appointed by the governor from among elected members of the House of Assembly"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; governor appointed by the monarch; following legislative elections, the governor usually appoints the leader of the majority party or majority coalition as premier"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "House of Assembly"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "11 (7 directly elected, 2 appointed, 2 ex-officio members)",
     "parsed": {
      "value": 11
     }
    },
-   "electoral system": {
+   "electoral_system": {
     "text": "plurality/majority"
    },
-   "scope of elections": {
+   "scope_of_elections": {
     "text": "full renewal"
    },
-   "term in office": {
+   "term_in_office": {
     "text": "5 years",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "6/29/2020",
     "parsed": {
      "value": 6,
      "unit": "/29/2020"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "APM (7); AUF (4)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "27.3%",
     "parsed": {
      "value": 27.3,
@@ -628,51 +628,51 @@
     }
    }
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "the Eastern Caribbean Supreme Court (ECSC) is the superior court of the Organization of Eastern Caribbean States; the ECSC is headquartered on St. Lucia  and consists of the Court of Appeal -- headed by the chief justice and 4 judges -- and the High Court with 18 judges; the Court of Appeal travels to member states on a schedule to hear appeals from the High Court and subordinate courts"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Eastern Caribbean Supreme Court chief justice appointed by the British monarch; other justices and judges appointed by the Judicial and Legal Services Commission; Court of Appeal justices appointed for life with mandatory retirement at age 65; High Court judges appointed for life with mandatory retirement at age 62"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Magistrate's Court; Juvenile Court"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Anguilla Progressive Movement or APM; (formerly Anguilla United Movement or AUM)\nAnguilla United Front or AUF"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (overseas territory of the UK)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (overseas territory of the UK); alternate contact is the US Embassy in Barbados [1] (246) 227-4000"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "Caricom (associate), CDB, Interpol (subbureau), OECS, UNESCO (associate), UPU"
   },
-  "Independence": {
+  "independence": {
    "text": "none (overseas territory of the UK)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Anguilla Day, 30 May (1967)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: blue, with the UK flag in the upper-left quadrant and the Anguillan coat of arms centered on the outer half of the flag; the coat of arms shows three orange dolphins in an interlocking circular design on a white background, with a turquoise-blue field below\n\nmeaning: the white on the coat of arms stands for peace; the blue base for the sea, faith, youth, and hope; and the three dolphins for endurance, unity, and strength"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "dolphin"
   },
-  "National coat of arms": {
+  "national_coat_of_arms": {
    "text": "the Anguillan coat of arms features three interlocking dolphins jumping out of seawater; they represent endurance, unity, and strength, and their circular motion stands for continuity; the white background symbolizes peace and tranquility, and the turquoise-blue base represents the sea, as well as faith, youth, and hope"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
@@ -680,12 +680,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "small, tourism-dependent, territorial-island economy; very high public debt; COVID-19 crippled economic activity; partial recovery underway via tourism, benefitting from its high amount of timeshare residences; considering reopening oil refinery"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$362.499 million (2024 est.)",
     "parsed": {
      "value": 362499000,
@@ -693,7 +693,7 @@
      "year": 2024
     }
    },
-   "Real GDP (purchasing power parity) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$345.238 million (2023 est.)",
     "parsed": {
      "value": 345238000,
@@ -701,7 +701,7 @@
      "year": 2023
     }
    },
-   "Real GDP (purchasing power parity) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$336.924 million (2022 est.)",
     "parsed": {
      "value": 336924000,
@@ -711,8 +711,8 @@
    },
    "note": "note: data in 2015 dollars"
   },
-  "Real GDP per capita": {
-   "Real GDP per capita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$31,000 (2024 est.)",
     "parsed": {
      "value": 31000,
@@ -720,7 +720,7 @@
      "year": 2024
     }
    },
-   "Real GDP per capita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$28,900 (2023 est.)",
     "parsed": {
      "value": 28900,
@@ -728,7 +728,7 @@
      "year": 2023
     }
    },
-   "Real GDP per capita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$27,400 (2022 est.)",
     "parsed": {
      "value": 27400,
@@ -738,7 +738,7 @@
    },
    "note": "note: data in 2015 dollars"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$452.73 million (2024 est.)",
    "note": "note: data in current dollars at official exchange rate",
    "parsed": {
@@ -747,8 +747,8 @@
     "year": 2024
    }
   },
-  "Inflation rate (consumer prices)": {
-   "Inflation rate (consumer prices) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "3% (2022 est.)",
     "parsed": {
      "value": 3,
@@ -756,7 +756,7 @@
      "year": 2022
     }
    },
-   "Inflation rate (consumer prices) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "1.8% (2021 est.)",
     "parsed": {
      "value": 1.8,
@@ -764,7 +764,7 @@
      "year": 2021
     }
    },
-   "Inflation rate (consumer prices) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "-0.5% (2020 est.)",
     "parsed": {
      "value": -0.5,
@@ -774,13 +774,13 @@
    },
    "note": "note: annual % change based on consumer prices"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "small quantities of tobacco, vegetables; cattle raising"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, boat building, offshore financial services"
   },
-  "Budget": {
+  "budget": {
    "revenues": {
     "text": "$81.925 million (2017 est.)",
     "parsed": {
@@ -799,8 +799,8 @@
    },
    "note": "note: central government revenues and expenses (excluding grants/extrabudgetary units/social security funds) converted to US dollars at average official exchange rate for year indicated"
   },
-  "Public debt": {
-   "Public debt 2014": {
+  "public_debt": {
+   "public_debt_2014": {
     "text": "20.8% of GDP (2014 est.)",
     "parsed": {
      "value": 20.8,
@@ -809,8 +809,8 @@
     }
    }
   },
-  "Exports": {
-   "Exports 2017": {
+  "exports": {
+   "exports_2017": {
     "text": "$7.9 million (2017 est.)",
     "parsed": {
      "value": 7900000,
@@ -818,7 +818,7 @@
      "year": 2017
     }
    },
-   "Exports 2016": {
+   "exports_2016": {
     "text": "$3.9 million (2016 est.)",
     "parsed": {
      "value": 3900000,
@@ -828,55 +828,55 @@
    },
    "note": "note: Data are in current year dollars and do not include illicit exports or re-exports."
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "Chile 60%, Netherlands 8%, Brazil 5%, Hungary 4%, USA 4% (2023)",
    "note": "note: top five export partners based on percentage share of exports"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "packaged medicine, garments, vehicle parts/accessories, vaccines, cars (2023)",
    "note": "note: top five export commodities based on value in dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "Chile 50%, USA 27%, Botswana 15%, Japan 1%, Dominican Republic 1% (2023)",
    "note": "note: top five import partners based on percentage share of imports"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "poultry, copper ore, natural gas, refined petroleum, fish (2023)",
    "note": "note: top five import commodities based on value in dollars"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "East Caribbean dollars (XCD) per US dollar -"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "2.7 (2024 est.)",
     "parsed": {
      "value": 2.7,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "2.7 (2023 est.)",
     "parsed": {
      "value": 2.7,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "2.7 (2022 est.)",
     "parsed": {
      "value": 2.7,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "2.7 (2021 est.)",
     "parsed": {
      "value": 2.7,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "2.7 (2020 est.)",
     "parsed": {
      "value": 2.7,
@@ -885,9 +885,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2020)",
     "parsed": {
      "value": 100,
@@ -897,16 +897,16 @@
    }
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "6,000 (2021 est.)",
     "parsed": {
      "value": 6000,
      "year": 2021
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "38 (2021 est.)",
     "parsed": {
      "value": 38,
@@ -914,15 +914,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "25,870 (2022 est.)",
     "parsed": {
      "value": 25870,
      "year": 2022
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "163 (2022 est.)",
     "parsed": {
      "value": 163,
@@ -930,7 +930,7 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "1 private TV station; multi-channel cable TV subscription services are available; about 10 radio stations, one of which is government-owned (2024)",
    "parsed": {
     "value": 1,
@@ -938,11 +938,11 @@
     "year": 2024
    }
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".ai"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "81.6% (2021 est.)",
     "parsed": {
      "value": 81.6,
@@ -951,7 +951,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "5,000 (2018 est.)",
     "parsed": {
@@ -959,7 +959,7 @@
      "year": 2018
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "35 (2018 est.)",
     "parsed": {
      "value": 35,
@@ -968,18 +968,18 @@
    }
   }
  },
- "Transportation": {
-  "Civil aircraft registration country code prefix": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "VP-A"
   },
-  "Airports": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "2 (2023)",
     "parsed": {
@@ -987,15 +987,15 @@
      "year": 2023
     }
    },
-   "by type": {
+   "by_type": {
     "text": "other 2"
    }
   }
  },
- "Military and Security": {
-  "Military - note": {
+ "military_and_security": {
+  "military_note": {
    "text": "defense is the responsibility of the UK"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }

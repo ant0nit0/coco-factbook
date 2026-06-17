@@ -1,21 +1,21 @@
 {
- "Introduction": {
-  "Background": {
+ "introduction": {
+  "background": {
    "text": "Jersey and the other Channel Islands represent the last remnants of the medieval Duchy of Normandy that held sway in both France and England. These islands were the only British soil that Germany occupied in World War II. The Bailiwick of Jersey is a British Crown dependency, which means that it is not part of the UK but is rather a self-governing possession of the British Crown. However, the UK Government is constitutionally responsible for its defense and international representation."
   }
  },
- "Geography": {
-  "Location": {
+ "geography": {
+  "location": {
    "text": "Western Europe, island in the English Channel, northwest of France"
   },
-  "Geographic coordinates": {
+  "geographic_coordinates": {
    "text": "49 15 N, 2 10 W"
   },
-  "Map references": {
+  "map_references": {
    "text": "Europe"
   },
-  "Area": {
-   "total ": {
+  "area": {
+   "total": {
     "text": "116 sq km",
     "parsed": {
      "value": 116,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Area - comparative": {
+  "area_comparative": {
    "text": "about two-thirds the size of Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "0 km",
     "parsed": {
@@ -49,22 +49,22 @@
     }
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "70 km",
    "parsed": {
     "value": 70,
     "unit": "km"
    }
   },
-  "Maritime claims": {
-   "territorial sea": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "exclusive fishing zone": {
+   "exclusive_fishing_zone": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
@@ -72,25 +72,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; mild winters and cool summers"
   },
-  "Terrain": {
+  "terrain": {
    "text": "gently rolling plain with low, rugged hills along north coast"
   },
-  "Elevation": {
-   "highest point": {
+  "elevation": {
+   "highest_point": {
     "text": "Les Platons 136 m"
    },
-   "lowest point": {
+   "lowest_point": {
     "text": "English Channel 0 m"
    }
   },
-  "Natural resources": {
+  "natural_resources": {
    "text": "arable land"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "43.3% (2022 est.)",
     "parsed": {
      "value": 43.3,
@@ -98,13 +98,13 @@
      "year": 2022
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 18.3% (2022 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 24.9% (2022 est.)"
    },
    "forest": {
@@ -124,21 +124,21 @@
     }
    }
   },
-  "Irrigated land": {
+  "irrigated_land": {
    "text": "NA"
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "fairly even distribution"
   },
-  "Natural hazards": {
+  "natural_hazards": {
    "text": "very large tidal variation can be hazardous to navigation"
   },
-  "Geography - note": {
+  "geography_note": {
    "text": "largest and southernmost of Channel Islands; about 30% of population concentrated in Saint Helier"
   }
  },
- "People and Society": {
-  "Population": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "103,944 (2025 est.)",
     "parsed": {
@@ -159,7 +159,7 @@
     }
    }
   },
-  "Nationality": {
+  "nationality": {
    "noun": {
     "text": "Channel Islander(s)"
    },
@@ -167,32 +167,32 @@
     "text": "Channel Islander"
    }
   },
-  "Ethnic groups": {
+  "ethnic_groups": {
    "text": "Jersey 44.4%, British 30.5%, Portuguese/Madeiran 9.4%, Polish 3%, Irish 2.1%, other 10.6% (2021 est.)"
   },
-  "Languages": {
+  "languages": {
    "text": "English (official) 94.5%, Portuguese 4.6%, other 0.9% (includes French (official) and Jerriais)\n\n(2001 est.)",
    "note": "note: data represent main spoken language; the traditional language of Jersey is Jerriais or Jersey French (a Norman language), which was spoken by fewer than 3,000 people as of 2001;  two thirds of Jerriais speakers are aged 60 and over"
   },
-  "Religions": {
+  "religions": {
    "text": "Christian 85.2%, Baha'i 0.3%, Hindu 0.1%, Jewish 0.1%, Muslim 0.1%, atheist 1.1%, agnostic 13.1% (2020 est.)"
   },
-  "Age structure": {
-   "0-14 years": {
+  "age_structure": {
+   "0_14_years": {
     "text": "17% (male 9,082/female 8,530)",
     "parsed": {
      "value": 17,
      "unit": "%"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "64.6% (male 33,840/female 32,989)",
     "parsed": {
      "value": 64.6,
      "unit": "%"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "18.3% (2024 est.) (male 8,106/female 10,840)",
     "parsed": {
      "value": 18.3,
@@ -201,29 +201,29 @@
     }
    }
   },
-  "Dependency ratios": {
-   "total dependency ratio": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "56 (2025 est.)",
     "parsed": {
      "value": 56,
      "year": 2025
     }
    },
-   "youth dependency ratio": {
+   "youth_dependency_ratio": {
     "text": "26.8 (2025 est.)",
     "parsed": {
      "value": 26.8,
      "year": 2025
     }
    },
-   "elderly dependency ratio": {
+   "elderly_dependency_ratio": {
     "text": "29.2 (2025 est.)",
     "parsed": {
      "value": 29.2,
      "year": 2025
     }
    },
-   "potential support ratio": {
+   "potential_support_ratio": {
     "text": "3.4 (2025 est.)",
     "parsed": {
      "value": 3.4,
@@ -231,7 +231,7 @@
     }
    }
   },
-  "Median age": {
+  "median_age": {
    "total": {
     "text": "38.5 years (2025 est.)",
     "parsed": {
@@ -255,7 +255,7 @@
     }
    }
   },
-  "Population growth rate": {
+  "population_growth_rate": {
    "text": "0.51% (2025 est.)",
    "parsed": {
     "value": 0.51,
@@ -263,7 +263,7 @@
     "year": 2025
    }
   },
-  "Birth rate": {
+  "birth_rate": {
    "text": "11.97 births/1,000 population (2025 est.)",
    "parsed": {
     "value": 11.97,
@@ -271,7 +271,7 @@
     "year": 2025
    }
   },
-  "Death rate": {
+  "death_rate": {
    "text": "7.8 deaths/1,000 population (2025 est.)",
    "parsed": {
     "value": 7.8,
@@ -279,7 +279,7 @@
     "year": 2025
    }
   },
-  "Net migration rate": {
+  "net_migration_rate": {
    "text": "0.96 migrant(s)/1,000 population (2025 est.)",
    "parsed": {
     "value": 0.96,
@@ -287,11 +287,11 @@
     "year": 2025
    }
   },
-  "Population distribution": {
+  "population_distribution": {
    "text": "fairly even distribution"
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "31.2% of total population (2023)",
     "parsed": {
      "value": 31.2,
@@ -299,7 +299,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.68% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.68,
@@ -308,7 +308,7 @@
    },
    "note": "note: data include Guernsey and Jersey"
   },
-  "Major urban areas - population": {
+  "major_urban_areas_population": {
    "text": "34,000 SAINT HELIER (capital) (2018)",
    "parsed": {
     "value": 34000,
@@ -316,36 +316,36 @@
     "year": 2018
    }
   },
-  "Sex ratio": {
-   "at birth": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "0-14 years": {
+   "0_14_years": {
     "text": "1.06 male(s)/female",
     "parsed": {
      "value": 1.06,
      "unit": "male"
     }
    },
-   "15-64 years": {
+   "15_64_years": {
     "text": "1.03 male(s)/female",
     "parsed": {
      "value": 1.03,
      "unit": "male"
     }
    },
-   "65 years and over": {
+   "65_years_and_over": {
     "text": "0.75 male(s)/female",
     "parsed": {
      "value": 0.75,
      "unit": "male"
     }
    },
-   "total population": {
+   "total_population": {
     "text": "0.98 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.98,
@@ -354,7 +354,7 @@
     }
    }
   },
-  "Infant mortality rate": {
+  "infant_mortality_rate": {
    "total": {
     "text": "3.7 deaths/1,000 live births (2025 est.)",
     "parsed": {
@@ -378,8 +378,8 @@
     }
    }
   },
-  "Life expectancy at birth": {
-   "total population": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "83 years (2024 est.)",
     "parsed": {
      "value": 83,
@@ -402,7 +402,7 @@
     }
    }
   },
-  "Total fertility rate": {
+  "total_fertility_rate": {
    "text": "1.66 children born/woman (2025 est.)",
    "parsed": {
     "value": 1.66,
@@ -410,28 +410,28 @@
     "year": 2025
    }
   },
-  "Gross reproduction rate": {
+  "gross_reproduction_rate": {
    "text": "0.81 (2025 est.)",
    "parsed": {
     "value": 0.81,
     "year": 2025
    }
   },
-  "Sanitation facility access": {
-   "improved: total": {
+  "sanitation_facility_access": {
+   "improved_total": {
     "text": "total: 98.5% of population"
    }
   }
  },
- "Environment": {
-  "Environmental issues": {
+ "environment": {
+  "environmental_issues": {
    "text": "habitat and species loss; water pollution; improper solid-waste disposal"
   },
-  "Climate": {
+  "climate": {
    "text": "temperate; mild winters and cool summers"
   },
-  "Land use": {
-   "agricultural land": {
+  "land_use": {
+   "agricultural_land": {
     "text": "43.3% (2022 est.)",
     "parsed": {
      "value": 43.3,
@@ -439,13 +439,13 @@
      "year": 2022
     }
    },
-   "agricultural land: arable land": {
+   "agricultural_land_arable_land": {
     "text": "arable land: 18.3% (2022 est.)"
    },
-   "agricultural land: permanent crops": {
+   "agricultural_land_permanent_crops": {
     "text": "permanent crops: 0% (2022 est.)"
    },
-   "agricultural land: permanent pasture": {
+   "agricultural_land_permanent_pasture": {
     "text": "permanent pasture: 24.9% (2022 est.)"
    },
    "forest": {
@@ -465,8 +465,8 @@
     }
    }
   },
-  "Urbanization": {
-   "urban population": {
+  "urbanization": {
+   "urban_population": {
     "text": "31.2% of total population (2023)",
     "parsed": {
      "value": 31.2,
@@ -474,7 +474,7 @@
      "year": 2023
     }
    },
-   "rate of urbanization": {
+   "rate_of_urbanization": {
     "text": "0.68% annual rate of change (2020-25 est.)",
     "parsed": {
      "value": 0.68,
@@ -483,8 +483,8 @@
    },
    "note": "note: data include Guernsey and Jersey"
   },
-  "Waste and recycling": {
-   "municipal solid waste generated annually": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "178,900 tons (2024 est.)",
     "parsed": {
      "value": 178900,
@@ -492,7 +492,7 @@
      "year": 2024
     }
    },
-   "percent of municipal solid waste recycled": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "28.4% (2016 est.)",
     "parsed": {
      "value": 28.4,
@@ -503,12 +503,12 @@
    "note": "note: data include combined totals for Guernsey and Jersey."
   }
  },
- "Government": {
-  "Country name": {
-   "conventional long form": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Bailiwick of Jersey"
    },
-   "conventional short form": {
+   "conventional_short_form": {
     "text": "Jersey"
    },
    "former": {
@@ -518,105 +518,105 @@
     "text": "the name is of Old Norse origin, with -ey meaning \"island;\" \"Jer(s)\" may derive from a person with the Scandinavian name Geirr, meaning \"spear\""
    }
   },
-  "Government type": {
+  "government_type": {
    "text": "parliamentary democracy (Assembly of the States of Jersey)"
   },
-  "Dependency status": {
+  "dependency_status": {
    "text": "British crown dependency"
   },
-  "Capital": {
+  "capital": {
    "name": {
     "text": "Saint Helier"
    },
-   "geographic coordinates": {
+   "geographic_coordinates": {
     "text": "49 11 N, 2 06 W"
    },
-   "time difference": {
+   "time_difference": {
     "text": "UTC 0 (5 hours ahead of Washington, DC, during Standard Time)"
    },
-   "daylight saving time": {
+   "daylight_saving_time": {
     "text": "+1hr, begins last Sunday in March; ends last Sunday in October"
    },
    "etymology": {
     "text": "named after Saint HELIER, the patron saint of Jersey, who was reputedly martyred on the island in A.D. 555"
    }
   },
-  "Administrative divisions": {
+  "administrative_divisions": {
    "text": "no first-order administrative divisions as defined by the US government, but 12 parishes; Grouville, Saint Brelade, Saint Clement, Saint Helier, Saint John, Saint Lawrence, Saint Martin, Saint Mary, Saint Ouen, Saint Peter, Saint Saviour, Trinity"
   },
-  "Legal system": {
+  "legal_system": {
    "text": "the laws of the UK apply, as well as local statutes"
   },
-  "Constitution": {
+  "constitution": {
    "history": {
     "text": "unwritten; partly statutes, partly common law and practice"
    },
-   "amendment process": {
+   "amendment_process": {
     "text": "proposed by a government minister to the Assembly of the States of Jersey, by an Assembly member, or by an elected parish head; passage requires several Assembly readings, a majority vote by the Assembly, review by the UK Ministry of Justice, and approval of the British monarch (Royal Assent)"
    }
   },
-  "Citizenship": {
+  "citizenship": {
    "text": "see United Kingdom"
   },
-  "Suffrage": {
+  "suffrage": {
    "text": "16 years of age; universal",
    "parsed": {
     "value": 16,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "chief of state": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "King CHARLES III (since 8 September 2022); represented by Lieutenant Governor Jerry KYD (since 8 October 2022)"
    },
-   "head of government": {
+   "head_of_government": {
     "text": "Chief Minister Lyndon FARNHAM (since 25 January 2024); Bailiff Timothy Le COCQ (since 17 October 2019)"
    },
    "cabinet": {
     "text": "Council of Ministers appointed individually by the states"
    },
-   "election/appointment process": {
+   "election_appointment_process": {
     "text": "the monarchy is hereditary; Council of Ministers, including the chief minister, indirectly elected by the Assembly of States; lieutenant governor and bailiff appointed by the monarch"
    }
   },
-  "Legislative branch": {
-   "legislature name": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Assembly of the States of Jersey"
    },
-   "legislative structure": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "number of seats": {
+   "number_of_seats": {
     "text": "54 (49 directly elected, 5 appointed)",
     "parsed": {
      "value": 54
     }
    },
-   "term in office": {
+   "term_in_office": {
     "text": "4 years",
     "parsed": {
      "value": 4,
      "unit": "years"
     }
    },
-   "most recent election date": {
+   "most_recent_election_date": {
     "text": "6/22/2022",
     "parsed": {
      "value": 6,
      "unit": "/22/2022"
     }
    },
-   "parties elected and seats per party": {
+   "parties_elected_and_seats_per_party": {
     "text": "BW (35); RJ (10); JLC (2); JA (1); PP (1)"
    },
-   "percentage of women in chamber": {
+   "percentage_of_women_in_chamber": {
     "text": "42.9%",
     "parsed": {
      "value": 42.9,
      "unit": "%"
     }
    },
-   "expected date of next election": {
+   "expected_date_of_next_election": {
     "text": "2026",
     "parsed": {
      "value": 2026
@@ -624,52 +624,52 @@
    },
    "note": "note: 5 non-voting members appointed by the monarch include the bailiff, lieutenant governor, dean of Jersey, attorney general, and the solicitor general"
   },
-  "Judicial branch": {
-   "highest court(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Jersey Court of Appeal (consists of the bailiff, deputy bailiff, and 12 judges); Royal Court (consists of the bailiff, deputy bailiff, 6 commissioners and lay people referred to as jurats, and is organized into Heritage, Family, Probate, and Samedi Divisions); appeals beyond the Court of Appeal are heard by the Judicial Committee of the Privy Council (in London)"
    },
-   "judge selection and term of office": {
+   "judge_selection_and_term_of_office": {
     "text": "Jersey Court of Appeal bailiffs and judges appointed by the Crown upon the advice of the Secretary of State for Justice; bailiffs and judges appointed for \"extent of good behavior;\" Royal Court bailiffs appointed by the Crown upon the advice of the Secretary of State for Justice; commissioners appointed by the bailiff; jurats appointed by the Electoral College; bailiffs and commissioners appointed for \"extent of good behavior;\" jurats appointed until retirement at age 72"
    },
-   "subordinate courts": {
+   "subordinate_courts": {
     "text": "Magistrate's Court; Youth Court; Petty Debts Court; Parish Hall Enquiries (a process of preliminary investigation into youth and minor adult offenses to determine need for presentation before a court)"
    }
   },
-  "Political parties": {
+  "political_parties": {
    "text": "Better Way or BW (group of independent candidates)\nJersey Alliance or JA \nJersey Liberal Conservatives or JLC \nProgress Party or PP \nReform Jersey or RJ",
    "note": "note: most deputies sit as independents"
   },
-  "Diplomatic representation in the US": {
+  "diplomatic_representation_in_the_us": {
    "text": "none (British Crown dependency)"
   },
-  "Diplomatic representation from the US": {
+  "diplomatic_representation_from_the_us": {
    "embassy": {
     "text": "none (British Crown dependency)"
    }
   },
-  "International organization participation": {
+  "international_organization_participation": {
    "text": "UPU"
   },
-  "Independence": {
+  "independence": {
    "text": "none (British Crown dependency)"
   },
-  "National holiday": {
+  "national_holiday": {
    "text": "Liberation Day, 9 May (1945)"
   },
-  "Flag": {
+  "flag": {
    "text": "description: white with a diagonal red cross extending to the corners of the flag; a red shield with three lions in yellow is in the upper triangle, with a yellow crown above\n\nhistory: according to tradition, Jersey ships differentiated themselves from English ships that flew the horizontal cross of St. George by rotating their own cross to the \"X\" (saltire) configuration; this arrangement resembled the Irish cross of St. Patrick, so the Plantagenet crown and Jersey coat of arms were added"
   },
-  "National symbol(s)": {
+  "national_symbol_s": {
    "text": "Jersey cow"
   },
-  "National color(s)": {
+  "national_color_s": {
    "text": "red, white"
   },
-  "National anthem(s)": {
+  "national_anthem_s": {
    "title": {
     "text": "\"God Save the King\""
    },
-   "lyrics/music": {
+   "lyrics_music": {
     "text": "unknown"
    },
    "history": {
@@ -677,12 +677,12 @@
    }
   }
  },
- "Economy": {
-  "Economic overview": {
+ "economy": {
+  "economic_overview": {
    "text": "British territorial island economy; strong offshore banking and finance sectors; low asset taxation; strong tourism sector prior to COVID-19 and Brexit; one of the most expensive places to live; minimal welfare system; historical cider industry"
   },
-  "Real GDP (purchasing power parity)": {
-   "Real GDP (purchasing power parity) 2016": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2016": {
     "text": "$5.569 billion (2016 est.)",
     "parsed": {
      "value": 5569000000,
@@ -690,7 +690,7 @@
      "year": 2016
     }
    },
-   "Real GDP (purchasing power parity) 2015": {
+   "real_gdp_purchasing_power_parity_2015": {
     "text": "$5.514 billion (2015 est.)",
     "parsed": {
      "value": 5514000000,
@@ -698,7 +698,7 @@
      "year": 2015
     }
    },
-   "Real GDP (purchasing power parity) 2014": {
+   "real_gdp_purchasing_power_parity_2014": {
     "text": "$4.98 billion (2014 est.)",
     "parsed": {
      "value": 4980000000,
@@ -708,8 +708,8 @@
    },
    "note": "note: data are in 2015 dollars"
   },
-  "Real GDP growth rate": {
-   "Real GDP growth rate 2023": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
     "text": "3.7% (2023 est.)",
     "parsed": {
      "value": 3.7,
@@ -717,7 +717,7 @@
      "year": 2023
     }
    },
-   "Real GDP growth rate 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "5.3% (2022 est.)",
     "parsed": {
      "value": 5.3,
@@ -725,7 +725,7 @@
      "year": 2022
     }
    },
-   "Real GDP growth rate 2021": {
+   "real_gdp_growth_rate_2021": {
     "text": "9.9% (2021 est.)",
     "parsed": {
      "value": 9.9,
@@ -735,7 +735,7 @@
    },
    "note": "note: annual GDP % growth based on constant local currency; entry includes Jersey and Guernsey"
   },
-  "GDP (official exchange rate)": {
+  "gdp_official_exchange_rate": {
    "text": "$12.508 billion (2023 est.)",
    "note": "note: data in current dollars at official exchange rate; entry includes Jersey and Guernsey",
    "parsed": {
@@ -744,7 +744,7 @@
     "year": 2023
    }
   },
-  "GDP - composition, by sector of origin": {
+  "gdp_composition_by_sector_of_origin": {
    "agriculture": {
     "text": "0.6% (2023 est.)",
     "parsed": {
@@ -771,13 +771,13 @@
    },
    "note": "note: figures may not total 100% due to non-allocated consumption not captured in sector-reported data"
   },
-  "Agricultural products": {
+  "agricultural_products": {
    "text": "potatoes, cauliflower, tomatoes; beef, dairy products"
   },
-  "Industries": {
+  "industries": {
    "text": "tourism, banking and finance, dairy, electronics"
   },
-  "Industrial production growth rate": {
+  "industrial_production_growth_rate": {
    "text": "1.3% (2023 est.)",
    "note": "note: annual % change in industrial value added based on constant local currency; entry includes Jersey and Guernsey",
    "parsed": {
@@ -786,7 +786,7 @@
     "year": 2023
    }
   },
-  "Labor force": {
+  "labor_force": {
    "text": "82,400 (2024 est.)",
    "note": "note: number of people ages 15 or older who are employed or seeking work;entry includes Jersey and Guernsey",
    "parsed": {
@@ -794,8 +794,8 @@
     "year": 2024
    }
   },
-  "Unemployment rate": {
-   "Unemployment rate 2024": {
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
     "text": "6.3% (2024 est.)",
     "parsed": {
      "value": 6.3,
@@ -803,7 +803,7 @@
      "year": 2024
     }
    },
-   "Unemployment rate 2023": {
+   "unemployment_rate_2023": {
     "text": "6.2% (2023 est.)",
     "parsed": {
      "value": 6.2,
@@ -811,7 +811,7 @@
      "year": 2023
     }
    },
-   "Unemployment rate 2022": {
+   "unemployment_rate_2022": {
     "text": "6.2% (2022 est.)",
     "parsed": {
      "value": 6.2,
@@ -821,7 +821,7 @@
    },
    "note": "note: % of labor force seeking employment; entry includes Jersey and Guernsey"
   },
-  "Youth unemployment rate (ages 15-24)": {
+  "youth_unemployment_rate_ages_15_24": {
    "total": {
     "text": "14.1% (2024 est.)",
     "parsed": {
@@ -848,52 +848,52 @@
    },
    "note": "note: % of labor force ages 15-24 seeking employment"
   },
-  "Exports - partners": {
+  "exports_partners": {
    "text": "almost entirely United Kingdom (2022)"
   },
-  "Exports - commodities": {
+  "exports_commodities": {
    "text": "refined petroleum, beverages, ships, jewelry, artwork (2022)",
    "note": "top five export commodities based on value in dollars"
   },
-  "Imports - partners": {
+  "imports_partners": {
    "text": "almost entirely United Kingdom (2022)"
   },
-  "Imports - commodities": {
+  "imports_commodities": {
    "text": "artwork, ships, vegetables, fruits, jewelry (2022)"
   },
-  "Exchange rates": {
-   "Currency": {
+  "exchange_rates": {
+   "currency": {
     "text": "Jersey pounds (JEP) per US dollar"
    },
-   "Exchange rates 2024": {
+   "exchange_rates_2024": {
     "text": "0.782 (2024 est.)",
     "parsed": {
      "value": 0.782,
      "year": 2024
     }
    },
-   "Exchange rates 2023": {
+   "exchange_rates_2023": {
     "text": "0.805 (2023 est.)",
     "parsed": {
      "value": 0.805,
      "year": 2023
     }
    },
-   "Exchange rates 2022": {
+   "exchange_rates_2022": {
     "text": "0.811 (2022 est.)",
     "parsed": {
      "value": 0.811,
      "year": 2022
     }
    },
-   "Exchange rates 2021": {
+   "exchange_rates_2021": {
     "text": "0.727 (2021 est.)",
     "parsed": {
      "value": 0.727,
      "year": 2021
     }
    },
-   "Exchange rates 2020": {
+   "exchange_rates_2020": {
     "text": "0.78 (2020 est.)",
     "parsed": {
      "value": 0.78,
@@ -902,9 +902,9 @@
    }
   }
  },
- "Energy": {
-  "Electricity access": {
-   "electrification - total population": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -915,16 +915,16 @@
    "note": "note: includes Guernsey and Jersey"
   }
  },
- "Communications": {
-  "Telephones - fixed lines": {
-   "total subscriptions": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "48,223 (2023 est.)",
     "parsed": {
      "value": 48223,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "47 (2023 est.)",
     "parsed": {
      "value": 47,
@@ -932,15 +932,15 @@
     }
    }
   },
-  "Telephones - mobile cellular": {
-   "total subscriptions": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "129,368 (2023 est.)",
     "parsed": {
      "value": 129368,
      "year": 2023
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "125 (2023 est.)",
     "parsed": {
      "value": 125,
@@ -948,14 +948,14 @@
     }
    }
   },
-  "Broadcast media": {
+  "broadcast_media": {
    "text": "multiple UK terrestrial TV broadcasts are received via a transmitter in Jersey; satellite packages available; BBC Radio Jersey and 1 other radio station operating"
   },
-  "Internet country code": {
+  "internet_country_code": {
    "text": ".je"
   },
-  "Internet users": {
-   "percent of population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "41% (2012 est.)",
     "parsed": {
      "value": 41,
@@ -964,7 +964,7 @@
     }
    }
   },
-  "Broadband - fixed subscriptions": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "39,699 (2020 est.)",
     "parsed": {
@@ -972,7 +972,7 @@
      "year": 2020
     }
    },
-   "subscriptions per 100 inhabitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "37 (2020 est.)",
     "parsed": {
      "value": 37,
@@ -981,16 +981,16 @@
    }
   }
  },
- "Transportation": {
-  "Airports": {
+ "transportation": {
+  "airports": {
    "text": "1 (2025)",
    "parsed": {
     "value": 1,
     "year": 2025
    }
   },
-  "Ports": {
-   "total ports": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
@@ -1015,27 +1015,27 @@
      "value": 1
     }
    },
-   "very small": {
+   "very_small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports with oil terminals": {
+   "ports_with_oil_terminals": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "key ports": {
+   "key_ports": {
     "text": "Saint Helier Harbour"
    }
   }
  },
- "Military and Security": {
-  "Military - note": {
+ "military_and_security": {
+  "military_note": {
    "text": "defense is the responsibility of the UK"
   }
  },
- "Transnational Issues": {}
+ "transnational_issues": {}
 }
