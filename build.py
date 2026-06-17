@@ -423,11 +423,13 @@ def step_translate(args):
 
     files = sorted(en_root.rglob("*.json"))
     if args.countries:
-        wanted = {c.strip() for c in args.countries.split(",")}
+        wanted = {
+            c.strip().replace("\\", "/") for c in args.countries.split(",")
+        }
         files = [
             f
             for f in files
-            if str(f.relative_to(en_root).with_suffix("")) in wanted
+            if f.relative_to(en_root).with_suffix("").as_posix() in wanted
             or f.stem in wanted
         ]
         if not files:
