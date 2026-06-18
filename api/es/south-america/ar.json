@@ -1,0 +1,2304 @@
+{
+ "introduction": {
+  "background": {
+   "text": "En 1816, las Provincias Unidas del Río de la Plata declararon su independencia de España. Después de Bolivia, Paraguay y Uruguay fueron sus caminos separados, la zona que permaneció se convirtió en Argentina. Los inmigrantes europeos moldearon fuertemente la población y la cultura del país, con Italia y España proporcionando el mayor porcentaje de recién llegados de 1860 a 1930. Hasta mediados del siglo XX, gran parte de la historia argentina estuvo dominada por períodos de disturbios políticos internos y conflictos entre facciones civiles y militares.\n\nDespués de la Segunda Guerra Mundial, el ex presidente Juan Domingo PERÓN, fundador del movimiento político peronista, introdujo una era del populismo, sirviendo tres términos no consecutivos en el cargo hasta su muerte en 1974. La injerencia militar directa e indirecta en el gobierno durante los años PERÓN llevó a una junta militar que tomaba el poder en 1976. En 1982, la junta falló en su intento de apoderarse de las Islas Malvinas (Islas Malvinas) por la fuerza del Reino Unido. La democracia fue restablecida en 1983 y ha persistido a pesar de numerosos desafíos, la más formidable de los cuales fue una grave crisis económica en 2001-02 que llevó a protestas públicas violentas y las sucesivas renuncias de varios presidentes. Los años 2003-15 vieron el gobierno peronista de Néstor KIRCHNER (2003-07) y su esposa Cristina FERNÁNDEZ DE KIRCHNER (2007-15), quien supervisó varios años de fuerte crecimiento económico (2003-11) seguido de un deterioro gradual de la situación fiscal del gobierno y eventual estancamiento económico y aislamiento. Argentina se sometió a un breve período de reforma económica y reintegración internacional bajo Mauricio MACRI (2015-19), pero una recesión en 2018-19 y frustración con las políticas económicas de MACRI surgieron en 2019 un nuevo gobierno peronista liderado por el Presidente Alberto FERNÁNDEZ y la Vicepresidenta Cristina FERNÁNDEZ DE KIRCHNER. Las altas deudas públicas argentinas, sus presiones inflacionarias relacionadas con la pandemia y los males monetarios sistémicos sirvieron como catalizador de las elecciones de 2023, culminando con el éxito electoral del Presidente Javier MILEI. Desde entonces, la Argentina ha eliminado la mitad de sus organismos gubernamentales y busca terapia de choque para enmendar las políticas fiscales y monetarias."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "América del Sur, bordeando el Océano Atlántico Sur, entre Chile y Uruguay"
+  },
+  "geographic_coordinates": {
+   "text": "34 00 S, 64 00 W"
+  },
+  "map_references": {
+   "text": "América del Sur"
+  },
+  "area": {
+   "total": {
+    "text": "2,780,400 km2",
+    "parsed": {
+     "value": 2780400,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "2.736.690 km2",
+    "parsed": {
+     "value": 2736690,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "43.710 km2",
+    "parsed": {
+     "value": 43710,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "menos de tres décimas de tamaño de los EE.UU"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "11.968 km",
+    "parsed": {
+     "value": 11968,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Bolivia 942 km; Brasil 1,263 km; Chile 6,691 km; Paraguay 2,531 km; Uruguay 541 km"
+   }
+  },
+  "coastline": {
+   "text": "4.998 km",
+   "parsed": {
+    "value": 4989,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "24 nm",
+    "parsed": {
+     "value": 24,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 nm o al borde del margen continental",
+    "parsed": {
+     "value": 200
+    }
+   }
+  },
+  "climate": {
+   "text": "mayormente templado; árido en el sureste; subantártico en el suroeste"
+  },
+  "terrain": {
+   "text": "ricas llanuras de los Pampas en la mitad norte, plana a la meseta rodante de la Patagonia en el sur, Andes robustos a lo largo de la frontera occidental"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Cerro Aconcagua (ubicado en la esquina noroeste de la provincia de Mendoza; punto más alto de Sudamérica) 6.962 m"
+   },
+   "lowest_point": {
+    "text": "Laguna del Carbón (ubicado entre Puerto San Julián y Comandante Luis Piedra Buena en la provincia de Santa Cruz) -105 m"
+   },
+   "mean_elevation": {
+    "text": "595 m",
+    "parsed": {
+     "value": 595,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "fértiles llanuras de las pampas, plomo, zinc, estaño, cobre, mineral de hierro, manganeso, petróleo, uranio, tierra cultivable"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "42.4% (2023 est.)",
+    "parsed": {
+     "value": 42.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 14,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 0,4% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 27,3% (2023 est.)"
+   },
+   "forest": {
+    "text": "17.2% (2023 est.)",
+    "parsed": {
+     "value": 17.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "40.4% (2023 est.)",
+    "parsed": {
+     "value": 40.4,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "13,910 km2 (2018)",
+   "parsed": {
+    "value": 13910,
+    "unit": "sq km",
+    "year": 2018
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
+    "text": "Lago Buenos Aires (compartido con Chile) - 2.240 km2; Lago Argentino - 1.410 km2; Lago Viedma - 1.090 km2; Lago San Martín (compartido con Chile) - 1.010 km2; Lago Colhué Huapi - 800 km2; Lago Fagnano (compartido con Chile) - 590 km2; Lago Nahuel Huapi - 550 km2"
+   },
+   "salt_water_lake_s": {
+    "text": "Laguna Mar Chiquita - 1.850 km2;"
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Río de la Plata/Paraná (compartido con Brasil [s], Paraguay y Uruguay) - 4.880 km; Paraguay (compartido con Brasil [s], y Paraguay [m]) - 2.549 km; Uruguay (compartido con Brasil [s] y Uruguay [m]) - 1.610 km\n\nnota: [s] después del nombre del país indica la fuente del río; [m] después del nombre del país indica la boca del río"
+  },
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
+    "text": "Paraná (2.582.704 km2)"
+   }
+  },
+  "major_aquifers": {
+   "text": "Guaraní Aquifer System"
+  },
+  "population_distribution": {
+   "text": "una tercera parte de la población vive en Buenos Aires; los bolsillos de la aglomeración se producen en todas partes del norte y central del país; la Patagonia al sur permanece escasamente poblada"
+  },
+  "natural_hazards": {
+   "text": "San Miguel de Tucumán y Mendoza en los Andes sujetos a terremotos; los pamperos son tormentas violentas que pueden golpear las pampas y el noreste; fuertes inundaciones en algunas zonas\n\nvolcanismo: actividad volcánica en las montañas de los Andes a lo largo de la frontera chilena; Copahue (2.997 m) se erupcionó por última vez en 2000; otros volcanes históricamente activos incluyen Llullaillaco, Maipo, Planchón-Peteroa, San José, Tromen, Tupungatito y Viedma"
+  },
+  "geography_note": {
+   "text": "segundo país más grande de América del Sur (después de Brasil); ubicación estratégica relativa a las rutas marítimas entre el Atlántico Sur y los Océanos del Pacífico Sur (Strait of Magellan, Beagle Channel, Drake Passage); diversos paisajes geofísicos van desde climas tropicales en el norte a tundra en el lejano sur; Cerro Aconcagua es la montaña más alta del hemisferio occidental, mientras que Laguna del Carbón es el punto más bajo Falls, el sistema de cascadas más grande del mundo, con Brasil"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "45.418.098 (2025 est.)",
+    "parsed": {
+     "value": 45418098,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "22,535,980",
+    "parsed": {
+     "value": 22535980
+    }
+   },
+   "female": {
+    "text": "22,882,118",
+    "parsed": {
+     "value": 22882118
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Argentina(s)"
+   },
+   "adjective": {
+    "text": "Argentina"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Europeo (principalmente español e italiano) y Mestizo (anceta mixta europea e indígena) 97,2%, indígena 2,4%, ascendencia africana 0,4% (2010 est.)"
+  },
+  "languages": {
+   "languages": {
+    "text": "Español (oficial), Italiano, Inglés, Alemán, Francés, Indígena (Quechua, Guarani, Mapudungun)"
+   },
+   "major_language_sample_s": {
+    "text": "La Libreta Informativa del Mundo, la fuente indispensable de información básica. (Español)\n\nEl World Factbook, la fuente indispensable de información básica."
+   }
+  },
+  "religions": {
+   "text": "Católico Romano 62,9%, Evangélico 15.3% (Pentecostal 13%, otro 2,3% evangélico), Testigo de Jehová e Iglesia de Jesucristo 1.4%, otro 1,2% (incluye musulmán, judío), ninguno 18.9% (incluye agnóstico y ateo), no especificado 0,3% (2019 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "23,3% (hombre 5,632,983/mujer 5,301,778)",
+    "parsed": {
+     "value": 23.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "63,9% (hombre 15,071,215/mujer 14,956,069)",
+    "parsed": {
+     "value": 63.9,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "12.8% (2024 est.) (hombre 2.570,596/mujer 3,461,743)",
+    "parsed": {
+     "value": 12.8,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "49.9 (2025 est.)",
+    "parsed": {
+     "value": 49.9,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 30.3,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 19.6,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 5.1,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "34,6 años (2025 est.)",
+    "parsed": {
+     "value": 34.6,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "32,1 años",
+    "parsed": {
+     "value": 32.1,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "34,6 años",
+    "parsed": {
+     "value": 34.6,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0.26% (2025 est.)",
+   "parsed": {
+    "value": 0.26,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "10.47 nacimientos/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 10.47,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "7.94 muertes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 7.94,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "0,06 migrant(s)/1,000 population (2025 est.)",
+   "parsed": {
+    "value": 0.06,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "una tercera parte de la población vive en Buenos Aires; los bolsillos de la aglomeración se producen en todas partes del norte y central del país; la Patagonia al sur permanece escasamente poblada"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "92,5% de la población total (2023)",
+    "parsed": {
+     "value": 92.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "tasa anual de cambio del 0,97% (2020-25 est.)",
+    "parsed": {
+     "value": 0.97,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "15.490 millones de BUENOS AIRES (capital), 1.612 millones de Córdoba, 1.594 millones de Rosario, 1.226 millones de Mendoza, 1.027 millones de San Miguel de Tucumán, 914.000 La Plata (2023)",
+   "parsed": {
+    "value": 15490000,
+    "unit": "BUENOS AIRES",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.07 macho(s)/mujer",
+    "parsed": {
+     "value": 1.07,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1,06 macho(s)/mujer",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.01 macho(s)/mujer",
+    "parsed": {
+     "value": 1.01,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.74 male(s)/female",
+    "parsed": {
+     "value": 0.74,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.98 male(s)/female (2024 est.)",
+    "parsed": {
+     "value": 0.98,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "33 muertes/100.000 nacidos vivos (2023 est.)",
+   "parsed": {
+    "value": 33,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "7.4 muertes/1,000 nacidos vivos (2025 est.)",
+    "parsed": {
+     "value": 7.4,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "9.9 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 9.9,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "7.9 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 7.9,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "78,8 años (2024 est.)",
+    "parsed": {
+     "value": 78.8,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "75,8 años",
+    "parsed": {
+     "value": 75.8,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "82 años",
+    "parsed": {
+     "value": 82,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.43 niños nacidos/mujer (2025 est.)",
+   "parsed": {
+    "value": 1.43,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0,69 (2025 est.)",
+   "parsed": {
+    "value": 0.69,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbana: 99,8% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 0,2% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: (2020 est.) NA"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "9.7% del PIB (2021)",
+    "parsed": {
+     "value": 9.7,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "15.2% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 15.2,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "5.11 médicos/1,000 habitantes (2023)",
+   "parsed": {
+    "value": 5.11,
+    "unit": "physicians/1",
+    "year": 2023
+   }
+  },
+  "hospital_bed_density": {
+   "text": "3.3 camas/1,000 habitantes (2021 est.)",
+   "parsed": {
+    "value": 3.3,
+    "unit": "beds/1",
+    "year": 2021
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbana: 100% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 0% de la población (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "28.3% (2016)",
+   "parsed": {
+    "value": 28.3,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "7.95 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 7.95,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "3.62 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 3.62,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "2.88 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 2.88,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0,72 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.72,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0,72 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.72,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "21.9% (2025 est.)",
+    "parsed": {
+     "value": 21.9,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "26.9% (2025 est.)",
+    "parsed": {
+     "value": 26.9,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "17.1% (2025 est.)",
+    "parsed": {
+     "value": 17.1,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "2% (2018 est.)",
+   "parsed": {
+    "value": 2,
+    "unit": "%",
+    "year": 2018
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "49,7% (2020 est.)",
+   "parsed": {
+    "value": 49.7,
+    "unit": "%",
+    "year": 2020
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "2.4% (2020)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "15.5% (2020)",
+    "parsed": {
+     "value": 15.5,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "5,9% del PIB (2023 est.)",
+    "parsed": {
+     "value": 5.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "14% del presupuesto nacional (2023 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "99,1% (2020 est.)",
+    "parsed": {
+     "value": 99.1,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "male": {
+    "text": "99,1% (2020 est.)",
+    "parsed": {
+     "value": 99.1,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "female": {
+    "text": "99,2% (2020 est.)",
+    "parsed": {
+     "value": 99.2,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "19 años (2022 est.)",
+    "parsed": {
+     "value": 19,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "17 años (2022 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "21 años (2022 est.)",
+    "parsed": {
+     "value": 21,
+     "unit": "years",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "deforestación; degradación del suelo (erosión, salinización); desertificación; contaminación del aire; contaminación del agua"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Protección Antártica y Ambiental, Recursos Vivos Antárticos-Marinos, Sellas Antárticas, Tratado Antártico, Diversidad Biológica, Cambio Climático, Protocolo de Kyoto, Acuerdo sobre Cambio Climático-París, Prohibición Completa de los Ensayos Nucleares, Desertificación, Especies Amenazadas, Modificación Ambiental, Residuos Peligrosos, Derecho del Mar, Convención de Bombeo Marino, Prohibición de los Ensayos Nucleares, Protección de la Contaminación de las Ballenguas"
+   },
+   "signed_but_not_ratified": {
+    "text": "Marine Dumping-Londres Protocol, Marine Life Conservation"
+   }
+  },
+  "climate": {
+   "text": "mayormente templado; árido en el sureste; subantártico en el suroeste"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "42.4% (2023 est.)",
+    "parsed": {
+     "value": 42.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 14,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 0,4% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 27,3% (2023 est.)"
+   },
+   "forest": {
+    "text": "17.2% (2023 est.)",
+    "parsed": {
+     "value": 17.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "40.4% (2023 est.)",
+    "parsed": {
+     "value": 40.4,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "92,5% de la población total (2023)",
+    "parsed": {
+     "value": 92.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "tasa anual de cambio del 0,97% (2020-25 est.)",
+    "parsed": {
+     "value": 0.97,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "198.141 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 198141000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "5.022 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 5022000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "102.998 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 102998000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "90.122 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 90122000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "12 microgramos por metro cúbico (2019 est.)",
+   "parsed": {
+    "value": 12,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "1,553,3 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 1553.3,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "3.035,5 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 3035.5,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "631 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 631,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "89.9 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 89.9,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "17.911 millones de toneladas (2024 est.)",
+    "parsed": {
+     "value": 17911000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "9,6% (2022 est.)",
+    "parsed": {
+     "value": 9.6,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "5.85 billones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 5850000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "4 mil millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 4000000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "27.93 mil millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 27930000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "876.24 billones de metros cúbicos (2022 est.)",
+   "parsed": {
+    "value": 876240000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "República Argentina"
+   },
+   "conventional_short_form": {
+    "text": "Argentina"
+   },
+   "local_long_form": {
+    "text": "Argentina"
+   },
+   "local_short_form": {
+    "text": "Argentina"
+   },
+   "etymology": {
+    "text": "el nombre se deriva de una de las palabras españolas para \"plata\", pero el origen no está claro; puede haber descrito la tierra junto al Río de la Plata (\"Río de plata\"), un río importante que forma el límite entre Argentina y Uruguay; otra fuente posible son los exploradores españoles en el siglo XVI creer erróneamente que los adornos de plata que compraron de los habitantes provenían de una fuente local de plata"
+   }
+  },
+  "government_type": {
+   "text": "república presidencial"
+  },
+  "capital": {
+   "name": {
+    "text": "Buenos Aires"
+   },
+   "geographic_coordinates": {
+    "text": "34 36 S, 58 22 W"
+   },
+   "time_difference": {
+    "text": "UTC-3 (2 horas antes de Washington, DC, durante el tiempo estándar)"
+   },
+   "etymology": {
+    "text": "el nombre se traduce como \"vientos justos\" en español; el nombre original completo, Nuestra Senora Santa Maria de los Buenos Aires, fue dado sólo al puerto; la ciudad fue fundada separadamente del puerto en 1536 y fue nombrado Ciudad de la Santissima Trinidad (Ciudad de la Santísima Trinidad); la versión acortada del nombre del puerto finalmente se convirtió en el nombre de la ciudad"
+   }
+  },
+  "administrative_divisions": {
+   "text": "23 provincias (provincias, singular - provincia) y 1 ciudad autónoma*; Buenos Aires, Catamarca, Chaco, Chubut, Ciudad Autonoma de Buenos Aires*, Córdoba, Corrientes, Entre Ríos, Formosa, Jujuy, La Pampa, Mendoza, Misiones, Neuquen, Rio Negro, Salta, San Luis, Santa Cruz, Santa Fe, Santiago del Estero, Tierra del Fuego",
+   "note": "nota: Estados Unidos no reconoce ninguna reclamación a la Antártida",
+   "parsed": {
+    "value": 23,
+    "unit": "provinces"
+   }
+  },
+  "legal_system": {
+   "text": "sistema de derecho civil basado en los sistemas jurídicos de Europa occidental",
+   "note": "nota: en 2015, Argentina adoptó un nuevo código civil, reemplazando el antiguo vigente desde 1871"
+  },
+  "constitution": {
+   "history": {
+    "text": "varios anteriores; últimos efectivos 11 de mayo de 1853"
+   },
+   "amendment_process": {
+    "text": "a declaration of proposed amendments requires two-thirds majority vote by both houses of the National Congress followed by approval by an ad hoc, multi-member constitutional convention"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "no ha presentado una declaración de jurisdicción de la Corte Internacional de Justicia; acepta la jurisdicción de la Corte Penal Internacional"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "sí"
+   },
+   "citizenship_by_descent_only": {
+    "text": "sí"
+   },
+   "dual_citizenship_recognized": {
+    "text": "sí"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "2 años",
+    "parsed": {
+     "value": 2,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 a 70 años de edad; universales y obligatorios; 16 a 17 años: opcional para las elecciones nacionales",
+   "parsed": {
+    "value": 18,
+    "unit": "-70 years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Presidente Javier Gerardo MILEI (desde el 10 de diciembre de 2023)"
+   },
+   "head_of_government": {
+    "text": "Presidente Javier Gerardo MILEI (desde el 10 de diciembre de 2023)"
+   },
+   "cabinet": {
+    "text": "Gabinete nombrado por el presidente"
+   },
+   "election_appointment_process": {
+    "text": "presidente y vicepresidente elegidos directamente en la misma votación por voto mayoritario calificado (para ganar, un candidato debe recibir al menos el 45% de votos, o el 40% de los votos y una ventaja de 10 puntos sobre el candidato de segundo lugar; si no ocurre, se celebra una segunda vuelta); el presidente cumple un mandato de 4 años (eligible por segundo mandato consecutivo)"
+   },
+   "most_recent_election_date": {
+    "text": "22 de octubre de 2023, con una fuga celebrada el 19 de noviembre de 2023"
+   },
+   "election_results": {
+    "text": "2023: Javier Gerardo MILEI eligió presidente en segunda vuelta; voto por ciento en primera vuelta - Sergio Tomás MASSA (FR) 36,7%, Javier Gerardo MILEI (PL) 30%, Patricia BULLRICH 23,8% (JxC/PRO), Juan SCHIARETTI (PJ) 6,8%, Myriam BREGMAN (PTS) 2,7%; porcentaje de voto en segunda vuelta - Javier Gerardo MILE Tomás 45,7%.\n\n2019: Alberto Ángel FERNÁNDEZ elegido presidente; por ciento de voto - Alberto Angel FERNÁNDEZ (TODOS) 48,1%, Mauricio MACRI (PRO) 40.4%, Roberto LAVAGNA (independiente) 6,2%, otros 5,3%",
+    "parsed": {
+     "value": 2023
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Octubre 2027"
+   }
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Congreso Nacional (Congreso de la nación)"
+   },
+   "legislative_structure": {
+    "text": "bicameral"
+   }
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "Cámara de Diputados (Cámara de Diputados)"
+   },
+   "number_of_seats": {
+    "text": "257 (todos elegidos directamente)",
+    "parsed": {
+     "value": 257
+    }
+   },
+   "electoral_system": {
+    "text": "representación proporcional"
+   },
+   "scope_of_elections": {
+    "text": "renovación parcial"
+   },
+   "term_in_office": {
+    "text": "4 años",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "10/22/2023",
+    "parsed": {
+     "value": 10,
+     "unit": "/22/2023"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Union for the Homeland (UP) (48); Freedom Advances (LLA) (28); Together for Change (JxC/Juntos) (27); Other (25)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "42.4%",
+    "parsed": {
+     "value": 42.4,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Octubre 2025"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Senado (Senado)"
+   },
+   "number_of_seats": {
+    "text": "72 (todos elegidos directamente)",
+    "parsed": {
+     "value": 72
+    }
+   },
+   "electoral_system": {
+    "text": "representación proporcional"
+   },
+   "scope_of_elections": {
+    "text": "renovación parcial"
+   },
+   "term_in_office": {
+    "text": "6 años",
+    "parsed": {
+     "value": 6,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "10/22/2023",
+    "parsed": {
+     "value": 10,
+     "unit": "/22/2023"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Unión para la Patria (UP) (9); Adelantos de la Libertad (LLA) (6); Juntos para el Cambio (JxC/Juntos) (2); Frente para la Renovación de la Concordia Social – Innovación Federal (2); Renovación Federal (2); Para Santa Cruz (2); Otros (1)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "45.8%",
+    "parsed": {
+     "value": 45.8,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Octubre 2025"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Corte Suprema o Corte Suprema (consistas del presidente de la corte, vicepresidente, 2 jueces, 1 vacante)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "jueces nombrados por el presidente y aprobados por el Senado; ministros pueden servir hasta la jubilación obligatoria a los 75 años; extensiones más allá de 75 requieren la renominación del presidente y la aprobación del Senado"
+   },
+   "subordinate_courts": {
+    "text": "tribunales federales de apelación, distrito y territorial; tribunales provinciales de alto nivel, apelación y primera instancia"
+   }
+  },
+  "political_parties": {
+   "text": "Avanza Libertad o AL\nCivic Coalition ARI o CC-ARI\nConsenso Federal (Consenso Federal) o CF\nFrente Cívico por Santiago (Frente Cívico por Santiago)\nFrente de Izquierda y de los Trabajadores – Unidad (frontera izquierda de los trabajadores) o FIT-U (coalición de partidos izquierdistas en casa baja; incluye PTS, PO y MST)\nFrente de la Concordia Misionero (Front for the Renewal of Social Concord) o FRCS\nFrente Renovador (Frente de renovación) o FR\nGeneración por un Encuentro Nacional (Generación para un Encuentro Nacional) o GEN\nHacemos por Córdoba (Lo hacemos por Córdoba) o HC\nHacemos por Nuestro Pais (Nosotros hacemos por nuestro país) o NHP\nJuntos por el Cambio (Together for Change) o JxC (incluye CC-ARI, PRO y UCR); nota - coalición de oposición primaria desde 2019\nJuntos Somos Río Negro (Juntos Somos Río Negro) o JSRN\nPartido Justicialista o PJ\nLa Cámpora\nLa Libertad Avanza o LLA\nMovimiento Popular Neuquino (Movimiento Popular Neuquén) o MPN\nMovimiento Socialista de los Trabajadores (Movimiento Socialista de Trabajadores) o MST\nPartido de los Trabajadores Socialistas o PTS\nPartido Demócrata (Partido Democrático) o PDN\nPartido Libertario (Partido Liberal) o PL; nota - partido también es miembro fundador de la coalición La Libertad Avanza\nPartido Obrero (Partido de Trabajadores) o PO\nPartido Socialista o PS\nPropuesta Republicana (Propuesta republicana) o PRO\nUnidad Federal (coalition of provencial parties in the lower house; includes FRCS and JSRN)\nUnión Cívica Radical (Radical Civic Union) o UCR\nUnión por la Patria (Unión para la Patria) o UP (antes Frente de Todos) o FdT (incluye FR, La Cámpora y PJ); nota - coalición gobernante desde 2019; incluye varios partidos políticos peronistas nacionales y provinciales\nVamos con Vos (Vamos contigo) o VcV"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador Alejandro (Alec) Carlos Francisco OXENFORD (desde el 11 de junio de 2025)"
+   },
+   "chancery": {
+    "text": "1600 New Hampshire Avenue NW, Washington, DC 20009",
+    "parsed": {
+     "value": 1600,
+     "unit": "New Hampshire Avenue NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 238-6400"
+   },
+   "fax": {
+    "text": "[1] (202) 332-3171"
+   },
+   "email_address_and_website": {
+    "text": "eeeuu@mrecic.gov.ar\n\nhttps://eeeuu.cancilleria.gob.ar/en"
+   },
+   "consulate_s_general": {
+    "text": "Atlanta, Chicago, Houston, Los Ángeles, Miami, Nueva York"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador Peter LAMELAS (desde el 4 de noviembre de 2025)"
+   },
+   "embassy": {
+    "text": "Avenida Colombia 4300, (C1425GMN) Buenos Aires"
+   },
+   "mailing_address": {
+    "text": "3130 Buenos Aires Place, Washington DC 20521-3130",
+    "parsed": {
+     "value": 3130,
+     "unit": "Buenos Aires Place"
+    }
+   },
+   "telephone": {
+    "text": "[54] (11) 5777-4533"
+   },
+   "fax": {
+    "text": "[54] (11) 5777-4240"
+   },
+   "email_address_and_website": {
+    "text": "Buenosairespublicaffairs@state.gov\n\nhttps://ar.usembassy.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "OCPM, OCPM, OCPM, OCPM, OCCI, OCPM, OCPM, OCPM, OCPM, OCPM, OCPM, OCPM, OCPM"
+  },
+  "independence": {
+   "text": "9 de julio de 1816 (de España)"
+  },
+  "national_holiday": {
+   "text": "Día de la Revolución (Día de la Revolución de Mayo), 25 de mayo (1810)"
+  },
+  "flag": {
+   "text": "descripción: tres bandas horizontales iguales de azul cielo (top), blanco y azul cielo; centrado en la banda blanca es un sol amarillo radiante con una cara humana que se conoce como el Sol de mayo\n\nSignificado: los colores representan los cielos claros y la nieve de las montañas de los Andes; el sol conmemora la primera manifestación masiva a favor de la independencia el 25 de mayo de 1810, cuando el sol se rompió por las nubes; el sol está diseñado para parecerse a Inti, el dios incano del sol"
+  },
+  "national_symbol_s": {
+   "text": "Sol de mayo (un símbolo de sol con cara)"
+  },
+  "national_color_s": {
+   "text": "azul cielo, blanco"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Himno Nacional Argentino\""
+   },
+   "lyrics_music": {
+    "text": "Vicente LOPEZ y PLANES/Jose Blas PARERA"
+   },
+   "history": {
+    "text": "adoptado 1813; Vicente LOPEZ se inspiró a escribir el himno después de ver una obra sobre la Revolución de mayo de 1810 contra España; un decreto presidencial de 1900 declaró que sólo los primeros y últimos versículos serían considerados oficiales, en lugar de los nueve versos originales"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "12 (7 culturales, 5 naturales)",
+    "parsed": {
+     "value": 12
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Parque Nacional Los Glaciares (n); Misiones Jesuitas del Guaranis (c); Parque Nacional Iguazú (n); Cueva de las Manos (c); Valdés Península (n); Parque Nacional Ischigualasto/Talampaya (n); Bloque Jesuita y Estancias de Córdoba (c); Quebrada de Humahuaca (c); Qhapaq Ñan/Andean Road System (c)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "economía diversificada grande; riesgos financieros derivados de las obligaciones de la deuda, la inflación rápida y la reducción de los apetitos de los inversores; un modelo de crecimiento rico en recursos y impulsado por las exportaciones; el aumento de las relaciones comerciales con China; el G20 y el líder de la OEA; la tendencia a nacionalizar las empresas y la inflación subreportada"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "$1.213 billones (2024 est.)",
+    "parsed": {
+     "value": 1213000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "$1.234 billones (2023 est.)",
+    "parsed": {
+     "value": 1234000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "$1.255 billones (2022 est.)",
+    "parsed": {
+     "value": 1255000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "-1.7% (2024 est.)",
+    "parsed": {
+     "value": -1.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "-1.6% (2023 est.)",
+    "parsed": {
+     "value": -1.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "5,3% (2022 est.)",
+    "parsed": {
+     "value": 5.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "$26,500 (2024 est.)",
+    "parsed": {
+     "value": 26500,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "$27,100 (2023 est.)",
+    "parsed": {
+     "value": 27100,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "$27,600 (2022 est.)",
+    "parsed": {
+     "value": 27600,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "$633.267 mil millones (2024 est.)",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "parsed": {
+    "value": 633267000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
+    "text": "73.1% (2022 est.)",
+    "parsed": {
+     "value": 73.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "inflation_rate_consumer_prices_2021": {
+    "text": "47.1% (2021 est.)",
+    "parsed": {
+     "value": 47.1,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "inflation_rate_consumer_prices_2020": {
+    "text": "40.5% (2020 est.)",
+    "parsed": {
+     "value": 40.5,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "note": "nota: cambio anual % basado en los precios del consumidor"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "6% (2024 est.)",
+    "parsed": {
+     "value": 6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "24% (2024 est.)",
+    "parsed": {
+     "value": 24,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "53,4% (2024 est.)",
+    "parsed": {
+     "value": 53.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "68,1% (2024 est.)",
+    "parsed": {
+     "value": 68.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "15% (2024 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "15.8% (2024 est.)",
+    "parsed": {
+     "value": 15.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "-0,1% (2024 est.)",
+    "parsed": {
+     "value": -0.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "15.3% (2024 est.)",
+    "parsed": {
+     "value": 15.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-12,8% (2024 est.)",
+    "parsed": {
+     "value": -12.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no totalizar el 100% debido a redondeo o lagunas en la recopilación de datos"
+  },
+  "agricultural_products": {
+   "text": "maíz, soja, caña de azúcar, trigo, leche, semillas de girasol, cebada, carne de res, patatas, pollo (2023)",
+   "note": "nota: 10 productos agrícolas de primera calidad basados en tonnage"
+  },
+  "industries": {
+   "text": "procesamiento de alimentos, vehículos de motor, duraderos de consumo, textiles, productos químicos y petroquímicos, impresión, metalurgia, acero"
+  },
+  "industrial_production_growth_rate": {
+   "text": "-7.2% (2024 est.)",
+   "note": "nota: cambio anual del valor industrial añadido basado en moneda local constante",
+   "parsed": {
+    "value": -7.2,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "22.286 millones (2024 est.)",
+   "note": "nota: número de personas mayores de 15 años que trabajan o buscan trabajo",
+   "parsed": {
+    "value": 22286000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "7,9% (2024 est.)",
+    "parsed": {
+     "value": 7.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "6,2% (2023 est.)",
+    "parsed": {
+     "value": 6.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "6,9% (2022 est.)",
+    "parsed": {
+     "value": 6.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: % de la fuerza laboral que busca empleo"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "21.2% (2024 est.)",
+    "parsed": {
+     "value": 21.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "19.8% (2024 est.)",
+    "parsed": {
+     "value": 19.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "23% (2024 est.)",
+    "parsed": {
+     "value": 23,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: % de la fuerza laboral de 15 a 24 años buscando empleo"
+  },
+  "population_below_poverty_line": {
+   "text": "41.7% (2023 est.)",
+   "note": "nota: porcentaje de la población con ingresos por debajo del umbral nacional de pobreza",
+   "parsed": {
+    "value": 41.7,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2023": {
+    "text": "42.4 (2023 est.)",
+    "parsed": {
+     "value": 42.4,
+     "year": 2023
+    }
+   },
+   "note": "nota: índice (0-100) de la distribución de los ingresos; valores superiores representan una mayor desigualdad"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "23.1% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 23.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "1.9% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "1,9% (2023 est.)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "highest_10": {
+    "text": "31% (2023 est.)",
+    "parsed": {
+     "value": 31,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "nota: porcentaje de ingresos acumulados al 10% más bajo y más alto de la población"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "0,2% del PIB (2024 est.)",
+    "parsed": {
+     "value": 0.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "0,2% del PIB (2023 est.)",
+    "parsed": {
+     "value": 0.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0,2% del PIB (2022 est.)",
+    "parsed": {
+     "value": 0.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: transferencias personales y compensación entre personas/personas/personas residentes y no residentes"
+  },
+  "budget": {
+   "revenues": {
+    "text": "$115,69 billion (2023 est.)",
+    "parsed": {
+     "value": 115690000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "$139.037 billion (2023 est.)",
+    "parsed": {
+     "value": 139037000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: los ingresos del gobierno central (excluidos los subsidios) y los gastos convertidos a dólares de los EE.UU. al tipo de cambio oficial promedio para el año indicado"
+  },
+  "public_debt": {
+   "public_debt_2016": {
+    "text": "55% del PIB (2016 est.)",
+    "parsed": {
+     "value": 55,
+     "unit": "%",
+     "year": 2016
+    }
+   }
+  },
+  "taxes_and_other_revenues": {
+   "text": "10% (del PIB) (2023 est.)",
+   "note": "nota: ingresos fiscales del gobierno central como porcentaje del PIB",
+   "parsed": {
+    "value": 10,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "$6.285 mil millones (2024 est.)",
+    "parsed": {
+     "value": 6285000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "current_account_balance_2023": {
+    "text": "- 20.956 millones (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "- 4.055 millones (2022 est.)"
+   },
+   "note": "nota: saldo de los pagos - comercio neto e ingresos primarios y secundarios en dólares corrientes"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "$96.899 mil millones (2024 est.)",
+    "parsed": {
+     "value": 96899000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "82.947 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 82947000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "102.928 millones de dólares (2022 est.)",
+    "parsed": {
+     "value": 102928000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - exportaciones de bienes y servicios en dólares corrientes"
+  },
+  "exports_partners": {
+   "text": "Brasil 18%, Estados Unidos 9%, Chile 8%, China 8%, India 4% (2023)",
+   "note": "nota: los cinco principales asociados exportadores basados en porcentajes de las exportaciones"
+  },
+  "exports_commodities": {
+   "text": "harina de soja, maíz, camiones, aceite de soja, petróleo crudo (2023)",
+   "note": "nota: los cinco principales productos básicos de exportación basados en el valor en dólares"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "79.999 millones (2024 est.)",
+    "parsed": {
+     "value": 79999000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "$92.3 billones (2023 est.)",
+    "parsed": {
+     "value": 92300000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "$97.399 mil millones (2022 est.)",
+    "parsed": {
+     "value": 97399000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - importaciones de bienes y servicios en dólares corrientes"
+  },
+  "imports_partners": {
+   "text": "Brasil 23%, China 20%, Estados Unidos 12%, Paraguay 5%, Alemania 4% (2023)",
+   "note": "nota: los cinco principales socios de importación basados en porcentajes de las importaciones"
+  },
+  "imports_commodities": {
+   "text": "soja, partes/accesorios de vehículos, petróleo refinado, gas natural, automóviles (2023)",
+   "note": "nota: los cinco principales productos básicos de importación basados en el valor en dólares"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "$29.56 billion (2024 est.)",
+    "parsed": {
+     "value": 29560000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "$23.081 billion (2023 est.)",
+    "parsed": {
+     "value": 23081000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "$44.795 billones (2022 est.)",
+    "parsed": {
+     "value": 44795000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: tenencias de oro (precios de fin de año)/intercambio extranjero/derechos especiales de dibujo en dólares corrientes"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "$74.362 mil millones (2023 est.)",
+    "parsed": {
+     "value": 74362000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: valor actual de la deuda externa en dólares estadounidenses corrientes"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Pesos argentinos (ARS) por dólar estadounidense -"
+   },
+   "exchange_rates_2024": {
+    "text": "914.695 (2024 est.)",
+    "parsed": {
+     "value": 914.695,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "296.258 (2023 est)",
+    "parsed": {
+     "value": 296.258,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "130.617 (2022 est.)",
+    "parsed": {
+     "value": 130.617,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "94.991 (2021 est.)",
+    "parsed": {
+     "value": 94.991,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "70.539 (2020 est.)",
+    "parsed": {
+     "value": 70.539,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100% (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "47.631 millones de kW (2023 est.)",
+    "parsed": {
+     "value": 47631000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "114.667 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 114667000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "31 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 31000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "11.393 billones de kWh (2023 est.)",
+    "parsed": {
+     "value": 11393000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "27.027 billones de kWh (2023 est.)",
+    "parsed": {
+     "value": 27027000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "61,5% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 61.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "nuclear": {
+    "text": "6.9% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 6.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "2.5% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 2.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "11% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 11,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "16.5% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 16.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "1.7% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 1.7,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
+    "text": "3 (2025)",
+    "parsed": {
+     "value": 3,
+     "year": 2025
+    }
+   },
+   "number_of_nuclear_reactors_under_construction": {
+    "text": "1 (2025)",
+    "parsed": {
+     "value": 1,
+     "year": 2025
+    }
+   },
+   "net_capacity_of_operational_nuclear_reactors": {
+    "text": "1.64GW (2025 est.)",
+    "parsed": {
+     "value": 1.64,
+     "unit": "GW",
+     "year": 2025
+    }
+   },
+   "percent_of_total_electricity_production": {
+    "text": "6,3% (2023 est.)",
+    "parsed": {
+     "value": 6.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "869.000 toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 869000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "2.534 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 2534000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "300 toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 300,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "1.936 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 1936000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "799.999 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 799999000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "807.000 bbl/day (2023 est.)",
+    "parsed": {
+     "value": 807000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "749.000 bbl/day (2023 est.)",
+    "parsed": {
+     "value": 749000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "2.483 millones de barriles (2021 est.)",
+    "parsed": {
+     "value": 2483000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "43.69 billones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 43690000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "46.028 billones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 46028000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "2.344 mil millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 2344000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "5.225 mil millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 5225000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "396.464 millones de metros cúbicos (2021 est.)",
+    "parsed": {
+     "value": 396464000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "78.496 millones de Btu/person (2023 est.)",
+    "parsed": {
+     "value": 78496000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "6,42 millones (2024 est.)",
+    "parsed": {
+     "value": 6420000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "14 (2024 est.)",
+    "parsed": {
+     "value": 14,
+     "year": 2024
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "64,1 millones (2024 est.)",
+    "parsed": {
+     "value": 64099999.99999999,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "140 (2024 est.)",
+    "parsed": {
+     "value": 140,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "uno de los mayores mercados mediáticos de Sudamérica; docenas de redes de televisión, cientos de estaciones de radio y más de 150 diarios (2023)"
+  },
+  "internet_country_code": {
+   "text": ".ar"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "89% (2023 est)",
+    "parsed": {
+     "value": 89,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "11.5 millones (2023 est.)",
+    "parsed": {
+     "value": 11500000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "25 (2023 est.)",
+    "parsed": {
+     "value": 25,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "LV"
+  },
+  "airports": {
+   "text": "764 (2025)",
+   "parsed": {
+    "value": 764,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "148 (2025)",
+   "parsed": {
+    "value": 148,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "17.866 km (2018)",
+    "parsed": {
+     "value": 17866,
+     "unit": "km",
+     "year": 2018
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "201 (2023)",
+    "parsed": {
+     "value": 201,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "buque de contenedores 1, transportista a granel 1 carga general 8, petrolero 33, otros 158"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "37 (2024)",
+    "parsed": {
+     "value": 37,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "medium": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "small": {
+    "text": "10",
+    "parsed": {
+     "value": 10
+    }
+   },
+   "very_small": {
+    "text": "24",
+    "parsed": {
+     "value": 24
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "19",
+    "parsed": {
+     "value": 19
+    }
+   },
+   "key_ports": {
+    "text": "Buenos Aires, Campana, Concepción del Uruguay, La Plata, Mar del Plata, Puerto Belgrano, Puerto Ingeniero White, Puerto Madryn, Rosario, San Sebastian Bay, Santa Fe, Ushuaia, Zarate"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Fuerzas Armadas de la República Argentina (Fuerzas Armadas de la República Argentina): Ejército argentino (Ejercito Argentino, EA), Armada de la República Argentina (Armada Republica, ARA; incluye aviación naval y infantería naval), Fuerza Aérea Argentina (Fuerza Aerea Argentina, FAA)\n\nMinisterio de Seguridad: Gendarmería Nacional Argentina ( Gendarmería Nacional), Guardia Costera (Prefectura Naval) (2025)",
+   "note": "nota: todas las fuerzas de policía federales están bajo el Ministerio de Seguridad"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "0,6% del PIB (2024 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "0,5% del PIB (2023 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "0,6% del PIB (2022 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "0,8% del PIB (2021 est.)",
+    "parsed": {
+     "value": 0.8,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "0,8% del PIB (2020 est.)",
+    "parsed": {
+     "value": 0.8,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "aproximadamente 75.000 efectivos de las Fuerzas Armadas (45.000 efectivos del Ejército; 15.000 de la Armada, incluidos unos 3.500 marinos; 15.000 de la Fuerza Aérea) (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "el inventario de las fuerzas armadas argentinas es una mezcla de armas de producción nacional e importadas, principalmente de Europa y Estados Unidos; en los últimos años Francia y Estados Unidos han sido los principales proveedores de equipos; Argentina tiene una industria de defensa indígena que produce sistemas aéreos, terrestres y navales (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18-24 años de edad para el servicio militar voluntario para hombres y mujeres; conscripción suspendida en 1995; ciudadanos todavía pueden ser redactados en tiempos de crisis, emergencia nacional o guerra, o si el Ministerio de Defensa no puede llenar todas las vacantes para mantener el funcionamiento militar (2025)",
+   "note": "nota 1: a partir de 2024, las mujeres representaban casi el 20% del servicio militar activo\n\nnota 2: en 2025, el Gobierno argentino anunció la creación de un programa de servicio militar voluntario para personas de 18 a 28 años que será gestionado por los Ministerios de Defensa y Capital Humano; los objetivos del programa incluyen inculcar valores como la disciplina y el patriotismo mientras ofrece formación en comercios como la cocina, la mecánica y la seguridad, junto con oportunidades para completar la educación obligatoria",
+   "parsed": {
+    "value": 18,
+    "year": 2025
+   }
+  },
+  "military_deployments": {
+   "text": "230 Chipre (UNFICYP) (2025)",
+   "parsed": {
+    "value": 230,
+    "unit": "Cyprus",
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "las responsabilidades principales de los militares argentinos son la defensa territorial y la protección de la soberanía del país; las funciones también incluyen la seguridad fronteriza, la lucha contra el narcotráfico y otras misiones internas, como la respuesta a desastres y el desarrollo de infraestructura; lleva a cabo operaciones de apoyo y tiene bases en la Antártida para promover una presencia activa en áreas de territorio nacional escasamente pobladas; el ejército también participa en ejercicios de capacitación bilaterales y multinacionales y apoya operaciones de mantenimiento de las Naciones Unidas\n\nArgentina participa en el Comando Tripartito, un mecanismo de seguridad interinstitucional creado por Argentina, Brasil y Paraguay para intercambiar información y combatir las amenazas transnacionales, como el delito y el terrorismo, en la Zona Tri-Border; además, Argentina y Chile tienen una fuerza conjunta de mantenimiento de la paz conocida como Fuerza Combinada de Mantenimiento de la Paz del Sur, diseñada para ser puesta a disposición de la ONU; Argentina tiene el estatus principal de Non-NATO Ally (MNNA) con EE.UU.\n\nel Ejército y la Armada fueron creados en 1810 durante la Guerra Argentina de la Independencia, mientras que la Fuerza Aérea fue establecida en 1945; los militares llevaron a cabo golpes de Estado en 1930, 1943, 1955, 1962, 1966 y 1976; el golpe de estado de 1976, alia el \"Proceso Nacional de Reorganización\", marcó el comienzo de la llamada \"Guerra de la Muerte\", un período de terrorismo patrocinado por el Estado que vio las muertes o desaparición de Falk25"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Argentina National Space Activities Commission (Comision Nacional de Actividades Espaciales, CONAE; formed in 1991) (2025)",
+   "note": "nota: el predecesor de la CONAE fue la Comisión Nacional de Investigaciones Espaciales (CNIE), creada en 1960)"
+  },
+  "space_launch_site_s": {
+   "text": "Manuel Belgrano Space Center (Provincia de Buenos Aires); Punta Indio Space Center (Provincia de Buenos Aires); Teofilo Tabanera Space Center (CETT; Provincia de Córdoba; ensayo/control de misiones) (2025)"
+  },
+  "space_program_overview": {
+   "text": "china tiene un programa espacial nacional y una historia en el desarrollo de capacidades relacionadas con el espacio, incluyendo cohetes y satélites; desarrolla, construye y opera comunicaciones, teleobservación (RS), y satélites científicos, a menudo en asociación con otros países; desarrollo de satélites adicionales con cargas de pago más avanzadas; contratos con agencias espaciales comerciales y de otros gobiernos para lanzamientos, pero tiene un programa nacional de cohetes y está desarrollando capacidades de lanzamiento espacial (SLV)"
+  },
+  "key_space_program_milestones": {
+   "text": "1961-1967 - lanzado primer cohete (Alfa Centauro) y fue el primer país de América Latina en enviar un animal al espacio\n\n1997 - primer satélite de comunicaciones de construcción nacional (Nahuel-1A) lanzado en el vehículo de lanzamiento de satélites europeos (SLV)\n\n2007 - lanzamiento del primer cohete de ensayo suborbital para el proyecto nacional SLV (Tronador)\n\n2018 - primer satélite de teleobservación construido a nivel nacional, de apertura sintética (SAOCOM 1A) lanzado por Estados Unidos\n\n2020-2021 - trabajó con México para crear la Agencia Espacial Latinoamericana y Caribeña (ALCE)\n\n2023 - Acuerdos de Artemis firmados por los Estados Unidos en los que se esbozan las mejores prácticas para la exploración espacial\n\n2025 - continuo desarrollo de dos etapas Tronador SLV",
+   "parsed": {
+    "value": 1961,
+    "unit": "-1967 - launched first rocket"
+   }
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Hizballah",
+   "note": "nota: en la guía de referencia sobre terrorismo aparecen detalles sobre la historia, objetivos, liderazgo, organización, áreas de operación, tácticas, objetivos, armas, tamaño y fuentes de apoyo del grupo(s)"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "9,175 (2024 est.)",
+    "parsed": {
+     "value": 9175,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "74 (2024 est.)",
+    "parsed": {
+     "value": 74,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "34 (2024 est.)",
+    "parsed": {
+     "value": 34,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

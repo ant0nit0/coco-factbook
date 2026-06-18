@@ -1,0 +1,2280 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Las Islas Filipinas se convirtieron en una colonia española durante el siglo XVI; fueron cedidas a Estados Unidos en 1898 tras la Guerra Española-Americana. Dirigido por Emilio AGUINALDO, los filipinos llevaron a cabo una insurgencia contra el gobierno estadounidense de 1899-1902, aunque algunos combates continuaron en las islas salientes hasta 1913. En 1935, Filipinas se convirtió en una comunidad autónoma. Manuel QUEZON fue elegido presidente y se encargó de preparar al país para la independencia después de una transición de 10 años. Las islas cayeron bajo ocupación japonesa durante la Segunda Guerra Mundial, y fuerzas estadounidenses y filipinos lucharon juntos durante 1944-45 para recuperar el control. El 4 de julio de 1946 la República de Filipinas alcanzó su independencia.\n\nVeintiuno años de gobierno autoritario bajo Ferdinand MARCOS terminó en 1986, cuando un movimiento \"poder popular\" en Manila (\"EDSA 1\") lo obligó a exiliarse e instaló al Corazon AQUINO como presidente. Varios intentos de golpe obstaculizaron su presidencia, y el progreso en la estabilidad política y el desarrollo económico faltó hasta que Fidel RAMOS fue elegido presidente en 1992. Estados Unidos cerró sus últimas bases militares en las islas el mismo año. Joseph ESTRADA fue elegido presidente en 1998. Su vicepresidente, Gloria MACAPAGAL-ARROYO, lo accedió en 2001 después de que el tormentoso juicio de ESTRADA por acusaciones de corrupción se derrumbó y otro movimiento \"poder popular\" (\"EDSA 2\") exigió su renuncia. MACAPAGAL-ARROYO fue elegido presidente en 2004. Las acusaciones de corrupción contrajeron su presidencia, pero la economía filipina fue una de las pocas para evitar la contracción después de la crisis financiera mundial de 2008. Benigno AQUINO III fue elegido presidente en 2010, seguido por Rodrigo DUTERTE en 2016. Durante su mandato, DUTERTE prosiguió una polémica guerra contra las drogas que acarreó críticas internacionales por presuntas violaciones de los derechos humanos. Ferdinand MARCOS, Jr. fue elegido presidente en 2022 con el voto popular más grande en una elección presidencial desde el ouster de su padre.\n\nDurante décadas, el país ha sido desafiado por separatistas étnicos armados, rebeldes comunistas y grupos terroristas islámicos, especialmente en las islas del sur y zonas remotas de Luzón."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Asia sudoriental, archipiélago entre el Mar Filipino y el Mar de China Meridional, al este de Vietnam"
+  },
+  "geographic_coordinates": {
+   "text": "13 00 N, 122 00 E"
+  },
+  "map_references": {
+   "text": "Asia sudoriental"
+  },
+  "area": {
+   "total": {
+    "text": "300.000 km2",
+    "parsed": {
+     "value": 300000,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "298,170 km2",
+    "parsed": {
+     "value": 298170,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "1.830 km2",
+    "parsed": {
+     "value": 1830,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "ligeramente inferior al doble del tamaño de Georgia; ligeramente mayor que Arizona"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "0 km",
+    "parsed": {
+     "value": 0,
+     "unit": "km"
+    }
+   }
+  },
+  "coastline": {
+   "text": "36.289 km",
+   "parsed": {
+    "value": 36289,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "poligonal irregular que se extiende hasta 100 nm desde la costa definida por el tratado de 1898; desde finales de 1970s también ha reclamado área en forma de poligonal en el Mar del Sur de China tan ancho como 285 nm"
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "a la profundidad de la explotación"
+   }
+  },
+  "climate": {
+   "text": "marino tropical; monzón noreste (noviembre a abril); monzón sudoeste (de mayo a octubre)"
+  },
+  "terrain": {
+   "text": "principalmente montañas con tierras bajas costeras estrechas a extensas"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Monte Apo 2,954 m"
+   },
+   "lowest_point": {
+    "text": "Mar filipino 0 m"
+   },
+   "mean_elevation": {
+    "text": "442 m",
+    "parsed": {
+     "value": 442,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "madera, aceite, níquel, cobalto, plata, oro, sal, cobre"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "42.7% (2023 est.)",
+    "parsed": {
+     "value": 42.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 18,7% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 18,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 5% (2023 est.)"
+   },
+   "forest": {
+    "text": "24,7% (2023 est.)",
+    "parsed": {
+     "value": 24.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "32,7% (2023 est.)",
+    "parsed": {
+     "value": 32.7,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "16.270 km2 (2012)",
+   "parsed": {
+    "value": 16270,
+    "unit": "sq km",
+    "year": 2012
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "salt_water_lake_s": {
+    "text": "Laguna de Bay - 890 km2"
+   }
+  },
+  "population_distribution": {
+   "text": "población concentrada en áreas con buen campo; las concentraciones más altas son el noroeste y el centro-sur de Luzon, la extensión sureste de Luzon, y las islas del Mar de Visayan, en particular Cebu y Negros; Manila es el hogar de una octava parte de la población nacional"
+  },
+  "natural_hazards": {
+   "text": "cinturones de tifón, generalmente afectados por varias tormentas ciclónicas cada año; deslizamientos de tierra; volcanes activos; terremotos destructivos; tsunamis\n\nvolcanismo: actividad volcánica significativa; Taal (311 m) ha sido considerado un volcán de Década por la Asociación Internacional de Volcanología y Química del Interior de la Tierra, digno de estudio debido a su historia explosiva y cerca de las poblaciones humanas; Mayon (2,462 m), el volcán más activo del país, erupción en 2009 y forzado a más de 33.000 para ser evacuado; otros volcanes históricamente activos incluyen Camíguán"
+  },
+  "geography_note": {
+   "text": "nota 1: durante décadas, se informó que el archipiélago filipino tenía 7.107 islas; en 2016, la autoridad cartográfica nacional informó que se habían descubierto cientos de nuevas islas y aumentado el número de islas a 7.641, aunque no todas las nuevas islas han sido verificadas\n\nNota 2: Filipinas es uno de los países del Anillo de Fuego, que es un cinturón que bordea el Océano Pacífico que contiene alrededor del 75% de los volcanes del mundo y hasta el 90% de los terremotos del mundo\n\nNota 3: Filipinas se sienta en el cinturón de tifones del Pacífico, y un promedio de 9 tifones hacen caídas en las islas cada año, con alrededor de 5 siendo destructivos; el país es el más expuesto en el mundo a tormentas tropicales"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "118,277,063 (2024 est.)",
+    "parsed": {
+     "value": 118277063,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "59,227,092",
+    "parsed": {
+     "value": 59227092
+    }
+   },
+   "female": {
+    "text": "59,049,971",
+    "parsed": {
+     "value": 59049971
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Filipino(s)"
+   },
+   "adjective": {
+    "text": "Filipina"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Tagalog 26%, Bisaya/Binisaya 14.3%, Ilocano 8%, Cebuano 8%, Illonggo 7.9%, Bikol/Bicol 6.5%, Waray 3.8%, Kapampangan 3%, Maguindanao 1,9%, Pangasinan 1,9%, otras etnias locales 18.5%, etnias extranjeras 0.2% (2020 est.)"
+  },
+  "languages": {
+   "languages": {
+    "text": "Tagalog 39.9%, Bisaya/Binisaya 16%, Hiligaynon/Ilonggo 7.3%, Ilocano 7.1%, Cebuano 6.5%, Bikol/Bicol 3,9%, Waray 2,6%, Kapampangan 2,4%, Maguindanao 1,4%, Pangasinan/Panggalato 1,3%, otros idiomas/dialects 11,2%, no especificado 0,4% (2020)"
+   },
+   "major_language_sample_s": {
+    "text": "Ang World Factbook, ang mapagkunan ng kailangang impormasyon. (Tagalog)\n\nEl World Factbook, la fuente indispensable de información básica."
+   },
+   "note": "nota: los datos representan porcentaje de hogares; filipinos no especificados (basados en Tagalog) e inglés son idiomas oficialesTaga; ocho dialectos principales - Tagalog, Cebuano, Ilocano, Hiligaynon o Ilonggo, Bicol, Waray, Pampango y Pangasinan"
+  },
+  "religions": {
+   "text": "Católico Romano 78,8%, Musulmán 6,4%, Iglesia ni Cristo 2,6%, otro cristiano 3,9%, otro 8,2%, ninguno/no especificado 0.1 (2020 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "30.2% (hombre 18.234.279/mujer 17.462.803)",
+    "parsed": {
+     "value": 30.2,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "64.3% (hombre 38,381,583/mujer 37,613,294)",
+    "parsed": {
+     "value": 64.3,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "5,6% (2024 est.) (hombre 2,611,230/mujer 3,973,874)",
+    "parsed": {
+     "value": 5.6,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "55.6 (2024 est.)",
+    "parsed": {
+     "value": 55.6,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "47 (2024 est.)",
+    "parsed": {
+     "value": 47,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "2024 est.)",
+    "parsed": {
+     "value": 8.7,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 11.5,
+     "year": 2024
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "27,1 años (2025 est.)",
+    "parsed": {
+     "value": 27.1,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "25,1 años",
+    "parsed": {
+     "value": 25.1,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "26,3 años",
+    "parsed": {
+     "value": 26.3,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,74% (2025 est.)",
+   "parsed": {
+    "value": 0.74,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "16.02 nacimientos/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 16.02,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "5.8 muertes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 5.8,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-2.82 migrantes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": -2.82,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "población concentrada en áreas con buen campo; las concentraciones más altas son el noroeste y el centro-sur de Luzon, la extensión sureste de Luzon, y las islas del Mar de Visayan, en particular Cebu y Negros; Manila es el hogar de una octava parte de la población nacional"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "48,3% de la población total (2023)",
+    "parsed": {
+     "value": 48.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "2.04% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 2.04,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "14.667 millones de MANILA (capital), 1.949 millones de Davao, 1.025 millones de Cebu City, 931.000 Zamboanga, 960.000 Antipolo, 803.000 Cagayan de Oro City, 803.000 Dasmarinas (2023)",
+   "parsed": {
+    "value": 14667000,
+    "unit": "MANILA",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1,05 macho(s)/mujer",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.04 macho(s)/mujer",
+    "parsed": {
+     "value": 1.04,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1,02 macho(s)/mujer",
+    "parsed": {
+     "value": 1.02,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,66 hombres(s)/mujer",
+    "parsed": {
+     "value": 0.66,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1 macho(s)/mujer (2024 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "23,6 años (2022 est.)",
+   "note": "nota: los datos representan la edad mediana al primer nacimiento de las mujeres 25-49",
+   "parsed": {
+    "value": 23.6,
+    "unit": "years",
+    "year": 2022
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "84 muertes por 100.000 nacidos vivos (2023 est.)",
+   "parsed": {
+    "value": 84,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "18,5 muertes/1,000 nacidos vivos (2025 est.)",
+    "parsed": {
+     "value": 18.5,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "24.4 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 24.4,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "19.6 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 19.6,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "70,8 años (2024 est.)",
+    "parsed": {
+     "value": 70.8,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "67,3 años",
+    "parsed": {
+     "value": 67.3,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "74,5 años",
+    "parsed": {
+     "value": 74.5,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.94 niños nacidos/mujer (2025 est.)",
+   "parsed": {
+    "value": 1.94,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0,94 (2025 est.)",
+   "parsed": {
+    "value": 0.94,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbana: 97,8% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 92,2% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 94,9% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 2,2% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 7,8% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 5,1% de la población (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "5.1% del PIB (2022)",
+    "parsed": {
+     "value": 5.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "9% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 9,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "0,79 médicos/1,000 habitantes (2021)",
+   "parsed": {
+    "value": 0.79,
+    "unit": "physicians/1",
+    "year": 2021
+   }
+  },
+  "hospital_bed_density": {
+   "text": "1 camas/1,000 habitantes (2021 est.)",
+   "parsed": {
+    "value": 1,
+    "unit": "beds/1",
+    "year": 2021
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbana: 96,5% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 92,7% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 94,5% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 3,5% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 7,3% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 5,5% de población (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "6.4% (2016)",
+   "parsed": {
+    "value": 6.4,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "4.85 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 4.85,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "1.47 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 1.47,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0,03 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.03,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "3.34 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 3.34,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0,01 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.01,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "19.2% (2025 est.)",
+    "parsed": {
+     "value": 19.2,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "34.4% (2025 est.)",
+    "parsed": {
+     "value": 34.4,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "3,7% (2025 est.)",
+    "parsed": {
+     "value": 3.7,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "16.7% (2021 est.)",
+   "parsed": {
+    "value": 16.7,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "55,6% (2022 est.)",
+   "parsed": {
+    "value": 55.6,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "1.5% (2022)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "9.4% (2022)",
+    "parsed": {
+     "value": 9.4,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "3.6% del PIB (2023 est.)",
+    "parsed": {
+     "value": 3.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "15.2% del presupuesto nacional (2025 est.)",
+    "parsed": {
+     "value": 15.2,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "98,5% (2020 est.)",
+    "parsed": {
+     "value": 98.5,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "male": {
+    "text": "98,4% (2020 est.)",
+    "parsed": {
+     "value": 98.4,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "female": {
+    "text": "97% (2022 est.)",
+    "parsed": {
+     "value": 97,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "12 años (2021 est.)",
+    "parsed": {
+     "value": 12,
+     "unit": "years",
+     "year": 2021
+    }
+   },
+   "male": {
+    "text": "12 años (2021 est.)",
+    "parsed": {
+     "value": 12,
+     "unit": "years",
+     "year": 2021
+    }
+   },
+   "female": {
+    "text": "13 años (2021 est.)",
+    "parsed": {
+     "value": 13,
+     "unit": "years",
+     "year": 2021
+    }
+   }
+  },
+  "people_note": {
+   "text": "una de las dos naciones predominantemente cristianas del sudeste asiático, la otra Timor-Leste"
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "deforestación, especialmente en las zonas de cuencas hidrográficas; minería y tala ilegal; erosión del suelo; contaminación del aire y del agua en los principales centros urbanos; degradación del arrecife de coral; creciente contaminación de los pantanos de manglares costeros; erosión costera; pesca dinamita; extinción de la fauna silvestre"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands"
+   },
+   "signed_but_not_ratified": {
+    "text": "ninguno de los acuerdos seleccionados"
+   }
+  },
+  "climate": {
+   "text": "marino tropical; monzón noreste (noviembre a abril); monzón sudoeste (de mayo a octubre)"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "42.7% (2023 est.)",
+    "parsed": {
+     "value": 42.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 18,7% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 18,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 5% (2023 est.)"
+   },
+   "forest": {
+    "text": "24,7% (2023 est.)",
+    "parsed": {
+     "value": 24.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "32,7% (2023 est.)",
+    "parsed": {
+     "value": 32.7,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "48,3% de la población total (2023)",
+    "parsed": {
+     "value": 48.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "2.04% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 2.04,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "156.228 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 156228000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "88.581 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 88581000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "61.597 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 61597000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "6.05 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 6050000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "25.4 microgramos por metro cúbico (2019 est.)",
+   "parsed": {
+    "value": 25.4,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "230.7 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 230.7,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "1,662.2 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 1662.2,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "452.7 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 452.7,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "39.1 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 39.1,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "14.632 millones de toneladas (2024 est.)",
+    "parsed": {
+     "value": 14632000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "49,9% (2022 est.)",
+    "parsed": {
+     "value": 49.9,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "9.498 millones de metros cúbicos (2022)",
+    "parsed": {
+     "value": 9498000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "13.602 mil millones de metros cúbicos (2022)",
+    "parsed": {
+     "value": 13602000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "67.937 millones de metros cúbicos (2022)",
+    "parsed": {
+     "value": 67937000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "479 mil millones de metros cúbicos (2022 est.)",
+   "parsed": {
+    "value": 479000000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Bohol Island (2023)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "República de Filipinas"
+   },
+   "conventional_short_form": {
+    "text": "Philippines"
+   },
+   "local_long_form": {
+    "text": "Republika ng Pilipinas"
+   },
+   "local_short_form": {
+    "text": "Pilipinas"
+   },
+   "etymology": {
+    "text": "nombrado en honor del rey PHILLIP II de España por el explorador español Ruy LOPEZ de VILLALOBOS, quien visitó las islas en 1543"
+   }
+  },
+  "government_type": {
+   "text": "república presidencial"
+  },
+  "capital": {
+   "name": {
+    "text": "Manila"
+   },
+   "geographic_coordinates": {
+    "text": "14 36 N, 120 58 E"
+   },
+   "time_difference": {
+    "text": "UTC+8 (13 horas antes de Washington, DC, durante el tiempo estándar)"
+   },
+   "etymology": {
+    "text": "deriva de la palabra Tagalog puede, que significa \"hay\", y nila, el nombre local para un arbusto en la familia indigo"
+   }
+  },
+  "administrative_divisions": {
+   "text": "81 provincias y 38 ciudades fletadas\n\nSri Lanka, Sri Lanka\n\nCiudad de alquiler: Angeles, Bacolod, Baguio, Butuan, Cagayan de Oro, Caloocan, Cebu, Cotabato, Dagupan, Davao, General Santos, Iligan, Iloilo, Lapu-Lapu, Las Pinas, Lucena, Makati, Malabon, Mandaluyong, Mandaue, Manila, Marikina, Muntinlupazuela, Naga, Navotas",
+   "parsed": {
+    "value": 81,
+    "unit": "provinces and 38 chartered cities"
+   }
+  },
+  "legal_system": {
+   "text": "y el derecho consuetudinario"
+  },
+  "constitution": {
+   "history": {
+    "text": "varios anteriores; más recientes ratificados el 2 de febrero de 1987, con efecto el 11 de febrero de 1987"
+   },
+   "amendment_process": {
+    "text": "propuesto por el Congreso si apoyado por tres cuartas partes de los miembros, por una convención constitucional llamada por el Congreso, o por petición pública; la aprobación por cualquiera de los tres métodos de propuesta requiere un voto mayoritario en un referéndum nacional"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "acepta la jurisdicción obligatoria de la CIJ con reservas; se retira de la CPI en marzo 2019"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "no"
+   },
+   "citizenship_by_descent_only": {
+    "text": "al menos un padre debe ser ciudadano de Filipinas"
+   },
+   "dual_citizenship_recognized": {
+    "text": "no"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "10 años",
+    "parsed": {
+     "value": 10,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 años; universal",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Presidente Ferdinand \"BongBong\" MARCOS, Jr. (desde el 30 de junio de 2022)"
+   },
+   "head_of_government": {
+    "text": "Presidente Ferdinand \"BongBong\" MARCOS, Jr. (desde el 30 de junio de 2022)"
+   },
+   "cabinet": {
+    "text": "Gabinete nombrado por el presidente con el consentimiento de la Comisión de Nombramientos, un órgano independiente de 25 miembros del Congreso que incluye al presidente del Senado (presidente de oficio) y es nombrado por el presidente"
+   },
+   "election_appointment_process": {
+    "text": "presidente y vicepresidente elegidos directamente en votaciones separadas por voto popular de simple mayoría por un solo mandato de 6 años"
+   },
+   "most_recent_election_date": {
+    "text": "9 de mayo de 2022"
+   },
+   "election_results": {
+    "text": "2022: Ferdinand MARCOS, Jr. electo presidente; porcentaje de voto - Ferdinand MARCOS, Jr. (PFP) 58,7%, Leni ROBREDO (independiente) 27,9%, Manny PACQUIAO (PROMDI) 6,8%, otros 6,6%; Sara DUTERTE-Carpio eligió vicepresidente; porcentaje de voto Sara DUTERTE-Carpio (LakaOTLIN)\n\n2016: Rodrigo DUTERTE eligió presidente; por ciento de voto - Rodrigo DUTERTE (PDP-Laban) 39%, Manuel \"Mar\" ROXAS (LP) 23.5%, Grace POE (independiente) 21.4%, Jejomar BINAY (UNA) 12,7%, Miriam Defensor SANTIACO (PRP) 3,4%; Leni ROBREDO eligió vicepresidente; por ciento de voto Leni ROBREDOLPdin",
+    "parsed": {
+     "value": 2022,
+     "unit": ": Ferdinand MARCOS"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "9 de mayo de 2028"
+   },
+   "note": "nota: el presidente es jefe de estado y jefe de gobierno"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Congreso (Kongreso)"
+   },
+   "legislative_structure": {
+    "text": "bicameral"
+   }
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "House of Representatives (Kapulungan Ng Mga Kinatawan)"
+   },
+   "number_of_seats": {
+    "text": "317 (todos elegidos directamente)",
+    "parsed": {
+     "value": 317
+    }
+   },
+   "electoral_system": {
+    "text": "sistema mixto"
+   },
+   "scope_of_elections": {
+    "text": "plena renovación"
+   },
+   "term_in_office": {
+    "text": "3 años",
+    "parsed": {
+     "value": 3,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "5/12/2025",
+    "parsed": {
+     "value": 5,
+     "unit": "/12/2025"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Partido Lakas-CMD (103), Partido de Unidad Nacional (NUP) (32), Coalición Popular Nacionalista (NPC) 31, Partido Federal ng Pilipinas (PFP) (27), Partido Nacionalista (NP) (22), Partido Liberal (6), otros (28), independientes (11)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "28.3%",
+    "parsed": {
+     "value": 28.3,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Mayo 2028"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Senado (Senado)"
+   },
+   "number_of_seats": {
+    "text": "24 (todos elegidos directamente)",
+    "parsed": {
+     "value": 24
+    }
+   },
+   "electoral_system": {
+    "text": "pluralidad / mayoría"
+   },
+   "scope_of_elections": {
+    "text": "renovación parcial"
+   },
+   "term_in_office": {
+    "text": "6 años",
+    "parsed": {
+     "value": 6,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "5/12/2025",
+    "parsed": {
+     "value": 5,
+     "unit": "/12/2025"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Nationalist People's Coalition (NPC) (2); Nacionalista Party (NP) (3); Partido Demokratiko Pilipino-Laban (PDP-Laban) (2); Lakas- CMD party (1); Katipunan ng Nagkaisang Pilipino (KANP) (1); Liberal Party (1); Independent (2)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "20.8%",
+    "parsed": {
+     "value": 20.8,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Mayo 2028"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Tribunal Supremo (consistencia de un jefe de justicia y 14 jueces asociados)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "los jueces son nombrados por el presidente por recomendación del Consejo Judicial y Bar, órgano constitucionalmente creado, de 6 miembros que recomienda a los candidatos del Tribunal Supremo; los jueces sirven hasta los 70 años"
+   },
+   "subordinate_courts": {
+    "text": "Tribunal de Apelaciones; Sandiganbayan (Tribunal Especial para casos de corrupción de funcionarios gubernamentales); Tribunal de Apelaciones Fiscales; tribunales de primera instancia regionales, metropolitanos y municipales; tribunales de la sharia"
+   }
+  },
+  "political_parties": {
+   "text": "Acción Democrática (Aksyon Demokratiko)\nAlliance for Change (Hugpong ng Pagbago o HNP)\nKatipunan ng Nagkaisang Pilipino (KANP)\nLakas ng EDSA-Christian Muslim Democrats or Lakas-CMD\nPartido Liberal o LP\nPartido Nacionalista o NP\nNationalist People's Coalition or NPC\nPartido de Unidad Nacional o NUP\nPartido Demokratiko Pilipino-Lakas ng Bayan o PDP-Laban\nPartido Federal ng Pilipinas o PFP"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador José Manuel del Gallego ROMUALDEZ (desde el 29 de noviembre de 2017)"
+   },
+   "chancery": {
+    "text": "1600 Massachusetts Avenue NW, Washington, DC 20036",
+    "parsed": {
+     "value": 1600,
+     "unit": "Massachusetts Avenue NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 467-9300"
+   },
+   "fax": {
+    "text": "[1] (202) 328-7614"
+   },
+   "email_address_and_website": {
+    "text": "info@phembassy-us.org\n\nThe Embassy of the Republic of the Philippines in Washington D.C. (philippineembassy-dc.org)"
+   },
+   "consulate_s_general": {
+    "text": "Chicago, Honolulu, Houston, Los Ángeles, Nueva York, San Francisco, Tamuning (Guam)"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador MaryKay Loss CARLSON (desde el 22 de julio de 2022)"
+   },
+   "embassy": {
+    "text": "1201 Roxas Boulevard, Manila 1000",
+    "parsed": {
+     "value": 1201,
+     "unit": "Roxas Boulevard"
+    }
+   },
+   "mailing_address": {
+    "text": "8600 Manila Place, Washington DC 20521-8600",
+    "parsed": {
+     "value": 8600,
+     "unit": "Manila Place"
+    }
+   },
+   "telephone": {
+    "text": "[63] (2) 5301-2000"
+   },
+   "fax": {
+    "text": "[63] (2) 5301-2017"
+   },
+   "email_address_and_website": {
+    "text": "acsinfomanila@state.gov\n\nhttps://ph.usembassy.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ADB, APEC, ARF, ASEAN, BIS, CD, CICA (observador), CP, EAS, FAO, G-24, G-77, IAEA, IBRD, ICAO, ICRM, IDA, IFAD, IFC, IFRCS, IHO, ILO, IMOIP, ONUDI, IMSO, Interpol, IOM, IPU, ISO, ITSO, ITUIP"
+  },
+  "independence": {
+   "text": "4 de julio de 1946 (de los Estados Unidos)"
+  },
+  "national_holiday": {
+   "text": "Independence Day, 12 June (1898)",
+   "note": "nota: 12 de junio de 1898 fue la fecha de la independencia de España; 4 de julio de 1946 fue la fecha de la independencia de los Estados Unidos"
+  },
+  "flag": {
+   "text": "descripción: dos bandas horizontales iguales de azul (top) y rojo; un triángulo equilátero blanco se basa en el lado izquierdo; el centro del triángulo tiene un sol amarillo con ocho rayos, cada división en rayos más pequeños; los ángulos del triángulo cada uno tiene una pequeña estrella amarilla de cinco puntos\n\nsignifica: azul significa paz y justicia, rojo por coraje, y el triángulo por igualdad; los rayos representan las ocho primeras provincias que buscaban la independencia de España, y las estrellas representan las tres partes del país: Luzón, Visayas y Mindanao\n\nhistoria: el diseño data de 1897",
+   "note": "nota: en tiempo de guerra, la bandera se mueve hacia arriba hacia abajo con la banda roja en la parte superior"
+  },
+  "national_symbol_s": {
+   "text": "tres estrellas y sol, águila filipina"
+  },
+  "national_color_s": {
+   "text": "rojo, blanco, azul, amarillo"
+  },
+  "national_coat_of_arms": {
+   "text": "el escudo de armas fue adoptado el 3 de julio de 1946; las tres estrellas de oro representan los principales grupos isleños de Luzón, Visayas y Mindanao; los rayos del sol representan las provincias de Filipinas; el águila estadounidense y el león de España representan el pasado colonial de la nación"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Lupang Hinirang\""
+   },
+   "lyrics_music": {
+    "text": "colectivamente/julian FELIPE"
+   },
+   "history": {
+    "text": "música adoptada 1898 y letra adoptada 1956; sólo cantada en Tagalog"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "6 (3 culturales, 3 naturales)",
+    "parsed": {
+     "value": 6
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Iglesias barrocas de Filipinas (c); Parque Natural de Tubbataha arrecifes (n); Terrazas de arroz de las Cordilleras filipinas (c); Vigan Histórico (c); Parque Nacional del Río Subterráneo de Puerto Princesa (n); Santuario de Vida Silvestre del Monte Hamiguitan (n)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "creciente economía sudeste asiático; rebote comercial liderado por servicios de transporte, construcción y financieros; exportaciones electrónicas que se recuperan de la desaceleración del sector; remesas significativas; aumentos de las tasas de interés tras una mayor inflación; incertidumbres debido al aumento de las tensiones regionales con China"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "$1.202 trillones (2024 est.)",
+    "parsed": {
+     "value": 1202000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "$1.137 billones (2023 est.)",
+    "parsed": {
+     "value": 1137000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "1.078 billones de dólares (2022 est.)",
+    "parsed": {
+     "value": 1078000000000.0001,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "5,7% (2024 est.)",
+    "parsed": {
+     "value": 5.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "5,5% (2023 est.)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "7,6% (2022 est.)",
+    "parsed": {
+     "value": 7.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "$10.400 (2024 est.)",
+    "parsed": {
+     "value": 10400,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "9.900 dólares (2023 est.)",
+    "parsed": {
+     "value": 9900,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "9.500 dólares (2022 est.)",
+    "parsed": {
+     "value": 9500,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "$461.618 billion (2024 est.)",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "parsed": {
+    "value": 461618000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "3,2% (2024 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "6% (2023 est.)",
+    "parsed": {
+     "value": 6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "5,8% (2022 est.)",
+    "parsed": {
+     "value": 5.8,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: cambio anual % basado en los precios del consumidor"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "9,1% (2024 est.)",
+    "parsed": {
+     "value": 9.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "27,7% (2024 est.)",
+    "parsed": {
+     "value": 27.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "63,2% (2024 est.)",
+    "parsed": {
+     "value": 63.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "76,1% (2024 est.)",
+    "parsed": {
+     "value": 76.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "14,5% (2024 est.)",
+    "parsed": {
+     "value": 14.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "23.6% (2024 est.)",
+    "parsed": {
+     "value": 23.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "0,1% (2024 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "25.8% (2024 est.)",
+    "parsed": {
+     "value": 25.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-40,1% (2024 est.)",
+    "parsed": {
+     "value": -40.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no totalizar el 100% debido a redondeo o lagunas en la recopilación de datos"
+  },
+  "agricultural_products": {
+   "text": "caña de azúcar, arroz, cocos, maíz, plátanos, verduras, frutas tropicales, plátanos, piñas, mandioca (2023)",
+   "note": "nota: 10 productos agrícolas de primera calidad basados en tonnage"
+  },
+  "industries": {
+   "text": "semiconductores y montaje electrónico, outsourcing de procesos empresariales, fabricación de alimentos y bebidas, construcción, suministro eléctrico/gas/agua, productos químicos, equipo y aparatos de radio/televisión/comunicaciones, petróleo y combustible, textiles y prendas, minerales no metálicos, industrias metálicas básicas, equipo de transporte"
+  },
+  "industrial_production_growth_rate": {
+   "text": "5,6% (2024 est.)",
+   "note": "nota: cambio anual del valor industrial añadido basado en moneda local constante",
+   "parsed": {
+    "value": 5.6,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "50.979 millones (2024 est.)",
+   "note": "nota: número de personas mayores de 15 años que trabajan o buscan trabajo",
+   "parsed": {
+    "value": 50979000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "2,2% (2024 est.)",
+    "parsed": {
+     "value": 2.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "2,3% (2023 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "2,6% (2022 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: % de la fuerza laboral que busca empleo"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "6.6% (2024 est.)",
+    "parsed": {
+     "value": 6.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "5,6% (2024 est.)",
+    "parsed": {
+     "value": 5.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "8.3% (2024 est.)",
+    "parsed": {
+     "value": 8.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: % de la fuerza laboral de 15 a 24 años buscando empleo"
+  },
+  "population_below_poverty_line": {
+   "text": "15.5% (2023 est.)",
+   "note": "nota: porcentaje de la población con ingresos por debajo del umbral nacional de pobreza",
+   "parsed": {
+    "value": 15.5,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2023": {
+    "text": "39.3 (2023 est.)",
+    "parsed": {
+     "value": 39.3,
+     "year": 2023
+    }
+   },
+   "note": "nota: índice (0-100) de la distribución de los ingresos; valores superiores representan una mayor desigualdad"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "37,3% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 37.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "1.9% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,9% (2023 est.)",
+    "parsed": {
+     "value": 2.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "highest_10": {
+    "text": "31.6% (2023 est.)",
+    "parsed": {
+     "value": 31.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "nota: porcentaje de ingresos acumulados al 10% más bajo y más alto de la población"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "8.7% del PIB (2024 est.)",
+    "parsed": {
+     "value": 8.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "8.9% del PIB (2023 est.)",
+    "parsed": {
+     "value": 8.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "9.4% del PIB (2022 est.)",
+    "parsed": {
+     "value": 9.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: transferencias personales y compensación entre personas/personas/personas residentes y no residentes"
+  },
+  "budget": {
+   "revenues": {
+    "text": "$65.069 mil millones (2022 est.)",
+    "parsed": {
+     "value": 65069000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "expenditures": {
+    "text": "$93.871 mil millones (2022 est.)",
+    "parsed": {
+     "value": 93871000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: ingresos y gastos del Gobierno central (excluidos los subsidios y los fondos de seguridad social) convertidos a dólares de los EE.UU. al tipo de cambio oficial promedio para el año indicado"
+  },
+  "public_debt": {
+   "public_debt_2017": {
+    "text": "39,9% del PIB (2017 est.)",
+    "parsed": {
+     "value": 39.9,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "note": "nota: la deuda del gobierno central como porcentaje del PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "14.1% (del PIB) (2023 est.)",
+   "note": "nota: ingresos fiscales del gobierno central como porcentaje del PIB",
+   "parsed": {
+    "value": 14.1,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "-17.514 millones (2024 est.)"
+   },
+   "current_account_balance_2023": {
+    "text": "-12.387 millones (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "- 18.200 millones de dólares (2022 est.)"
+   },
+   "note": "nota: saldo de los pagos - comercio neto e ingresos primarios y secundarios en dólares corrientes"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "$106.99 billion (2024 est.)",
+    "parsed": {
+     "value": 106990000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "103.588 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 103588000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "$98.832 mil millones (2022 est.)",
+    "parsed": {
+     "value": 98832000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - exportaciones de bienes y servicios en dólares corrientes"
+  },
+  "exports_partners": {
+   "text": "China 19%, Estados Unidos 13%, Hong Kong 12%, Japón 11%, Alemania 5% (2023)",
+   "note": "nota: los cinco principales asociados exportadores basados en porcentajes de las exportaciones"
+  },
+  "exports_commodities": {
+   "text": "circuitos integrados, piezas de máquina, oro, alambre aislado, semiconductores (2023)",
+   "note": "nota: los cinco principales productos básicos de exportación basados en el valor en dólares"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "161.154 millones de dólares (2024 est.)",
+    "parsed": {
+     "value": 161154000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "$151.441 mil millones (2023 est.)",
+    "parsed": {
+     "value": 151441000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "152.638 millones de dólares (2022 est.)",
+    "parsed": {
+     "value": 152638000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - importaciones de bienes y servicios en dólares corrientes"
+  },
+  "imports_partners": {
+   "text": "China 25%, Indonesia 8%, Japón 8%, S. Corea 6%, USA 6% (2023)",
+   "note": "nota: los cinco principales socios de importación basados en porcentajes de las importaciones"
+  },
+  "imports_commodities": {
+   "text": "circuitos integrados, petróleo refinado, automóviles, petróleo crudo, carbón (2023)",
+   "note": "nota: los cinco principales productos básicos de importación basados en el valor en dólares"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "106.195 millones de dólares (2024 est.)",
+    "parsed": {
+     "value": 106195000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "103.742 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 103742000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "$96.04 mil millones (2022 est.)",
+    "parsed": {
+     "value": 96040000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: tenencias de oro (precios de fin de año)/intercambio extranjero/derechos especiales de dibujo en dólares corrientes"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "63.241 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 63241000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: valor actual de la deuda externa en dólares estadounidenses corrientes"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Pesos filipinos (PHP) por dólar estadounidense -"
+   },
+   "exchange_rates_2024": {
+    "text": "57.291 (2024 est.)",
+    "parsed": {
+     "value": 57.291,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "55.63 (2023 est.)",
+    "parsed": {
+     "value": 55.63,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "54.478 (2022 est.)",
+    "parsed": {
+     "value": 54.478,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "49.255 (2021 est)",
+    "parsed": {
+     "value": 49.255,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "49.624 (2020 est.)",
+    "parsed": {
+     "value": 49.624,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "94,8% (2022 est.)",
+    "parsed": {
+     "value": 94.8,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "electrification_urban_areas": {
+    "text": "98%",
+    "parsed": {
+     "value": 98,
+     "unit": "%"
+    }
+   },
+   "electrification_rural_areas": {
+    "text": "91.1%",
+    "parsed": {
+     "value": 91.1,
+     "unit": "%"
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "29.174 millones de kW (2023 est.)",
+    "parsed": {
+     "value": 29174000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "100.824 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 100824000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "10.693 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 10693000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "77,9% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 77.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "1.6% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "0,9% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "9% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "geothermal": {
+    "text": "9.3% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 9.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "1.2% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "14.457 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 14457000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "42.859 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 42859000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "8.151 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 8151000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "36.542 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 36542000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "361 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 361000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "10.000 bbl/día (2023 est.)",
+    "parsed": {
+     "value": 10000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "457.000 bbl/day (2023 est.)",
+    "parsed": {
+     "value": 457000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "138,5 millones de barriles (2021 est.)",
+    "parsed": {
+     "value": 138500000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "2.325 mil millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 2325000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "3.12 billones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 3120000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "794.289 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 794289000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "98.543 millones de metros cúbicos (2021 est.)",
+    "parsed": {
+     "value": 98543000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "17.654 millones de Btu/person (2023 est.)",
+    "parsed": {
+     "value": 17654000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "4.627 millones (2023 est.)",
+    "parsed": {
+     "value": 4627000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "4 (2023 est.)",
+    "parsed": {
+     "value": 4,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "135 millones (2023 est.)",
+    "parsed": {
+     "value": 135000000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "144 (2022 est.)",
+    "parsed": {
+     "value": 144,
+     "year": 2022
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "múltiples redes nacionales de televisión y radio privadas; sistemas multicanal de televisión por satélite y por cable disponibles; más de 400 estaciones de televisión; alrededor de 1.500 proveedores de televisión por cable con más de 2 millones de suscriptores; más de 1.400 estaciones de radio; estaba programado para pasar a digital a finales de 2023 (2019)"
+  },
+  "internet_country_code": {
+   "text": ".ph"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "84% (2023 est.)",
+    "parsed": {
+     "value": 84,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "7.51 millones (2023 est.)",
+    "parsed": {
+     "value": 7510000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "7 (2023 est.)",
+    "parsed": {
+     "value": 7,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "RP"
+  },
+  "airports": {
+   "text": "256 (2025)",
+   "parsed": {
+    "value": 256,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "416 (2025)",
+   "parsed": {
+    "value": 416,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "77 km (2017)",
+    "parsed": {
+     "value": 77,
+     "unit": "km",
+     "year": 2017
+    }
+   },
+   "standard_gauge": {
+    "text": "49 km (2017) 1.435 metros de calibre",
+    "parsed": {
+     "value": 49,
+     "unit": "km",
+     "year": 2017
+    }
+   },
+   "narrow_gauge": {
+    "text": "28 km (2017) calibre 1.067-m",
+    "parsed": {
+     "value": 28,
+     "unit": "km",
+     "year": 2017
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "2,203 (2023)",
+    "parsed": {
+     "value": 2203,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "transportista a granel 52, contenedor buque 43, carga general 955, petrolero 207, otro 946"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "70 (2024)",
+    "parsed": {
+     "value": 70,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "medium": {
+    "text": "4",
+    "parsed": {
+     "value": 4
+    }
+   },
+   "small": {
+    "text": "8",
+    "parsed": {
+     "value": 8
+    }
+   },
+   "very_small": {
+    "text": "56",
+    "parsed": {
+     "value": 56
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "22",
+    "parsed": {
+     "value": 22
+    }
+   },
+   "key_ports": {
+    "text": "Batangas City, Cagayan de Oro, Cebu, Manila, San Fernando Harbor, Subic Bay"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Fuerzas Armadas de Filipinas (AFP): Ejército, Armada (incluye Cuerpos Marinos), Fuerza Aérea\n\nDepartment of Transportation: Philippine Coast Guard (PCG); Department of the Interior: Philippine National Police Force (PNP) (2025)",
+   "note": "nota 1: el PCG es un servicio armado y uniforme que se adjuntaría a la AFP durante un conflicto\n\nnota 2: el Gobierno de Filipinas también arma y apoya a las milicias civiles; la AFP controla las unidades geográficas de la Fuerza Armada Civil, mientras que las organizaciones de voluntarios civiles están bajo el mando de la PNP"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "1.7% del PIB (2024 est.)",
+    "parsed": {
+     "value": 1.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1.5% del PIB (2023 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1.4% del PIB (2022 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1.2% del PIB (2021 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "1.1% del PIB (2020 est.)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "aproximadamente 145.000 efectivos de las Fuerzas Armadas (105.000 soldados); 25.000 de la Armada, incluidos unos 8.000 miembros del Cuerpo de Infantería de Marina; 15.000 de la Fuerza Aérea) (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "la AFP está equipada con una mezcla de sistemas de armas importados de más de una docena de países, incluyendo Brasil, Israel, Corea del Sur y Estados Unidos (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "algunas variaciones en la edad basadas en la rama de servicio, pero generalmente de 18 a 27 años para el servicio militar voluntario para hombres y mujeres; ninguna conscripción (2025)",
+   "note": "nota: hasta 2023, las mujeres representan alrededor del 8% de los militares activos; las mujeres han asistido a la Academia Militar de Filipinas y han recibido formación como soldados de combate desde 1993"
+  },
+  "military_note": {
+   "text": "las Fuerzas Armadas de Filipinas (AFP) son responsables de la defensa territorial y la asistencia a la seguridad interna; gran parte del enfoque operativo de la AFP es la seguridad interna junto a la Policía Nacional de Filipinas, particularmente en el sur, donde varios grupos separatistas insurgentes, terroristas y criminales operan y una parte considerable de la AFP normalmente se despliegan; operaciones de combate adicionales se llevan a cabo contra el Partido Popular Comunista/Ejército Popular Nuevo, que está activo principalmente en Luzon, así como\n\nLa seguridad marítima es también una prioridad; las fuerzas navales de la AFP llevan a cabo misiones de interdicción naval en apoyo de operaciones de seguridad en las islas del sur, incluyendo patrullas marítimas conjuntas con Indonesia y Malasia; el aumento de las tensiones con China sobre las aguas disputadas y las características de tierra en el Mar de China del Sur desde 2012 han estimulado a la AFP a poner más énfasis en las capacidades navales de aguas azules, incluyendo la adquisición de grandes buques terrestres guía,\n\nlos militares filipinos fueron organizados formalmente durante el período colonial americano como el Ejército filipino; fueron establecidos por la Ley de Defensa Nacional de 1935 y compuestos por filipinos y estadounidenses; EE.UU. y Filipinas acordaron un tratado de defensa mutua en 1951; basado en acuerdos firmados en 2014 y 2023, el Gobierno filipino permite la presencia rotatoria de fuerzas militares, aeronaves y buques estadounidenses que operan hasta nueve bases en Filipinas; también en 2023, las capacidades de defensa modernas"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Philippine Space Agency (PhilSA; established 2019) (2025)"
+  },
+  "space_program_overview": {
+   "text": "tiene un pequeño programa espacial centrado en la adquisición de satélites y tecnologías conexas, en gran parte para estudios climáticos, seguridad nacional y gestión de riesgos; también priorizar el desarrollo de la experiencia espacial y la industria; fabrica y opera satélites (principalmente micro y nano-size), incluyendo teleobservación y experiencia científica/experimental; tiene relaciones con una variedad de agencias e industrias espaciales extranjeras, incluyendo las de China, la ESA (y algunos de sus estados miembros), India, Japón"
+  },
+  "key_space_program_milestones": {
+   "text": "1994 - conformó un consorcio de empresas para adquirir y operar satélites\n\n1996 - Adquirió el primer satélite de comunicaciones (Agila-1) de Indonesia después de que ya estuviera en órbita\n\n2014 - inició un programa científico de desarrollo de microsatélites de teleobservación (RS) en colaboración con Japón, lo que dio lugar a que el primer microsatélite RS (Diwata-1) se desplegara en la Estación Espacial Internacional (ISS) en 2016\n\n2018 - primer satélite basado en el diseño nacional y construido científico/tecnológico-demonstrador cube (Maya-1) desplegado en el ISS; segundo microsatélite RS (Diwata-2) desarrollado con asistencia y lanzado por el Japón\n\n2023 - acuerdo firmado con la ESA y la UE para ampliar la cooperación en el intercambio de datos de observación de la Tierra/RS\n\n2025 - Acuerdos de Artemis firmados por Estados Unidos para la exploración espacial",
+   "parsed": {
+    "value": 1994
+   }
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Grupo Abu Sayyaf; Partido Comunista de Filipinas y Nuevo Ejército Popular (CPP/NPA); Estado Islámico de Irak y Ash-Sham – Asia Oriental (ISIS-EA) en Filipinas",
+   "note": "nota 1: Las facciones ISIS-EA incluyen Daulah Islamiya-Lanao (también conocido Grupo Maute), Daulah Islamiya-Maguindanao, Daulah Islamiya-Socsargen, elementos alineados por el ISIS del Grupo Abu Sayyaf (ASG), elementos alineados por el ISIS de los Combatientes Islámicos de la Libertad Bangsamoro (BIFF) y elementos rogue del Frente Moro de Liberación Islámica (MILF)\n\nnota 2: detalles sobre la historia, objetivos, liderazgo, organización, áreas de operación, tácticas, objetivos, armas, tamaño y fuentes de apoyo del grupo(s) aparecen(s) en la guía de referencia sobre terrorismo"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "2.342 (2024 est.)",
+    "parsed": {
+     "value": 2342,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "1.158.643 (2024 est.)",
+    "parsed": {
+     "value": 1158643,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "30 (2024 est.)",
+    "parsed": {
+     "value": 30,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

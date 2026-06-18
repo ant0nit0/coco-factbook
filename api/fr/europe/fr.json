@@ -1,0 +1,2326 @@
+{
+ "introduction": {
+  "background": {
+   "text": "La France est aujourd'hui l'un des pays les plus modernes du monde et un leader parmi les nations européennes. Elle joue un rôle mondial influent en tant que membre permanent du Conseil de sécurité des Nations unies, de l'OTAN, du G-7, du G-20, de l'UE et d'autres organisations multilatérales. La France a rejoint la structure de commandement militaire intégrée de l'OTAN en 2009, renversant la décision du président Charles DE GAULLE de retirer les forces françaises de l'OTAN en 1966. Depuis 1958, elle a construit un régime présidentiel-parlementaire hybride, résistant aux instabilités des administrations parlementaires précédentes. Au cours des dernières décennies, sa réconciliation et sa coopération avec l'Allemagne se sont révélées essentielles à l'intégration économique de l'Europe, y compris l'introduction d'une monnaie commune, l'euro, en janvier 1999. Au début du XXIe siècle, cinq entités françaises d'outre-mer, la Guyane, la Guadeloupe, la Martinique, la Mayotte et la Réunion, deviennent des régions françaises et font partie de la France proprement dite."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "france métropolitaine : Europe occidentale, bordée par la baie de Gascogne et la Manche, entre la Belgique et l'Espagne, au sud-est du Royaume-Uni; bordée par la Méditerranée, entre l'Italie et l'Espagne\n\nGuyane française : Amérique du Sud septentrionale, bordée par l'Atlantique Nord, entre le Brésil et le Suriname\n\nGuadeloupe : Caraïbes, îles entre la mer des Caraïbes et l'océan Atlantique Nord, au sud-est de Porto Rico\n\nMartinique: Caraïbes, île entre la mer des Caraïbes et l'océan Atlantique Nord, au nord de Trinité-et-Tobago\n\nMayotte : Océan Indien méridional, île du canal du Mozambique, à mi-chemin entre le nord de Madagascar et le nord du Mozambique\n\nRéunion: Afrique australe, île de l'océan Indien, à l'est de Madagascar"
+  },
+  "geographic_coordinates": {
+   "text": "france métropolitaine: 46 00 N, 2 00 E\n\nGuyane française: 4 00 N, 53 00 W\n\nGuadeloupe: 16 15 N, 61 35 W\n\nMartinique: 14 40 N, 61 00 W\n\nMayotte: 12 50 S, 45 10 E\n\nRéunion: 21 06 S, 55 36 E"
+  },
+  "map_references": {
+   "text": "france métropolitaine: Europe\n\nGuyane française: Amérique du Sud\n\nGuadeloupe: Amérique centrale et Caraïbes\n\nMartinique: Amérique centrale et Caraïbes\n\nMayotte : Afrique\n\nRéunion: Monde"
+  },
+  "area": {
+   "total": {
+    "text": "643 801 km2 ; 551 500 km2 (France métropolitaine)",
+    "parsed": {
+     "value": 643801,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "640 427 km2 ; 549 970 km2 (France métropolitaine)",
+    "parsed": {
+     "value": 640427,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "3 374 km2 ; 1 530 km2 (France métropolitaine)",
+    "parsed": {
+     "value": 3374,
+     "unit": "sq km"
+    }
+   },
+   "note": "note: les premiers chiffres incluent les régions d'outre-mer de Guyane, Guadeloupe, Martinique, Mayotte et Réunion"
+  },
+  "area_comparative": {
+   "text": "un peu plus de quatre fois la taille de la Géorgie; un peu moins que la taille du Texas"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "3 956 km",
+    "parsed": {
+     "value": 3956,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Andorre 55 km; Belgique 556 km; Allemagne 418 km; Italie 476 km; Luxembourg 69 km; Monaco 6 km; Espagne 646 km; Suisse 525 km"
+   },
+   "metropolitan_france_total": {
+    "text": "2751 km",
+    "parsed": {
+     "value": 2751,
+     "unit": "km"
+    }
+   },
+   "french_guiana_total": {
+    "text": "1205 km",
+    "parsed": {
+     "value": 1205,
+     "unit": "km"
+    }
+   }
+  },
+  "coastline": {
+   "text": "4 853 km",
+   "note": "france métropolitaine : 3427 km",
+   "parsed": {
+    "value": 4853,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "24 nm",
+    "parsed": {
+     "value": 24,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm (ne s'applique pas à la mer Méditerranée)",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 m de profondeur ou jusqu'à la profondeur d'exploitation",
+    "parsed": {
+     "value": 200,
+     "unit": "m depth or to the depth of exploitation"
+    }
+   }
+  },
+  "climate": {
+   "text": "france métropolitaine : hivers généralement frais et étés doux, mais hivers doux et étés chauds le long de la Méditerranée ; parfois fort, froid, sec, vent du nord au nord-ouest appelé mistral",
+   "note": "Guyane française: tropicale; chaud, humide; peu de variations saisonnières de température\n\nGuadeloupe et Martinique: sous-tropical tempéré par des alizés; humidité moyennement élevée; saison des pluies (juin à octobre); vulnérable aux cyclones dévastateurs (ouragans) tous les huit ans en moyenne\n\nMayotte : tropicale; marine; saison chaude, humide et pluvieuse pendant la mousson du nord-est (de novembre à mai); saison sèche plus froide (de mai à novembre)\n\nRéunion: tropical, mais la température est modérée avec l'altitude; frais et sec (mai à novembre), chaud et pluvieux (novembre à avril)"
+  },
+  "terrain": {
+   "text": "france métropolitaine : plaines majoritairement plates ou collines en pente douce au nord et à l'ouest ; le reste est montagneux, en particulier Pyrénées au sud, Alpes à l'est\n\nGuyane française : plaines côtières de basse altitude montant sur des collines et de petites montagnes\n\nGuadeloupe: Basse-Terre est d'origine volcanique avec des montagnes intérieures; Grande-Terre est une faible formation de calcaire; la plupart des sept autres îles sont d'origine volcanique\n\nMartinique: montagneuse avec littoral dentelé; volcan dormant\n\nMayotte : généralement ondulée, avec des ravins profonds et des pics volcaniques anciens\n\nRéunion : principalement accidentée et montagneuse; basses terres fertiles le long de la côte"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Mont Blanc 4,810"
+   },
+   "lowest_point": {
+    "text": "Delta de la rivière Rhône -2 m"
+   },
+   "mean_elevation": {
+    "text": "375 m",
+    "parsed": {
+     "value": 375,
+     "unit": "m"
+    }
+   },
+   "note": "note: pour évaluer les effets possibles du changement climatique sur la glace et la calotte de neige du Mont Blanc, sa surface et son pic ont été largement mesurés au cours des dernières années; ces nouvelles mesures de pic ont dépassé la hauteur traditionnelle de 4 807 m et ont varié entre 4 808 m et 4 811 m; le sommet rocheux actuel est de 4 792 m et se trouve à 40 m du sommet recouvert de glace"
+  },
+  "natural_resources": {
+   "text": "france métropolitaine: charbon, minerai de fer, bauxite, zinc, uranium, antimonie, arsenic, potasse, feldspath, fluorspar, gypse, bois, terres arables, poisson; Guyane française: dépôts d'or, pétrole, kaolin, niobium, tantale, argile"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "52,5 % (2023 est.)",
+    "parsed": {
+     "value": 52.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 31,4 % (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 1,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 19,2% (2023 est.)"
+   },
+   "forest": {
+    "text": "32,7% (2023 est.)",
+    "parsed": {
+     "value": 32.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "15% (2023 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "14 236 km2 (2020)",
+   "parsed": {
+    "value": 14236,
+    "unit": "sq km",
+    "year": 2020
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
+    "text": "Lac Léman (partagé avec la Suisse) - 580 km2"
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Rhin (Rhin) (partagé avec la Suisse [s], l'Allemagne et les Pays-Bas [m]) - 1 233 km; Loire - 1 012 km\n\nnote: [s] après le nom du pays indique la source du fleuve; [m] après le nom du pays indique l'embouchure du fleuve"
+  },
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
+    "text": "Loire (115 282 km2), Seine (78 919 km2), Rhin-Maas (198735 km2), Mer Adriatique (76 997 km2), Mer Méditerranée (100 543 km2)"
+   }
+  },
+  "major_aquifers": {
+   "text": "Bassin de Paris"
+  },
+  "population_distribution": {
+   "text": "la majeure partie de la population est concentrée dans le nord et le sud-est; bien qu'il y ait de nombreuses agglomérations urbaines à travers le pays, Paris est de loin la plus grande ville, avec Lyon classé deuxième"
+  },
+  "natural_hazards": {
+   "text": "france métropolitaine: inondations; avalanches; tempêtes de vent au milieu de l'hiver; sécheresse; incendies de forêt au sud\n\nDépartements d'outre-mer: ouragans (cyclones); inondations\n\nVolcanisme: Montagne Pelée (1 394 m) sur l'île de Martinique dans les Caraïbes est le volcan le plus actif de l'arc des Petites Antilles, bien qu'il ait éclaté pour la dernière fois en 1932; une éruption catastrophique en 1902 a détruit la ville de Saint Pierre, tuant environ 30 000 personnes; La Soufrière (1 467 m) sur l'île de Guadeloupe a également eu des éruptions explosives ces dernières années"
+  },
+  "geography_note": {
+   "text": "la plus grande nation d'Europe occidentale; la plupart des grands fleuves français - la Meuse, la Seine, la Loire, la Charente, la Dordogne et la Garonne - coulent vers le nord ou vers l'ouest dans l'océan Atlantique, seul le Rhône coule vers le sud dans la mer Méditerranée"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "68 512 806 (2025 est.)",
+    "parsed": {
+     "value": 68512806,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "33,627,639",
+    "parsed": {
+     "value": 33627639
+    }
+   },
+   "female": {
+    "text": "34,885,167",
+    "parsed": {
+     "value": 34885167
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Français(hommes), Française(femmes)"
+   },
+   "adjective": {
+    "text": "Français"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Celtique et latin avec les minorités teutonique, slave, nord-africaine (Algérie, marocaine, tunisienne), indochine, basque",
+   "note": "note: Départements d'outre-mer: Noir, Blanc, Mulatto, Indien de l'Est, Chinois, Indigène"
+  },
+  "languages": {
+   "languages": {
+    "text": "Français (officiel) 100%, dialectes et langues régionaux en déclin (Provençal, breton, alsacien, corse, catalan, basque, flamand, occitan, picard)"
+   },
+   "major_language_sample_s": {
+    "text": "Le World Factbook, une source indispensable d'informations de base. (français)\n\nLe World Factbook, source indispensable d'information de base."
+   },
+   "note": "note: Départements d'outre-mer - Français, Créole patois, Mahorien (dialecte swahili)"
+  },
+  "religions": {
+   "text": "Catholique romain 47%, musulman 4%, protestant 2%, bouddhiste 2%, orthodoxe 1%, juif 1%, autre 1%, aucun 33%, non spécifié 9% (2021 est.)",
+   "note": "note: La France maintient une tradition de laïcité et n'a pas collecté officiellement de données sur l'appartenance religieuse depuis le recensement national de 1872, ce qui complique l'évaluation de la composition religieuse de la France; une loi de 1872 interdisant aux autorités de l'État de recueillir des données sur l'appartenance ethnique ou les convictions religieuses des individus a été réaffirmée par une loi de 1978 soulignant l'interdiction de la collecte ou de l'exploitation de données à caractère personnel révélant la race, l'appartenance ethnique ou les opinions politiques, philosophiques ou religieuses d'un individu; une loi de 1905 codifie la séparation entre l'Église et l'État"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "17,3% (hommes 6 060 087/femmes 5 792 805)",
+    "parsed": {
+     "value": 17.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "60,7 % (hommes 20 875 861 femmes 20 615 847)",
+    "parsed": {
+     "value": 60.7,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "22 % (2024 est.) (hommes 6 621 146/femmes 8 408 845)",
+    "parsed": {
+     "value": 22,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "65.2 (2025 est.)",
+    "parsed": {
+     "value": 65.2,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "28.4 (2025 est.)",
+    "parsed": {
+     "value": 28.4,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "36.8 (2025 est.)",
+    "parsed": {
+     "value": 36.8,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "2.7 (2025 est.)",
+    "parsed": {
+     "value": 2.7,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "42,7 ans (2025 est.)",
+    "parsed": {
+     "value": 42.7,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "41 ans",
+    "parsed": {
+     "value": 41,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "44,2 ans",
+    "parsed": {
+     "value": 44.2,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,2 % (2025 est.)",
+   "parsed": {
+    "value": 0.2,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "10,88 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 10.88,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "9.91 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 9.91,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "1,06 migrant(s)/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 1.06,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la majeure partie de la population est concentrée dans le nord et le sud-est; bien qu'il y ait de nombreuses agglomérations urbaines à travers le pays, Paris est de loin la plus grande ville, avec Lyon classé deuxième"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "81,8 % de la population totale (2023)",
+    "parsed": {
+     "value": 81.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "0,67% taux de variation annuel (2020-25 est.)",
+    "parsed": {
+     "value": 0.67,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "11.208 millions PARIS (capital), 1.761 millions Lyon, 1.628 millions Marseille-Aix-en-Provence, 1.079 millions Lille, 1.060 millions Toulouse, 1.000 millions Bordeaux (2023)",
+   "parsed": {
+    "value": 11208000,
+    "unit": "PARIS",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.01 hommes/femmes",
+    "parsed": {
+     "value": 1.01,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.79 hommes/femmes",
+    "parsed": {
+     "value": 0.79,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.96 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 0.96,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "28,9 ans (2020 est.)",
+   "parsed": {
+    "value": 28.9,
+    "unit": "years",
+    "year": 2020
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "7 décès pour 100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 7,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "3.1 décès pour 1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 3.1,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "3,4 décès pour 1 000 naissances vivantes",
+    "parsed": {
+     "value": 3.4,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "2,8 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 2.8,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "82,6 ans (2024 est.)",
+    "parsed": {
+     "value": 82.6,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "79,8 ans",
+    "parsed": {
+     "value": 79.8,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "85,5 ans",
+    "parsed": {
+     "value": 85.5,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1,9 enfant né/femme (2025 est.)",
+   "parsed": {
+    "value": 1.9,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.93 (2025 est.)",
+   "parsed": {
+    "value": 0.93,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 100% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "12,3% du PIB (2021)",
+    "parsed": {
+     "value": 12.3,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "15,3% du budget national (2022 est.)",
+    "parsed": {
+     "value": 15.3,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "3,28 médecins pour 1 000 habitants (2022)",
+   "parsed": {
+    "value": 3.28,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "hospital_bed_density": {
+   "text": "6 lits/1 000 habitants (2020 est.)",
+   "parsed": {
+    "value": 6,
+    "unit": "beds/1",
+    "year": 2020
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbain: 100% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "21.6% (2016)",
+   "parsed": {
+    "value": 21.6,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "11.44 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 11.44,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "2,52 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 2.52,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "6.44 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 6.44,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "2.3 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0,18 litre d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.18,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "28,9% (2025 est.)",
+    "parsed": {
+     "value": 28.9,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "30,7 % (2025 est.)",
+    "parsed": {
+     "value": 30.7,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "27,3% (2025 est.)",
+    "parsed": {
+     "value": 27.3,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "54,9% (2020 est.)",
+   "parsed": {
+    "value": 54.9,
+    "unit": "%",
+    "year": 2020
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "5,3% du PIB (2022 est.)",
+    "parsed": {
+     "value": 5.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "9,1 % du budget national (2022 est.)",
+    "parsed": {
+     "value": 9.1,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "16 ans (2022 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "16 ans (2022 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "17 ans (2022 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "pollution de l'air et pluies acides dues aux émissions de l'industrie et des véhicules; pollution de l'eau des déchets urbains, ruissellement agricole"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Pollution atmosphérique, pollution atmosphérique - métaux lourds, Protocole sur la pollution atmosphérique - effets multiples, pollution atmosphérique - oxydes d'azote, polluants organiques persistants de la pollution atmosphérique, pollution atmosphérique - sulfure 85, pollution atmosphérique - sulfure 94, pollution atmosphérique - composés organiques volatils, protection de l'environnement et de l'Antarctique - ressources biologiques marines, phoques de l'Antarctique, Traité sur l'Antarctique, biodiversité, changement climatique, changement climatique - Protocole de Kyoto, Accord de Paris sur le changement climatique, interdiction complète des essais nucléaires, désertification, espèces menacées, déchets dangereux, droit de la mer, Convention de Londres sur le dumping marin, Protocole de Londres sur le dumping marin, conservation de la vie marine, protection de la couche d'ozone, pollution des navires, bois tropicaux 2006, zones humides, baleinage"
+   },
+   "signed_but_not_ratified": {
+    "text": "aucun des accords sélectionnés"
+   }
+  },
+  "climate": {
+   "text": "france métropolitaine : hivers généralement frais et étés doux, mais hivers doux et étés chauds le long de la Méditerranée ; parfois fort, froid, sec, vent du nord au nord-ouest appelé mistral",
+   "note": "Guyane française: tropicale; chaud, humide; peu de variations saisonnières de température\n\nGuadeloupe et Martinique: sous-tropical tempéré par des alizés; humidité moyennement élevée; saison des pluies (juin à octobre); vulnérable aux cyclones dévastateurs (ouragans) tous les huit ans en moyenne\n\nMayotte : tropicale; marine; saison chaude, humide et pluvieuse pendant la mousson du nord-est (de novembre à mai); saison sèche plus froide (de mai à novembre)\n\nRéunion: tropical, mais la température est modérée avec l'altitude; frais et sec (mai à novembre), chaud et pluvieux (novembre à avril)"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "52,5 % (2023 est.)",
+    "parsed": {
+     "value": 52.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 31,4 % (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 1,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 19,2% (2023 est.)"
+   },
+   "forest": {
+    "text": "32,7% (2023 est.)",
+    "parsed": {
+     "value": 32.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "15% (2023 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "81,8 % de la population totale (2023)",
+    "parsed": {
+     "value": 81.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "0,67% taux de variation annuel (2020-25 est.)",
+    "parsed": {
+     "value": 0.67,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "303,779 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 303779000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "25.355 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 25355000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "209,4 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 209400000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "69,025 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 69025000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "9 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 9,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "232 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 232,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "1 496,1 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 1496.1,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "550.9 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 550.9,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "37,7 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 37.7,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "36.749 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 36749000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "31,6% (2022 est.)",
+    "parsed": {
+     "value": 31.6,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "5,271 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 5271000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "16.641 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 16640999999.999998,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "2,515 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 2515000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "211 milliards de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 211000000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "9 (2024)",
+    "parsed": {
+     "value": 9,
+     "year": 2024
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Armorique; Beaujolais; Causses du Quersey; Chablais; Haute-Provence; Luberon; Massif des Bauges; Monts d'Ardèche; Normandie-Maine (2024)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "République française"
+   },
+   "conventional_short_form": {
+    "text": "France"
+   },
+   "local_long_form": {
+    "text": "République française"
+   },
+   "local_short_form": {
+    "text": "France"
+   },
+   "etymology": {
+    "text": "dérive du nom latin Francia, qui signifie \"Pays des Francs\" ; les Francs étaient un groupe de tribus germaniques situées le long du Rhin moyen et inférieur au 3ème siècle apr. J.-C. ; l'origine du nom tribal est peu claire mais peut venir du vieux mot allemand Franka, qui signifie \"brave\", ou d'un nom personnel tel que Francio ou Francus"
+   }
+  },
+  "government_type": {
+   "text": "république semi-présidentielle"
+  },
+  "capital": {
+   "name": {
+    "text": "Paris"
+   },
+   "geographic_coordinates": {
+    "text": "48 52 N, 2 20 E"
+   },
+   "time_difference": {
+    "text": "UTC+1 (6 heures d'avance sur Washington, DC, pendant l'heure normale)"
+   },
+   "daylight_saving_time": {
+    "text": "+1h, commence dimanche dernier en mars; se termine dimanche dernier en octobre"
+   },
+   "time_zone_note": {
+    "text": "ne s'applique qu'à la France métropolitaine; pour ses régions d'outre-mer, la différence de temps est UTC-4 pour la Guadeloupe et la Martinique, UTC-3 pour la Guyane française, UTC+3 pour Mayotte et UTC+4 pour la Réunion"
+   },
+   "etymology": {
+    "text": "nom dérive de la Parisii, une tribu celtique qui a habité la région du 3ème siècle avant J.-C.; la colonie celtique est devenue la ville romaine de Lutetia Parisiorum (Lutetia des Parisii); au cours des siècles suivants il est devenu Parisium puis Paris"
+   }
+  },
+  "administrative_divisions": {
+   "text": "18 régions (régions, singulier - région); Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté, Bretagne, Centre-Val de Loire (Val de Loire), Corse (Corsica), Grand Est (Grand Est), Guadeloupe, Guyane (Guyane française), Hauts-de-France (Upper France), Ile-de-France, Martinique, Mayotte, Normandie (Normandie), Nouvelle-Aquitaine (Nouvelle Aquitaine), Occitanie (Occitanie), Pays de la Loire (Pays de Loire), Provence-Alpes-Côte d'Azur, Réunion",
+   "note": "note: La France est divisée en 13 régions métropolitaines (y compris la «collectivité» de Corse ou Corse) et 5 régions d'outre-mer (Guyane française, Guadeloupe, Martinique, Mayotte et Réunion) et est subdivisée en 96 départements métropolitains et 5 départements d'outre-mer (qui sont les mêmes que les régions d'outre-mer)",
+   "parsed": {
+    "value": 18,
+    "unit": "regions"
+   }
+  },
+  "dependent_areas": {
+   "text": "Île de Clipperton, Polynésie française, Terres française du Sud et de l'Antarctique, Nouvelle-Calédonie, Saint Barthelemy, Saint Martin, Saint Pierre et Miquelon, Wallis et Futuna (8)",
+   "note": "note: le gouvernement américain ne reconnaît pas les revendications de l'Antarctique; la Nouvelle-Calédonie est considérée depuis 1998 comme une collectivité «sui generis» de la France, un statut unique se situant entre celui d'un pays indépendant et celui d'un département français d'outre-mer"
+  },
+  "legal_system": {
+   "text": "droit civil; révision des actes administratifs mais non législatifs"
+  },
+  "constitution": {
+   "history": {
+    "text": "de nombreux précédents; dernière en date du 4 octobre 1958"
+   },
+   "amendment_process": {
+    "text": "proposé par le président de la république (sur recommandation du premier ministre et du Parlement) ou par le Parlement; les propositions soumises par les membres du Parlement exigent l'adoption par les deux chambres, suivie d'une approbation par référendum; l'adoption de propositions soumises par le gouvernement peut contourner un référendum si le président le soumet au Parlement et est adoptée par au moins trois cinquièmes voix par l'Assemblée nationale"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "n'a pas présenté de déclaration de compétence de la CIJ; accepte la juridiction de la CICT"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent doit être citoyen français"
+   },
+   "dual_citizenship_recognized": {
+    "text": "oui"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président Emmanuel MACRON (depuis le 14 mai 2017)"
+   },
+   "head_of_government": {
+    "text": "Sébastien LECORNU (depuis le 10 septembre 2025)"
+   },
+   "cabinet": {
+    "text": "Conseil des ministres désigné par le président sur proposition du premier ministre"
+   },
+   "election_appointment_process": {
+    "text": "président élu directement par vote populaire à la majorité absolue en 2 tours, si nécessaire, pour un mandat de 5 ans (éligible pour un second mandat); premier ministre nommé par le président"
+   },
+   "most_recent_election_date": {
+    "text": "10 avril 2022, avec un ruissellement tenu le 24 avril 2022"
+   },
+   "election_results": {
+    "text": "2022: Emmanuel MACRON réélu au second tour; pour cent des voix au premier tour - Emmanuel MACRON (LREM) 27,8%, Marine LE PEN (RN) 23,2%, Jean-Luc MELENCHON (LFI) 22%, Eric ZEMMOUR (Reconquête) 7,1%, Valerie PECRESSE (LR) 4,8%, Yannick JADOT (EELV) 4,6%, autres 10,6%; pour cent des voix au deuxième tour - MACRON 58,5%, LE PEN 41,5%\n\n2017 : Emmanuel MACRON élu président au second tour ; pour cent des voix au premier tour - Emmanuel MACRON (EM) 24%, Marine LE PEN (FN) 21,3%, François FILLON (LR) 20%, Jean-Luc MELENCHON (FI) 19,6%, Benoît HAMON (PS) 6,4%, autres 8,7% ; pour cent des voix au deuxième tour - MACRON 66,1%, LE PEN 33,9%",
+    "parsed": {
+     "value": 2022
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Avril 2027"
+   }
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Parlement (Parlement)"
+   },
+   "legislative_structure": {
+    "text": "bicaméral"
+   }
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "Assemblée nationale"
+   },
+   "number_of_seats": {
+    "text": "577 (tous élus au suffrage direct)",
+    "parsed": {
+     "value": 577
+    }
+   },
+   "electoral_system": {
+    "text": "pluralité/majorité"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "9/24/2023",
+    "parsed": {
+     "value": 9,
+     "unit": "/24/2023"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Nouveau Front Populaire (NFP)/UG (178); Ensemble (majorité présidentielle) (150); Rallye National (RN) (125); Les Républicains (LR) (39); Autres (85)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "36.2%",
+    "parsed": {
+     "value": 36.2,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Juin 2029"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Sénat (Sénat)"
+   },
+   "number_of_seats": {
+    "text": "348 (tous élus indirectement)",
+    "parsed": {
+     "value": 348
+    }
+   },
+   "scope_of_elections": {
+    "text": "renouvellement partiel"
+   },
+   "term_in_office": {
+    "text": "6 ans",
+    "parsed": {
+     "value": 6,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "6/30/2024 à 7/7/2024",
+    "parsed": {
+     "value": 6,
+     "unit": "/30/2024 to 7/7/2024"
+    }
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "37.1%",
+    "parsed": {
+     "value": 37.1,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Septembre 2026"
+   },
+   "note": "note 1: sur les 348 sièges du Sénat, 328 sont pour la France métropolitaine, les départements d'outre-mer et les régions de Guadeloupe, Martinique, Guyane française, Réunion et Mayotte; les autres sièges comprennent 2 pour la Nouvelle-Calédonie, 2 pour la Polynésie française, 1 pour Saint-Pierre et Miquelon, 1 pour Saint-Barthélemy, 1 pour Saint-Martin, 1 pour Wallis et Futuna, et 12 pour les Français à l'étranger\n\nNote 2: Les membres du Sénat sont élus indirectement par les collèges électoraux ministériels, en utilisant le vote à la majorité absolue en deux tours si nécessaire pour les ministères comptant 1 à 3 membres et le vote à la représentation proportionnelle dans les ministères comptant 4 membres ou plus"
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour de cassation (composée du président de la cour, de six présidents de division, de 120 juges de première instance et de 70 juges adjoints organisés en 6 divisions - 3 civils, 1 commercial, 1 travail et 1 criminel); Conseil constitutionnel (composé de 9 membres)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Juges de la Cour de cassation nommés par le Président de la République sur proposition du Conseil supérieur de la magistrature, présidés par la Cour de cassation et 15 membres nommés; juges nommés à vie; le Conseil constitutionnel compte trois membres nommés par le Président de la République et trois par l'Assemblée nationale et les présidents du Sénat; les membres exercent des fonctions de 9 ans, non renouvelables, avec un tiers des membres renouvelés tous les 3 ans"
+   },
+   "subordinate_courts": {
+    "text": "cours d'appel; tribunaux régionaux ou tribunaux judiciaires; tribunaux de première instance ou tribunaux de proximité; tribunaux administratifs"
+   }
+  },
+  "political_parties": {
+   "text": "Mouvement citoyen et républicain ou MRC\nDebout la France ou DLF\nMouvement démocratique ou MoDem\nEnsemble ou ENS ( coalition électorale incluant RE, MoDem, Horizons, PRV, UDI)\nLes écologistes - les Verts ou EELV\nParti communiste français ou PCF\nHorizons\nLa France Insoumise ou FI\nLibertés, indépendants, outre-mer et territoires ou LIOT\nMouvement des progressistes ou des MDP\nRallye national ou RN (anciennement Front national ou FN)\nNouveaux démocrates ou LND (anciennement Écologie Démocratie Solidarité ou EDS)\nNouveau Front populaire ou NFP ( coalition électorale incluant FI, EELV, PS, PCF)\nParti radical de gauche ou PRV\nReconquete ou REC\nRenaissance ou RE\nRésistons !\nParti socialiste ou PS\nLes Républicains ou LR\nUnion des démocrates et des indépendants ou UDI\nUnion d'extrême droite ou UXD (coalition électorale de LR, RN)"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Laurent BILI (depuis le 19 avril 2023)"
+   },
+   "chancery": {
+    "text": "4101, chemin Réservoir NW, Washington, DC 20007",
+    "parsed": {
+     "value": 4101,
+     "unit": "Reservoir Road NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 944-6000"
+   },
+   "fax": {
+    "text": "[1] (202) 944-6166"
+   },
+   "email_address_and_website": {
+    "text": "information@ambafrance-us.org\n\nhttps://franceinthe.org/"
+   },
+   "consulate_s_general": {
+    "text": "Atlanta, Boston, Chicago, Houston, Los Angeles, Miami, New Orleans, New York, San Francisco"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Charles KUSHNER (depuis le 11 juillet 2025); note - également accrédité à Monaco"
+   },
+   "embassy": {
+    "text": "2 avenue Gabriel, 75008 Paris",
+    "parsed": {
+     "value": 2,
+     "unit": "avenue Gabriel"
+    }
+   },
+   "mailing_address": {
+    "text": "9200 Paris Place, Washington DC 20521-9200",
+    "parsed": {
+     "value": 9200,
+     "unit": "Paris Place"
+    }
+   },
+   "telephone": {
+    "text": "[33] (1) 43-12-22-22, [33] (1) 42-66-97-83"
+   },
+   "fax": {
+    "text": "[33] (1) 42-66-97-83"
+   },
+   "email_address_and_website": {
+    "text": "Citizeninfo@state.gov\n\nhttps://fr.usembassy.gov/"
+   },
+   "consulate_s_general": {
+    "text": "Marseille, Strasbourg"
+   },
+   "consulate_s": {
+    "text": "Bordeaux, Lyon, Rennes"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ADB (membre non régional), AfDB (membre non régional), Conseil de l ' Arctique (observateur), Groupe de l ' Australie, BDEAC, BIS, CEBC (observateur), CE, CERN, EAPC, BERD, BCE, BEI, ITI (pays d ' application), UEM, ESA, UE, FAO, GAFI, FZ, G-5, G-7, G-8, G-10, G-20, IADB, AIEA, IBRD, OACI, CCI (comités nationaux), CICt, ICRM, IDA, AIE, FIDA, CFI, IFRC, IGAD (partenaires), IHO, OIT, FMI, OMI, IMSO, InOC, Interpol, OIM, UIP, ISO, ITSO, UIT, CSI (ONG), MIGA, MINURSO, MINUSTAH, MONUSCO, OTAN, NEA, NSG, OEA (observateur), OCDE, OPC, OSCE, Alliance du Pacifique (observateur), UIT, CSI (ONG), OMPI, OMM, OMM, OMM, OMM, OMM, OMM"
+  },
+  "independence": {
+   "text": "pas de date officielle d'indépendance: 486 (tribus franques unifiées sous la royauté mérovingienne); 10 août 843 (francie occidentale établie à partir de la division de l'Empire carolingien); 14 juillet 1789 (monarchie française renversée); 22 septembre 1792 (Première République française établie); 4 octobre 1958 (Cinquième République française établie)"
+  },
+  "national_holiday": {
+   "text": "Fête de la Fédération, 14 juillet (1790)",
+   "note": "note: souvent appelé à tort le jour de la Bastille, la célébration commémore l'assaut de la prison de Bastille le 14 juillet 1789 et l'établissement d'une monarchie constitutionnelle; les autres noms pour la fête sont la Fête nationale et le Quatorze Juillet (14 juillet)"
+  },
+  "flag": {
+   "text": "description: trois bandes verticales égales de bleu (côté gauche), blanc et rouge\n\nhistoire: connue sous le nom de tricolore (tricolore), le drapeau date de 1790 et la Révolution française, quand la couleur traditionnelle du blanc a été combinée avec le bleu et le rouge de la milice de Paris; pendant les quatre premières années de l'utilisation du drapeau (1790-94), l'ordre des couleurs a été inversé (rouge-blanc-bleu)",
+   "note": "note 1: sert de drapeau officiel à toutes les dépendances françaises\n\nnote 2: le design et les couleurs sont similaires à un certain nombre d'autres drapeaux, y compris ceux de la Belgique, du Tchad, de la Côte d'Ivoire, de l'Irlande, de l'Italie, du Luxembourg et des Pays-Bas"
+  },
+  "national_symbol_s": {
+   "text": "Coq gallois, fleur-de-lis, Marianne (personnalisation féminine du pays)"
+  },
+  "national_color_s": {
+   "text": "bleu, blanc, rouge"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"La Marseillaise\" (La chanson de Marseille)"
+   },
+   "lyrics_music": {
+    "text": "Claude-Joseph ROUGET de Lisle"
+   },
+   "history": {
+    "text": "adopté en 1795, restauré en 1870 ; acquis son nom lorsque la Garde nationale de Marseille chanta la chanson en marchant à Paris en 1792 pendant la Révolution française ; l'un des hymnes les plus reconnus au monde"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "54 (46 culturels, 7 naturels, 1 mixte); note - comprend un site en Nouvelle-Calédonie et un site en Polynésie française",
+    "parsed": {
+     "value": 54
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Cathédrale de Chartres (c); Palais et Parc de Versailles (c); Mont-Saint-Michel et sa baie (c); Sites préhistoriques et grottes décorées de la vallée de la Vézère (c); Pyrénées - Mont Perdu (m); Abbaye cistercienne de Fontenay (c); Paris, Banques de Seine (c); Vallée de la Loire entre Sully-sur-Loire et Chalonnes (c); Pont du Gard (Aqueduc romain) (c); Cathédrale d'Amiens (c); Palais et Parc de Fontainebleau (c); Ville historique fortifiée de Carcassonne (c); Maison Carrée de Nîmes (c); Golfe de Porto: Calanche de Piana, Golfe de Girolata, Réserve Scandola (Corsica) (n); Megaliths de Carnac et des rives de Morbihan (c)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "haut revenu, économie avancée de l'UE et membre de la zone euro; tourisme fort, fabrication d'avions, produits pharmaceutiques et secteurs industriels; dette publique élevée; efforts de réforme des retraites en cours; transition vers une économie verte via la stratégie \"France 2030\""
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "3,732 billions de dollars (2024 est.)",
+    "parsed": {
+     "value": 3732000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "3,689 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 3689000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "3,655 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 3655000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "1,2% (2024 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "0,9% (2023 est.)",
+    "parsed": {
+     "value": 0.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "2,6% (2022 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "54 500 $ (2024 est.)",
+    "parsed": {
+     "value": 54500,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "54 000 $ (2023 est.)",
+    "parsed": {
+     "value": 54000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "53 700 $ (2022 est.)",
+    "parsed": {
+     "value": 53700,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "3.162 billions de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 3162000000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "2% (2024 est.)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "4,9 % (2023 est.)",
+    "parsed": {
+     "value": 4.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "5,2% (2022 est.)",
+    "parsed": {
+     "value": 5.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "1,4% (2024 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "17,5% (2024 est.)",
+    "parsed": {
+     "value": 17.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "70,4 % (2024 est.)",
+    "parsed": {
+     "value": 70.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "53,4 % (2023 est.)",
+    "parsed": {
+     "value": 53.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "government_consumption": {
+    "text": "23,1% (2023 est.)",
+    "parsed": {
+     "value": 23.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "23,1% (2023 est.)",
+    "parsed": {
+     "value": 23.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_inventories": {
+    "text": "0,1% (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "34,3% (2023 est.)",
+    "parsed": {
+     "value": 34.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-36,3% (2023 est.)",
+    "parsed": {
+     "value": -36.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "blé, betteraves sucrières, lait, maïs, orge, pommes de terre, raisins, colza, porc, graines de tournesol (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "machines, produits chimiques, automobiles, métallurgie, avions, électronique, textiles, transformation alimentaire, tourisme"
+  },
+  "industrial_production_growth_rate": {
+   "text": "0,7% (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": 0.7,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "31.725 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 31725000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "7,4% (2024 est.)",
+    "parsed": {
+     "value": 7.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "7,4% (2023 est.)",
+    "parsed": {
+     "value": 7.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "7,4% (2022 est.)",
+    "parsed": {
+     "value": 7.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "16,6% (2024 est.)",
+    "parsed": {
+     "value": 16.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "17,1% (2024 est.)",
+    "parsed": {
+     "value": 17.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "16 % (2024 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "15,6% (2021 est.)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 15.6,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
+    "text": "31.2 (2022 est.)",
+    "parsed": {
+     "value": 31.2,
+     "year": 2022
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "12,6% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 12.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "3,5 % des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 3.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "3% (2022 est.)",
+    "parsed": {
+     "value": 3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "highest_10": {
+    "text": "24,6% (2022 est.)",
+    "parsed": {
+     "value": 24.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "1,2% du PIB (2024 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "1,2% du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "1,2% du PIB (2022 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "1,29 billion de dollars (2023 est.)",
+    "parsed": {
+     "value": 1290000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "1 447 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 1447000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Recettes de l'administration centrale (à l'exclusion des subventions) et dépenses converties en dollars américains au taux de change officiel moyen pour l'année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2023": {
+    "text": "98,5 % du PIB (2023 est.)",
+    "parsed": {
+     "value": 98.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: Dette publique centrale en % du PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "23,1% (du PIB) (2023 est.)",
+   "note": "note: Recettes fiscales de l'administration centrale en % du PIB",
+   "parsed": {
+    "value": 23.1,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "12,382 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 12382000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "current_account_balance_2023": {
+    "text": "-30.334 milliards de dollars (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "-33,069 milliards de dollars (2022 est.)"
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "1 071 billions de dollars (2024 est.)",
+    "parsed": {
+     "value": 1071000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "1,05 billion de dollars (2023 est.)",
+    "parsed": {
+     "value": 1050000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "1 021 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 1020999999999.9999,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "Allemagne 11%, Italie 9%, États-Unis 8%, Belgique 8%, Espagne 7% (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "aéronefs, voitures, médicaments emballés, turbines à gaz, pièces de véhicules/accessoires (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "1 074 billions de dollars (2024 est.)",
+    "parsed": {
+     "value": 1074000000000.0001,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "1 094 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 1094000000000.0001,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "1 092 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 1092000000000.0001,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Allemagne 15%, Belgique 11%, Pays-Bas 9%, Espagne 8%, Italie 8% (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "automobiles, gaz naturel, pétrole brut, pétrole raffiné, vêtements (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "282,857 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 282857000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "240 792 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 240792000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "242,416 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 242416000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "(EUR) par dollar des États-Unis -"
+   },
+   "exchange_rates_2024": {
+    "text": "0.924 (2024 est.)",
+    "parsed": {
+     "value": 0.924,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "0.925 (2023 est.)",
+    "parsed": {
+     "value": 0.925,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "0.95 (2022 est.)",
+    "parsed": {
+     "value": 0.95,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "0.845 (2021 est.)",
+    "parsed": {
+     "value": 0.845,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "0.876 (2020 est.)",
+    "parsed": {
+     "value": 0.876,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "151,463 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 151463000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "415,542 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 415542000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "76.207 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 76207000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "25.107 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 25107000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "35,282 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 35282000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "7,9 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 7.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "nuclear": {
+    "text": "63,9% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 63.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "4,5 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 4.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "10,4% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 10.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "10,8% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 10.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "tide_and_wave": {
+    "text": "0,1 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "2,3 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
+    "text": "57 (2025)",
+    "parsed": {
+     "value": 57,
+     "year": 2025
+    }
+   },
+   "net_capacity_of_operational_nuclear_reactors": {
+    "text": "61.37GW (2025 est.)",
+    "parsed": {
+     "value": 61.37,
+     "unit": "GW",
+     "year": 2025
+    }
+   },
+   "percent_of_total_electricity_production": {
+    "text": "64,8 % (2023 est.)",
+    "parsed": {
+     "value": 64.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "number_of_nuclear_reactors_permanently_shut_down": {
+    "text": "14 (2025)",
+    "parsed": {
+     "value": 14,
+     "year": 2025
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "2.157 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 2157000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "12.57 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 12570000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "64 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 64000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "10.347 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 10347000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "160 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 160000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "80 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 80000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "1,536 million de bbl/jour (2024 est.)",
+    "parsed": {
+     "value": 1536000,
+     "unit": "bbl/day",
+     "year": 2024
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "61,719 millions de barils (2021 est.)",
+    "parsed": {
+     "value": 61719000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "17.928 millions de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 17928000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "33.238 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 33238000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "13,584 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 13584000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "46.909 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 46909000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "7.787 milliards de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 7787000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "123.526 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 123526000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "37,3 millions (2023 est.)",
+    "parsed": {
+     "value": 37300000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "56 (2023 est.)",
+    "parsed": {
+     "value": 56,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "77,5 millions (2023 est.)",
+    "parsed": {
+     "value": 77500000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "117 (2023 est.)",
+    "parsed": {
+     "value": 117,
+     "year": 2023
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "une combinaison de stations de télévision publiques et privées; des stations de télévision publiques exploitent 4 réseaux et ont un intérêt partiel dans plusieurs chaînes thématiques par câble/satellite et les chaînes internationales; un grand nombre de stations de télévision régionales et locales privées; des services par satellite et par câble à canaux multiples; un radiodiffuseur public Radio France exploite 7 réseaux nationaux, une série de réseaux régionaux et des services pour les territoires d'outre-mer et les publics étrangers; Radio France Internationale, relevant du Ministère des affaires étrangères, est un radiodiffuseur international de premier plan; un grand nombre de stations FM commerciales"
+  },
+  "internet_country_code": {
+   "text": "france métropolitaine - .fr; Guyane française - .gf; Guadeloupe - .gp; Martinique - .mq; Mayotte - .yt; Réunion - .re"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "87% (2023 est.)",
+    "parsed": {
+     "value": 87,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "32,3 millions (2023 est.)",
+    "parsed": {
+     "value": 32299999.999999996,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "49 (2023 est.)",
+    "parsed": {
+     "value": 49,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "F"
+  },
+  "airports": {
+   "text": "1,218 (2025)",
+   "note": "note: Comprend 29 aéroports des départements français d'outre-mer (Guyane française, Guadeloupe, Martinique, Mayotte, Réunion)",
+   "parsed": {
+    "value": 1218,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "405 (2025)",
+   "note": "note: Comprend 11 héliports dans les départements français d'outre-mer (Guyane française, Guadeloupe, Martinique, Mayotte, Réunion)",
+   "parsed": {
+    "value": 405,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "27 860 km (2020) 16 660 km électrifié",
+    "parsed": {
+     "value": 27860,
+     "unit": "km",
+     "year": 2020
+    }
+   },
+   "narrow_gauge": {
+    "text": "-5 km",
+    "parsed": {
+     "value": -5,
+     "unit": "km"
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "553 (2023)",
+    "parsed": {
+     "value": 553,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "conteneur 32, fret général 48, pétrolier 25, autre 448"
+   },
+   "note": "note: inclut Monaco"
+  },
+  "ports": {
+   "total_ports": {
+    "text": "66 (2024)",
+    "parsed": {
+     "value": 66,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "6",
+    "parsed": {
+     "value": 6
+    }
+   },
+   "medium": {
+    "text": "12",
+    "parsed": {
+     "value": 12
+    }
+   },
+   "small": {
+    "text": "22",
+    "parsed": {
+     "value": 22
+    }
+   },
+   "very_small": {
+    "text": "26",
+    "parsed": {
+     "value": 26
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "31",
+    "parsed": {
+     "value": 31
+    }
+   },
+   "key_ports": {
+    "text": "Bayonne, Bordeaux, Boulogne-sur-Mer, Dunkerque Port Est, Dunkerque Port Ouest, La Pallice, La Rochelle, Les Sables d'Olonne, Lorient, Montoir, Nantes, Le Havre, Rouen, Rade de Brest, Rade de Cherbourg, Rochefort, St. Nazaire, Toulon"
+   }
+  },
+  "transportation_note": {
+   "text": "commencé en 1988 et achevé en 1994, le tunnel sous la Manche (nommé le Chunnel) est un tunnel ferroviaire de 50,5 km (31,4 km) sous la Manche au détroit de Dover; il s'étend de Folkestone, Kent, en Angleterre à Coquilles, Pas-de-Calais, dans le nord de la France et est le seul lien fixe entre l'île de Grande-Bretagne et l'Europe continentale"
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Forces armées françaises (Forces armées françaises): Armée (l'Armée de Terre; comprend la Légion étrangère), Marine (Marine Nationale), Force aérienne et spatiale (l'Armée de l'air et de l'espace); comprend la Défense aérienne), Garde nationale (Garde Nationale), Gendarmerie nationale (Gendarmerie Nationale) (2025)",
+   "note": "note 1: Sous la direction du Ministère de l ' intérieur, de la police nationale civile et de la gendarmerie nationale, la sécurité intérieure est assurée; la gendarmerie nationale est une force de police paramilitaire qui est une branche des forces armées et, par conséquent, fait partie du Ministère de la défense mais relève du Ministère de l ' intérieur; elle a également des fonctions supplémentaires pour le Ministère de la justice.\n\nNote 2: La Garde nationale est composée de réservistes opérationnels appartenant au Ministère des forces armées et au Ministère de l ' intérieur\n\nNote 3: La Légion étrangère française, établie en 1831, est une force militaire ouverte aux recrues étrangères prêtes à servir dans l'armée française en France et à l'étranger; la Légion étrangère fait partie intégrante de l'armée française; ses unités de combat sont un mélange de régiments d'infanterie blindés et aériens, légers, mécanisés et motorisés"
+  },
+  "military_expenditures": {
+   "military_expenditures_2025": {
+    "text": "2,1 % du PIB (2025 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "military_expenditures_2024": {
+    "text": "2% du PIB (2024 est.)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1,9% du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1,9 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1,9 % du PIB (2021 est.)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 200 000 membres actifs des forces armées; environ 150 000 membres de la gendarmerie nationale; environ 80 000 membres de la Garde nationale (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "l'inventaire de l'armée française se compose principalement de systèmes d'armes produits au niveau national, dont certains sont produits conjointement avec d'autres pays européens; il existe un plus petit mélange d'armements provenant d'autres pays occidentaux, en particulier les États-Unis; La France possède une grande industrie de défense sophistiquée capable de fabriquer l'ensemble des systèmes d'armements militaires aériens, terrestres et navals (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "généralement de 17 à 30 ans pour les hommes et les femmes avec certaines variations selon le service, le poste et l'engagement par rapport aux officiers; de 17 à 40 ans pour la gendarmerie nationale; le contrat de service de base est de 12 mois; aucune conscription (abolie 2001) (2025)",
+   "note": "note 1: Un programme de service militaire volontaire de 10 mois pour les Français de 18 à 19 ans devrait commencer à accepter des recrues en septembre 2026; par la suite, les volontaires pourront s'intégrer à la vie civile, devenir réservistes ou rester dans les forces armées.\n\nNote 2: En 2024, les femmes représentaient environ 17 % des forces armées en uniforme\n\nNote 3: Les hommes âgés de 17,5 à 39,5 ans, quelle que soit leur nationalité, peuvent adhérer à la Légion étrangère française; les volontaires sélectionnés pour le service signent des contrats de cinq ans"
+  },
+  "military_deployments": {
+   "text": "La France compte généralement jusqu'à 30 000 forces aériennes, terrestres et navales déployées en mission permanente ou temporaire à l'étranger; jusqu'à 10 000 personnes sont déployées en permanence, dont Djibouti (1 500); Guyana français (2 600); Polynésie française (1 000); Antilles françaises (1 000); Ile de la Réunion (2 100); Émirats arabes unis (800)\n\nd'autres déploiements non permanents comprennent des missions militaires sous l'OTAN, l'UE et l'ONU, ainsi que certaines opérations unilatérales, dans des endroits tels que l'Europe, l'Afrique, le Moyen-Orient et les eaux adjacentes (2025)"
+  },
+  "military_note": {
+   "text": "l'armée française a une empreinte mondiale et un large éventail de missions et de responsabilités, pour inclure la protection du territoire, de la population et des intérêts français, et le respect des engagements de la France envers l'OTAN, la sécurité européenne et les opérations internationales de maintien de la paix sous l'ONU; elle est la plus grande armée de l'UE et joue un rôle de premier plan dans le cadre de la sécurité de l'UE, ainsi qu'au sein de l'OTAN; ces dernières années, elle a participé activement à des opérations de maintien de la paix de coalition et à d'autres opérations de sécurité dans des régions telles que l'Afrique, le Moyen-Orient et les Balkans, souvent à titre de chef de file; l'armée effectue régulièrement des exercices à grande échelle et participe à divers exercices bilatéraux et multinationaux; elle a également une mission de sécurité intérieure, notamment en fournissant une sécurité accrue sur des sites sensibles et des événements importants et en apportant son soutien pendant des crises ou des catastrophes nationales, telles que la lutte contre les incendies de forêt; ces dernières années, les responsabilités de défense se sont élargies pour inclure les domaines cyber et spatial.\n\nen 2010, la France et le Royaume-Uni ont signé une déclaration sur la coopération en matière de défense et de sécurité, qui comprenait une plus grande interopérabilité militaire et une force expéditionnaire interarmées (FJE), une force militaire anglo-française déployable et combinée pouvant être utilisée dans un large éventail de scénarios de crise, y compris des opérations de haute intensité, de maintien de la paix, de secours en cas de catastrophe et d'aide humanitaire; la FJE n'a pas de forces permanentes, mais serait disponible à bref délai pour les opérations bilatérales franco-UK, l'OTAN, l'UE, l'ONU ou d'autres opérations (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Centre national d'études spatiales (CNES), créé en 1961 (2025)"
+  },
+  "space_launch_site_s": {
+   "text": "Centre spatial guyanais (Kourou, Guyane française; aussi port spatial de l'ESA); note – avant l'achèvement du Centre spatial guyanais en 1969, la France a lancé des fusées d'Algérie (2025)"
+  },
+  "space_program_overview": {
+   "text": "a l'un des plus grands programmes spatiaux d'Europe et est l'un des principaux contributeurs à l'ESA; a des capacités indépendantes dans tous les domaines, à l'exception des vols spatiaux habités autonomes; peut construire, lancer et exploiter une gamme de lanceurs spatiaux/satellites et d'engins spatiaux, y compris des sondes exploratoires et un spectre complet de satellites; a transféré la formation des astronautes à l'ESA en 2001; accueille le siège de l'ESA et son installation de lancement spatial; participe à des programmes spatiaux internationaux tels que le radiotélescope Square Kilomètre Array et la Station spatiale internationale; travaille avec un large éventail d'agences spatiales et de sociétés spatiales commerciales, y compris celles de la Chine, de l'Égypte, de l'ESA et des pays membres de l'UE, de l'Inde, de l'Indonésie, d'Israël, du Japon, du Mexique, de la Russie, des Émirats arabes unis, des États-Unis et de plusieurs pays africains; a un vaste secteur spatial commercial impliqué dans la construction de satellites et les charges utiles, les capacités de lancement et une gamme d'autres capacités et technologies liées à l'espace (2025"
+  },
+  "key_space_program_milestones": {
+   "text": "début des années 1960 - a commencé le programme de fusées et lancé des animaux dans l'espace\n\n1965 - lancé le premier satellite de production nationale (Astérix) dans l'espace sur une fusée Diamant française (troisième pays à le faire après l'Union soviétique et les États-Unis)\n\n1973 - a commencé le développement du lanceur satellite Ariane (SLV) avec d'autres États européens, en particulier l'Allemagne et le Royaume-Uni; Ariane deviendra la SLV de l'ESA\n\n1970-1990 - développement d'un programme d'avion spatial/escouade (Hermes)\n\n1982 - premier astronaute français dans l'espace sur une fusée soviétique\n\n1986 - lancement du premier programme européen commun d'observation de la Terre et de télédétection (SPOT)\n\n2018 - lancé projet (Spaceship FR) pour jeter les bases de missions robotiques et en équipage sur la Lune et Mars\n\n2024 - lancement d'Ariane-6 SLV, premier satellite mondial aux communications au sol par laser"
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Corps des gardes révolutionnaires islamiques/Force des Qods; État islamique d'Iraq et Ash-Sham (ISIS); al-Qa'ida",
+   "note": "note : des détails sur l'histoire, les buts, le leadership, l'organisation, les zones d'opérations, les tactiques, les cibles, les armes, la taille et les sources de soutien des groupes apparaissent dans le guide de référence sur le terrorisme"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "810 325 (2024 est.)",
+    "parsed": {
+     "value": 810325,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "59 (2024 est.)",
+    "parsed": {
+     "value": 59,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "2 634 (2024 est.)",
+    "parsed": {
+     "value": 2634,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

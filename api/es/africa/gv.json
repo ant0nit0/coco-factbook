@@ -1,0 +1,1982 @@
+{
+ "introduction": {
+  "background": {
+   "text": "El profundo patrimonio musulmán de Guinea llegó a través del Imperio Almoravid vecino en el siglo XI. Tras el declive de Almoravid, Guinea existía en la franja de varios reinos africanos, todos compitiendo por el dominio regional. En el siglo XIII, el Imperio Mali tomó el control de Guinea y alentó su ya creciente fe musulmana. Después de la caída de los imperios de África Occidental, varios reinos más pequeños controlaban Guinea. En el siglo XVIII, los musulmanes de Fulani establecieron un estado islámico en el centro de Guinea que proporcionó uno de los primeros ejemplos de una constitución escrita y dirección alterna. Los comerciantes europeos llegaron por primera vez en el siglo XVI, y los franceses aseguraron el dominio colonial en el siglo XIX.\n\nEn 1958, Guinea logró la independencia de Francia. Sekou TOURE se convirtió en el primer presidente de Guinea post-independencia; estableció un régimen dictatorial y gobernó hasta su muerte en 1984, después de lo cual el general Lansana CONTE organizó un golpe de Estado e incautó al gobierno. También estableció un régimen autoritario y manipuló las elecciones presidenciales hasta su muerte en 2008, cuando el capitán Moussa Dadis CAMARA lideró un golpe militar, tomó el poder y suspendió la constitución. En 2009, la CAMARA resultó herida en un intento de asesinato y fue exiliada a Burkina Faso. En 2010 y 2013, respectivamente, el país celebró sus primeras elecciones presidenciales y legislativas libres e imparciales. Alpha CONDE ganó las elecciones presidenciales de 2010 y 2015, y su primer gabinete fue el primer gobierno todo-civiliano en la historia de Guinea. El CONDE ganó un tercer mandato en 2020 después de un cambio constitucional a los plazos. En 2021, el Col Mamady DOUMBOUYA dirigió otro exitoso golpe militar, estableciendo el Comité Nacional de Reconciliación y Desarrollo (CNRD), suspendiendo la constitución y disolviendo al gobierno y a la legislatura. DOUMBOUYA fue jurado como presidente de transición y nombró a Mohamed BEAVOGUI como primer ministro de transición. El Consejo Nacional de Transición (CNT), que actúa como órgano legislativo para la transición, se formó en 2022 y consta de miembros nombrados que representan un amplio intercambio de la sociedad guineana."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "África occidental, fronteriza con el Océano Atlántico Norte, entre Guinea-Bissau y Sierra Leona"
+  },
+  "geographic_coordinates": {
+   "text": "11 00 N, 10 00 W"
+  },
+  "map_references": {
+   "text": "África"
+  },
+  "area": {
+   "total": {
+    "text": "245,857 km2",
+    "parsed": {
+     "value": 245857,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "245,717 km2",
+    "parsed": {
+     "value": 245717,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "140 km2",
+    "parsed": {
+     "value": 140,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "ligeramente menor que Oregon; ligeramente mayor que el doble del tamaño de Pensilvania"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "4.046 km",
+    "parsed": {
+     "value": 4046,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Côte d'Ivoire 816 km; Guinea-Bissau 421 km; Liberia 590 km; Malí 1062 km; Senegal 363 km; Sierra Leona 794 km"
+   }
+  },
+  "coastline": {
+   "text": "320 km",
+   "parsed": {
+    "value": 320,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "generalmente caliente y húmedo; estación lluviosa tipo monzónal (junio a noviembre) con vientos suroestes; estación seca (diciembre a mayo) con vientos del noreste armattán"
+  },
+  "terrain": {
+   "text": "generalmente plana llanura costera, montañosa al interior montañoso"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Mont Nimba 1,752 m"
+   },
+   "lowest_point": {
+    "text": "Océano Atlántico 0 m"
+   },
+   "mean_elevation": {
+    "text": "472 m",
+    "parsed": {
+     "value": 472,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "bauxita, mineral de hierro, diamantes, oro, uranio, energía hidroeléctrica, pescado, sal"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "73.2% (2023 est.)",
+    "parsed": {
+     "value": 73.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 24,4% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 5,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 43,5% (2023 est.)"
+   },
+   "forest": {
+    "text": "20,3% (2023 est.)",
+    "parsed": {
+     "value": 20.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "6,5% (2023 est.)",
+    "parsed": {
+     "value": 6.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "949 km2 (2017)",
+   "parsed": {
+    "value": 949,
+    "unit": "sq km",
+    "year": 2017
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Fuente del río Níger (compartida con Malí y Nigeria [m]) - 4.200 km; Fuente del río Gambie (Gambia) (compartida con Senegal y Gambia [m]) - 1.094 km\n\nnota: [s] después del nombre del país indica la fuente del río; [m] después del nombre del país indica la boca del río"
+  },
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
+    "text": "Níger (2.261.741 km2), Senegal (456.397 km2)"
+   }
+  },
+  "population_distribution": {
+   "text": "áreas de mayor densidad están en el oeste y el sur; interior es escasamente poblado, como se muestra en este mapa de distribución de la población"
+  },
+  "natural_hazards": {
+   "text": "caliente, seco, polvorienta la escoba de harmattan puede reducir la visibilidad durante la estación seca"
+  },
+  "geography_note": {
+   "text": "el Níger y su importante tributario, el río Milo, tienen sus fuentes en las tierras altas de Guinea"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "14,374,590 (2025 est.)",
+    "parsed": {
+     "value": 14374590,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "7,179,661",
+    "parsed": {
+     "value": 7179661
+    }
+   },
+   "female": {
+    "text": "7,194,929",
+    "parsed": {
+     "value": 7194929
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Guineano(s)"
+   },
+   "adjective": {
+    "text": "Guinea"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Fulani (Peuhl) 33.4%, Malinke 29.4%, Susu 21.2%, Guerze 7.8%, Kissi 6.2%, Toma 1.6%, otro / extranjero 0.4% (2018 est.)"
+  },
+  "languages": {
+   "text": "Francés (oficial), Pular, Maninka, Susu, otros idiomas nativos",
+   "note": "nota: se hablan unos 40 idiomas; cada grupo étnico tiene su propio idioma"
+  },
+  "religions": {
+   "text": "Musulmán 85,2%, cristiano 13,4%, animista 0,2%, ninguno 1,2% (2018 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "40.9% (hombre 2,884,146/femenino 2,835,794)",
+    "parsed": {
+     "value": 40.9,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "55.1% (hombre 3,846,852/mujer 3,856,366)",
+    "parsed": {
+     "value": 55.1,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "4% (2024 est.) (hombre 254,608/mujer 308,413)",
+    "parsed": {
+     "value": 4,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "81.5 (2025 est.)",
+    "parsed": {
+     "value": 81.5,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 74.1,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 7.4,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 13.6,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "19,5 años (2025 est.)",
+    "parsed": {
+     "value": 19.5,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "19,2 años",
+    "parsed": {
+     "value": 19.2,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "19,6 años",
+    "parsed": {
+     "value": 19.6,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "2.74% (2025 est.)",
+   "parsed": {
+    "value": 2.74,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "35.04 nacimientos/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 35.04,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "7.69 muertes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 7.69,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "0 migrant(s)/1,000 population (2025 est.)",
+   "parsed": {
+    "value": 0,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "áreas de mayor densidad están en el oeste y el sur; interior es escasamente poblado, como se muestra en este mapa de distribución de la población"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "38.1% de la población total (2023)",
+    "parsed": {
+     "value": 38.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "3.64% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 3.64,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "2.111 millones de CONAKRY (capital) (2023)",
+   "parsed": {
+    "value": 2111000,
+    "unit": "CONAKRY",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1,03 hombres/mujer",
+    "parsed": {
+     "value": 1.03,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1,02 macho(s)/mujer",
+    "parsed": {
+     "value": 1.02,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1 hombre(s)/mujer",
+    "parsed": {
+     "value": 1,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,83 hombres/mujer",
+    "parsed": {
+     "value": 0.83,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1 macho(s)/mujer (2024 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "19.9 años (2018 est.)",
+   "note": "nota: los datos representan la edad mediana al primer nacimiento de las mujeres 20-49",
+   "parsed": {
+    "value": 19.9,
+    "unit": "years",
+    "year": 2018
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "494 muertes/100.000 nacidos vivos (2023 est.)",
+   "parsed": {
+    "value": 494,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "45,8 muertes/1,000 nacidos vivos (2025 est.)",
+    "parsed": {
+     "value": 45.8,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "51,6 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 51.6,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "42.3 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 42.3,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "64,6 años (2024 est.)",
+    "parsed": {
+     "value": 64.6,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "62,7 años",
+    "parsed": {
+     "value": 62.7,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "66,6 años",
+    "parsed": {
+     "value": 66.6,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "4.75 niños nacidos/mujer (2025 est.)",
+   "parsed": {
+    "value": 4.75,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "2.34 (2025 est.)",
+   "parsed": {
+    "value": 2.34,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbana: 92% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 59% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 71,5% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 8% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 41% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 28,5% de población (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "3.8% del PIB (2021)",
+    "parsed": {
+     "value": 3.8,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "5% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 5,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "0,21 médicos/1,000 habitantes (2022)",
+   "parsed": {
+    "value": 0.21,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbana: 95,6% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 39,4% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 60,6% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 4,4% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 60,6% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 39,4% de la población (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "7.7% (2016)",
+   "parsed": {
+    "value": 7.7,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "0.33 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.33,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "0,29 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.29,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0,01 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.01,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0,03 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.03,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "15% (2022 est.)",
+   "parsed": {
+    "value": 15,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "70,9% (2018 est.)",
+   "parsed": {
+    "value": 70.9,
+    "unit": "%",
+    "year": 2018
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "17% (2018)",
+    "parsed": {
+     "value": 17,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "46.5% (2018)",
+    "parsed": {
+     "value": 46.5,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "men_married_by_age_18": {
+    "text": "1.9% (2018)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2018
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "1.7% del PIB (2023 est.)",
+    "parsed": {
+     "value": 1.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "9.2% del presupuesto nacional (2025 est.)",
+    "parsed": {
+     "value": 9.2,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "39.6% (2018 est.)",
+    "parsed": {
+     "value": 39.6,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "male": {
+    "text": "54.4% (2018 est.)",
+    "parsed": {
+     "value": 54.4,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "female": {
+    "text": "27.7% (2018 est.)",
+    "parsed": {
+     "value": 27.7,
+     "unit": "%",
+     "year": 2018
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "9 años (2021 est.)",
+    "parsed": {
+     "value": 9,
+     "unit": "years",
+     "year": 2021
+    }
+   },
+   "male": {
+    "text": "9 años (2021 est.)",
+    "parsed": {
+     "value": 9,
+     "unit": "years",
+     "year": 2021
+    }
+   },
+   "female": {
+    "text": "8 años (2021 est.)",
+    "parsed": {
+     "value": 8,
+     "unit": "years",
+     "year": 2021
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "deforestación; agua potable inadecuada; desertificación; contaminación del suelo y erosión; sobrepesca, sobrepoblación en la región forestal; prácticas mineras deficientes; contaminación del agua; eliminación inadecuada de desechos"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Ozone Layer Protection, Ship Pollution, Wetlands, Whaling"
+   },
+   "signed_but_not_ratified": {
+    "text": "ninguno de los acuerdos seleccionados"
+   }
+  },
+  "climate": {
+   "text": "generalmente caliente y húmedo; estación lluviosa tipo monzónal (junio a noviembre) con vientos suroestes; estación seca (diciembre a mayo) con vientos del noreste armattán"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "73.2% (2023 est.)",
+    "parsed": {
+     "value": 73.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 24,4% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 5,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 43,5% (2023 est.)"
+   },
+   "forest": {
+    "text": "20,3% (2023 est.)",
+    "parsed": {
+     "value": 20.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "6,5% (2023 est.)",
+    "parsed": {
+     "value": 6.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "38.1% de la población total (2023)",
+    "parsed": {
+     "value": 38.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "3.64% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 3.64,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "4.505 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 4505000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "1.000 toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 1000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "4.504 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 4504000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "34.2 microgramos por metro cúbico (2019 est.)",
+   "parsed": {
+    "value": 34.2,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "596.900 toneladas (2024 est.)",
+    "parsed": {
+     "value": 596900,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "23.9% (2022 est.)",
+    "parsed": {
+     "value": 23.9,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "230 millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 230000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "60 millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 60000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "600 millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 600000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "226 mil millones de metros cúbicos (2022 est.)",
+   "parsed": {
+    "value": 226000000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "República de Guinea"
+   },
+   "conventional_short_form": {
+    "text": "Guinea"
+   },
+   "local_long_form": {
+    "text": "République de Guinée"
+   },
+   "local_short_form": {
+    "text": "Guinée"
+   },
+   "former": {
+    "text": "Francesa"
+   },
+   "etymology": {
+    "text": "el país es nombrado por la región de Guinea del África Occidental que se encuentra a lo largo del Golfo de Guinea, pero el nombre mismo deriva de la palabra tuareg aginaw, que significa \"pueblo negro\""
+   }
+  },
+  "government_type": {
+   "text": "república presidencial"
+  },
+  "capital": {
+   "name": {
+    "text": "Conakry"
+   },
+   "geographic_coordinates": {
+    "text": "9 30 N, 13 42 W"
+   },
+   "time_difference": {
+    "text": "UTC 0 (5 horas antes de Washington, DC, durante el tiempo estándar)"
+   },
+   "etymology": {
+    "text": "el nombre deriva de konakri, una palabra Susu que significa \"sobre el agua\" y refiriéndose a la ubicación de la ciudad en una península; fue originalmente el nombre de un pueblo local"
+   }
+  },
+  "administrative_divisions": {
+   "text": "7 administrative regions (régions administratives, singular - région administrative) and 1 governorate (gouvenorat)*; Boke, Conakry*, Faranah, Kankan, Kindia, Labe, Mamou, N'Zerekore",
+   "parsed": {
+    "value": 7,
+    "unit": "administrative regions"
+   }
+  },
+  "legal_system": {
+   "text": "sistema de derecho civil basado en el modelo francés"
+  },
+  "constitution": {
+   "history": {
+    "text": "anteriores 1958, 1990; 2010 y un referéndum en 2020, que fue suspendido el 5 de septiembre de 2021 mediante un golpe de Estado; el 27 de septiembre, la Carta de Transición fue liberada, que supera la constitución hasta que se promulgue una nueva constitución"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "acepta la jurisdicción obligatoria de la CIJ con las reservas; acepta la jurisdicción de la Corte Penal Internacional"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "no"
+   },
+   "citizenship_by_descent_only": {
+    "text": "al menos un padre debe ser ciudadano de Guinea"
+   },
+   "dual_citizenship_recognized": {
+    "text": "no"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "na"
+   }
+  },
+  "suffrage": {
+   "text": "18 años; universal",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Presidente Col. Mamady DOUMBOUYA (desde el 17 de enero de 2026)"
+   },
+   "head_of_government": {
+    "text": "Primer Ministro Amadou Oury BAH (desde el 27 de febrero de 2024)"
+   },
+   "cabinet": {
+    "text": "antes el Consejo de Ministros nombrado por el Presidente"
+   },
+   "election_appointment_process": {
+    "text": "el presidente es elegido directamente por voto popular de mayoría absoluta en 2 rondas, si es necesario, por un solo mandato de 7 años, y el primer ministro es nombrado por el presidente"
+   },
+   "most_recent_election_date": {
+    "text": "28 de diciembre de 2025"
+   },
+   "election_results": {
+    "text": "2025: Mamady DOUMBOUYA eligió presidente en la primera vuelta; porcentaje de voto -Mamady DOUMBOUYA (Independiente) 86,7%, Abdoulaye Yero BALDE (DFG) 6,5%, otro 7%\n\n2020: Alpha CONDE reelected president in the first round; percent of vote - Alpha CONDE (RPG) 59,5%, Cellou Dalein DIALLO (UFDG) 33.5%, other 7%",
+    "parsed": {
+     "value": 2025
+    }
+   },
+   "note": "nota 1: en 2021, los militares arrestaron y detuvieron al presidente, suspendieron la constitución, y disolvió el gobierno y la legislatura\n\nnota 2: el Gobierno de transición no ha anunciado un nuevo calendario electoral\n\nnota 3: nueva constitución aprobada en 2025 con mandato presidencial cambiado a un solo mandato de siete años\n\nnota 4: elecciones celebradas el 28 de diciembre de 2025, el presidente de transición gana y jura el 17 de enero de 2026"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Consejo Nacional de Transición (Consejo Nacional de Transición)"
+   },
+   "legislative_structure": {
+    "text": "unicameral"
+   },
+   "number_of_seats": {
+    "text": "81 (todos designados)",
+    "parsed": {
+     "value": 81
+    }
+   },
+   "electoral_system": {
+    "text": "sistema mixto"
+   },
+   "scope_of_elections": {
+    "text": "plena renovación"
+   },
+   "most_recent_election_date": {
+    "text": "1/22/2022",
+    "parsed": {
+     "value": 1,
+     "unit": "/22/2022"
+    }
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "29.6%",
+    "parsed": {
+     "value": 29.6,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Diciembre 2025"
+   },
+   "note": "nota: el 5 de septiembre de 2021, el Coronel Mamady DOUMBOUYA lideró un golpe militar en el que el Presidente CONDE fue arrestado y detenido, la constitución suspendida, y el gobierno y la Asamblea Nacional del Pueblo se disolvió; en enero de 2022 se instaló un Consejo Nacional de Transición de 81 miembros; en febrero de 2024, los líderes militares de Guinea disolvieron el gobierno"
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Tribunal Supremo o Cour Suprême (organizado en Cámara Administrativa y Cámara Civil, Penal y Social; el tribunal está compuesto por el primer presidente, 2 presidentes de cámara, 10 consejeros, el abogado general y diputados de la NA); Tribunal Constitucional - suspendido el 5 de septiembre de 2021"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Primer presidente de la Corte Suprema nombrado por el presidente nacional tras consulta con la Asamblea Nacional; otros miembros nombrados por decreto presidencial; los miembros cumplen 9 años hasta los 65 años"
+   },
+   "subordinate_courts": {
+    "text": "Tribunal de Apelación o Cour d'Appel; Tribunal Superior de Justicia o Cour d'Assises; Tribunal de Cuentas (Corte de Auditores); Tribunales de Primera Instancia (Tribunal de Première Instance); Tribunal de Trabajo; Tribunal Militar; Justicia de la Paz; Tribunales especializados"
+   }
+  },
+  "political_parties": {
+   "text": "African Congress for Democracy and Renewal or CADRE\nAlliance for National Renewal or ARN\nAlianza para la Renovación Nacional o ARENA\nBloc Liberal o BL\nGeneración ciudadana o GECI\nPartido Ciudadano para la Defensa de Intereses Colectivos o PCDIC\nDemocratic Alliance for Renewal or ADR\nMovimiento Nacional Democrático o MND\nDemocratic Union for Renewal and Progress or UDRP\nUnión Democrática de Guinea o UDG\nMovimiento Popular Democrático de Guinea o MPDG\nPartido Demócrata Obrero de Guinea o PDTG\nFront for the National Alliance or FAN\nGeneration for Reconciliation Union and Prosperity or GRUP\nGuinea para la democracia y el equilibrio o GDE\nPartido Guineano por la coexistencia pacífica y el desarrollo o PGCD\nPartido Guineano de Solidaridad y Democracia o PGSD\nGuinean Union for Democracy and Development or UGDD\nGuinean Rally for Development o RGD\nRallye guineano de unidad y desarrollo o RGUD\nPartido renacentista de Guinea o PGR\nGuinea moderna\nMovimiento de Solidaridad y Desarrollo o MSD\nComité Nacional de Reconciliación y Desarrollo\nNational Front for Development or FND\nNational Union for Prosperity or UNP\nNational Party for Hope and Development or PEDN\nNew Democratic Forces or NFD\nNew Generation for the Republic or NGR\nNueva Guinea o NG\nNueva generación política o NGP\nParty for Progress and Change or PPC\nPartido de Acción Ciudadana a través del Trabajo o PACT\nPartido de Demócratas por la Esperanza o PADES\nPartido de la Libertad y el Progreso o PLP\nParty of Hope for National Development or PEDN\nRally de Renacimiento y Desarrollo o RRD\nRally para el pueblo guineano o RPG\nRally para el desarrollo integrado de Guinea o RDIG\nRally para la República o RPR\nUnion of Democratic Forces of Guinea or UFDG\nUnion for Progress and Renewal or UPR\nUnión para la Defensa de Intereses Republicanos o UDIR\nUnión para el Progreso de Guinea o UPG\nUnion of Democratic Forces or UFD a or UFDG\nUnion of Democrats for the Renaissance of Guinea or UDRG\nUnion of Republican Forces or UFR\nPartido de unidad y progreso o PUP"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador Fatoumata KABA (desde el 19 de abril de 2023)"
+   },
+   "chancery": {
+    "text": "2112 Leroy Place NW, Washington, DC 20008",
+    "parsed": {
+     "value": 2112,
+     "unit": "Leroy Place NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 986-4300"
+   },
+   "fax": {
+    "text": "[1] (202) 986-3800"
+   },
+   "email_address_and_website": {
+    "text": "http://guineaembassyusa.org/en/welcome-to-the-embassy-of-guinea-washington-usa/"
+   },
+   "consulate_s": {
+    "text": "Los Angelos"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador (vacant); Encargado de Negocios Mary E. DASCHBACH (desde el 15 de julio de 2025)"
+   },
+   "embassy": {
+    "text": "Transversale No. 2, Centre Administratif de Koloma, Commune de Ratoma, Conakry"
+   },
+   "mailing_address": {
+    "text": "2110 Conakry Place, Washington DC 20521-2110",
+    "parsed": {
+     "value": 2110,
+     "unit": "Conakry Place"
+    }
+   },
+   "telephone": {
+    "text": "[224] 65-10-40-00"
+   },
+   "fax": {
+    "text": "[224] 65-10-42-97"
+   },
+   "email_address_and_website": {
+    "text": "ConakryACS@state.gov\n\nhttps://gn.usembassy.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "UNCP, AfDB, EITI (país compatible), FAO, G-77, IBRD, ICAO, ICCt, ICRM, IDA, IDB, IFAD, IFC, IFRCS, OIT, FMI, IMO, Interpol, IOC, IOM, IPU, ISO (corresponsal), ITSO, ITU, ITUC (NGO), MIGA, MINURSO, MONUSCO"
+  },
+  "independence": {
+   "text": "2 de octubre de 1958 (de Francia)"
+  },
+  "national_holiday": {
+   "text": "Independence Day, 2 October (1958)"
+  },
+  "flag": {
+   "text": "descripción: tres bandas verticales iguales de rojo (lado izquierdo), amarillo y verde\n\nsignifica: el rojo representa el sacrificio del pueblo por la liberación y el trabajo; el amarillo por el sol, las riquezas de la tierra y la justicia; verde por la vegetación y la unidad del país\n\nhistoria: utiliza los colores del movimiento panafricano",
+   "note": "nota: los colores de izquierda a derecha son el reverso de los de las banderas del vecino Mali y Senegal"
+  },
+  "national_symbol_s": {
+   "text": "elefante"
+  },
+  "national_color_s": {
+   "text": "rojo, amarillo, verde"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Liberté\" (Liberty)"
+   },
+   "lyrics_music": {
+    "text": "desconocido/Fodeba KEITA"
+   },
+   "history": {
+    "text": "adoptado en 1958"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "1 (natural)",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Reserva Natural del Monte Nimba"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": ":: Crecimiento de la economía de África occidental, pero principalmente agraria; importante sector minero; mejora de los equilibrios fiscales y de la deuda antes del COVID-19; economía cada vez más vulnerable al cambio climático; mejoras lentas de la infraestructura; riqueza de género y brechas de capital humano"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "59.439 millones de dólares (2024 est.)",
+    "parsed": {
+     "value": 59439000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "$56.251 mil millones (2023 est.)",
+    "parsed": {
+     "value": 56251000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "53.297 millones de dólares (2022 est.)",
+    "parsed": {
+     "value": 53297000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "5,7% (2024 est.)",
+    "parsed": {
+     "value": 5.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "5,5% (2023 est.)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "4% (2022 est.)",
+    "parsed": {
+     "value": 4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "$4,000 (2024 est.)",
+    "parsed": {
+     "value": 4000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "$3,900 (2023 est.)",
+    "parsed": {
+     "value": 3900,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "$3,800 (2022 est.)",
+    "parsed": {
+     "value": 3800,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "$25.334 mil millones (2024 est.)",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "parsed": {
+    "value": 25334000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "8.1% (2024 est.)",
+    "parsed": {
+     "value": 8.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "7.8% (2023 est.)",
+    "parsed": {
+     "value": 7.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "10.5% (2022 est.)",
+    "parsed": {
+     "value": 10.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: cambio anual % basado en los precios del consumidor"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "29,6% (2024 est.)",
+    "parsed": {
+     "value": 29.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "25.3% (2024 est.)",
+    "parsed": {
+     "value": 25.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "37,5% (2024 est.)",
+    "parsed": {
+     "value": 37.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "67,4% (2024 est.)",
+    "parsed": {
+     "value": 67.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "13,4% (2024 est.)",
+    "parsed": {
+     "value": 13.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "32,1% (2024 est.)",
+    "parsed": {
+     "value": 32.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "-0,9% (2024 est.)",
+    "parsed": {
+     "value": -0.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "44% (2024 est.)",
+    "parsed": {
+     "value": 44,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-56.1% (2024 est.)",
+    "parsed": {
+     "value": -56.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no totalizar el 100% debido a redondeo o lagunas en la recopilación de datos"
+  },
+  "agricultural_products": {
+   "text": "arroz, yuca, maíz, castañas, fruta de palma aceitera, plátanos, patatas, fonio, yams, batatas (2023)",
+   "note": "nota: 10 productos agrícolas de primera calidad basados en tonnage"
+  },
+  "industries": {
+   "text": "bauxita, oro, diamantes, mineral de hierro; fabricación ligera, procesamiento agrícola"
+  },
+  "industrial_production_growth_rate": {
+   "text": "7.1% (2024 est.)",
+   "note": "nota: cambio anual del valor industrial añadido basado en moneda local constante",
+   "parsed": {
+    "value": 7.1,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "4.534 millones (2024 est.)",
+   "note": "nota: número de personas mayores de 15 años que trabajan o buscan trabajo",
+   "parsed": {
+    "value": 4534000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "5,3% (2024 est.)",
+    "parsed": {
+     "value": 5.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "5,3% (2023 est.)",
+    "parsed": {
+     "value": 5.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "5,3% (2022 est.)",
+    "parsed": {
+     "value": 5.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: % de la fuerza laboral que busca empleo"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "7.1% (2024 est.)",
+    "parsed": {
+     "value": 7.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "6,2% (2024 est.)",
+    "parsed": {
+     "value": 6.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "8% (2024 est.)",
+    "parsed": {
+     "value": 8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: % de la fuerza laboral de 15 a 24 años buscando empleo"
+  },
+  "population_below_poverty_line": {
+   "text": "43.7% (2018 est.)",
+   "note": "nota: porcentaje de la población con ingresos por debajo del umbral nacional de pobreza",
+   "parsed": {
+    "value": 43.7,
+    "unit": "%",
+    "year": 2018
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2018": {
+    "text": "29.6 (2018 est.)",
+    "parsed": {
+     "value": 29.6,
+     "year": 2018
+    }
+   },
+   "note": "nota: índice (0-100) de la distribución de los ingresos; valores superiores representan una mayor desigualdad"
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "3.5% (2018 est.)",
+    "parsed": {
+     "value": 3.5,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "highest_10": {
+    "text": "23.1% (2018 est.)",
+    "parsed": {
+     "value": 23.1,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "note": "nota: porcentaje de ingresos acumulados al 10% más bajo y más alto de la población"
+  },
+  "remittances": {
+   "remittances_2023": {
+    "text": "2.2% del PIB (2023 est.)",
+    "parsed": {
+     "value": 2.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "2.6% del PIB (2022 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "remittances_2021": {
+    "text": "2% del PIB (2021 est.)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "nota: transferencias personales y compensación entre personas/personas/personas residentes y no residentes"
+  },
+  "budget": {
+   "revenues": {
+    "text": "1.900 millones de dólares (2019 est.)",
+    "parsed": {
+     "value": 1949000000,
+     "unit": "USD",
+     "year": 2019
+    }
+   },
+   "expenditures": {
+    "text": "$2.014 mil millones (2019 est.)",
+    "parsed": {
+     "value": 2013999999.9999998,
+     "unit": "USD",
+     "year": 2019
+    }
+   }
+  },
+  "public_debt": {
+   "public_debt_2016": {
+    "text": "41.8% del PIB (2016 est.)",
+    "parsed": {
+     "value": 41.8,
+     "unit": "%",
+     "year": 2016
+    }
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2023": {
+    "text": "$2.288 mil millones (2023 est.)",
+    "parsed": {
+     "value": 2288000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "current_account_balance_2022": {
+    "text": "$3.350 millones (2022 est.)",
+    "parsed": {
+     "value": 3350000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "current_account_balance_2021": {
+    "text": "$4.639 mil millones (2021 est.)",
+    "parsed": {
+     "value": 4639000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "nota: saldo de los pagos - comercio neto e ingresos primarios y secundarios en dólares corrientes"
+  },
+  "exports": {
+   "exports_2023": {
+    "text": "$12.008 mil millones (2023 est.)",
+    "parsed": {
+     "value": 12008000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "$8.898 mil millones (2022 est.)",
+    "parsed": {
+     "value": 8898000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "exports_2021": {
+    "text": "10.266 millones (2021 est.)",
+    "parsed": {
+     "value": 10266000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "nota: saldo de los pagos - exportaciones de bienes y servicios en dólares corrientes"
+  },
+  "exports_partners": {
+   "text": "UAE 50%, China 36%, India 8%, Suiza 1%, España 1% (2023)",
+   "note": "nota: los cinco principales asociados exportadores basados en porcentajes de las exportaciones"
+  },
+  "exports_commodities": {
+   "text": "oro, mineral de aluminio, frijoles de cacao, petróleo crudo, cocoteros, nueces de cerezo (2023)",
+   "note": "nota: los cinco principales productos básicos de exportación basados en el valor en dólares"
+  },
+  "imports": {
+   "imports_2023": {
+    "text": "8.300 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 8365000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "$5.749 mil millones (2022 est.)",
+    "parsed": {
+     "value": 5749000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "imports_2021": {
+    "text": "$5.353 mil millones (2021 est.)",
+    "parsed": {
+     "value": 5353000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "nota: saldo de los pagos - importaciones de bienes y servicios en dólares corrientes"
+  },
+  "imports_partners": {
+   "text": "China 39%, India 9%, Países Bajos 7%, Bélgica 6%, EAU 4% (2023)",
+   "note": "nota: los cinco principales socios de importación basados en porcentajes de las importaciones"
+  },
+  "imports_commodities": {
+   "text": "refinado petróleo, arroz, prendas de vestir, vehículos de construcción, coches (2023)",
+   "note": "nota: los cinco principales productos básicos de importación basados en el valor en dólares"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "1.887 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 1887000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "$2.11 mil millones (2022 est.)",
+    "parsed": {
+     "value": 2109999999.9999998,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2021": {
+    "text": "$2.183 mil millones (2021 est.)",
+    "parsed": {
+     "value": 2183000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "nota: tenencias de oro (precios de fin de año)/intercambio extranjero/derechos especiales de dibujo en dólares corrientes"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "$3.764 mil millones (2023 est.)",
+    "parsed": {
+     "value": 3764000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: valor actual de la deuda externa en dólares estadounidenses corrientes"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Francos guineanos (GNF) por dólar de los Estados Unidos -"
+   },
+   "exchange_rates_2020": {
+    "text": "9,565.082 (2020 est.)",
+    "parsed": {
+     "value": 9565.082,
+     "year": 2020
+    }
+   },
+   "exchange_rates_2019": {
+    "text": "9,183.876 (2019 est.)",
+    "parsed": {
+     "value": 9183.876,
+     "year": 2019
+    }
+   },
+   "exchange_rates_2018": {
+    "text": "9,011.134 (2018 est.)",
+    "parsed": {
+     "value": 9011.134,
+     "year": 2018
+    }
+   },
+   "exchange_rates_2017": {
+    "text": "9,088.319 (2017 est.)",
+    "parsed": {
+     "value": 9088.319,
+     "year": 2017
+    }
+   },
+   "exchange_rates_2016": {
+    "text": "8,967.927 (2016 est.)",
+    "parsed": {
+     "value": 8967.927,
+     "year": 2016
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "47.7% (2022 est.)",
+    "parsed": {
+     "value": 47.7,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "electrification_urban_areas": {
+    "text": "91%",
+    "parsed": {
+     "value": 91,
+     "unit": "%"
+    }
+   },
+   "electrification_rural_areas": {
+    "text": "21.3%",
+    "parsed": {
+     "value": 21.3,
+     "unit": "%"
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "1,06 millones de kW (2023 est.)",
+    "parsed": {
+     "value": 1060000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "3.624 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 3624000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "424.356 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 424356000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "25.3% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 25.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "0,6% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "74,1% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 74.1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "imports": {
+    "text": "400 toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 400,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "refined_petroleum_consumption": {
+    "text": "32.000 bbl/day (2023 est.)",
+    "parsed": {
+     "value": 32000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "5.235 millones de Btu/person (2023 est.)",
+    "parsed": {
+     "value": 5235000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "0 (2022 est.)",
+    "parsed": {
+     "value": 0,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "(2022 est.) menos de 1"
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "15.3 millones (2022 est.)",
+    "parsed": {
+     "value": 15300000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "109 (2022 est.)",
+    "parsed": {
+     "value": 109,
+     "year": 2022
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "el gobierno mantiene el control sobre los medios de difusión; una estación de televisión estatal única; la radio estatal también opera varias estaciones en las zonas rurales; una docena de estaciones de televisión privadas; muchas estaciones de radio privadas, casi todas en Conakry, y alrededor de una docena de estaciones de radio comunitarias; programación de televisión extranjera disponible a través de servicios de suscripción por satélite y por cable (2022)"
+  },
+  "internet_country_code": {
+   "text": ".gn"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "27% (2023 est.)",
+    "parsed": {
+     "value": 27,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "1.000 (2022 est.)",
+    "parsed": {
+     "value": 1000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "(2022 est.) menos de 1"
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "3X",
+   "parsed": {
+    "value": 3,
+    "unit": "X"
+   }
+  },
+  "airports": {
+   "text": "16 (2025)",
+   "parsed": {
+    "value": 16,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "1 (2025)",
+   "parsed": {
+    "value": 1,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "1.086 km (2017)",
+    "parsed": {
+     "value": 1086,
+     "unit": "km",
+     "year": 2017
+    }
+   },
+   "standard_gauge": {
+    "text": "279 km (2017) 1.435 m de calibre",
+    "parsed": {
+     "value": 279,
+     "unit": "km",
+     "year": 2017
+    }
+   },
+   "narrow_gauge": {
+    "text": "807 km (2017) 1.000 m de calibre",
+    "parsed": {
+     "value": 807,
+     "unit": "km",
+     "year": 2017
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "2 (2023)",
+    "parsed": {
+     "value": 2,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "otros 2"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "4 (2024)",
+    "parsed": {
+     "value": 4,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "small": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "very_small": {
+    "text": "3",
+    "parsed": {
+     "value": 3
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "key_ports": {
+    "text": "Benti, Conakry, Kamsar, Victoria"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Fuerzas Armadas Guineanas (o Nacionales) (Forces Armées Guinéennes): Ejército, Fuerza Aérea, Armada, Gendarmería Nacional\n\nMinisterio de Seguridad: Policía Nacional (2025)",
+   "note": "nota: la Gendarmería y la Policía Nacional comparten la responsabilidad de la seguridad interna; las fuerzas militares y de seguridad de Guinea a veces se denominan colectivamente las Fuerzas de Defensa y Seguridad"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "2.1% del PIB (2024 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "2.1% del PIB (2023 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1.8% del PIB (2022 est.)",
+    "parsed": {
+     "value": 1.8,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1.5% del PIB (2021 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "1.4% del PIB (2020 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "estimados 10-12.000 Fuerzas Armadas activas (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "el inventario militar guineano consiste casi totalmente en el envejecimiento de las armas y el equipo de la era soviética junto con pequeñas cantidades de armas de segunda mano de China, Francia, Rusia y Sudáfrica (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18 años de edad para el servicio conscriptivo voluntario y selectivo; 9-12 meses de servicio (2025)",
+   "parsed": {
+    "value": 18,
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "el ejército guineano es responsable de la defensa territorial, pero también tiene algunas responsabilidades de seguridad nacional y ha estado históricamente involucrado en la supresión de las protestas públicas; en 2021 las fuerzas especiales del Ejército llevaron un derrocamiento militar del gobierno; desde entonces el gobierno dirigido por militares ha sido acusado de aplastar el disentimiento, los medios de comunicación y la oposición política; la seguridad fronteriza es un foco clave para el ejército guineano, particularmente una disputa territorial con Sierra Leona que data de 2001 (2025)"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "2.343 (2024 est.)",
+    "parsed": {
+     "value": 2343,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "5,160 (2024 est)",
+    "parsed": {
+     "value": 5160,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,2230 @@
+{
+ "introduction": {
+  "background": {
+   "text": "La Turquie moderne a été fondée en 1923 à partir des vestiges de l'Empire ottoman par le réformateur et héros national Mustafa KEMAL, connu sous le nom d'Ataturk ou \"Père des Turcs\". Le régime d'un parti a pris fin en 1950, et des périodes d'instabilité et de coups d'État militaires ont depuis fracturé la démocratie multipartite, en 1960, 1971, 1980, 1997 et 2016.\n\nLa Turquie a rejoint l'ONU en 1945 et l'OTAN en 1952. En 1963, la Turquie est devenue membre associé de la Communauté européenne; elle a entamé des négociations d'adhésion avec l'UE en 2005. La Turquie est intervenue militairement à Chypre en 1974 pour empêcher une prise de contrôle grecque de l'île et a depuis servi d'État patron à la \"République turque de Chypre-Nord\", que seule la Turquie reconnaît. Le Parti des travailleurs du Kurdistan (PKK), organisation terroriste désignée par les États-Unis, a commencé une insurrection séparatiste en Turquie en 1984, et la lutte a longtemps dominé l'attention des forces de sécurité turques. En 2013, le gouvernement turc et le PKK ont mené des négociations visant à mettre fin à la violence, mais des combats intenses ont repris en 2015.\n\nLe gouvernement turc a organisé un référendum en 2017 au cours duquel les électeurs ont approuvé des amendements constitutionnels qui ont fait passer la Turquie d'un système parlementaire à un système présidentiel."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Europe du Sud-Est et Asie du Sud-Ouest (la partie de la Turquie située à l'ouest du Bospore fait partie géographiquement de l'Europe), bordant la mer Noire, entre la Bulgarie et la Géorgie, et bordant la mer Égée et la mer Méditerranée, entre la Grèce et la Syrie"
+  },
+  "geographic_coordinates": {
+   "text": "39 00 N, 35 00 E"
+  },
+  "map_references": {
+   "text": "Moyen-Orient"
+  },
+  "area": {
+   "total": {
+    "text": "783 562 km2",
+    "parsed": {
+     "value": 783562,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "769,632 km2",
+    "parsed": {
+     "value": 769632,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "13 930 km2",
+    "parsed": {
+     "value": 13930,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "légèrement plus grand que le Texas"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "2 816 km",
+    "parsed": {
+     "value": 2816,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Arménie 311 km; Azerbaïdjan 17 km; Bulgarie 223 km; Géorgie 273 km; Grèce 192 km; Iran 534 km; Iraq 367 km; Syrie 899 km"
+   }
+  },
+  "coastline": {
+   "text": "7 200 km",
+   "parsed": {
+    "value": 7200,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "6 nm dans la mer Égée",
+    "parsed": {
+     "value": 6,
+     "unit": "nm in the Aegean Sea"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "en mer Noire seulement: à la frontière maritime convenue avec l'ex-URSS"
+   },
+   "note": "note: 12 nm en mer Noire et en mer Méditerranée"
+  },
+  "climate": {
+   "text": "tempéré; étés chauds et secs avec des hivers doux et humides; plus rude à l'intérieur"
+  },
+  "terrain": {
+   "text": "haut plateau central (Anatolie); plaine côtière étroite; plusieurs chaînes de montagnes"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Mont Ararat 5,137 m"
+   },
+   "lowest_point": {
+    "text": "Mer Méditerranée 0 m"
+   },
+   "mean_elevation": {
+    "text": "1,132 m",
+    "parsed": {
+     "value": 1132,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "charbon, minerai de fer, cuivre, chrome, antimoine, mercure, or, barite, borate, célestite (strontium), émery, feldspath, calcaire, magnésite, marbre, perlite, pumice, pyrites (sulfur), argile, terres arables, hydroélectricité"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "50,1% (2023 est.)",
+    "parsed": {
+     "value": 50.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 26,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 4,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 19% (2023 est.)"
+   },
+   "forest": {
+    "text": "29,3 % (2023 est.)",
+    "parsed": {
+     "value": 29.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "20,5% (2023 est.)",
+    "parsed": {
+     "value": 20.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "52 150 km2 (2022)",
+   "parsed": {
+    "value": 52150,
+    "unit": "sq km",
+    "year": 2022
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
+    "text": "Lac Beysehir - 650 km2; Lac Egridir - 520 km2"
+   },
+   "salt_water_lake_s": {
+    "text": "Lac Van - 3740 km2; Lac Tuz - 1640 km2;"
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Source du fleuve Euphrate (partagé avec la Syrie, l'Iran et l'Irak [m]) - 3,596 km; source du fleuve Tigris (partagé avec la Syrie, l'Iran et l'Irak [m]) - 1,950 km\n\nnote: [s] après le nom du pays indique la source du fleuve; [m] après le nom du pays indique l'embouchure du fleuve"
+  },
+  "major_watersheds_area_sq_km": {
+   "indian_ocean_drainage": {
+    "text": "Tigre et euphrate (918 044 km2)"
+   }
+  },
+  "population_distribution": {
+   "text": "la zone la plus densément peuplée se trouve autour du Bospore dans le nord-ouest, où 20% de la population vit à Istanbul; à l'exception d'Ankara, les centres urbains restent petits et dispersés dans l'intérieur de l'Anatolie; il existe un schéma global de développement périphérique, en particulier le long de la côte de la mer Égée à l'ouest, et les systèmes du Tigre et de l'Euphrate dans le sud-est"
+  },
+  "natural_hazards": {
+   "text": "tremblements de terre graves, en particulier dans le nord de la Turquie, le long d'un arc allant de la mer de Marmara au lac Van; glissements de terrain; inondations\n\nVolcanisme : activité volcanique limitée ; les trois volcans historiquement actifs (Ararat, Nemrut Dagi et Tendurek Dagi) n'ont pas éclaté depuis le XIXe siècle ou plus tôt"
+  },
+  "geography_note": {
+   "text": "l'emplacement stratégique des détroits turcs (Bosporus, Mer de Marmara, Dardanelles) qui relient la mer Noire et la mer Égée; le 3% du territoire turc au nord du détroit se trouve en Europe et va par les noms de Turquie européenne, Thrace orientale, ou Thrace turque; le 97% du pays en Asie est appelé Anatolie; Istanbul, qui chevauche le Bospore, est la seule métropole au monde située sur deux continents; Le mont Ararat, réputé être le lieu d'atterrissage de l'arche de Noé, se trouve dans l'extrême-est du pays"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "84 625 585 (2025 est.)",
+    "parsed": {
+     "value": 84625585,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "42,489,277",
+    "parsed": {
+     "value": 42489277
+    }
+   },
+   "female": {
+    "text": "42,136,308",
+    "parsed": {
+     "value": 42136308
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Turk(s)"
+   },
+   "adjective": {
+    "text": "Turquie"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Turquie 70-75%, kurde 19%, autres minorités 6-11% (2016 est.)"
+  },
+  "languages": {
+   "languages": {
+    "text": "Turquie (officiel), kurde, autres langues minoritaires"
+   },
+   "major_language_sample_s": {
+    "text": "Le World Factbook, temel bilgi edinmek için vazgeçilmez bir kaynak. (Turkish)\n(Curde)\n\nLe World Factbook, source indispensable d'information de base."
+   }
+  },
+  "religions": {
+   "text": "Musulmans 99,8 % (principalement sunnites), autres 0,2 % (principalement chrétiens et juifs)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "21,7% (hommes 9 358 711/femmes 8 933 673)",
+    "parsed": {
+     "value": 21.7,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "68,6% (hommes 29 219 389/femmes 28 494 315)",
+    "parsed": {
+     "value": 68.6,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "9,6 % (2024 est.) (hommes 3 669 330/femmes 4 444 113)",
+    "parsed": {
+     "value": 9.6,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "45.7 (2025 est.)",
+    "parsed": {
+     "value": 45.7,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "31.2 (2025 est.)",
+    "parsed": {
+     "value": 31.2,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "14.6 (2025 est.)",
+    "parsed": {
+     "value": 14.6,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "6.9 (2025 est.)",
+    "parsed": {
+     "value": 6.9,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "34,4 ans (2025 est.)",
+    "parsed": {
+     "value": 34.4,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "33,4 ans",
+    "parsed": {
+     "value": 33.4,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "34,6 ans",
+    "parsed": {
+     "value": 34.6,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,59% (2025 est.)",
+   "parsed": {
+    "value": 0.59,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "13,56 naissances pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 13.56,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "6.19 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 6.19,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-1,51 migrant(s)/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": -1.51,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la zone la plus densément peuplée se trouve autour du Bospore dans le nord-ouest, où 20% de la population vit à Istanbul; à l'exception d'Ankara, les centres urbains restent petits et dispersés dans l'intérieur de l'Anatolie; il existe un schéma global de développement périphérique, en particulier le long de la côte de la mer Égée à l'ouest, et les systèmes du Tigre et de l'Euphrate dans le sud-est"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "77,5 % de la population totale (2023)",
+    "parsed": {
+     "value": 77.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,11% (2020-25 est.)",
+    "parsed": {
+     "value": 1.11,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "15.848 millions Istanbul, 5.397 millions ANKARA (capital), 3.088 millions Izmir, 2.086 millions Bursa, 1.836 millions Adana, 1.805 millions Gaziantep (2023)",
+   "parsed": {
+    "value": 15848000,
+    "unit": "Istanbul",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.03 hommes/femmes",
+    "parsed": {
+     "value": 1.03,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,83 homme(s)/femme",
+    "parsed": {
+     "value": 0.83,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.01 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 1.01,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "26,6 ans (2020 est.)",
+   "parsed": {
+    "value": 26.6,
+    "unit": "years",
+    "year": 2020
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "15 décès pour 100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 15,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "17,9 décès/1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 17.9,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "19,9 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 19.9,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "16,7 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 16.7,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "76,7 ans (2024 est.)",
+    "parsed": {
+     "value": 76.7,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "74,4 ans",
+    "parsed": {
+     "value": 74.4,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "79,2 ans",
+    "parsed": {
+     "value": 79.2,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.88 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 1.88,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.92 (2025 est.)",
+   "parsed": {
+    "value": 0.92,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 97,3 % de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 96% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 97% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 2,7 % de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 4% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 3% de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "4,6 % du PIB (2021)",
+    "parsed": {
+     "value": 4.6,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "10 % du budget national (2022 est.)",
+    "parsed": {
+     "value": 10,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "2.24 médecins pour 1 000 habitants (2022)",
+   "parsed": {
+    "value": 2.24,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "hospital_bed_density": {
+   "text": "3 lits/1 000 habitants (2020 est.)",
+   "parsed": {
+    "value": 3,
+    "unit": "beds/1",
+    "year": 2020
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbaine: 99,8 % de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural : 98,7 % de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 99,6 % de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbaine: 0,2 % de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 1,3 % de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,4% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "32.1% (2016)",
+   "parsed": {
+    "value": 32.1,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "1.18 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 1.18,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "0.67 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.67,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0.16 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0.16,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0,35 litre d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.35,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "30,1% (2025 est.)",
+    "parsed": {
+     "value": 30.1,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "40,1% (2025 est.)",
+    "parsed": {
+     "value": 40.1,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "20,1% (2025 est.)",
+    "parsed": {
+     "value": 20.1,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "1,5 % (estimation de 2018)",
+   "parsed": {
+    "value": 1.5,
+    "unit": "%",
+    "year": 2018
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "59,6 % (2021 est.)",
+   "parsed": {
+    "value": 59.6,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "2% (2018)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "14.7% (2018)",
+    "parsed": {
+     "value": 14.7,
+     "unit": "%",
+     "year": 2018
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "3,1% du PIB (2022 est.)",
+    "parsed": {
+     "value": 3.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "budget national (2022 est.)",
+    "parsed": {
+     "value": 11.3,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "97,3 % (2021 est.)",
+    "parsed": {
+     "value": 97.3,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "male": {
+    "text": "99,3 % (2021 est.)",
+    "parsed": {
+     "value": 99.3,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "female": {
+    "text": "95,3% (2021 est.)",
+    "parsed": {
+     "value": 95.3,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "20 ans (2022 est.)",
+    "parsed": {
+     "value": 20,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "20 ans (2022 est.)",
+    "parsed": {
+     "value": 20,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "20 ans (2022 est.)",
+    "parsed": {
+     "value": 20,
+     "unit": "years",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "pollution de l'eau due au déversement de produits chimiques et de détergents; pollution atmosphérique, en particulier dans les zones urbaines; déforestation; dégradation des terres; conservation de la biodiversité"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Pollution atmosphérique, Antarctique-Protection de l'environnement, Traité sur l'Antarctique, Biodiversité, Changement climatique, Changement climatique-Protocole de Kyoto, Interdiction complète des essais nucléaires, désertification, espèces menacées, déchets dangereux, interdiction des essais nucléaires, protection de la couche d'ozone, pollution des navires, zones humides"
+   },
+   "signed_but_not_ratified": {
+    "text": "Accord de Paris sur le changement climatique, Modification environnementale"
+   }
+  },
+  "climate": {
+   "text": "tempéré; étés chauds et secs avec des hivers doux et humides; plus rude à l'intérieur"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "50,1% (2023 est.)",
+    "parsed": {
+     "value": 50.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 26,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 4,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 19% (2023 est.)"
+   },
+   "forest": {
+    "text": "29,3 % (2023 est.)",
+    "parsed": {
+     "value": 29.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "20,5% (2023 est.)",
+    "parsed": {
+     "value": 20.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "77,5 % de la population totale (2023)",
+    "parsed": {
+     "value": 77.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,11% (2020-25 est.)",
+    "parsed": {
+     "value": 1.11,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "399.173 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 399173000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "155,26 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 155260000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "147.211 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 147211000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "96,703 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 96703000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "23,1 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 23.1,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "35.374 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 35374000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "32% (2022 est.)",
+    "parsed": {
+     "value": 32,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "7,144 milliards de mètres cubes (2022)",
+    "parsed": {
+     "value": 7144000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "1,297 milliard de mètres cubes (2022)",
+    "parsed": {
+     "value": 1297000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "56.127 milliards de mètres cubes (2022)",
+    "parsed": {
+     "value": 56127000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "211,6 milliards de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 211600000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Kula-Salihli (2023)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "République de Turquie"
+   },
+   "conventional_short_form": {
+    "text": "Turquie"
+   },
+   "local_long_form": {
+    "text": "Turquie Cumhuriyeti"
+   },
+   "local_short_form": {
+    "text": "Turquie"
+   },
+   "etymology": {
+    "text": "le nom signifie \"Pays des Turcs\""
+   },
+   "note": "note: Turkiye est un nom anglais approuvé pour la Turquie"
+  },
+  "government_type": {
+   "text": "république présidentielle"
+  },
+  "capital": {
+   "name": {
+    "text": "Ankara"
+   },
+   "geographic_coordinates": {
+    "text": "39 56 N, 32 52 E"
+   },
+   "time_difference": {
+    "text": "UTC+3 (8 heures avant Washington, DC, pendant l'heure normale)"
+   },
+   "etymology": {
+    "text": "le nom dérive probablement du mot indo-européen ang, qui signifie «bend» et qui se rapporte à l'emplacement original de la colonie dans une gorge sinueuse; la ville a été appelée Angora au 13ème siècle; le nom a été officiellement modifié à Ankara en 1923 lorsque la République de Turquie a été fondée"
+   }
+  },
+  "administrative_divisions": {
+   "text": "81 provinces (iller, singulier - il); Adana, Adiyaman, Afyonkarahisar, Agri, Aksaray, Amasya, Ankara, Antalya, Ardahan, Artvin, Aydin, Balikesir, Bartin, Batman, Bayburt, Bilecik, Bingol, Bitlis, Bolu, Burdur, Bursa, Canakkale, Cankiri, Corum, Denizli, Diyarbakir, Duzce, Edirne, Elazig, Erzincan, Erzurum, Eskisehir, Gaziantep, Giresun, Gumushane, Hakkari, Hatay, Igdir, Isparta, Istanbul, Izmir (Smyrna), Kahrmanmaras, Karabuk, Karaman, Kars, Kastamonu, Kayseri, Kilis, Kirikkale, Kirsehir, Kocaeli, Konya, Koutahya, Malatyak, Toïk, Moïv, Moïv, Moïv, Moïv, Moïv, Moïv",
+   "parsed": {
+    "value": 81,
+    "unit": "provinces"
+   }
+  },
+  "legal_system": {
+   "text": "système de droit civil basé sur différents systèmes européens, notamment le code civil suisse"
+  },
+  "constitution": {
+   "history": {
+    "text": "plusieurs précédents; dernière ratification le 9 novembre 1982"
+   },
+   "amendment_process": {
+    "text": "proposé par consentement écrit d'au moins un tiers des membres de la Grande Assemblée nationale (GNA) de la Turquie (TBMM); l'adoption de projets d'amendement nécessite deux débats en session plénière du TBMM et un vote à la majorité des trois cinquièmes de tous les membres du GNA; le président de la république peut demander le réexamen de l'amendement du TBMM et, s'il est reformulé par un vote à la majorité des deux tiers du TBMM, le président peut soumettre l'amendement à un référendum; l'adoption par référendum nécessite un vote à la majorité absolue"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "n'a pas soumis de déclaration de compétence de la CIJ; État non partie à la CICt"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent doit être citoyen turc"
+   },
+   "dual_citizenship_recognized": {
+    "text": "oui, mais nécessite une autorisation préalable du gouvernement"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président Recep Tayyip ERDOGAN (depuis le 28 août 2014)"
+   },
+   "head_of_government": {
+    "text": "Président Recep Tayyip ERDOGAN (depuis le 9 juillet 2018)"
+   },
+   "cabinet": {
+    "text": "Conseil des ministres désigné par le président"
+   },
+   "election_appointment_process": {
+    "text": "président élu directement par vote populaire à majorité absolue en 2 tours, si nécessaire, pour un mandat de 5 ans (éligible pour un deuxième mandat)"
+   },
+   "most_recent_election_date": {
+    "text": "14 mai 2023, avec un ruissellement le 28 mai 2023"
+   },
+   "election_results": {
+    "text": "2023: Recep Tayyip ERDOGAN réélu président au deuxième tour - Recep Tayyip ERDOGAN (AKP) 52,2%, Kemal KILICDAROGLU (CHP) 47,8%\n\n2018: Recep Tayyip ERDOGAN réélu président au premier tour - Recep Tayyip ERDOGAN (AKP) 52,6%, Muharrem CINE (CHP) 30,6%, Selahattin DEMIRTAS (HDP) 8,4%, Meral AKSENER (IYI) 7,3%, autres 1,1%",
+    "parsed": {
+     "value": 2023
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2028",
+    "parsed": {
+     "value": 2028
+    }
+   }
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Grande Assemblée nationale de Türkiye (Türkiye Büyük Millet Meclisi (T.B.M.M))"
+   },
+   "legislative_structure": {
+    "text": "unicaméral"
+   },
+   "number_of_seats": {
+    "text": "600 (tous élus au scrutin direct)",
+    "parsed": {
+     "value": 600
+    }
+   },
+   "electoral_system": {
+    "text": "représentation proportionnelle"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "5/14/2023",
+    "parsed": {
+     "value": 5,
+     "unit": "/14/2023"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Parti de la justice et du développement (Parti Ak) (267); Parti populaire républicain (CHP) (130); Parti vert et Parti de gauche de l'avenir (YSGP) (57); Parti d'action nationaliste (MHP) (50); Bon Parti (Iyi) (44); Autre (52)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "19.9%",
+    "parsed": {
+     "value": 19.9,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Mai 2028"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour constitutionnelle ou Anayasa Mahkemesi (constitué du président, de 2 vice-présidents et de 12 juges); Cour de cassation (constituée d ' environ 390 juges et organisée en chambres civiles et pénales); Conseil d ' État (constitué de 15 divisions - 14 judiciaires et 1 consultative - chacune ayant un chef de division et au moins 5 membres)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Membres de la Cour constitutionnelle - 3 nommés par la Grande Assemblée nationale et 12 par le Président de la République; Président de la Cour et 2 vice-présidents de la Cour nommés parmi ses membres pour 4 ans; juges nommés pour 12 ans et non renouvelables avec retraite obligatoire à l'âge de 65 ans; juges de la Cour de cassation nommés par le Conseil des juges et des procureurs, organe de 13 membres; Les juges de la Cour de cassation siègent jusqu ' à la retraite à l ' âge de 65 ans; le Conseil d ' État est nommé par le Conseil d ' administration et par le Président de la République; les membres sont nommés pour un mandat renouvelable de quatre ans"
+   },
+   "subordinate_courts": {
+    "text": "tribunaux d ' appel régionaux; tribunaux de première instance; tribunaux de paix; tribunaux pour crimes aggravés; tribunaux spécialisés, y compris administratifs et d ' audit"
+   }
+  },
+  "political_parties": {
+   "text": "Parti pour la démocratie et le progrès ou DEVA\nParti démocrate ou DP\nParti des régions démocratiques ou DBP\nParti Felicity (Parti Saadet) ou SP\nParti libre ou HUDA PAR\nParti futur (Gelek Partisi) ou GP\nBonne fête ou IYI\nParti de la Grande Unité ou BBP\nParti de la justice et du développement ou AKP\nAlliance du travail et de la liberté (alliance électorale comprenant YSGP, HDP, TIP)\nParti du Mouvement nationaliste ou MHP\nNouveau Parti de la protection sociale ou YRP\nParti des Verts et de l'avenir de gauche ou YSGP\nAlliance populaire (alliance électorale comprenant AKP, BBP, MHP, YRP)\nParti démocratique populaire ou HDP\nParti populaire républicain ou CHP\nParti des travailleurs de Turquie ou TIP"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Sedat ÖNAL (depuis le 17 juin 2024)"
+   },
+   "chancery": {
+    "text": "2525 Massachusetts Avenue NW, Washington, DC 20008",
+    "parsed": {
+     "value": 2525,
+     "unit": "Massachusetts Avenue NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 612-6700"
+   },
+   "fax": {
+    "text": "[1] (202) 612-6744"
+   },
+   "email_address_and_website": {
+    "text": "ambassade.washingtondc@mfa.gov.tr\n\nT.C. Dışişleri Bakanlığı - Ambassade de Turquie à Washington (mfa.gov.tr)"
+   },
+   "consulate_s_general": {
+    "text": "Boston, Chicago, Houston, Los Angeles, Miami, New York, San Francisco"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Thomas J. BARRACK (depuis le 14 mai 2025)"
+   },
+   "embassy": {
+    "text": "1480 Sokak no 1, Cukurambar Mahallesi, 06530 Cankaya, Ankara",
+    "parsed": {
+     "value": 1480,
+     "unit": "Sokak No. 1"
+    }
+   },
+   "mailing_address": {
+    "text": "7000 Ankara Place, Washington, DC 20512-7000",
+    "parsed": {
+     "value": 7000,
+     "unit": "Ankara Place"
+    }
+   },
+   "telephone": {
+    "text": "[90] (312) 294-0000"
+   },
+   "fax": {
+    "text": "[90] (312) 467-0019"
+   },
+   "email_address_and_website": {
+    "text": "Ankara-ACS@state.gov\n\nhttps://tr.usembassy.gov/"
+   },
+   "consulate_s_general": {
+    "text": "Istanbul"
+   },
+   "consulate_s": {
+    "text": "Adana"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ADB (membre non régional), Groupe Australie, BRI, CEMN, CBS (observateur), CD, CE, CERN (observateur), CICA, CPLP (observateur associé), D-8, EAPC, BERD, ECO, UE (pays candidat), FAO, GAFI, G-20, AIEA, IBRD, OACI, CCI (comités nationaux), ICRM, IDA, BID, IEA, FIDA, IFC, IFRCS, IHO, OIT, FMI, OMI, IMSO, Interpol, CIO, OIM, UIP, ISO, ITSO, UIT, CSI (ONG), MIGA, OTAN, NEA, NSG, OEA (observateur), OCDE, OCI, OIAC, OSCE, Alliance du Pacifique (observateur), Club de Paris (associé), PCA, PIF (partenaire), SCO (membre du dialogue), SELEC, ONU, CNUCED, UNESCO, HCR, ONUDI, FINUL, UNRWA, UNRWA, UPU, Wassenaar Arrangement, WCO, WFTU (ONG), OMS, OMPI, WMO, Z",
+   "note": "note: La Turquie est un pays candidat à l'adhésion à l'UE et doit remplir les critères d'adhésion avant d'obtenir une adhésion à part entière"
+  },
+  "independence": {
+   "text": "29 octobre 1923 (républicité proclamée, succédant à l'Empire ottoman)"
+  },
+  "national_holiday": {
+   "text": "Jour de la République, 29 octobre (1923)"
+  },
+  "flag": {
+   "text": "description: rouge avec une lune blanche verticale et une étoile blanche à cinq pointes centrée juste en dehors de l'ouverture du croissant\n\nsignification: les couleurs et les dessins du drapeau ressemblent étroitement au drapeau de l'Empire ottoman; le croissant de lune et d'étoile sert d'insigne aux peuples turkmènes; selon une interprétation, le drapeau représente le reflet de la lune et une étoile dans un bassin de sang de guerriers turcs"
+  },
+  "national_symbol_s": {
+   "text": "croissant vertical lune avec étoile adjacente à cinq points"
+  },
+  "national_color_s": {
+   "text": "rouge, blanc"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Istiklal Marsi\" (La Marche de l'Indépendance)"
+   },
+   "lyrics_music": {
+    "text": "Mehmet Akif ERSOY/Zeki UNGOR"
+   },
+   "history": {
+    "text": "paroles adoptées 1921, musique adoptée 1932; la musique originale de l'hymne a été adoptée en 1924"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "22 (20 culturels, 2 mixtes)",
+    "parsed": {
+     "value": 22
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Site archéologique de Troie (c); Ephèse (c); Forteresse de Diyarbakır et Jardins de Hevsel Paysage culturel (c); Hierapolis-Pamukkale (m); Parc national de Göreme et les sites rocheux de Cappadocia (m); Göbekli Tepe (c); Zones historiques d'Istanbul (c); Mosquée de Selimiye et son complexe social (c); Site néolithique de Çatalhöyük (c); Bursa et Cumalıkızık: naissance de l'Empire ottoman (c); Gordion (c); Grande Mosquée et Hôpital de Divriği (c); Hattusha: capitale hittite (c); Nemrut Dağ (c); Xanthos-Lotoon (c); Ville de Safranbolu (c); Pergamon et son paysage culturel multilayered (c); Site archéologique d'Ani (c); Aphrodisias (c); Arslantepe Mound (c); Mosquées d'hypostyle en bois de Téum ("
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "l'économie du Moyen-Orient; l'industrialisation d'une grande base agricole; les secteurs clés de l'énergie, du tourisme et de la construction; l'inflation élevée, les taux d'intérêt et la dette extérieure constituent un risque pour la stabilité financière"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "3 018 billions de dollars (2024 est.)",
+    "parsed": {
+     "value": 3018000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "2 925 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 2925000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "2 783 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 2783000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "3,2% (2024 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "5,1 % (2023 est.)",
+    "parsed": {
+     "value": 5.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "5,5% (2022 est.)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "35 300 $ (2024 est.)",
+    "parsed": {
+     "value": 35300,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "34 300 $ (2023 est.)",
+    "parsed": {
+     "value": 34300,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "32 700 $ (2022 est.)",
+    "parsed": {
+     "value": 32700,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "1,323 billion de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 1323000000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "58,5% (2024 est.)",
+    "parsed": {
+     "value": 58.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "53,9 % (2023 est.)",
+    "parsed": {
+     "value": 53.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "72,3% (2022 est.)",
+    "parsed": {
+     "value": 72.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "5,6 % (2024 est.)",
+    "parsed": {
+     "value": 5.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "25,9% (2024 est.)",
+    "parsed": {
+     "value": 25.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "56,8 % (2024 est.)",
+    "parsed": {
+     "value": 56.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "59,4 % (2024 est.)",
+    "parsed": {
+     "value": 59.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "14,7 % (2024 est.)",
+    "parsed": {
+     "value": 14.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "31% (2024 est.)",
+    "parsed": {
+     "value": 31,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "-5,5 % (2024 est.)",
+    "parsed": {
+     "value": -5.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "28% (2024 est.)",
+    "parsed": {
+     "value": 28,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-27,8% (2024 est.)",
+    "parsed": {
+     "value": -27.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "betteraves à sucre, blé, lait, tomates, orge, maïs, pommes de terre, raisins, pastèques (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "textiles, transformation des aliments, automobiles, électronique, mines (charbon, chromate, cuivre, bore), acier, pétrole, construction, bois, papier"
+  },
+  "industrial_production_growth_rate": {
+   "text": "2,2% (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": 2.2,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "36,081 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 36081000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "8,5% (2024 est.)",
+    "parsed": {
+     "value": 8.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "9,4 % (2023 est.)",
+    "parsed": {
+     "value": 9.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "10,5% (2022 est.)",
+    "parsed": {
+     "value": 10.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "15,6% (2024 est.)",
+    "parsed": {
+     "value": 15.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "12,4% (2024 est.)",
+    "parsed": {
+     "value": 12.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "21,2% (2024 est.)",
+    "parsed": {
+     "value": 21.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "13,9 % (2022 est.)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 13.9,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
+    "text": "44.5 (2022 est.)",
+    "parsed": {
+     "value": 44.5,
+     "year": 2022
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "22,8 % des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 22.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "2,3 % des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,1 % (2022 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "highest_10": {
+    "text": "35,2% (2022 est.)",
+    "parsed": {
+     "value": 35.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "0,1 % du PIB (2024 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "0,1% du PIB (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0,1 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "330,21 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 330210000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "382,998 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 382998000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Recettes de l'administration centrale (à l'exclusion des subventions) et dépenses converties en dollars américains au taux de change officiel moyen pour l'année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2023": {
+    "text": "33,1% du PIB (2023 est.)",
+    "parsed": {
+     "value": 33.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: Dette publique centrale en % du PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "18,5% (du PIB) (2023 est.)",
+   "note": "note: Recettes fiscales de l'administration centrale en % du PIB",
+   "parsed": {
+    "value": 18.5,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "- 9,973 milliards de dollars (2024 est.)"
+   },
+   "current_account_balance_2023": {
+    "text": "-39.877 milliards de dollars (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "-46.283 milliards de dollars (2022 est.)"
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "372,756 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 372756000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "357,588 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 357588000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "346,602 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 346602000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "Allemagne 9 %, États-Unis 6 %, Royaume-Uni 6 %, Émirats arabes unis 5 %, Iraq 5 % (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "vêtements, voitures, or, pétrole raffiné, pièces de véhicules/accessoires (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "367022 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 367022000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "386,602 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 386602000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "383,7 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 383700000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Chine 13%, Russie 9%, Allemagne 9%, Suisse 6%, USA 5% (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "or, pétrole raffiné, voitures, matières plastiques, gaz naturel (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "154,774 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 154774000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "140,868 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 140868000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "128,735 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 128735000000.00002,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "149,654 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 149654000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Valeur actuelle de la dette extérieure en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Lires turques (TRY) par dollar US -"
+   },
+   "exchange_rates_2024": {
+    "text": "32.806 (2024 est.)",
+    "parsed": {
+     "value": 32.806,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "23.739 (2023 est.)",
+    "parsed": {
+     "value": 23.739,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "16.549 (2022 est.)",
+    "parsed": {
+     "value": 16.549,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "8.85 (2021 est.)",
+    "parsed": {
+     "value": 8.85,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "7.009 (2020 est.)",
+    "parsed": {
+     "value": 7.009,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "106.281 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 106281000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "285.177 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 285177000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "1,993 milliard de kWh (2023 est.)",
+    "parsed": {
+     "value": 1993000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "5,892 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 5892000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "28,964 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 28964000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "57,1% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 57.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "6,7 % de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 6.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "10,9% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 10.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "19,9 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 19.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "geothermal": {
+    "text": "2,8 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 2.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "2,6% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "number_of_nuclear_reactors_under_construction": {
+    "text": "4 (2025)",
+    "parsed": {
+     "value": 4,
+     "year": 2025
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "82.534 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 82534000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "124,183 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 124183000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "685 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 685000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "41.119 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 41119000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "10.975 milliards de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 10975000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "83 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 83000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "1,107 million de bbl/jour (2024 est.)",
+    "parsed": {
+     "value": 1107000,
+     "unit": "bbl/day",
+     "year": 2024
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "366 millions de barils (2021 est.)",
+    "parsed": {
+     "value": 366000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "807.281 millions de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 807281000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "50.211 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 50211000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "896.281 millions de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 896281000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "50.484 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 50484000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "3,794 milliards de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 3794000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "70,521 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 70521000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "9,926 millions (2023 est.)",
+    "parsed": {
+     "value": 9926000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "11 (2023 est.)",
+    "parsed": {
+     "value": 11,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "94,3 millions (2024 est.)",
+    "parsed": {
+     "value": 94300000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "108 (2024 est.)",
+    "parsed": {
+     "value": 108,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "Turkish Radio and Television Corporation (TRT) exploite plusieurs réseaux et stations de télévision et de radio; plusieurs stations de télévision nationales privées et 567 stations de télévision régionales et locales privées; télévision par câble à canaux multiples; 1 007 stations de radio privées (2019)"
+  },
+  "internet_country_code": {
+   "text": ".tr"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "87% (2024 est.)",
+    "parsed": {
+     "value": 87,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "19,6 millions (2023 est.)",
+    "parsed": {
+     "value": 19600000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "22 (2023 est.)",
+    "parsed": {
+     "value": 22,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "PAYS"
+  },
+  "airports": {
+   "text": "116 (2025)",
+   "parsed": {
+    "value": 116,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "240 (2025)",
+   "parsed": {
+    "value": 240,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "11 497 km (2018)",
+    "parsed": {
+     "value": 11497,
+     "unit": "km",
+     "year": 2018
+    }
+   },
+   "standard_gauge": {
+    "text": "11,497 km (2018) jauge de 1,435 m (train à grande vitesse de 1,435 km)",
+    "parsed": {
+     "value": 11497,
+     "unit": "km",
+     "year": 2018
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "1,170 (2023)",
+    "parsed": {
+     "value": 1170,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "véhicule routier 43, navire conteneur 43, cargaison générale 223, pétrolier 134, autre 727"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "54 (2024)",
+    "parsed": {
+     "value": 54,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "3",
+    "parsed": {
+     "value": 3
+    }
+   },
+   "medium": {
+    "text": "3",
+    "parsed": {
+     "value": 3
+    }
+   },
+   "small": {
+    "text": "6",
+    "parsed": {
+     "value": 6
+    }
+   },
+   "very_small": {
+    "text": "42",
+    "parsed": {
+     "value": 42
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "28",
+    "parsed": {
+     "value": 28
+    }
+   },
+   "key_ports": {
+    "text": "Haydarpasa, Istanbul, Izmir, Mersin, Nemrut Limani Bay, Samsun"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Forces armées turques (TAF; Türk Silahlı Kuvvetleri, TSK): Forces terrestres turques (Türk Kara Kuvvetleri), Forces navales turques (Türk Deniz Kuvvetleri; comprend les forces aériennes navales et d'infanterie navale), Forces aériennes turques (Türk Hava Kuvvetleri)\n\nMinistère de l ' intérieur : Commandement général de la gendarmerie (aka gendarmerie de la République turque), Commandement des garde-côtes turcs, Direction générale de la sécurité (police nationale) (2025)",
+   "note": "note : La gendarmerie (Jandarma) est responsable du maintien de l'ordre public dans les zones qui ne relèvent pas de la compétence des forces de police (généralement dans les zones rurales); en temps de guerre, la gendarmerie et la garde côtière seraient placées sous le contrôle opérationnel des forces terrestres et navales, respectivement"
+  },
+  "military_expenditures": {
+   "military_expenditures_2025": {
+    "text": "2,3% du PIB (2025 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "military_expenditures_2024": {
+    "text": "2,1 % du PIB (2024 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1,5% du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1,4% du PIB (2022 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1,6% du PIB (2021 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 495 000 militaires en activité; environ 150 000 gendarmes (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "l'inventaire de l'armée est composé d'armements produits localement et principalement européens (comme l'Allemagne, l'Italie et l'Espagne) ou américains; d'autres fournisseurs ont inclus la Russie et la Corée du Sud; l'industrie de défense de Türkiye produit une gamme de systèmes d'armes pour l'exportation et l'utilisation interne, y compris des véhicules blindés, des navires de guerre et des véhicules aériens sans pilote/drones; certains de ses armements produits localement sont produits conjointement avec des partenaires étrangers ou à partir de systèmes d'armes importés et fabriqués sous licence (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "le service militaire est obligatoire pour les hommes turcs 20-41 pour une période de 6 à 12 mois; les hommes et les femmes peuvent se porter volontaires (2025)",
+   "note": "note: après 1 mois de formation de base, les conscrits ont la possibilité de se retirer des 5 derniers mois en payant des frais"
+  },
+  "military_deployments": {
+   "text": "environ 250 Bosnie-Herzégovine (EUFOR); environ 30 000 Chypre; 730 Kosovo (OTAN/KFOR); Turkiye compte également plusieurs milliers de militaires déployés dans d ' autres pays en vertu d ' accords bilatéraux, dont l ' Azerbaïdjan, la Libye, le Qatar et la Somalie (2025)",
+   "note": "note: Selon les estimations, la Turquie maintiendra plusieurs milliers de forces militaires en Iraq et en Syrie"
+  },
+  "military_note": {
+   "text": "les responsabilités des forces armées turques (FTA) comprennent la protection du territoire et de la souveraineté du pays, la participation aux opérations internationales de maintien de la paix, l'exécution des engagements militaires de Türkiye à l'OTAN, la fourniture de secours et d'assistance en cas de catastrophe/humanitaires et l'assistance à l'application de la loi nationale si les autorités civiles le demandent, et le soutien des intérêts généraux du pays en matière de sécurité nationale;\n\nTürkiye participe activement à des opérations internationales de maintien de la paix et à d'autres opérations militaires et de sécurité dans le cadre de l'OTAN et de l'ONU, ainsi qu'à des accords bilatéraux avec certains pays tels que l'Azerbaïdjan, la Libye, la Somalie et le Qatar; Türkiye est membre de l'OTAN depuis 1952 et abrite le quartier général d'un commandement terrestre de l'OTAN et d'un corps de déploiement rapide, de multiples bases aériennes pour les aéronefs de l'OTAN et des États-Unis, des systèmes de défense aérienne et des centres d'entraînement de l'OTAN; le TAF est le deuxième plus important militaire de l'OTAN derrière les États-Unis.\n\nl'armée retrace son histoire jusqu'à 200 av. J.-C., bien que le TAF moderne ait été formé à la suite de l'effondrement de l'Empire ottoman à la fin de la guerre d'indépendance turque (1919-1923); le TAF a traditionnellement été considéré comme le \"guardian\" de la politique turque, mais son rôle politique a été diminué après l'échec de la tentative de coup d'État de 2016; l'armée a un intérêt dans l'économie de Türkiye par une société holding qui est impliquée dans les secteurs de l'automobile, de la défense, de l'énergie, de la finance et de la logistique, ainsi que la production de fer et d'acier (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Agence spatiale turque (TUA; créée en 2018) (2025)"
+  },
+  "space_launch_site_s": {
+   "text": "site d ' essai de roquettes sur la mer Noire dans la province de Sinop; construction d ' une installation de lancement de roquettes en Somalie (2025)"
+  },
+  "space_program_overview": {
+   "text": "a un ambitieux programme spatial national axé sur les satellites, les composants satellitaires, les capacités de lancement de satellites, le développement de logiciels, les technologies des stations au sol et la mise en place des industries spatiales du pays; fabrique et exploite des satellites de télédétection et de télécommunications; a lancé ces dernières années un programme de lancement de satellites/véhicules spatiaux (SLV) dans le but de placer indépendamment les satellites sur orbite et une sonde sur la Lune; travaille avec plus de 25 agences et sociétés spatiales étrangères, dont celles de l'Azerbaïdjan, de la Chine, de la France, de l'Inde, du Japon, du Kazakhstan, du Pakistan, de la Russie, de la Corée du Sud, de l'Ukraine et des États-Unis, ainsi que de l'ESA; a des sociétés publiques de développement de fusées et de satellites, dont certaines relèvent du Ministère de la défense; a un secteur privé en croissance de l'industrie spatiale, et le gouvernement turc s'est engagé à accroître la part du pays dans le marché spatial mondial (2025)"
+  },
+  "key_space_program_milestones": {
+   "text": "1994 - premier satellite de communication commerciale construit conjointement avec et lancé par la France\n\n2003 - lancement par la Russie du premier satellite expérimental de télédétection (RS) construit au pays (BILSAT)\n\n2018 - lancement de la première fusée à combustible solide produite au pays à une altitude de 135 km (84 mi)\n\n2024 - premier astronaute turc dans l'espace sur la Station Spatiale Internationale; premier satellite de communication produit au pays lancé par les États-Unis\n\n2025 - lancé avec succès une fusée hybride à 2 étages de plus de 200 km (124 mi) en altitude",
+   "parsed": {
+    "value": 1994
+   }
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "État islamique d'Irak et Ash-Sham (ISIS); Mouvement islamique d'Ouzbékistan (IMU); Corps des gardes révolutionnaires islamiques (IRGC)/Force Qods; Parti des travailleurs du Kurdistan (PKK); al-Qa'ida; Parti révolutionnaire de libération du peuple/Front (DHKP/C)",
+   "note": "note : des détails sur l'histoire, les buts, le leadership, l'organisation, les zones d'opérations, les tactiques, les cibles, les armes, la taille et les sources de soutien des groupes apparaissent dans le guide de référence sur le terrorisme"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "3 094 818 (2024 est.)",
+    "parsed": {
+     "value": 3094818,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "538 105 (2024 est.)",
+    "parsed": {
+     "value": 538105,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "420 (2024 est.)",
+    "parsed": {
+     "value": 420,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

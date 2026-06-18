@@ -1,0 +1,1485 @@
+{
+ "introduction": {
+  "background": {
+   "text": "La Cisjordanie sans littoral - le plus grand des deux territoires palestiniens - abrite environ trois millions de Palestiniens. Habitue depuis au moins le XVe siècle avant J.-C., la région actuellement connue sous le nom de Cisjordanie est dominée par une succession de pouvoirs différents. Au début du XVIe siècle, il fut incorporé dans l'Empire ottoman. La Cisjordanie est tombée aux mains des forces britanniques pendant la Première Guerre mondiale, devenant partie du Mandat britannique de Palestine. Après la guerre arabo-israélienne de 1948, la Transjordanie (rebaptisée plus tard Jordanie) a capturé la Cisjordanie et l'a annexée en 1950; Israël l'a ensuite capturée lors de la guerre de six jours en 1967. En vertu des Accords d ' Oslo - une série d ' accords signés entre 1993 et 1999 - Israël a été transféré à l ' Autorité palestinienne nouvellement créée pour assurer la sécurité et la responsabilité civile des nombreuses zones de Cisjordanie peuplées par des Palestiniens, ainsi que de la bande de Gaza.\n\nEn plus de faire de l'Autorité palestinienne un gouvernement intérimaire, les Accords d'Oslo ont divisé la Cisjordanie en trois zones, l'une étant entièrement gérée par l'Autorité palestinienne (zone A), l'autre entièrement gérée par Israël (zone C) et l'autre ayant un contrôle partagé (zone B) jusqu'à ce qu'un accord permanent puisse être conclu entre l'Organisation de libération de la Palestine (OLP) et Israël. En 2000, une violente Intifada, ou soulèvement, a commencé dans les territoires palestiniens et, en 2001, les négociations en vue d'un accord permanent entre l'OLP et Israël sur les questions relatives au statut final ont échoué. Les tentatives subséquentes de relancer les négociations directes n'ont pas permis de progresser vers la détermination du statut définitif de la région.\n\nL'AP a tenu les dernières élections nationales en 2006, lorsque le Mouvement de résistance islamique (HAMAS) a remporté la majorité des sièges au Conseil législatif palestinien (CLP). Le Fatah, faction politique palestinienne dominante en Cisjordanie, et HAMAS n'ont pas maintenu un gouvernement d'unité, ce qui a conduit à des affrontements violents entre leurs partisans respectifs et à la prise violente par HAMAS de toutes les institutions militaires et gouvernementales de l'Autorité palestinienne dans la bande de Gaza en 2007. En 2018, la Cour constitutionnelle palestinienne a dissous le PLC. Ces dernières années, le Fatah et le HAMAS ont fait plusieurs tentatives de réconciliation, mais les factions n'ont pas pu appliquer les accords."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Moyen-Orient, à l'ouest de la Jordanie, à l'est d'Israël"
+  },
+  "geographic_coordinates": {
+   "text": "32 00 N, 35 15 E"
+  },
+  "map_references": {
+   "text": "Moyen-Orient"
+  },
+  "area": {
+   "total": {
+    "text": "5 860 km2",
+    "parsed": {
+     "value": 5860,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "5 640 km2",
+    "parsed": {
+     "value": 5640,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "220 km2",
+    "parsed": {
+     "value": 220,
+     "unit": "sq km"
+    }
+   },
+   "note": "note: comprend la Cisjordanie, Latrun Salient et le quart nord-ouest de la mer Morte, mais exclut le mont Scopus; Jérusalem-Est et Jérusalem No Man's Land ne sont également inclus que pour représenter l'ensemble de la zone occupée par Israël en 1967"
+  },
+  "area_comparative": {
+   "text": "légèrement plus petit que Delaware"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "478 km",
+    "parsed": {
+     "value": 478,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Israël 330 km; Jordanie 148 km"
+   }
+  },
+  "coastline": {
+   "text": "0 km (fermé)",
+   "parsed": {
+    "value": 0,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "text": "aucune (fermée)"
+  },
+  "climate": {
+   "text": "tempéré; la température et les précipitations varient selon l'altitude, les étés chauds à chauds, les hivers frais à doux"
+  },
+  "terrain": {
+   "text": "des plaines plates descendant vers la vallée du Jourdain à l'est"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Khallat al Batrakh 1 020 m"
+   },
+   "lowest_point": {
+    "text": "Mer Morte -431 m"
+   }
+  },
+  "natural_resources": {
+   "text": "terres arables"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "64,9% (2023 est.)",
+    "parsed": {
+     "value": 64.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 7% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 11,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent : 46,1% (2023 est.)"
+   },
+   "forest": {
+    "text": "1,8% (2023 est.)",
+    "parsed": {
+     "value": 1.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "32,1% (2023 est.)",
+    "parsed": {
+     "value": 32.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note : y compris la bande de Gaza"
+  },
+  "irrigated_land": {
+   "text": "(2013) 151 km2; note - comprend la bande de Gaza"
+  },
+  "major_lakes_area_sq_km": {
+   "salt_water_lake_s": {
+    "text": "Mer Morte (partagée avec la Jordanie et Israël) - 1 020 km2\nNote - lac hypersaline endorheic; 9,6 fois plus salé que l'océan; rive du lac est 431 mètres sous le niveau de la mer"
+   }
+  },
+  "population_distribution": {
+   "text": "les communautés palestiniennes les plus peuplées de Cisjordanie sont situées dans la crête centrale et la moitié ouest de son territoire; les colonies juives sont situées dans toute la Cisjordanie, les plus peuplées de la zone de séparation - entre la ligne d ' armistice de 1949 et la barrière de séparation - et autour de Jérusalem"
+  },
+  "natural_hazards": {
+   "text": "sécheresses"
+  },
+  "geography_note": {
+   "text": "sans littoral; les hautes terres sont la principale zone de recharge des aquifères côtiers d'Israël (2017)"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "3310 554 (2025 est.)",
+    "parsed": {
+     "value": 3310554,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "1,682,493",
+    "parsed": {
+     "value": 1682493
+    }
+   },
+   "female": {
+    "text": "1,628,061",
+    "parsed": {
+     "value": 1628061
+    }
+   },
+   "note": "note : environ 468 300 colons israéliens vivent en Cisjordanie (2022); environ 236 600 colons israéliens vivent à Jérusalem-Est (2021)"
+  },
+  "ethnic_groups": {
+   "text": "Arabes palestiniens, juifs, autres"
+  },
+  "languages": {
+   "languages": {
+    "text": "Arabe, hébreu (parlé par des colons israéliens et de nombreux Palestiniens), anglais (généralement compris)"
+   },
+   "major_language_sample_s": {
+    "text": "(en arabe)\n\nLe World Factbook, source indispensable d'information de base."
+   }
+  },
+  "religions": {
+   "text": "Musulmans 80-85% (principalement sunnites), juifs 12-14%, chrétiens 1-2,5% (principalement orthodoxes grecs), autres, non affiliés, non spécifiés <1% (2012 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "36,7% (hommes 609 497 femmes 579 227)",
+    "parsed": {
+     "value": 36.7,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "59,5 % (hommes 979 719 femmes 949 746)",
+    "parsed": {
+     "value": 59.5,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "3,9% (2024 est.) (hommes 59 234/femmes 65 946)",
+    "parsed": {
+     "value": 3.9,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "68.2 (2025 est.)",
+    "parsed": {
+     "value": 68.2,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "61,4 (2025 est.)",
+    "parsed": {
+     "value": 61.4,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "6.8 (2025 est.)",
+    "parsed": {
+     "value": 6.8,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "14.8 (2025 est.)",
+    "parsed": {
+     "value": 14.8,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "22 ans (2025 est.)",
+    "parsed": {
+     "value": 22,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "21,6 ans",
+    "parsed": {
+     "value": 21.6,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "22,1 ans",
+    "parsed": {
+     "value": 22.1,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "2,03% (2025 est.)",
+   "parsed": {
+    "value": 2.03,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "27,24 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 27.24,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "3.2 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 3.2,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-3,71 migrants/1000 habitants (2025 est.)",
+   "parsed": {
+    "value": -3.71,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "les communautés palestiniennes les plus peuplées de Cisjordanie sont situées dans la crête centrale et la moitié ouest de son territoire; les colonies juives sont situées dans toute la Cisjordanie, les plus peuplées de la zone de séparation - entre la ligne d ' armistice de 1949 et la barrière de séparation - et autour de Jérusalem"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "77,6 % de la population totale (2023)",
+    "parsed": {
+     "value": 77.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 2,85% (2020-25 est.)",
+    "parsed": {
+     "value": 2.85,
+     "unit": "%"
+    }
+   },
+   "note": "note : Les données représentent la bande de Gaza et la Cisjordanie"
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.06 hommes/femmes",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.03 hommes/femmes",
+    "parsed": {
+     "value": 1.03,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.9 hommes/femmes",
+    "parsed": {
+     "value": 0.9,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.03 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 1.03,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "16 décès pour 100 000 naissances vivantes (2023 est.)",
+   "note": "note : Les données représentent la bande de Gaza et la Cisjordanie",
+   "parsed": {
+    "value": 16,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "14,2 décès pour 1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 14.2,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "17,5 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 17.5,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "12,6 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 12.6,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "76,5 ans (2024 est.)",
+    "parsed": {
+     "value": 76.5,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "74,4 ans",
+    "parsed": {
+     "value": 74.4,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "78,8 ans",
+    "parsed": {
+     "value": 78.8,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "3.44 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 3.44,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "1.67 (2025 est.)",
+   "parsed": {
+    "value": 1.67,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 98% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 98,4% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbaine: 2% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 1,6 % de la population (2022 est.)"
+   },
+   "note": "note : y compris la bande de Gaza et la Cisjordanie"
+  },
+  "health_expenditure": {
+   "text": "13,5 % du budget national (2022 est.)",
+   "note": "note : y compris la bande de Gaza et la Cisjordanie",
+   "parsed": {
+    "value": 13.5,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "physician_density": {
+   "text": "3,25 médecins pour 1 000 habitants (2020)",
+   "parsed": {
+    "value": 3.25,
+    "unit": "physicians/1",
+    "year": 2020
+   }
+  },
+  "hospital_bed_density": {
+   "text": "1,3 lit/1 000 habitants (est. 2019)",
+   "parsed": {
+    "value": 1.3,
+    "unit": "beds/1",
+    "year": 2019
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbain: 100% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 99 % de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 99,8% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 1% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,2 % de la population (2022 est.)"
+   },
+   "note": "note : y compris la bande de Gaza et la Cisjordanie"
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "2,1 % (2020 est.)",
+   "note": "note : Le montant prévu pour la bande de Gaza et la Cisjordanie",
+   "parsed": {
+    "value": 2.1,
+    "unit": "%",
+    "year": 2020
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "62,4 % (2020 est.)",
+   "note": "note : Les données comprennent Gaza et la Cisjordanie",
+   "parsed": {
+    "value": 62.4,
+    "unit": "%",
+    "year": 2020
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "0.7% (2020)",
+    "parsed": {
+     "value": 0.7,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "13.4% (2020)",
+    "parsed": {
+     "value": 13.4,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "note": "note : Comprend à la fois la bande de Gaza et la Cisjordanie"
+  },
+  "education_expenditure": {
+   "text": "5,4% du PIB (2021 est.)",
+   "note": "note : y compris la bande de Gaza et la Cisjordanie",
+   "parsed": {
+    "value": 5.4,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "98% (2022 est.)",
+    "parsed": {
+     "value": 98,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "99% (2022 est.)",
+    "parsed": {
+     "value": 99,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "97% (2022 est.)",
+    "parsed": {
+     "value": 97,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : Les prévisions concernent Gaza et la Cisjordanie"
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "13 ans (2023 est.)",
+    "parsed": {
+     "value": 13,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "male": {
+    "text": "12 ans (2023 est.)",
+    "parsed": {
+     "value": 12,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "female": {
+    "text": "14 ans (2023 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "note": "note : Les données représentent la bande de Gaza et la Cisjordanie"
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "adéquation de l'approvisionnement en eau douce; traitement des eaux usées"
+  },
+  "climate": {
+   "text": "tempéré; la température et les précipitations varient selon l'altitude, les étés chauds à chauds, les hivers frais à doux"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "64,9% (2023 est.)",
+    "parsed": {
+     "value": 64.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 7% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 11,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent : 46,1% (2023 est.)"
+   },
+   "forest": {
+    "text": "1,8% (2023 est.)",
+    "parsed": {
+     "value": 1.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "32,1% (2023 est.)",
+    "parsed": {
+     "value": 32.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note : y compris la bande de Gaza"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "77,6 % de la population totale (2023)",
+    "parsed": {
+     "value": 77.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 2,85% (2020-25 est.)",
+    "parsed": {
+     "value": 2.85,
+     "unit": "%"
+    }
+   },
+   "note": "note : Les données représentent la bande de Gaza et la Cisjordanie"
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "3,913 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 3913000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "3,913 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 3913000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "note": "note : Comprend la Cisjordanie et la bande de Gaza"
+  },
+  "particulate_matter_emissions": {
+   "text": "31,3 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 31.3,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "1,387 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 1387000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "note": "note : Les données représentent le total combiné de la bande de Gaza et de la Cisjordanie."
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "251 millions de mètres cubes (2022)",
+    "parsed": {
+     "value": 251000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "37 millions de mètres cubes (2022)",
+    "parsed": {
+     "value": 37000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "158 millions de mètres cubes (2022)",
+    "parsed": {
+     "value": 158000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "note": "note : Les données représentent le total combiné de la bande de Gaza et de la Cisjordanie."
+  },
+  "total_renewable_water_resources": {
+   "text": "837 millions de mètres cubes (2022 est.)",
+   "note": "note : Les données représentent le total combiné de la bande de Gaza et de la Cisjordanie.",
+   "parsed": {
+    "value": 837000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "aucune"
+   },
+   "conventional_short_form": {
+    "text": "Cisjordanie"
+   },
+   "etymology": {
+    "text": "nom désigne l'emplacement du mandat britannique de Palestine qui a été occupé et administré par la Jordanie en 1948, sur la rive ouest du Jourdain; la désignation a été maintenue après la guerre de six jours de 1967 et les changements ultérieurs dans l'administration"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "4 (toutes culturelles)",
+    "parsed": {
+     "value": 4
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Ancien Jéricho/Tell es-Sultan; Lieu de naissance de Jésus: Eglise de la Nativité et de la Route du Pèlerinage, Bethléem; Hébron/Vieille ville d'Al-Khalil; Terre des Oliviers et des Vins – Paysage culturel du Sud de Jérusalem, Battir"
+   }
+  }
+ },
+ "economy": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "20,339 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 20339000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "27,694 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 27694000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "29,016 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 29016000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : Données en 2021 dollars; entrées en Cisjordanie et dans la bande de Gaza"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "-26,6% (2024 est.)",
+    "parsed": {
+     "value": -26.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "-4,6% (2023 est.)",
+    "parsed": {
+     "value": -4.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "4,1 % (2022 est.)",
+    "parsed": {
+     "value": 4.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante; l'entrée inclut la Cisjordanie et la bande de Gaza"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "3 800 $ (2024 est.)",
+    "parsed": {
+     "value": 3800,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "5 400 $ (2023 est.)",
+    "parsed": {
+     "value": 5400,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "5 800 $ (2022 est.)",
+    "parsed": {
+     "value": 5800,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : Données en 2021 dollars; entrées en Cisjordanie et dans la bande de Gaza"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "13,711 milliards de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel; entrées en Cisjordanie et dans la bande de Gaza",
+   "parsed": {
+    "value": 13711000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "53,7 % (2024 est.)",
+    "parsed": {
+     "value": 53.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "5,9 % (2023 est.)",
+    "parsed": {
+     "value": 5.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "3,7% (2022 est.)",
+    "parsed": {
+     "value": 3.7,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Variation annuelle en % sur la base des prix à la consommation; entrée en Cisjordanie et dans la bande de Gaza"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "5,7 % (2022 est.)",
+    "parsed": {
+     "value": 5.7,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "industry": {
+    "text": "17,4% (2022 est.)",
+    "parsed": {
+     "value": 17.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "services": {
+    "text": "58,3% (2022 est.)",
+    "parsed": {
+     "value": 58.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "95,5% (2024 est.)",
+    "parsed": {
+     "value": 95.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "20,7% (2024 est.)",
+    "parsed": {
+     "value": 20.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "24,7% (2023 est.)",
+    "parsed": {
+     "value": 24.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_inventories": {
+    "text": "1,7% (2024 est.)",
+    "parsed": {
+     "value": 1.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "21 % (2024 est.)",
+    "parsed": {
+     "value": 21,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-60,3% (2024 est.)",
+    "parsed": {
+     "value": -60.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "tomates, concombres, olives, volailles, lait, pommes de terre, lait de brebis, aubergines, gourdes"
+  },
+  "industries": {
+   "text": "fabrication à petite échelle, carrières, textiles, savon, sculptures en bois d'olive et souvenirs de nacre"
+  },
+  "industrial_production_growth_rate": {
+   "text": "-32,2% (2024 est.)",
+   "note": "note: Variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante; entrée y compris Cisjordanie et bande de Gaza",
+   "parsed": {
+    "value": -32.2,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "1,391 million (2022 est.)",
+   "note": "note : Nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi; y compris la Cisjordanie et la bande de Gaza",
+   "parsed": {
+    "value": 1391000,
+    "year": 2022
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2022": {
+    "text": "24,5% (2022 est.)",
+    "parsed": {
+     "value": 24.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "unemployment_rate_2021": {
+    "text": "26,4% (2021 est.)",
+    "parsed": {
+     "value": 26.4,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "unemployment_rate_2020": {
+    "text": "25,9% (2020 est.)",
+    "parsed": {
+     "value": 25.9,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi; l'entrée comprend la Cisjordanie et la bande de Gaza"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "36,1% (2022 est.)",
+    "parsed": {
+     "value": 36.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "31,6% (2022 est.)",
+    "parsed": {
+     "value": 31.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "56,6% (2022 est.)",
+    "parsed": {
+     "value": 56.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "29,2% (est. 2016)",
+   "note": "note : % de la population dont le revenu est inférieur au seuil de pauvreté national; entrée en Cisjordanie et dans la bande de Gaza",
+   "parsed": {
+    "value": 29.2,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2023": {
+    "text": "36.4 (2023 est.)",
+    "parsed": {
+     "value": 36.4,
+     "year": 2023
+    }
+   },
+   "note": "note : l ' indice (0-100) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité; l ' entrée comprend la Cisjordanie et la bande de Gaza"
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,5 % (2023 est.)",
+    "parsed": {
+     "value": 2.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "highest_10": {
+    "text": "27,1% (2023 est.)",
+    "parsed": {
+     "value": 27.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: Pourcentage des revenus atteignant le niveau le plus bas et le plus élevé 10% de la population; y compris la Cisjordanie et la bande de Gaza"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "5,4 % du PIB (2024 est.)",
+    "parsed": {
+     "value": 5.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "18,2% du PIB (2023 est.)",
+    "parsed": {
+     "value": 18.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "24% du PIB (2022 est.)",
+    "parsed": {
+     "value": 24,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : Transferts personnels et indemnisation entre résidents et non-résidents/ménages/entités; y compris la Cisjordanie et la bande de Gaza"
+  },
+  "budget": {
+   "revenues": {
+    "text": "1,409 milliard de dollars (2021 est.)",
+    "parsed": {
+     "value": 1409000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "expenditures": {
+    "text": "1,499 milliard de dollars (2021 est.)",
+    "parsed": {
+     "value": 1499000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "note: Recettes et dépenses de l'administration centrale (hors subventions et fonds de sécurité sociale) converties en dollars américains au taux de change officiel moyen de l'année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2013": {
+    "text": "23,8 % du PIB (estimation de 2013)",
+    "parsed": {
+     "value": 23.8,
+     "unit": "%",
+     "year": 2013
+    }
+   }
+  },
+  "taxes_and_other_revenues": {
+   "text": "21,5% (du PIB) (2021 est.)",
+   "note": "note: Recettes fiscales de l'administration centrale en % du PIB; entrées en Cisjordanie et dans la bande de Gaza",
+   "parsed": {
+    "value": 21.5,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "-2.899 milliards de dollars (2024 est.)"
+   },
+   "current_account_balance_2023": {
+    "text": "-2.895 milliards de dollars (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "- 2,037 milliards de dollars (2022 est.)"
+   },
+   "note": "note : Balance des paiements - commerce net et revenu primaire/secondaire en dollars courants; entrée y compris Cisjordanie et bande de Gaza"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "2,885 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 2885000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "3,413 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 3413000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "3,533 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 3533000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : Balance des paiements - exportations de biens et services en dollars courants; entrée comprenant la Cisjordanie et la bande de Gaza"
+  },
+  "exports_partners": {
+   "text": "Jordanie 51 %, Turquie 12 %, Émirats arabes unis 8 %, Arabie saoudite 5 %, Royaume-Uni 4 % (2023)",
+   "note": "note : Cinq principaux partenaires à l ' exportation, en pourcentage des exportations; l ' entrée comprend la Cisjordanie et la bande de Gaza"
+  },
+  "exports_commodities": {
+   "text": "ferraille, fruits tropicaux, huile d'olive, pierre de construction, viande préparée (2023)",
+   "note": "note : Cinq principaux produits d ' exportation en dollars; entrée comprenant la Cisjordanie et la bande de Gaza"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "8,264 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 8263999999.999999,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "11,637 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 11637000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "12,257 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 12257000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : Balance des paiements - importations de biens et de services en dollars courants; entrée comprenant Cisjordanie et bande de Gaza"
+  },
+  "imports_partners": {
+   "text": "Égypte 25%, Jordanie 17%, Chine 8%, Allemagne 7%, Émirats arabes unis 7% (2023)",
+   "note": "note : Les cinq principaux partenaires d ' importation, en pourcentage des importations; l ' entrée comprend la Cisjordanie et la bande de Gaza"
+  },
+  "imports_commodities": {
+   "text": "ciment, sucre brut, voitures, produits de boulangerie, parfums (2023)",
+   "note": "note : Les cinq principaux produits importés sont la valeur en dollars; les entrées comprennent la Cisjordanie et la bande de Gaza"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "1,328 milliard de dollars (2024 est.)",
+    "parsed": {
+     "value": 1328000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "1,323 milliard de dollars (2023 est.)",
+    "parsed": {
+     "value": 1323000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "896,9 millions de dollars (2022 est.)",
+    "parsed": {
+     "value": 896900000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : Les avoirs en or (prix de fin d ' année)/en devises/droits de tirage spéciaux en dollars courants; les entrées comprennent la Cisjordanie et la bande de Gaza"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "nouveaux shekels israéliens (ILS) par dollar US -"
+   },
+   "exchange_rates_2024": {
+    "text": "3.7 (2024 est.)",
+    "parsed": {
+     "value": 3.7,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "3.67 (2023 est.)",
+    "parsed": {
+     "value": 3.67,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "3.36 (2022 est.)",
+    "parsed": {
+     "value": 3.36,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "3.23 (2021 est.)",
+    "parsed": {
+     "value": 3.23,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "3.442 (2020 est.)",
+    "parsed": {
+     "value": 3.442,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : Comprend la Cisjordanie et la bande de Gaza"
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "352 000 kW (2023 est.)",
+    "parsed": {
+     "value": 352000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "6,956 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 6956000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "6,925 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 6925000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "988 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 988000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "note": "note : Comprend la Cisjordanie et la bande de Gaza"
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "66,5 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 66.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "33,5 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 33.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note : Comprend la Cisjordanie et la bande de Gaza"
+  },
+  "coal": {
+   "exports": {
+    "text": "1 tonne (2023 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "note": "note : Comprend la Cisjordanie et la bande de Gaza"
+  },
+  "petroleum": {
+   "refined_petroleum_consumption": {
+    "text": "29 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 29000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "note": "note : Comprend la Cisjordanie et la bande de Gaza"
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "14.991 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 14991000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   },
+   "note": "note : Comprend la Cisjordanie et la bande de Gaza"
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "383 653 (2023 est.)",
+    "parsed": {
+     "value": 383653,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "7 (2023 est.)",
+    "parsed": {
+     "value": 7,
+     "year": 2023
+    }
+   },
+   "note": "note : L ' entrée comprend la Cisjordanie et la bande de Gaza"
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "4 148 420 (2023 est.)",
+    "parsed": {
+     "value": 4148420,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "77 (2023 est.)",
+    "parsed": {
+     "value": 77,
+     "year": 2023
+    }
+   },
+   "note": "note : L ' entrée comprend la Cisjordanie et la bande de Gaza"
+  },
+  "broadcast_media": {
+   "text": "l'Autorité palestinienne exploite une station de télévision et une station de radio; environ 20 stations de télévision privées et 40 stations de radio; la télévision jordanienne et la télévision par satellite sont accessibles"
+  },
+  "internet_country_code": {
+   "text": ".ps",
+   "note": "note: L'IANA a désigné .ps pour la Cisjordanie, comme dans la bande de Gaza"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "87% (2023 est.)",
+    "parsed": {
+     "value": 87,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note : comprend la bande de Gaza"
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "431 000 (2023 est.)",
+    "parsed": {
+     "value": 431000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "8 (2023 est.)",
+    "parsed": {
+     "value": 8,
+     "year": 2023
+    }
+   },
+   "note": "note : comprend la bande de Gaza"
+  }
+ },
+ "transportation": {
+  "airports": {
+   "text": "1 (2025)",
+   "parsed": {
+    "value": 1,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "2 (2025)",
+   "parsed": {
+    "value": 2,
+    "year": 2025
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "en vertu des Accords d'Oslo, l'Autorité palestinienne (AP) n'est pas autorisée à exercer une fonction militaire classique mais maintient des forces de sécurité et de police; le personnel de sécurité de l'AP opère exclusivement en Cisjordanie depuis que HAMAS a pris le pouvoir dans la bande de Gaza en 2007; les forces de l'AP comprennent les Forces nationales de sécurité palestiniennes, la Garde présidentielle, la Police civile, la Défense civile, l'Organisation de sécurité préventive, l'Organisation générale de renseignement et l'Organisation du renseignement militaire (2024)",
+   "note": "note : Les forces de sécurité nationales mènent des opérations de sécurité de type gendarmerie dans des circonstances qui dépassent les capacités de la police civile; c'est la plus grande branche des services de sécurité de l'Autorité palestinienne et agit en tant que force de sécurité palestinienne interne; la Garde présidentielle protège les installations et assure la protection des dignitaires; l'Organisation de la sécurité préventive est chargée de recueillir des renseignements internes et d'enquêter sur les affaires de sécurité intérieure, y compris les dissensions politiques"
+  },
+  "military_expenditures": {
+   "text": "non disponible"
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "la police et les forces de sécurité de l'Autorité palestinienne comptent environ 28 000 membres actifs, dont environ 11 500 membres des Forces nationales de sécurité (2024)"
+  },
+  "military_note": {
+   "text": "Les forces de sécurité de l ' Autorité palestinienne maintiennent le contrôle de la sécurité de 17,5 % (appelé zone A) de la Cisjordanie, comme l ' ont convenu l ' Organisation de libération de la Palestine et Israël dans les Accords d ' Oslo, bien que les forces de sécurité israéliennes y mènent fréquemment des opérations de sécurité; les forces de sécurité israéliennes conservent la responsabilité des 82,5 % restants de la Cisjordanie, y compris la zone B (22,5 %), où l ' Autorité palestinienne exerce un contrôle administratif, et la zone C (60 %), où Israël exerce un contrôle administratif (2024)"
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Brigade des martyrs d'Al-Aqsa; HAMAS; Jihad islamique palestinien; Front de libération de la Palestine; Front populaire pour la libération de la Palestine",
+   "note": "note : des détails sur l'histoire, les buts, le leadership, l'organisation, les zones d'opérations, les tactiques, les cibles, les armes, la taille et les sources de soutien des groupes apparaissent dans le guide de référence sur le terrorisme"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "idps": {
+    "text": "2 032 011 (2024 est.)",
+    "parsed": {
+     "value": 2032011,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

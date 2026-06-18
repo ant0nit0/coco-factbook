@@ -1,0 +1,2239 @@
+{
+ "introduction": {
+  "background": {
+   "text": "L'histoire ancienne du Vietnam comprenait des périodes d'occupation par des forces extérieures et éventuellement de consolidation du pouvoir sous les familles dynastiques vietnamiennes. Une succession d'empereurs chinois Han a dirigé la région, qui était centrée sur la vallée de la rivière Rouge, jusqu'à environ le 10ème siècle. La dynastie Ly (XIIIe siècle) a créé le premier État indépendant vietnamien, connu sous le nom de Dai Viet, et a établi leur capitale à Thang Long (Hanoi). Sous la dynastie Tran (13ème-15ème siècle), TRAN Hung Dao, l'un des héros nationaux du Vietnam, a conduit les forces Dai Viet à combattre les envahisseurs mongols en 1279. Après une brève occupation chinoise au début des années 1400, le leader vietnamien de la résistance LE Thai To s'est fait empereur et a établi la dynastie, qui a duré jusqu'à la fin du 18ème siècle malgré des décennies de troubles politiques, de guerre civile et de division. Au cours de cette période, Dai Viet s'est étendu vers le sud vers les hautes terres centrales et le delta du Mékong, atteignant les limites approximatives du Vietnam moderne vers les années 1750. Dai Viet a subi une guerre civile supplémentaire et la division dans la seconde moitié du 18ème siècle, mais il a été réuni et rebaptisé Vietnam sous l'empereur NGUYEN Phuc Anh (aka Gia Long) en 1802.\n\nLa France a commencé sa conquête du Vietnam en 1858 et fait partie de l'Indochine française en 1887. Le Vietnam a déclaré son indépendance après la Seconde Guerre mondiale, mais les Français ont continué à gouverner jusqu'à ce que les forces communistes sous Ho Chi MINH les battent en 1954. Aux termes des Accords de Genève de 1954, le Vietnam est divisé en Nord communiste et Sud anticommuniste. Des combats ont éclaté entre les deux gouvernements peu de temps après, avec le soutien des rebelles communistes du Sud et l'engagement de milliers de troupes de combat. Les États-Unis ont fourni au Sud une assistance économique et militaire importante, y compris un grand nombre de forces militaires américaines, qui ont atteint un maximum de 500 000 hommes en 1968. Les forces de combat américaines ont été retirées après un accord de cessez-le-feu en 1973. Deux ans plus tard, les forces nord-vietnamiennes ont envahi le sud, réunifiant le pays sous le régime communiste. Le conflit, connu sous le nom de Seconde Guerre d'Indochine (1955-1975), a dévasté le Vietnam, s'est répandu dans les pays voisins du Cambodge et du Laos, et on estime qu'il a fait jusqu'à 3 millions de morts parmi les civils et les soldats vietnamiens. Il a également causé plus de 58 000 morts au combat et non au combat aux États-Unis et créé de profondes divisions nationales aux États-Unis.\n\nMalgré le retour de la paix, le pays a connu une faible croissance économique pendant plus d'une décennie en raison de son isolement diplomatique, de ses politiques de leadership, et de la persécution et de l'exode massif de citoyens, dont beaucoup ont réussi des marchands sud-vietnamiens. Toutefois, depuis l'adoption de la politique de « doi moi » (rénovation) du Vietnam en 1986, l'économie a connu une forte croissance, notamment en ce qui concerne la production agricole et industrielle, la construction, les exportations, les investissements étrangers et le tourisme. Néanmoins, le Parti communiste maintient un contrôle politique et social serré du pays, et le Vietnam est confronté à de nombreux défis connexes, tels que l'augmentation des inégalités de revenus et la corruption."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Asie du Sud-Est, bordant le golfe de Thaïlande, le golfe de Tonkin et la mer de Chine du Sud, ainsi que la Chine, le Laos et le Cambodge"
+  },
+  "geographic_coordinates": {
+   "text": "16 10 N, 107 50 E"
+  },
+  "map_references": {
+   "text": "Asie du Sud-Est"
+  },
+  "area": {
+   "total": {
+    "text": "331 210 km2",
+    "parsed": {
+     "value": 331210,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "310 070 km2",
+    "parsed": {
+     "value": 310070,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "21 140 km2",
+    "parsed": {
+     "value": 21140,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "environ trois fois la taille du Tennessee; légèrement plus grande que le Nouveau-Mexique"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "4616 km",
+    "parsed": {
+     "value": 4616,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Cambodge 1 158 km; Chine 1 297 km; Laos 2 161 km"
+   }
+  },
+  "coastline": {
+   "text": "3 444 km (à l ' exclusion des îles)",
+   "parsed": {
+    "value": 3444,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "24 nm",
+    "parsed": {
+     "value": 24,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 nm ou au bord de la marge continentale",
+    "parsed": {
+     "value": 200
+    }
+   }
+  },
+  "climate": {
+   "text": "tropicale au sud; mousson au nord avec saison chaude et pluvieuse (mai à septembre) et saison chaude et sèche (octobre à mars)"
+  },
+  "terrain": {
+   "text": "delta plat bas dans le sud et le nord; hauts plateaux du centre; vallonné, montagneux dans le nord et le nord-ouest"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Ventilateur Si Pan 3 144 m"
+   },
+   "lowest_point": {
+    "text": "Mer de Chine du Sud 0 m"
+   },
+   "mean_elevation": {
+    "text": "398 m",
+    "parsed": {
+     "value": 398,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "antimonie, phosphates, charbon, manganèse, éléments de terre rare, bauxite, chromate, gisements de pétrole et de gaz en mer, bois, hydroélectricité, terres arables"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "39,2% (2023 est.)",
+    "parsed": {
+     "value": 39.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 21,5% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 15,7% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 2% (2023 est.)"
+   },
+   "forest": {
+    "text": "47% (2023 est.)",
+    "parsed": {
+     "value": 47,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "13,7% (2023 est.)",
+    "parsed": {
+     "value": 13.7,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "46 000 km2 (2012)",
+   "parsed": {
+    "value": 46000,
+    "unit": "sq km",
+    "year": 2012
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Sông Tiên Giang (Mekong) embouchure de la rivière (partagé avec la Chine [s], la Birmanie, le Laos, la Thaïlande, le Cambodge) - 4 350 km; source de la rivière Pearl (partagé avec la Chine [m]) - 2 200 km; embouchure de la rivière Rouge (partagé avec la Chine [s]) - 1 149 km\n\nnote: [s] après le nom du pays indique la source du fleuve; [m] après le nom du pays indique l'embouchure du fleuve"
+  },
+  "major_watersheds_area_sq_km": {
+   "pacific_ocean_drainage": {
+    "text": "Mékong (805 604 km2)"
+   }
+  },
+  "population_distribution": {
+   "text": "bien qu'elle ait l'une des densités de population les plus élevées au monde, la population n'est pas uniformément dispersée; les regroupements sont les plus importants le long de la mer de Chine méridionale et du golfe de Tonkin, le delta du Mékong (au sud) et la vallée de la rivière Rouge (au nord) ayant les plus fortes concentrations de population"
+  },
+  "natural_hazards": {
+   "text": "typhons occasionnels (mai à janvier) avec des inondations importantes, en particulier dans le delta du Mékong"
+  },
+  "geography_note": {
+   "text": "note 1: D'une longueur de 1 650 km (1 025 mi) au nord au sud, le pays n'est que de 50 km (31 mi) à son point le plus étroit\n\nNote 2: Son Doong dans le parc national de Phong Nha-Ke Bang est la plus grande grotte du monde (la plus grande section transversale) et est le plus grand passage de grotte connu au monde par volume à 38,5 millions de cu m (environ 1,35 milliard de cu ft); il se connecte à la grotte de Thoong, mais pas encore officiellement - une fois reconnu, il ajoutera 1,6 million de cu m; il est si massif qu'il contient sa propre jungle, rivière souterraine et système météorologique localisé, avec des nuages se formant à l'intérieur de la grotte et coulant de ses sorties"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "106 688 169 (2025 est.)",
+    "parsed": {
+     "value": 106688169,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "53,597,784",
+    "parsed": {
+     "value": 53597784
+    }
+   },
+   "female": {
+    "text": "53,090,385",
+    "parsed": {
+     "value": 53090385
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Vietnamien (singulier et pluriel)"
+   },
+   "adjective": {
+    "text": "Vietnamiens"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Kinh (Viet) 85,3%, Tay 1,9 %, Thai 1,9 %, Muong 1,5 %, Khmer 1,4 %, Mang 1,4 %, Nung 1,1 %, autres 5,5 % (est. 2019)",
+   "note": "note : 54 groupes ethniques sont reconnus par le Gouvernement vietnamien"
+  },
+  "languages": {
+   "languages": {
+    "text": "Vietnamien (officiel); anglais (souvent langue seconde); certains français, chinois et khmer; langues de montagne (y compris Mon-Khmer et Malayo-Polynesian)"
+   },
+   "major_language_sample_s": {
+    "text": "C'est ce qu'il faut faire. (Vietname)\n\nLe World Factbook, source indispensable d'information de base."
+   }
+  },
+  "religions": {
+   "text": "Catholique 6,1%, bouddhiste 5,8%, protestant 1%, autre 0,8%, aucun 86,3% (2019 est.)",
+   "note": "note: la plupart des Vietnamiens sont culturellement bouddhistes"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "23,2 % (hommes 12 953 719 femmes 11 579 690)",
+    "parsed": {
+     "value": 23.2,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "68,5% (hommes 36 591 845 femmes 35 887 201)",
+    "parsed": {
+     "value": 68.5,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "8,3 % (2024 est.) (hommes 3 563 611 femmes 5 182 909)",
+    "parsed": {
+     "value": 8.3,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "46.4 (2025 est.)",
+    "parsed": {
+     "value": 46.4,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "33,6 (2025 est.)",
+    "parsed": {
+     "value": 33.6,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "12.8 (2025 est.)",
+    "parsed": {
+     "value": 12.8,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "7.8 (2025 est.)",
+    "parsed": {
+     "value": 7.8,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "33,5 ans (2025 est.)",
+    "parsed": {
+     "value": 33.5,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "32 ans",
+    "parsed": {
+     "value": 32,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "34,2 ans",
+    "parsed": {
+     "value": 34.2,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,86% (2025 est.)",
+   "parsed": {
+    "value": 0.86,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "14.58 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 14.58,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "5,81 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 5.81,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-0,21 migrant(s)/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": -0.21,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "bien qu'elle ait l'une des densités de population les plus élevées au monde, la population n'est pas uniformément dispersée; les regroupements sont les plus importants le long de la mer de Chine méridionale et du golfe de Tonkin, le delta du Mékong (au sud) et la vallée de la rivière Rouge (au nord) ayant les plus fortes concentrations de population"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "39,5 % de la population totale (2023)",
+    "parsed": {
+     "value": 39.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 2,7 % (2020-25 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "9,321 millions Ho Chi Minh City, 5,253 millions HANOI (capital), 1,865 millions Can Tho, 1,423 millions Hai Phong, 1,221 millions Da Nang, 1,111 millions Bien Hoa (2023)",
+   "parsed": {
+    "value": 9321000,
+    "unit": "Ho Chi Minh City",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.1 hommes/femmes",
+    "parsed": {
+     "value": 1.1,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.12 hommes/femmes",
+    "parsed": {
+     "value": 1.12,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.02 hommes/femmes",
+    "parsed": {
+     "value": 1.02,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,69 homme(s)/femme",
+    "parsed": {
+     "value": 0.69,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.01 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 1.01,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "48 décès pour 100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 48,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "13,8 décès/1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 13.8,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "14,4 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 14.4,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "13,7 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 13.7,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "76,1 ans (2024 est.)",
+    "parsed": {
+     "value": 76.1,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "73,5 ans",
+    "parsed": {
+     "value": 73.5,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "78,9 ans",
+    "parsed": {
+     "value": 78.9,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "2.01 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 2.01,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.96 (2025 est.)",
+   "parsed": {
+    "value": 0.96,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 99,1 % de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 97,2% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 98% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0,9% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 2,8 % de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 2% de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "4,6 % du PIB (2021)",
+    "parsed": {
+     "value": 4.6,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "10,7 % du budget national (2022 est.)",
+    "parsed": {
+     "value": 10.7,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "1.11 médecins/1 000 habitants (2021)",
+   "parsed": {
+    "value": 1.11,
+    "unit": "physicians/1",
+    "year": 2021
+   }
+  },
+  "hospital_bed_density": {
+   "text": "2,6 lits/1 000 habitants (2017 est.)",
+   "parsed": {
+    "value": 2.6,
+    "unit": "beds/1",
+    "year": 2017
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbain: 99,9 % de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 90,9 % de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 94,4 % de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0,1% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 9,1% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 5,6% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "2.1% (2016)",
+   "parsed": {
+    "value": 2.1,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "3.41 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 3.41,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "3.18 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 3.18,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0,02 litre d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.02,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0,21 litre d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.21,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "22 % (2025 est.)",
+    "parsed": {
+     "value": 22,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "43,1% (2025 est.)",
+    "parsed": {
+     "value": 43.1,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "2,1% (2025 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "9,7 % (2023 est.)",
+   "parsed": {
+    "value": 9.7,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "72,8 % (2021 est.)",
+   "parsed": {
+    "value": 72.8,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "1.1% (2021)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "14.6% (2021)",
+    "parsed": {
+     "value": 14.6,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "men_married_by_age_18": {
+    "text": "1.9% (2021)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "2,9% du PIB (2022 est.)",
+    "parsed": {
+     "value": 2.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "15,4 % budget national (2022 est.)",
+    "parsed": {
+     "value": 15.4,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "96,1% (2022 est.)",
+    "parsed": {
+     "value": 96.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "97,2% (2022 est.)",
+    "parsed": {
+     "value": 97.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "95,1% (2022 est.)",
+    "parsed": {
+     "value": 95.1,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "14 ans (2022 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "15 ans (2022 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "14 ans (2022 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "la déforestation et la dégradation des sols due à l'exploitation forestière et à l'agriculture à sec; la pollution de l'eau; la surpêche; la contamination des eaux souterraines limite l'approvisionnement en eau potable; la pollution atmosphérique"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Biodiversité, changement climatique, Protocole de Kyoto, Accord de Paris sur le changement climatique, interdiction complète des essais nucléaires, désertification, espèces menacées d'extinction, modification de l'environnement, déchets dangereux, droit de la mer, protection de la couche d'ozone, pollution des navires, bois tropicaux 2006, zones humides"
+   },
+   "signed_but_not_ratified": {
+    "text": "aucun des accords sélectionnés"
+   }
+  },
+  "climate": {
+   "text": "tropicale au sud; mousson au nord avec saison chaude et pluvieuse (mai à septembre) et saison chaude et sèche (octobre à mars)"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "39,2% (2023 est.)",
+    "parsed": {
+     "value": 39.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 21,5% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 15,7% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 2% (2023 est.)"
+   },
+   "forest": {
+    "text": "47% (2023 est.)",
+    "parsed": {
+     "value": 47,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "13,7% (2023 est.)",
+    "parsed": {
+     "value": 13.7,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "39,5 % de la population totale (2023)",
+    "parsed": {
+     "value": 39.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 2,7 % (2020-25 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "305.404 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 305404000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "218,502 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 218502000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "72.383 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 72383000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "14.52 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 14520000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "20,9 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 20.9,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "806,7 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 806.7,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "2 146.3 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 2146.3,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "683,4 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 683.4,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "40,4 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 40.4,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "9.57 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 9570000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "46% (2022 est.)",
+    "parsed": {
+     "value": 46,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "1,206 milliard de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 1206000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "3,074 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 3074000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "77,75 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 77750000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "884,12 milliards de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 884120000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "4 (2025)",
+    "parsed": {
+     "value": 4,
+     "year": 2025
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Dak Nong; Dong Van Karst Plateau; Lang Son; Non nuoc Cao Bang (2025)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "République socialiste du Vietnam"
+   },
+   "conventional_short_form": {
+    "text": "Vietnam"
+   },
+   "local_long_form": {
+    "text": "Cong Hoa Xa Hoi Chu Nghia Viet Nam"
+   },
+   "local_short_form": {
+    "text": "Viet Nam"
+   },
+   "former": {
+    "text": "République démocratique du Vietnam (Nord du Vietnam), République du Vietnam (Sud du Vietnam)"
+   },
+   "abbreviation": {
+    "text": "SRV"
+   },
+   "etymology": {
+    "text": "le nom se traduit par \"Viet sud;\" Viet est un terme ethnique d'origine inconnue qui remonte aux temps anciens, et nam (sud) se réfère à l'emplacement du pays"
+   }
+  },
+  "government_type": {
+   "text": "état dirigé par le parti communiste"
+  },
+  "capital": {
+   "name": {
+    "text": "Hanoi (Ha Noi)"
+   },
+   "geographic_coordinates": {
+    "text": "21 02 N, 105 51 E"
+   },
+   "time_difference": {
+    "text": "UTC+7 (12 heures avant Washington, DC, pendant l'heure normale)"
+   },
+   "etymology": {
+    "text": "le nom signifie \"à l'intérieur de la rivière\", des mots vietnamiens ha (rivière) et noi (à l'intérieur), et se réfère à son emplacement dans un virage de la rivière Rouge"
+   }
+  },
+  "administrative_divisions": {
+   "text": "58 provinces (tinh, singulier et pluriel) et 5 municipalités (thanh pho, singulier et pluriel)\n\nProvinces : An Giang, Bac Giang, Bac Kan, Bac Lieu, Bac Ninh, Ba Ria-Vung Tau, Ben Tre, Binh Dinh, Binh Duong, Binh Phuoc, Binh Thuan, Ca Mau, Cao Bang, Dak Lak, Dak Nong, Dien Bien, Dong Nai, Dong Thap, Gia Lai, Ha Giang, Ha Nam, Ha Tinh, Hai Duong, Hau Giang, Hoa Binh, Hung Yen, Khanh Hoa, Kien Giang, Kon Tum, Lai Chau, Lam Dong, Lang Son, Lao Cai, Long An, Nam Dinh, Nghe An, Ninh Binh, Ninh Thuan, Phu Tho, Phu Yen, Quang Binh, Quang Nam, Quang Ngai, Tuang Ninh, Quang Tri, Soc Trang, Son La, Tay Ninh, Thai Binh, Thai Nguyen, Than-Hang, Thi-Huh Gian, Quang\n\ncommunes: Can Tho, Da Nang, Ha Noi (Hanoi), Hai Phong, Ho Chi Minh (Saigon)",
+   "parsed": {
+    "value": 58,
+    "unit": "provinces"
+   }
+  },
+  "legal_system": {
+   "text": "système de droit civil aux influences européennes"
+  },
+  "constitution": {
+   "history": {
+    "text": "plusieurs précédents; dernier adopté le 28 novembre 2013, à compter du 1er janvier 2014"
+   },
+   "amendment_process": {
+    "text": "proposition du Président, de la Commission permanente de l'Assemblée nationale ou d'au moins deux tiers des membres de l'Assemblée nationale; la décision de rédiger un amendement nécessite l'approbation d'au moins deux tiers des membres de l'Assemblée, suivie de la formation d'un comité de rédaction constitutionnelle chargé d'élaborer un projet et de recueillir les opinions des citoyens; l'adoption requiert au moins deux tiers des membres de l'Assemblée; l'Assemblée peut décider de tenir un référendum"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "n'a pas soumis de déclaration de compétence de la CIJ; État non partie à la CICt"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent doit être citoyen vietnamien"
+   },
+   "dual_citizenship_recognized": {
+    "text": "aucun"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président Luong CUONG (depuis le 21 octobre 2024)"
+   },
+   "head_of_government": {
+    "text": "Premier ministre Pham Minh CHINH (depuis le 26 juillet 2021)"
+   },
+   "cabinet": {
+    "text": "Cabinet proposé par le premier ministre, confirmé par l'Assemblée nationale, et nommé par le président"
+   },
+   "election_appointment_process": {
+    "text": "président indirectement élu par l'Assemblée nationale parmi ses membres pour un mandat unique de cinq ans; Premier ministre recommandé par le président et confirmé par l'Assemblée nationale; Vice-premiers ministres nommés par le président et confirmés par l'Assemblée nationale"
+   },
+   "note": "note: en août 2024, à LAM a été élu secrétaire général du Comité central du Parti communiste du Vietnam, la position la plus puissante"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Assemblée nationale (Quoc-Hoi)"
+   },
+   "legislative_structure": {
+    "text": "unicaméral"
+   },
+   "number_of_seats": {
+    "text": "500 (tous élus au scrutin direct)",
+    "parsed": {
+     "value": 500
+    }
+   },
+   "electoral_system": {
+    "text": "pluralité/majorité"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "5/23/2021",
+    "parsed": {
+     "value": 5,
+     "unit": "/23/2021"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Parti communiste (485); autre (14)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "31.4%",
+    "parsed": {
+     "value": 31.4,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Mars 2026"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour populaire suprême (composée du juge en chef et de 13 juges)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "le juge en chef élu par l'Assemblée nationale sur recommandation du président pour un mandat renouvelable de cinq ans; le juge en chef adjoint nommé par le président parmi les juges pour un mandat de cinq ans; les juges nommés par le président et confirmés par l'Assemblée nationale pour un mandat de cinq ans"
+   },
+   "subordinate_courts": {
+    "text": "Cours supérieures (administratives, civiles, pénales, économiques, du travail, de la famille, des mineurs); tribunaux provinciaux; tribunaux de district; tribunaux militaires"
+   },
+   "note": "note : la Commission permanente de l'Assemblée nationale peut créer des tribunaux spéciaux sur recommandation du juge en chef"
+  },
+  "political_parties": {
+   "text": "Parti communiste du Vietnam ou CPV",
+   "note": "note: autres parties interdites"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Nguyen Quoc DZUNG (depuis le 19 avril 2022)"
+   },
+   "chancery": {
+    "text": "1233 20th Street NW, Suite 400, Washington, DC 20036"
+   },
+   "telephone": {
+    "text": "[1] (202) 861-0737"
+   },
+   "fax": {
+    "text": "[1] (202) 861-0917"
+   },
+   "email_address_and_website": {
+    "text": "vanphong@vietnambassy.us\n\nhttp://vietnambassy-usa.org/"
+   },
+   "consulate_s_general": {
+    "text": "Houston, San Francisco"
+   },
+   "consulate_s": {
+    "text": "New York"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Marc KNAPPER (depuis le 11 février 2022)"
+   },
+   "embassy": {
+    "text": "7 rue Lang Ha, Hanoi",
+    "parsed": {
+     "value": 7,
+     "unit": "Lang Ha Street"
+    }
+   },
+   "mailing_address": {
+    "text": "4550 Hanoi Place, Washington, DC 20521-4550",
+    "parsed": {
+     "value": 4550,
+     "unit": "Hanoi Place"
+    }
+   },
+   "telephone": {
+    "text": "[84] (24) 3850-5000"
+   },
+   "fax": {
+    "text": "[84] (24) 3850-5010"
+   },
+   "email_address_and_website": {
+    "text": "ACShanoi@state.gov\n\nhttps://vn.usembassy.gov/"
+   },
+   "consulate_s_general": {
+    "text": "Ho Chi Minh Ville"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ADB, APEC, ARF, ASEAN, CICA, CP, EAS, FAO, G-77, AIEA, IBRD, OACI, CCI (ONG), ICRM, IDA, FIDA, IFC, IFRCS, OIT, FMI, OMI, IMSO, Interpol, COI, OIM, UIP, ISO, ITSO, UIT, MIGA, NAM, OIF, OIAC, PCA, ONU, CNUCED, UNESCO, UNHRC, ONUDI, UNOOSA, OMT, UPU, WCO, WFTU (ONG), OMS, OMPI, OMM, OMC (2024)"
+  },
+  "independence": {
+   "text": "2 septembre 1945 (France)"
+  },
+  "national_holiday": {
+   "text": "Journée de l'indépendance (Journée nationale), 2 septembre (1945)"
+  },
+  "flag": {
+   "text": "description: champ rouge avec une étoile jaune à cinq points au centre\n\nsignification : le rouge représente la révolution et le sang, et l'étoile à cinq points pour les cinq éléments de la population -- paysans, ouvriers, intellectuels, commerçants et soldats -- qui s'unissent pour construire le socialisme"
+  },
+  "national_symbol_s": {
+   "text": "étoile jaune à cinq points sur un champ rouge, fleur de lotus"
+  },
+  "national_color_s": {
+   "text": "rouge, jaune"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Tien quan ca\" (Le chant des troupes de marche)"
+   },
+   "lyrics_music": {
+    "text": "Nguyen Van CAO"
+   },
+   "history": {
+    "text": "adopté comme hymne national de la République démocratique du Vietnam en 1945; il est devenu l'hymne national de la République socialiste unifiée du Vietnam en 1976; seul le premier vers est utilisé comme hymne officiel"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "9 (6 culturels, 2 naturels, 1 mixte)",
+    "parsed": {
+     "value": 9
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Complexe des monuments Hué (c); Ha Long Bay (n); Hoi An Ancient Town (c); My Son Sanctuary (c); Phong Nha-Ke Bang National Park (n); Citadelle impériale de Thang Long - Hanoi (c); Citadelle de la dynastie Ho (c); Trang An Landscape Complex (m); Yen Tu-Vinh Nghiem-Con Son, Kiep Bac Complex of Monuments and Landscapes (c)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "économie socialiste à revenu intermédiaire de l'Asie de l'Est; croissance économique rapide depuis les réformes de l'Initiative; forte croissance des investissements et de la productivité; centre touristique et manufacturier; signataire du PPT; diminution de la pauvreté à l'exception des minorités ethniques; corruption systémique"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "1 456 billions de dollars (2024 est.)",
+    "parsed": {
+     "value": 1456000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "1 359 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 1359000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "1 294 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 1294000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "7,1 % (2024 est.)",
+    "parsed": {
+     "value": 7.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "5,1 % (2023 est.)",
+    "parsed": {
+     "value": 5.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "8,5% (2022 est.)",
+    "parsed": {
+     "value": 8.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "14 400 $ (2024 est.)",
+    "parsed": {
+     "value": 14400,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "13 500 $ (2023 est.)",
+    "parsed": {
+     "value": 13500,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "13 000 $ (2022 est.)",
+    "parsed": {
+     "value": 13000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "476,388 milliards de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 476388000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "3,6% (2024 est.)",
+    "parsed": {
+     "value": 3.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "3,3% (2023 est.)",
+    "parsed": {
+     "value": 3.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "3,2% (2022 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "11,9 % (2024 est.)",
+    "parsed": {
+     "value": 11.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "37,6 % (2024 est.)",
+    "parsed": {
+     "value": 37.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "42,4% (2024 est.)",
+    "parsed": {
+     "value": 42.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "54,3 % (2023 est.)",
+    "parsed": {
+     "value": 54.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "government_consumption": {
+    "text": "8,8 % (2023 est.)",
+    "parsed": {
+     "value": 8.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "30,1% (2023 est.)",
+    "parsed": {
+     "value": 30.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_inventories": {
+    "text": "1,5 % (2023 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "86,5 % (2023 est.)",
+    "parsed": {
+     "value": 86.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-78,4% (2023 est.)",
+    "parsed": {
+     "value": -78.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "riz, légumes, canne à sucre, manioc, maïs, porc, fruits, bananes, noix de coco, café (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "traitement des aliments, vêtements, chaussures, construction de machines; mines, charbon, acier; ciment, engrais chimiques, verre, pneus, huile, téléphones mobiles"
+  },
+  "industrial_production_growth_rate": {
+   "text": "8,2% (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": 8.2,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "57 133 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 57133000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "1,5% (2024 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "1,7% (2023 est.)",
+    "parsed": {
+     "value": 1.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "1,6% (2022 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "6,8 % (2024 est.)",
+    "parsed": {
+     "value": 6.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "7% (2024 est.)",
+    "parsed": {
+     "value": 7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "6,6 % (2024 est.)",
+    "parsed": {
+     "value": 6.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "4,3 % (2022 est.)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 4.3,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
+    "text": "36.1 (2022 est.)",
+    "parsed": {
+     "value": 36.1,
+     "year": 2022
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "34,9 % des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 34.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "1,9% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,6% (2022 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "highest_10": {
+    "text": "28,1% (2022 est.)",
+    "parsed": {
+     "value": 28.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2023": {
+    "text": "3,2% du PIB (2023 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "3,2% du PIB (2022 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "remittances_2021": {
+    "text": "3,5 % du PIB (2021 est.)",
+    "parsed": {
+     "value": 3.5,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "68,818 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 68818000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "expenditures": {
+    "text": "83,707 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 83707000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : Recettes et dépenses de l ' administration centrale (hors subventions/unités extrabudgétaires/fonds de sécurité sociale) converties en dollars des États-Unis au taux de change officiel moyen de l ' année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2017": {
+    "text": "58,5% du PIB (est. 2017)",
+    "parsed": {
+     "value": 58.5,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "note": "note: les données officielles; les données couvrent la dette publique et comprennent les titres de créance émis (ou détenus) par des entités publiques autres que le trésor; les données comprennent la dette de trésorerie détenue par des entités étrangères; les données comprennent la dette émise par des entités infranationales ainsi que la dette intragouvernementale; la dette intragouvernementale comprend les emprunts de trésorerie provenant des excédents des fonds sociaux, tels que la retraite, les soins médicaux et le chômage; les instruments de dette des fonds sociaux ne sont pas vendus aux enchères publiques"
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "28,047 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 28047000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "current_account_balance_2023": {
+    "text": "25,793 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 25793000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "current_account_balance_2022": {
+    "text": "1,402 milliard de dollars (2022 est.)",
+    "parsed": {
+     "value": 1402000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "429,383 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 429383000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "374,986 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 374986000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "385,241 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 385241000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "États-Unis 28 %, Chine 20 %, Japon 6 %, Hong Kong 4 %, Allemagne 3 % (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "équipement de radiodiffusion, vêtements, circuits intégrés, pièces de machines, chaussures (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "398,672 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 398672000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "339,785 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 339785000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "369,746 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 369746000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Chine 49 %, Singapour 6 %, Japon 6 %, Hong Kong 5 %, Taïwan 4 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "équipements de radiodiffusion, tissus, plastiques, téléphones (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "83,082 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 83082000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "92,238 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 92238000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "86,54 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 86540000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "34,426 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 34426000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Valeur actuelle de la dette extérieure en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "dong (VND) par dollar US -"
+   },
+   "exchange_rates_2024": {
+    "text": "24 164.886 (2024 est.)",
+    "parsed": {
+     "value": 24164.886,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "23 787.319 (2023 est.)",
+    "parsed": {
+     "value": 23787.319,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "23 271,212 (2022 est.)",
+    "parsed": {
+     "value": 23271.212,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "23 159 783 (2021 est.)",
+    "parsed": {
+     "value": 23159.783,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "23 208.368 (2020 est.)",
+    "parsed": {
+     "value": 23208.368,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "85,725 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 85725000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "277,501 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 277501000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "933.237 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 933237000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "3,106 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 3106000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "18.197 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 18197000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "50,6 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 50.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "9,7 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 9.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "4,2 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 4.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "34,3% de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 34.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "1,1 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "51.519 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 51519000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "96.099 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 96099000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "815 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 815000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "43.637 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 43637000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "3.116 milliardes de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 3116000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "187 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 187000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "544 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 544000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "4,4 milliards de barils (2021 est.)",
+    "parsed": {
+     "value": 4400000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "7,48 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 7480000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "7,48 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 7480000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "699.426 milliards de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 699426000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "40.263 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 40263000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "2,316 millions (2023 est.)",
+    "parsed": {
+     "value": 2316000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "2 (2023 est.)",
+    "parsed": {
+     "value": 2,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "129 millions (2024 est.)",
+    "parsed": {
+     "value": 129000000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "128 (2024 est.)",
+    "parsed": {
+     "value": 128,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "médias de radiodiffusion contrôlés par l'État, sous la supervision du Ministère de l'information et de la communication (MIC); fournisseur national de télévision contrôlé par l'État, Vietnam Television (VTV), a plusieurs chaînes avec des centres régionaux de radiodiffusion; la loi limite l'accès à la télévision par satellite, mais beaucoup d'accès à la programmation étrangère par le biais d'équipement satellite à domicile; voix du Vietnam, radiodiffuseur national, diffuse sur plusieurs chaînes et est répétée sur les stations AM, FM et ondes courtes (2018)"
+  },
+  "internet_country_code": {
+   "text": ".vn"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "78% (2023 est.)",
+    "parsed": {
+     "value": 78,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "22,8 millions (2023 est.)",
+    "parsed": {
+     "value": 22800000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "23 (2023 est.)",
+    "parsed": {
+     "value": 23,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "VN"
+  },
+  "airports": {
+   "text": "36 (2025)",
+   "parsed": {
+    "value": 36,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "26 (2025)",
+   "parsed": {
+    "value": 26,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "2 600 km (2014)",
+    "parsed": {
+     "value": 2600,
+     "unit": "km",
+     "year": 2014
+    }
+   },
+   "standard_gauge": {
+    "text": "178 km (2014) jauge de 1,435 m; jauge mixte de 253 km",
+    "parsed": {
+     "value": 178,
+     "unit": "km",
+     "year": 2014
+    }
+   },
+   "narrow_gauge": {
+    "text": "2 169 km (2014) 1 000 m de jauge",
+    "parsed": {
+     "value": 2169,
+     "unit": "km",
+     "year": 2014
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "1,973 (2022)",
+    "parsed": {
+     "value": 1973,
+     "year": 2022
+    }
+   },
+   "by_type": {
+    "text": "vraquier 117, bateau conteneur 45, fret général 1 176, pétrolier 134, autre 501"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "16 (2024)",
+    "parsed": {
+     "value": 16,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "small": {
+    "text": "6",
+    "parsed": {
+     "value": 6
+    }
+   },
+   "very_small": {
+    "text": "9",
+    "parsed": {
+     "value": 9
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "12",
+    "parsed": {
+     "value": 12
+    }
+   },
+   "key_ports": {
+    "text": "Da Nang, Hai Phong, Nghe Tinh, Nha Trang, Thanh Ho Chi Minh, Vinh Cam Ranh, Vung Tau"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Armée populaire du Vietnam (PAVN; alias Armée populaire du Vietnam, VPA): Forces terrestres (armée), Marine (comprend l'infanterie navale), Défense aérienne - Force aérienne, Garde frontière du Vietnam, Garde côtière du Vietnam\n\nMinistère de la Sécurité publique du Vietnam; Force de défense civile du Vietnam (2025)",
+   "note": "note 1: Le Ministère de la sécurité publique du peuple est responsable de la sécurité intérieure et contrôle la police nationale, une agence spéciale d'enquête sur la sécurité nationale et d'autres unités de sécurité intérieure, y compris les régiments spécialisés de police antiémeute\n\nNote 2: La Garde côtière vietnamienne a été créée en 1998 sous le nom de Police maritime vietnamienne et rebaptisée en 2013; le Vietnam a créé une force civile d'autodéfense maritime en 2010; le Département vietnamien de la surveillance des ressources halieutiques (DFIRES; sous le Ministère de l'agriculture et du développement rural), créé en 2013, est chargé de l'application de la loi sur la pêche, des rôles de conservation aquatique, et est désigné comme l'organisme permanent du Vietnam pour lutter contre la pêche illégale, non réglementée et non déclarée; elle est armée, autorisée à utiliser la force si nécessaire, et travaille en collaboration avec la Garde côtière vietnamienne\n\nNote 3: Le PAVN est le bras militaire du Parti communiste du Vietnam (CPV) au pouvoir et responsable devant la Commission militaire centrale (CMC), l'organe le plus élevé du parti sur la politique militaire; le CMC est dirigé par le secrétaire général du CPV"
+  },
+  "military_expenditures": {
+   "military_expenditures_2023": {
+    "text": "1,8 % du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "2,3% du PIB (2022 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "2,3% du PIB (2021 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "2,4 % du PIB (2020 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "military_expenditures_2019": {
+    "text": "2,3 % du PIB (est. 2019)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2019
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 450 000 hommes en service actif Armée populaire du Vietnam (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "le PAVN est en grande partie équipé d'armements de la Russie et de l'ancienne Union soviétique; ces dernières années, le Vietnam a déménagé pour diversifier ses fournisseurs d'armes et a acquis des articles de pays comme l'Inde, Israël, les Pays-Bas, la Corée du Sud et les États-Unis; le Vietnam a une petite industrie de défense impliquée dans la fabrication d'armes légères, de véhicules de combat terrestre et de systèmes navals (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18-27 ans pour le service militaire obligatoire et volontaire pour les hommes et les femmes (en pratique seuls les hommes sont rédigés); l'obligation de service est de 24 à 36 mois selon la branche du service (y compris la Garde côtière et le Ministère de la sécurité publique) (2025)",
+   "parsed": {
+    "value": 18,
+    "year": 2025
+   }
+  },
+  "military_deployments": {
+   "text": "Abyei, Soudan du Sud et Soudan (FISNUA) (2025)",
+   "parsed": {
+    "value": 200,
+    "unit": "Abyei/South Sudan/Sudan",
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "depuis le retrait de ses forces d'occupation militaires du Cambodge à la fin des années 1980 et la fin de l'aide soviétique en 1991, le Vietnam a pratiqué une politique étrangère non alignée et une doctrine de sécurité connue sous le nom de \"Quatre Nos\" (pas d'alliances, pas de liaison avec un pays contre un autre, pas de bases étrangères et pas d'utilisation de la force dans les relations internationales); malgré les tensions de longue date avec Pékin sur les frontières maritimes dans la mer de Chine méridionale, le Vietnam accorde la priorité à des relations stables avec la Chine, compte tenu de sa proximité, de sa taille et de son statut de principal partenaire commercial du Vietnam.\n\nles responsabilités de l'Armée populaire du Vietnam (PAVN) comprennent la protection de l'indépendance, de la souveraineté, de l'intégrité territoriale et des intérêts nationaux du pays, ainsi que l'aide aux autorités civiles pour les catastrophes naturelles; ces dernières années, le PAVN a mis davantage l'accent sur la protection des intérêts du Vietnam dans la mer de Chine méridionale contestée; l'armée participe également à des projets économiques tels que les infrastructures électriques, les services pétroliers et gaziers, les projets hydroélectriques, les services d'aviation et de port maritime, les télécommunications et l'industrie de la construction navale, tandis que les usines et entreprises militaires produisent des armes et du matériel (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Centre spatial national du Vietnam (VNSC; créé en 2011) (2025)",
+   "note": "note: le VNSC est sous l'Académie vietnamienne des sciences et de la technologie (VAST)"
+  },
+  "space_program_overview": {
+   "text": "a un programme spatial national de plus en plus axé sur l'acquisition, l'exploitation et l'exploitation de satellites, ainsi que sur le développement des capacités nationales dans le domaine des satellites et des applications connexes en matière de production de sous-systèmes, de sciences spatiales et de technologies; construit et exploite des satellites de communications et de télédétection; mène des travaux de recherche-développement sur les sciences spatiales et les technologies spatiales appliquées, comme l'optique avancée et l'exploitation des données spatiales; a travaillé en étroite collaboration avec le Japon dans le cadre de son programme spatial; a également établi des relations avec les agences spatiales ou les secteurs spatiaux commerciaux de certains pays européens (comme la France), l'Inde et les États-Unis (2025)"
+  },
+  "key_space_program_milestones": {
+   "text": "1980 - premier astronaute/cosmonaute vietnamien dans l'espace sur vaisseau spatial soviétique\n\n2008 - Premier satellite de télécommunications (VINASAT-1) construit par la société américaine et lancé sur fusée européenne\n\n2012 - premier satellite en cube éducatif et scientifique (F-1) construit conjointement avec le Japon et lancé par celui-ci; deuxième satellite de télécommunications (VINASAT-2) construit par les États-Unis et lancé sur fusée européenne\n\n2013 - lancement par le Japon du premier satellite de télédétection (RS) et de démonstration technologique (PicoDragon); lancement par le Japon du premier satellite de télédétection (VNEDSat-1a ou Vietnam Natural Resources, Environment, and Disaster Monitoring Satellite) sur fusée européenne\n\n2016 - a signé un accord avec l'Inde pour établir un centre de suivi et d'imagerie satellite à Ho Chi Minh City en échange de l'accès à l'imagerie indienne RS\n\n2018 - terminé Centre spatial national à Hanoi\n\n2021 - a annoncé une feuille de route pour le développement de la production de petits satellites fabriqués au Vietnam dans le cadre d'un effort plus important pour accroître les sciences et les technologies spatiales jusqu'en 2030; a signé un accord avec le Japon pour accroître la coopération en matière de défense spatiale",
+   "parsed": {
+    "value": 1980
+   }
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "19 (2024 est.)",
+    "parsed": {
+     "value": 19,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "2 568 (2024 est.)",
+    "parsed": {
+     "value": 2568,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "20 590 (2024 est.)",
+    "parsed": {
+     "value": 20590,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

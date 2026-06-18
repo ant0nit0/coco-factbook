@@ -1,0 +1,2078 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Aunque explorado por los españoles a principios del siglo XVI, los intentos iniciales de colonizar Costa Rica resultaron infructuosos debido a una combinación de factores, incluyendo enfermedades de pantanos infestados de mosquitos, calor brutal, resistencia de poblaciones indígenas y ataques piratas. No fue hasta 1563 que se estableció un asentamiento permanente de Cartago en las tierras centrales más frías y fértiles. La zona siguió siendo una colonia durante unos dos siglos y medio. En 1821, Costa Rica fue una de las varias provincias centroamericanas que declararon conjuntamente la independencia de España. Dos años más tarde se unió a las provincias de Centroamérica, pero esta federación se desintegra en 1838, en la que Costa Rica proclamó su soberanía e independencia.\n\nDesde finales del siglo XIX, sólo dos breves períodos de violencia han afectado el desarrollo democrático del país. El general Federico TINOCO Granados lideró un golpe de Estado en 1917, pero la amenaza de intervención estadounidense le impulsó a renunciar en 1919. En 1948, el terrateniente José FIGUERES Ferrer levantó su propio ejército y se rebeló contra el gobierno. La breve guerra civil terminó con un acuerdo para permitir que FIGUERES permanezca en el poder durante 18 meses, y luego retroceda a favor del Otilio ULATE previamente elegido. FIGUERES fue elegido dos veces por su propio derecho, en 1953 y 1970.\n\nCosta Rica experimentó oleadas desestabilizadoras de refugiados de guerras civiles centroamericanas en los años 70 y 1980, pero la paz en la región ha ayudado desde entonces a rebotar la economía. Si bien sigue manteniendo un gran sector agrícola, Costa Rica ha ampliado su economía para incluir fuertes industrias tecnológicas y turísticas."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "América Central, fronteriza con el Mar Caribe y el Océano Pacífico Norte, entre Nicaragua y Panamá"
+  },
+  "geographic_coordinates": {
+   "text": "10 00 N, 84 00 W"
+  },
+  "map_references": {
+   "text": "América Central y el Caribe"
+  },
+  "area": {
+   "total": {
+    "text": "51,100 km2",
+    "parsed": {
+     "value": 51100,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "51,060 km2",
+    "parsed": {
+     "value": 51060,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "40 km2",
+    "parsed": {
+     "value": 40,
+     "unit": "sq km"
+    }
+   },
+   "note": "nota: incluye Isla del Coco"
+  },
+  "area_comparative": {
+   "text": "ligeramente menor que West Virginia"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "661 km",
+    "parsed": {
+     "value": 661,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Nicaragua 313 km; Panamá 348 km"
+   }
+  },
+  "coastline": {
+   "text": "1,290 km",
+   "parsed": {
+    "value": 1290,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "tropical y subtropical; estación seca (diciembre a abril); estación lluviosa (de mayo a noviembre); más fría en las tierras altas"
+  },
+  "terrain": {
+   "text": "llanuras costeras separadas por montañas escarpadas incluyendo más de 100 conos volcánicos, de los cuales varios son grandes volcanes activos"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Cerro Chirripo 3,819 m"
+   },
+   "lowest_point": {
+    "text": "Océano Pacífico 0 m"
+   },
+   "mean_elevation": {
+    "text": "746 m",
+    "parsed": {
+     "value": 746,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "hidroeléctrica"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "33.1% (2023 est.)",
+    "parsed": {
+     "value": 33.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 3,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 7,4% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 22,5% (2023 est.)"
+   },
+   "forest": {
+    "text": "58,4% (2023 est.)",
+    "parsed": {
+     "value": 58.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "8.4% (2023 est.)",
+    "parsed": {
+     "value": 8.4,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "1.015 kilómetros cuadrados (2012)",
+   "parsed": {
+    "value": 1015,
+    "unit": "sq km",
+    "year": 2012
+   }
+  },
+  "population_distribution": {
+   "text": "aproximadamente la mitad de la población nacional reside en zonas urbanas; la capital de San José es la ciudad más grande y hogar de aproximadamente una quinta parte de la población"
+  },
+  "natural_hazards": {
+   "text": "terremotos ocasionales, huracanes a lo largo de la costa atlántica; frecuentes inundaciones de tierras bajas al comienzo de la estación lluviosa y deslizamientos de tierra; volcanes activos\n\nvolcanismo: Arenal (1,670 m) es el volcán más activo de Costa Rica; una erupción de 1968 destruyó la ciudad de Tabacón; Irazu (3,432 m), situado justo al este de San José, tiene el potencial de asar sobre la ciudad capital, como lo hizo entre 1963 y 1965; otros volcanes históricamente activos incluyen Miravalles, Poas, Rincon de la Vieja, y Turrialba"
+  },
+  "geography_note": {
+   "text": "cuatro volcanes, dos de ellos activos, se levantan cerca de la capital de San José en el centro del país; uno de los volcanes, Irazu, eruptó destructivamente en 1963-65"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "5,304,932 (2025 est.)",
+    "parsed": {
+     "value": 5304932,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "2,654,314",
+    "parsed": {
+     "value": 2654314
+    }
+   },
+   "female": {
+    "text": "2,650,618",
+    "parsed": {
+     "value": 2650618
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Costa Rican(s)"
+   },
+   "adjective": {
+    "text": "Costa Rica"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Blanco o Mestizo 83,6%, Mulatto 6,7%, Indígenas 2,4%, Negro o afrodescendiente 1,1%, otros 1,1%, ninguno 2,9%, no especificado 2,2% (2011 est.)"
+  },
+  "languages": {
+   "languages": {
+    "text": "Español (oficial), inglés"
+   },
+   "major_language_sample_s": {
+    "text": "La Libreta Informativa del Mundo, la fuente indispensable de información básica. (Español)\n\nEl World Factbook, la fuente indispensable de información básica."
+   }
+  },
+  "religions": {
+   "text": "Católico Romano 47.5%, Evangélico y Pentecostal 19.8%, Testigo de Jehová 1.4%, otro protestante 1.2%, otro 3,1%, ninguno 27% (2021 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "18.8% (hombre 506,041/mujer 482,481)",
+    "parsed": {
+     "value": 18.8,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "70.2% (hombre 1,862,872/mujer 1,832,024)",
+    "parsed": {
+     "value": 70.2,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "11,1% (2024 est.) (hombre 266,568/mujer 315,589)",
+    "parsed": {
+     "value": 11.1,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "42.7 (2025 est.)",
+    "parsed": {
+     "value": 42.7,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 26.2,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 16.5,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 6.1,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "36 años (2025 est.)",
+    "parsed": {
+     "value": 36,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "34,9 años",
+    "parsed": {
+     "value": 34.9,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "36,1 años",
+    "parsed": {
+     "value": 36.1,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,75% (2025 est.)",
+   "parsed": {
+    "value": 0.75,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "10.86 nacimientos/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 10.86,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "5.24 muertes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 5.24,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "1.89 migrant(s)/1,000 population (2025 est.)",
+   "parsed": {
+    "value": 1.89,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "aproximadamente la mitad de la población nacional reside en zonas urbanas; la capital de San José es la ciudad más grande y hogar de aproximadamente una quinta parte de la población"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "82.6% de la población total (2023)",
+    "parsed": {
+     "value": 82.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "1.5% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "1.462 millones de SAN JOSE (capital) (2023)",
+   "parsed": {
+    "value": 1462000,
+    "unit": "SAN JOSE",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1,05 macho(s)/mujer",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1,05 macho(s)/mujer",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1,02 macho(s)/mujer",
+    "parsed": {
+     "value": 1.02,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,84 hombres(s)/mujer",
+    "parsed": {
+     "value": 0.84,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1 macho(s)/mujer (2024 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "24 muertes/100.000 nacidos vivos (2023 est.)",
+   "parsed": {
+    "value": 24,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "6.3 muertes/1,000 nacidos vivos (2025 est.)",
+    "parsed": {
+     "value": 6.3,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "7 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 7,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "6.3 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 6.3,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "80,3 años (2024 est.)",
+    "parsed": {
+     "value": 80.3,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "77,7 años",
+    "parsed": {
+     "value": 77.7,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "82,9 años",
+    "parsed": {
+     "value": 82.9,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.45 niños nacidos/mujer (2025 est.)",
+   "parsed": {
+    "value": 1.45,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0,71 (2025 est.)",
+   "parsed": {
+    "value": 0.71,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbana: 99,8% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 99,6% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 99,8% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 0,2% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0,4% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,2% de la población (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "7.6% del PIB (2021)",
+    "parsed": {
+     "value": 7.6,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "25.8% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 25.8,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "2.69 médicos/1,000 habitantes (2022)",
+   "parsed": {
+    "value": 2.69,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "hospital_bed_density": {
+   "text": "1.2 camas/1,000 habitantes (2021 est.)",
+   "parsed": {
+    "value": 1.2,
+    "unit": "beds/1",
+    "year": 2021
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbana: 99,2% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 97,6% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 98,9% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 0,8% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 2,4% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 1,1% de la población (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "25.7% (2016)",
+   "parsed": {
+    "value": 25.7,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "3.07 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 3.07,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "2.17 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 2.17,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0.15 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.15,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0,36 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.36,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0.39 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.39,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "8.1% (2025 est.)",
+    "parsed": {
+     "value": 8.1,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "12.2% (2025 est.)",
+    "parsed": {
+     "value": 12.2,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "4,1% (2025 est.)",
+    "parsed": {
+     "value": 4.1,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "2,9% (2018 est.)",
+   "parsed": {
+    "value": 2.9,
+    "unit": "%",
+    "year": 2018
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "41.7% (2022 est.)",
+   "parsed": {
+    "value": 41.7,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "2% (2018)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "17.1% (2018)",
+    "parsed": {
+     "value": 17.1,
+     "unit": "%",
+     "year": 2018
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "6.2% del PIB (2021 est.)",
+    "parsed": {
+     "value": 6.2,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "31.2% del presupuesto nacional (2021 est.)",
+    "parsed": {
+     "value": 31.2,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "literacy": {
+   "female": {
+    "text": "94,1% (2018 est.)",
+    "parsed": {
+     "value": 94.1,
+     "unit": "%",
+     "year": 2018
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "16 años (2019 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "years",
+     "year": 2019
+    }
+   },
+   "male": {
+    "text": "15 años (2019 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "years",
+     "year": 2019
+    }
+   },
+   "female": {
+    "text": "16 años (2019 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "years",
+     "year": 2019
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "la deforestación, en gran parte de la limpieza de tierras para ganadería y agricultura; la erosión del suelo; la contaminación marina costera; la protección pesquera; la gestión de desechos sólidos; la contaminación atmosférica"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Environmental Modification, Hazardous Wastes, Law of the Sea, Marine Dumping-Londres Convention, Nuclear Test Ban, Ozone Layer Protection, Tropical Timber 2006, Wetlands, Whaling"
+   },
+   "signed_but_not_ratified": {
+    "text": "Conservación de la vida marina"
+   }
+  },
+  "climate": {
+   "text": "tropical y subtropical; estación seca (diciembre a abril); estación lluviosa (de mayo a noviembre); más fría en las tierras altas"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "33.1% (2023 est.)",
+    "parsed": {
+     "value": 33.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 3,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 7,4% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 22,5% (2023 est.)"
+   },
+   "forest": {
+    "text": "58,4% (2023 est.)",
+    "parsed": {
+     "value": 58.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "8.4% (2023 est.)",
+    "parsed": {
+     "value": 8.4,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "82.6% de la población total (2023)",
+    "parsed": {
+     "value": 82.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "1.5% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "7.91 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 7910000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "58.000 toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 58000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "7.852 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 7852000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "15.1 microgramos por metro cúbico (2019 est.)",
+   "parsed": {
+    "value": 15.1,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "1,46 millones de toneladas (2024 est.)",
+    "parsed": {
+     "value": 1460000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "5,4% (2022 est.)",
+    "parsed": {
+     "value": 5.4,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "1.109 billones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 1109000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "245.34 millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 245340000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "2.093 mil millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 2093000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "113 mil millones de metros cúbicos (2022 est.)",
+   "parsed": {
+    "value": 113000000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "República de Costa Rica"
+   },
+   "conventional_short_form": {
+    "text": "Costa Rica"
+   },
+   "local_long_form": {
+    "text": "República de Costa Rica"
+   },
+   "local_short_form": {
+    "text": "Costa Rica"
+   },
+   "etymology": {
+    "text": "el nombre significa \"tierra rica\" en español; Christopher COLUMBUS lo nombró en 1502, refiriéndose a la abundante vegetación y agua de la región"
+   }
+  },
+  "government_type": {
+   "text": "república presidencial"
+  },
+  "capital": {
+   "name": {
+    "text": "San José"
+   },
+   "geographic_coordinates": {
+    "text": "9 56 N, 84 05 W"
+   },
+   "time_difference": {
+    "text": "UTC-6 (1 hora detrás de Washington, DC, durante el tiempo estándar)"
+   },
+   "etymology": {
+    "text": "Los colonos españoles nombraron originalmente la ciudad Villa Nueva en 1736; más tarde fue renombrada para San José"
+   }
+  },
+  "administrative_divisions": {
+   "text": "7 provincias (provincias, singular - provincia); Alajuela, Cartago, Guanacaste, Heredia, Limon, Puntarenas, San José",
+   "parsed": {
+    "value": 7,
+    "unit": "provinces"
+   }
+  },
+  "legal_system": {
+   "text": "sistema de derecho civil basado en el código civil español; Tribunal Supremo revisa los actos legislativos"
+  },
+  "constitution": {
+   "history": {
+    "text": "muchos anteriores; últimos efectivos 8 de noviembre de 1949"
+   },
+   "amendment_process": {
+    "text": "las propuestas requieren la firma de por lo menos 10 miembros de la Asamblea Legislativa o petición de al menos el 5% de los votantes calificados; el examen de propuestas requiere la aprobación de la mayoría de dos tercios en cada una de las tres lecturas de la Asamblea, seguido de la preparación de la propuesta como proyecto de ley y su aprobación por mayoría simple de la Asamblea; la aprobación requiere por lo menos dos tercios de los miembros de la Asamblea; sólo se requiere un referéndum si se aprueba por lo menos dos tercios de la Asamblea"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "acepta la jurisdicción obligatoria de la CIJ; acepta la jurisdicción de la Corte Penal Internacional"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "sí"
+   },
+   "citizenship_by_descent_only": {
+    "text": "sí"
+   },
+   "dual_citizenship_recognized": {
+    "text": "sí"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "7 años",
+    "parsed": {
+     "value": 7,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 años de edad; universal y obligatorio",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Presidente Rodrigo CHAVES Robles (desde el 8 de mayo de 2022)"
+   },
+   "head_of_government": {
+    "text": "Presidente Rodrigo CHAVES Robles (desde el 8 de mayo de 2022)"
+   },
+   "cabinet": {
+    "text": "Gabinete seleccionado por el presidente"
+   },
+   "election_appointment_process": {
+    "text": "presidente y vicepresidente elegidos directamente en la misma votación por voto popular mayoritario modificado (40% umbral) por un mandato de 4 años (eligible por términos no consecutivos)"
+   },
+   "most_recent_election_date": {
+    "text": "6 de febrero de 2022, con una fuga el 3 de abril de 2022"
+   },
+   "election_results": {
+    "text": "2022: Rodrigo CHAVES Robles elegido presidente en segunda vuelta; por ciento de voto en primera vuelta - José Maria FIGUERES Olsen (PLN) 27,3%, Rodrigo CHAVES Robles (PPSD) 16,8%, Fabricio ALVARADO Munoz (PNR) 14,9%, Eliecer FEINZAIG Mintz (PLP) 12,4%, Lineth SABORIO Chaverri (PUSC) 12,4%, Jose Maria VILLA CHPFda\n\n2018: Carlos ALVARADO Quesada eligió presidente en segunda vuelta; porcentaje de voto en primera vuelta - Fabricio ALVARADO Munoz (PRN) 25%; Carlos ALVARADO Quesada (PAC) 21.6%; Antonio ALVAREZ (PLN) 18.6%; Rodolfo PIZA (PUSC) 16%; Juan Diego CASTROada (PIN) 9.5%; Rodolfo HERNANDEZ (PRSC)",
+    "parsed": {
+     "value": 2022
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "1 de febrero de 2026 (si es necesario, se realizará un despido en abril de 2026)"
+   },
+   "note": "nota: el presidente es jefe de estado y jefe de gobierno"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Asamblea Legislativa (Asamblea Legislativa)"
+   },
+   "legislative_structure": {
+    "text": "unicameral"
+   },
+   "number_of_seats": {
+    "text": "57 (todos elegidos directamente)",
+    "parsed": {
+     "value": 57
+    }
+   },
+   "electoral_system": {
+    "text": "representación proporcional"
+   },
+   "scope_of_elections": {
+    "text": "plena renovación"
+   },
+   "term_in_office": {
+    "text": "4 años",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "2/6/2022",
+    "parsed": {
+     "value": 2,
+     "unit": "/6/2022"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Partido de Liberación Nacional (PLN) (19); Partido de Progreso Social Democrático (10); Partido de Unidad Social Cristiana (9); Partido de Nueva República (7); Frente Amplio (6); Partido Liberal Progresista (LP) (6)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "49.1%",
+    "parsed": {
+     "value": 49.1,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Febrero 2026"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Tribunal Supremo de Justicia (consistencia de 22 magistrados organizados en 3 salas de casación cada una con 5 magistrados y la Sala Constitucional con 7 magistrados)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Magistrados de la Corte Suprema de Justicia elegidos por la Asamblea Nacional por un período de 8 años con renovación decididos por la Asamblea Nacional"
+   },
+   "subordinate_courts": {
+    "text": "tribunales de apelación; tribunales de primera instancia y justicia de los tribunales de paz; Tribunal Superior Electoral"
+   }
+  },
+  "political_parties": {
+   "text": "Accesibilidad sin exclusión o PASE\nBroad Front (Frente Amplio) o PFA\nPartido de Acción Ciudadana o PAC\nPartido Renovador Costarricense o PRC\nAquí Costa Rica Commands Party o ACRM\nPartido Liberal Progresista o PLP\nPartido del Movimiento Libertario o ML\nPartido Nacional de Integración o PIN\nPartido de Liberación Nacional o PLN\nPartido Nacional de Restauración o PRN\nNueva generación o PNG\nPartido de Nueva República o PNR\nPartido Republicano Social Cristiano o PRSC\nPartido de Unidad Cristiana Social o PUSC de UNIDAD\nPartido de Progreso Socialdemócrata o PPSD"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador Catalina CRESPO SANCHO (desde el 19 de abril de 2023)"
+   },
+   "chancery": {
+    "text": "2114 S Street NW, Washington, DC 20008",
+    "parsed": {
+     "value": 2114,
+     "unit": "S Street NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 499-2980"
+   },
+   "fax": {
+    "text": "[1] (202) 265-4795"
+   },
+   "email_address_and_website": {
+    "text": "embcr-us@rree.go.cr\nhttps://www.embassycr.org/"
+   },
+   "consulate_s_general": {
+    "text": "Atlanta, Houston, Los Ángeles, Miami, Nueva York, Washington DC"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador designado Melinda HILDEBRAND (desde el 3 de diciembre de 2025); Encargado de Negocios Jennifer SAVAGE (desde agosto de 2025)"
+   },
+   "embassy": {
+    "text": "Calle 98 Via 104, Pavas, San Jose"
+   },
+   "mailing_address": {
+    "text": "3180 St. George's Place, Washington DC 20521-3180",
+    "parsed": {
+     "value": 3180,
+     "unit": "St. George's Place"
+    }
+   },
+   "telephone": {
+    "text": "[506] 2519-2000"
+   },
+   "fax": {
+    "text": "[506] 2519-2305"
+   },
+   "email_address_and_website": {
+    "text": "acssanjose@state.gov\n\nhttps://cr.usembassy.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ACS, BCIE, CACM, CD, CELAC, FAO, G-77, IADB, IAEA, IBRD, ICAO, ICC (national committees), ICCt, ICRM, IDA, IFAD, IFC, IFRCS, ILO, IMF, IMO, IMOS, Interpol, IOM, IPU, ITU, Latina"
+  },
+  "independence": {
+   "text": "15 de septiembre de 1821 (de España)"
+  },
+  "national_holiday": {
+   "text": "Independence Day, 15 September (1821)"
+  },
+  "flag": {
+   "text": "descripción: cinco bandas horizontales de azul (top), blanco, rojo (doble ancho), blanco y azul, con el escudo de brazos en un disco elíptico blanco colocado hacia el lado izquierdo de la banda roja\n\nsignificado: se dice que el azul está parado por el cielo, la oportunidad y la perseverancia; el blanco por la paz, la felicidad y la sabiduría; y el rojo por la sangre derramada por la libertad, así como la generosidad y la vibración de los costarricenses\n\nhistoria: Costa Rica mantuvo la anterior bandera azul-blanca-azul de Centroamérica hasta 1848 cuando, en respuesta a las revoluciones en Europa, se decidió incorporar los colores franceses añadiendo una raya roja central",
+   "note": "nota: se asemeja un poco a la bandera de Corea del Norte; similar a la bandera de Tailandia, pero con los colores azul y rojo invertido"
+  },
+  "national_symbol_s": {
+   "text": "yiguirro (cepillo de color gris)"
+  },
+  "national_color_s": {
+   "text": "azul, blanco, rojo"
+  },
+  "national_coat_of_arms": {
+   "text": "el escudo costarricense destaca la belleza y la historia naturales del país; tres volcanes, cada uno cubierto con una nube blanca, están rodeados de agua, simbolizando los puertos marítimos de los Océanos Pacífico y Atlántico; el sol en el fondo representa el nacimiento de una nueva nación, y las siete estrellas blancas para las provincias del país; los dos barcos mercaderes que llevan la bandera de Costa Rica son un recordatorio del comercio marítimo que moldeó la historia del país"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Himno Nacional de Costa Rica\" (Antem Nacional de Costa Rica)"
+   },
+   "lyrics_music": {
+    "text": "Jose Maria ZELEDON Brenes/Manuel Maria GUTIERREZ"
+   },
+   "history": {
+    "text": "adoptado 1949; la música fue escrita originalmente para una ceremonia de bienvenida en 1852 para las misiones diplomáticas estadounidenses y británicas; las letras fueron agregadas en 1900"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "4 (1 cultural, 3 natural)",
+    "parsed": {
+     "value": 4
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Guanacaste Conservation Area (n); Cocos Island National Park (n); Precolumbian Stone Spheres (c); La Amistad International Park (n)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "economía de ingresos medianos altos basados en el comercio; líder de la economía verde, habiendo revertido la deforestación; invertir en infraestructuras de economía azul; disminuir la pobreza hasta que el COVID-19 repercute duramente; la desigualdad persistente y la creciente deuda de los gobiernos han provocado una crisis de liquidez"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "$138.371 mil millones (2024 est.)",
+    "parsed": {
+     "value": 138371000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "132.660 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 132639999999.99998,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "126.189 millones de dólares (2022 est.)",
+    "parsed": {
+     "value": 126189000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "4,3% (2024 est.)",
+    "parsed": {
+     "value": 4.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "5,1% (2023 est.)",
+    "parsed": {
+     "value": 5.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "4,6% (2022 est.)",
+    "parsed": {
+     "value": 4.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "$27.000 (2024 est.)",
+    "parsed": {
+     "value": 27000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "$26.000 (2023 est.)",
+    "parsed": {
+     "value": 26000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "$24,800 (2022 est.)",
+    "parsed": {
+     "value": 24800,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "$95.35 mil millones (2024 est.)",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "parsed": {
+    "value": 95350000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "-0,4% (2024 est.)",
+    "parsed": {
+     "value": -0.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "0,5% (2023 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "8.3% (2022 est.)",
+    "parsed": {
+     "value": 8.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: cambio anual % basado en los precios del consumidor"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "3,6% (2024 est.)",
+    "parsed": {
+     "value": 3.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "19.7% (2024 est.)",
+    "parsed": {
+     "value": 19.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "68,8% (2024 est.)",
+    "parsed": {
+     "value": 68.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "63,9% (2024 est.)",
+    "parsed": {
+     "value": 63.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "14,7% (2024 est.)",
+    "parsed": {
+     "value": 14.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "15.8% (2024 est.)",
+    "parsed": {
+     "value": 15.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "-0,1% (2024 est.)",
+    "parsed": {
+     "value": -0.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "38.5% (2024 est.)",
+    "parsed": {
+     "value": 38.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-32,8% (2024 est.)",
+    "parsed": {
+     "value": -32.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no totalizar el 100% debido a redondeo o lagunas en la recopilación de datos"
+  },
+  "agricultural_products": {
+   "text": "caña de azúcar, piña, plátanos, fruta de palma aceitera, leche, frutas, naranjas, pollo, mandioca, carne (2023)",
+   "note": "nota: 10 productos agrícolas de primera calidad basados en tonnage"
+  },
+  "industries": {
+   "text": "equipos médicos, procesamiento de alimentos, textiles y ropa, materiales de construcción, fertilizantes, productos plásticos"
+  },
+  "industrial_production_growth_rate": {
+   "text": "4,1% (2024 est.)",
+   "note": "nota: cambio anual del valor industrial añadido basado en moneda local constante",
+   "parsed": {
+    "value": 4.1,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "2.357 millones (2024 est.)",
+   "note": "nota: número de personas mayores de 15 años que trabajan o buscan trabajo",
+   "parsed": {
+    "value": 2357000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "7,9% (2024 est.)",
+    "parsed": {
+     "value": 7.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "8.4% (2023 est.)",
+    "parsed": {
+     "value": 8.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "11,4% (2022 est.)",
+    "parsed": {
+     "value": 11.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: % de la fuerza laboral que busca empleo"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "23% (2024 est.)",
+    "parsed": {
+     "value": 23,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "20,7% (2024 est.)",
+    "parsed": {
+     "value": 20.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "26.2% (2024 est.)",
+    "parsed": {
+     "value": 26.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: % de la fuerza laboral de 15 a 24 años buscando empleo"
+  },
+  "population_below_poverty_line": {
+   "text": "24,4% (2023 est.)",
+   "note": "nota: porcentaje de la población con ingresos por debajo del umbral nacional de pobreza",
+   "parsed": {
+    "value": 24.4,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2024": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 45.8,
+     "year": 2024
+    }
+   },
+   "note": "nota: índice (0-100) de la distribución de los ingresos; valores superiores representan una mayor desigualdad"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "21.3% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 21.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "1.7% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 1.7,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "1,7% (2024 est.)",
+    "parsed": {
+     "value": 1.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "highest_10": {
+    "text": "34,2% (2024 est.)",
+    "parsed": {
+     "value": 34.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: porcentaje de ingresos acumulados al 10% más bajo y más alto de la población"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "0,8% del PIB (2024 est.)",
+    "parsed": {
+     "value": 0.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "0,8% del PIB (2023 est.)",
+    "parsed": {
+     "value": 0.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0,9% del PIB (2022 est.)",
+    "parsed": {
+     "value": 0.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: transferencias personales y compensación entre personas/personas/personas residentes y no residentes"
+  },
+  "budget": {
+   "revenues": {
+    "text": "$26.333 mil millones (2023 est.)",
+    "parsed": {
+     "value": 26333000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "$25.953 mil millones (2023 est.)",
+    "parsed": {
+     "value": 25953000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: los ingresos del gobierno central (excluidos los subsidios) y los gastos convertidos a dólares de los EE.UU. al tipo de cambio oficial promedio para el año indicado"
+  },
+  "public_debt": {
+   "public_debt_2017": {
+    "text": "48.9% del PIB (2017 est.)",
+    "parsed": {
+     "value": 48.9,
+     "unit": "%",
+     "year": 2017
+    }
+   }
+  },
+  "taxes_and_other_revenues": {
+   "text": "13,9% (del PIB) (2023 est.)",
+   "note": "nota: ingresos fiscales del gobierno central como porcentaje del PIB",
+   "parsed": {
+    "value": 13.9,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "- 1.2001 millones (2024 est.)"
+   },
+   "current_account_balance_2023": {
+    "text": "- 1.239 millones (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "- $2.272 mil millones (2022 est.)"
+   },
+   "note": "nota: saldo de los pagos - comercio neto e ingresos primarios y secundarios en dólares corrientes"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "$36.77 mil millones (2024 est.)",
+    "parsed": {
+     "value": 36770000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "33.683 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 33683000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "$29.392 mil millones (2022 est.)",
+    "parsed": {
+     "value": 29392000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - exportaciones de bienes y servicios en dólares corrientes"
+  },
+  "exports_partners": {
+   "text": "USA 40%, Países Bajos 6%, China 5%, Guatemala 4%, Bélgica 3% (2023)",
+   "note": "nota: los cinco principales asociados exportadores basados en porcentajes de las exportaciones"
+  },
+  "exports_commodities": {
+   "text": "instrumentos médicos, circuitos integrados, aparatos ortopédicos, bananas, frutas tropicales (2023)",
+   "note": "nota: los cinco principales productos básicos de exportación basados en el valor en dólares"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "$30.459 mil millones (2024 est.)",
+    "parsed": {
+     "value": 30459000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "$28.413 mil millones (2023 est.)",
+    "parsed": {
+     "value": 28413000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "$27.095 billion (2022 est.)",
+    "parsed": {
+     "value": 27095000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - importaciones de bienes y servicios en dólares corrientes"
+  },
+  "imports_partners": {
+   "text": "USA 38%, China 15%, México 6%, Brasil 3%, Guatemala 3% (2023)",
+   "note": "nota: los cinco principales socios de importación basados en porcentajes de las importaciones"
+  },
+  "imports_commodities": {
+   "text": "refinado petróleo, productos plásticos, automóviles, instrumentos médicos, equipos de radiodifusión (2023)",
+   "note": "nota: los cinco principales productos básicos de importación basados en el valor en dólares"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "$14.177 mil millones (2024 est.)",
+    "parsed": {
+     "value": 14177000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "$13.225 mil millones (2023 est.)",
+    "parsed": {
+     "value": 13225000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "$8.554 mil millones (2022 est.)",
+    "parsed": {
+     "value": 8554000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: tenencias de oro (precios de fin de año)/intercambio extranjero/derechos especiales de dibujo en dólares corrientes"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "15.574 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 15574000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: valor actual de la deuda externa en dólares estadounidenses corrientes"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Coroneles costarricenses (CRC) por dólar de los Estados Unidos -"
+   },
+   "exchange_rates_2024": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 515.11,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "544.051 (2023 est)",
+    "parsed": {
+     "value": 544.051,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "647.136 (2022 est)",
+    "parsed": {
+     "value": 647.136,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "(2021 est.)",
+    "parsed": {
+     "value": 620.785,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "584.901 (2020 est.)",
+    "parsed": {
+     "value": 584.901,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100% (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "3.751 millones de kW (2023 est.)",
+    "parsed": {
+     "value": 3751000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "9.957 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 9957000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "774 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 774000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "54 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 54000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "1.039 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 1038999999.9999999,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "0,1% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "0,7% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "12.7% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 12.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "72,9% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 72.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "geothermal": {
+    "text": "13.1% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 13.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "0,5% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "consumption": {
+    "text": "23.000 toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 23000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "24.000 toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 24000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "400 bbl/día (2023 est.)",
+    "parsed": {
+     "value": 400,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "60.000 bbl/day (2023 est.)",
+    "parsed": {
+     "value": 60000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "30.725 millones de Btu/person (2023 est.)",
+    "parsed": {
+     "value": 30725000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "610.000 (2024 est.)",
+    "parsed": {
+     "value": 610000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "12 (2024 est.)",
+    "parsed": {
+     "value": 12,
+     "year": 2024
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "6.98 millones (2024 est.)",
+    "parsed": {
+     "value": 6980000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "136 (2024 est.)",
+    "parsed": {
+     "value": 136,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "más de dos docenas de estaciones de televisión privadas y una estación de televisión de propiedad pública; los servicios de red de cable están ampliamente disponibles; más de 100 estaciones de radio privadas y una red pública de radio (2022)"
+  },
+  "internet_country_code": {
+   "text": ".cr"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "85% (2023 est.)",
+    "parsed": {
+     "value": 85,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "1.15 millones (2023 est.)",
+    "parsed": {
+     "value": 1150000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "23 (2023 est.)",
+    "parsed": {
+     "value": 23,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "TI"
+  },
+  "airports": {
+   "text": "132 (2025)",
+   "parsed": {
+    "value": 132,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "8 (2025)",
+   "parsed": {
+    "value": 8,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "278 km (2014)",
+    "parsed": {
+     "value": 278,
+     "unit": "km",
+     "year": 2014
+    }
+   },
+   "narrow_gauge": {
+    "text": "278 km (2014) calibre 1.067-m",
+    "parsed": {
+     "value": 278,
+     "unit": "km",
+     "year": 2014
+    }
+   },
+   "note": "nota: toda la red ferroviaria cayó en desprendimiento y fuera de uso a finales del siglo xx; desde 2005, algunas secciones de ferrocarril han sido rehabilitadas"
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "11 (2023)",
+    "parsed": {
+     "value": 11,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "otros 11"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "6 (2024)",
+    "parsed": {
+     "value": 6,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "small": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "very_small": {
+    "text": "5",
+    "parsed": {
+     "value": 5
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "4",
+    "parsed": {
+     "value": 4
+    }
+   },
+   "key_ports": {
+    "text": "Golfito, Puerto Caldera, Puerto Limon, Puerto Moin, Puerto Quepos, Puntarenas"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Ministry of Public Security (Ministerio de Seguridad Pública de Costa Rica): National Police (Fuerza Pública), Air Surveillance Service (Servicio de Vigilancia Aérea), National Coast Guard Service (Servicio Nacional de Guardacostas), Drug Control Police (Policía Control de Drogas), Border Police (Policia de Fronteras), Professional Migration Police (Policía Profesional de Migración)\n\nMinisterio de la Presidencia: Dirección de Inteligencia y Seguridad, Dependencia de Intervención Especial (2025)",
+   "note": "nota: Las fuerzas armadas de Costa Rica fueron abolidas constitucionalmente en 1949"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "0,6% del PIB (2024 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "0,6% del PIB (2023 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "0,6% del PIB (2022 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "0,7% del PIB (2021 est.)",
+    "parsed": {
+     "value": 0.7,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "0,7% del PIB (2020 est.)",
+    "parsed": {
+     "value": 0.7,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "aproximadamente 10-15.000 funcionarios del Ministerio de Seguridad Pública (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "la Policía Nacional está ligeramente armada, aunque pequeñas unidades especiales están capacitadas y equipadas para operaciones tácticas; Estados Unidos ha proporcionado equipo y apoyo a fuerzas como la Guardia Costera, incluyendo buques y aeronaves estadounidenses de segunda mano (2025)"
+  },
+  "military_note": {
+   "text": "Costa Rica se basa en unidades paramilitares especializadas del Ministerio de Seguridad Pública (MPS) para misiones de seguridad interna y en la lucha contra amenazas transnacionales como el contrabando de estupefacientes y la delincuencia organizada, así como para participar en operaciones y ejercicios regionales de seguridad; las fuerzas del MPS han recibido asesoramiento y apoyo de capacitación de los Estados Unidos (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Agencia Espacial Costarricense (ACE; establecida por ley en 2021) (2025)",
+   "note": "nota: ACE es una entidad no estatal y pública sujeta a directrices emitidas por el Ministerio de Ciencia, Tecnología y Telecomunicaciones de Costa Rica"
+  },
+  "space_program_overview": {
+   "text": "tiene un programa pequeño y recientemente establecido centrado en el uso del espacio para desarrollar la economía e industria del país, incluyendo la adquisición y utilización de satélites; ha construido un satélite de cubo de teleobservación (RS), tiene relaciones con las agencias espaciales estadounidenses y las industrias espaciales comerciales, así como con la ESA y la Agencia Espacial Latinoamericana y del Caribe (2025)"
+  },
+  "key_space_program_milestones": {
+   "text": "2018 - primer satélite de teleobservación producido a nivel nacional (Irazú) para vigilar los bosques tropicales y el cambio climático lanzados por Estados Unidos y desplegados en la Estación Espacial Internacional\n\n2021 - protocolos firmados para la Agencia Espacial de América Latina y el Caribe recientemente establecida; abrió las instalaciones de radar espacial de la empresa comercial estadounidense para la cartografía y sensibilización sobre la situación espacial\n\n2022 - dispositivo científico de producción nacional (Proyecto Musa o Musa Project) lanzado en cohete europeo\n\n2024 - participó en el primer Foro de Cooperación Espacial China-América Latina y el Caribe",
+   "parsed": {
+    "value": 2018
+   }
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "249,521 (2024 est.)",
+    "parsed": {
+     "value": 249521,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "58 (2024 est.)",
+    "parsed": {
+     "value": 58,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 345,
+     "year": 2024
+    }
+   }
+  },
+  "illicit_drugs": {
+   "usg_identification": {
+    "text": "y/o país que produce drogas ilícitas\n\nprincipal productor de precursores químicos (2025)"
+   }
+  }
+ }
+}

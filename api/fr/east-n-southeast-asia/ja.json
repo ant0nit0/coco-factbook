@@ -1,0 +1,2266 @@
+{
+ "introduction": {
+  "background": {
+   "text": "En 1603, après des décennies de guerre civile, le shogunat de Tokugawa (un gouvernement dynastique dirigé par l'armée) inaugura une longue période de stabilité politique relative et d'isolement de l'influence étrangère. Pendant plus de deux siècles, cette politique a permis au Japon de jouir d'une floraison de sa culture indigène. Le Japon a ouvert ses ports après avoir signé le traité de Kanagawa avec les États-Unis en 1854, et a commencé à moderniser et à industrialiser intensément. À la fin du XIXe siècle et au début du XXe siècle, le Japon est devenu une puissance régionale capable de vaincre les forces de la Chine et de la Russie. Elle occupait la Corée, Formosa (Taiwan) et le sud de l'île de Sakhalin. En 1931-1932, le Japon occupe la Mandchourie et, en 1937, il lance une invasion à grande échelle de la Chine. Le Japon attaque les forces américaines à Pearl Harbor, Hawaii, en 1941, déclenchant l'entrée de l'Amérique dans la Seconde Guerre mondiale, et le Japon occupe bientôt une grande partie de l'Asie de l'Est et du Sud-Est. Après sa défaite lors de la Seconde Guerre mondiale, le pays s'est remis à devenir une puissance économique et un allié américain.\n\nAlors que l'empereur conserve son trône comme symbole de l'unité nationale, les politiciens élus détiennent le pouvoir de décision. Après trois décennies de croissance sans précédent, l'économie japonaise a connu un ralentissement important à partir des années 1990, mais le pays demeure une puissance économique. En 2011, le tremblement de terre le plus violent du Japon et le tsunami qui l'accompagne ont dévasté la partie nord-est de Honshu, tué des milliers de personnes et endommagé plusieurs centrales nucléaires. ABE Shinzo a été réélu Premier ministre en 2012, et il a entrepris des réformes économiques et de sécurité ambitieuses pour améliorer l'économie du Japon et renforcer la position internationale du pays. En 2019, ABE devient le plus ancien Premier ministre du Japon après la guerre; il démissionne en 2020 et est remplacé par SUGA Yoshihide. KISHIDA Fumio est devenu premier ministre en 2021."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Asie orientale, chaîne insulaire entre l'océan Pacifique Nord et la mer du Japon, à l'est de la péninsule coréenne"
+  },
+  "geographic_coordinates": {
+   "text": "36 00 N, 138 00 E"
+  },
+  "map_references": {
+   "text": "Asie"
+  },
+  "area": {
+   "total": {
+    "text": "377,915 km2",
+    "parsed": {
+     "value": 377915,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "364 485 km2",
+    "parsed": {
+     "value": 364485,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "13 430 km2",
+    "parsed": {
+     "value": 13430,
+     "unit": "sq km"
+    }
+   },
+   "note": "note: Comprend les îles Bonin (Ogasawara-gunto), Daito-shoto, Minami-jima, Okino-tori-shima, les îles Ryukyu (Nansei-shoto) et les îles Volcan (Kazan-retto)"
+  },
+  "area_comparative": {
+   "text": "légèrement plus petite que la Californie"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "0 km",
+    "parsed": {
+     "value": 0,
+     "unit": "km"
+    }
+   }
+  },
+  "coastline": {
+   "text": "29 751 km",
+   "parsed": {
+    "value": 29751,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm; entre 3 nm et 12 nm dans les détroits internationaux - La Perouse ou Soya, Tsugaru, Osumi, et la Corée et le détroit de Tsushima",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "24 nm",
+    "parsed": {
+     "value": 24,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "varie de tropical dans le sud à tempéré frais dans le nord"
+  },
+  "terrain": {
+   "text": "principalement accidentée et montagneuse"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Mont Fuji 3776 m"
+   },
+   "lowest_point": {
+    "text": "Hachiro-gata -4 m"
+   },
+   "mean_elevation": {
+    "text": "438 m",
+    "parsed": {
+     "value": 438,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "ressources minérales négligeables, poisson",
+   "note": "note: sans ressources énergétiques naturelles, le Japon est presque totalement tributaire des sources d'énergie importées"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "12,6% (2023 est.)",
+    "parsed": {
+     "value": 12.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 11,1% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0,7% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 0,9% (2023 est.)"
+   },
+   "forest": {
+    "text": "68,3% (2023 est.)",
+    "parsed": {
+     "value": 68.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "19 % (2023 est.)",
+    "parsed": {
+     "value": 19,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "15 730 km2 (2014)",
+   "parsed": {
+    "value": 15730,
+    "unit": "sq km",
+    "year": 2014
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
+    "text": "Biwa-ko 688 km2"
+   }
+  },
+  "population_distribution": {
+   "text": "toutes les régions primaires et secondaires à forte densité de population se trouvent sur la côte; un tiers de la population réside à Tokyo et aux alentours dans la plaine centrale (Plaine de Kanto)"
+  },
+  "natural_hazards": {
+   "text": "de nombreux volcans dormants et certains volcans actifs; environ 1 500 occurrences sismiques (la plupart des tremblements de terre, mais parfois graves) chaque année; tsunamis; typhons\n\nVolcanisme: les volcans Unzen (1 500 m) et Sakura-jima (1 117 m), situés près de la ville de Kagoshima, densément peuplés, ont été considérés comme des volcans de la décennie par l'Association internationale de volcanologie et de chimie de l'intérieur de la Terre, dignes d'étude en raison de leur histoire explosive et de leur proximité avec les populations humaines; d'autres volcans historiques notables incluent Asama (le volcan le plus actif de l'île d'Honshu), Aso, Bandai, Fuji, Iwo-Jima, Kikai, Kirishima, Komaga-take, Oshima, Suwanosejima, Tokachi, Yake-dake et Usu; voir note 2 sous \"Géographie - note\""
+  },
+  "geography_note": {
+   "text": "note 1: emplacement stratégique dans le nord-est de l'Asie; composé de quatre îles principales (les \"Îles d'accueil\") - Hokkaido, Honshu (le plus grand, le plus peuplé, et le site de Tokyo, la capitale), Shikoku, et Kyushu\n\nNote 2: Une enquête de l ' Autorité japonaise de l ' information géospatiale a permis de détecter 100 000 îles et îlots, mais seules les 14 125 îles dont la circonférence était d ' au moins 100 m (330 pieds) ont été officiellement dénombrées; environ 260 des îles sont habitées.\n\nNote 3: Le Japon enregistre chaque année le plus de tremblements de terre dans le monde; c'est l'un des pays le long de l'anneau de feu, qui est une ceinture bordant l'océan Pacifique qui contient environ 75% des volcans du monde et jusqu'à 90% des tremblements de terre du monde"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "123 201 945 (2024 est.)",
+    "parsed": {
+     "value": 123201945,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "59,875,269",
+    "parsed": {
+     "value": 59875269
+    }
+   },
+   "female": {
+    "text": "63,326,676",
+    "parsed": {
+     "value": 63326676
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Japonais (singulier et pluriel)"
+   },
+   "adjective": {
+    "text": "Japonais"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Japonais 97,5 %, chinois 0,6 %, Vietnam 0,4 %, sud-coréen 0,3 %, autres 1,2 % (y compris philippin, brésilien, népalais, indonésien, américain et taïwanais) (2022 est.)",
+   "note": "note: Les données représentent la population par nationalité; jusqu ' à 230 000 Brésiliens d ' origine japonaise ont émigré au Japon dans les années 90 pour travailler dans des industries; certains sont revenus au Brésil"
+  },
+  "languages": {
+   "languages": {
+    "text": "Japonais"
+   },
+   "major_language_sample_s": {
+    "text": "(Japonais)\n\nLe World Factbook, source indispensable d'information de base."
+   }
+  },
+  "religions": {
+   "text": "Shintoïsme 48,6%, bouddhisme 46,4%, christianisme 1,1%, autres 4% (2021 est.)",
+   "note": "note: total des adhérents parmi les personnes revendiquant une appartenance religieuse"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "12,1 % (hommes 7 701 196 femmes 7 239 389)",
+    "parsed": {
+     "value": 12.1,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "58,4% (hommes 36 197 840/femmes 35 777 966)",
+    "parsed": {
+     "value": 58.4,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "29,5 % (2024 est.) (hommes 15 976 233/femmes 20 309 321)",
+    "parsed": {
+     "value": 29.5,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "71,2 (2024 est.)",
+    "parsed": {
+     "value": 71.2,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "20.8 (2024 est.)",
+    "parsed": {
+     "value": 20.8,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "50.4 (2024 est.)",
+    "parsed": {
+     "value": 50.4,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "2 (2024 est.)",
+    "parsed": {
+     "value": 2,
+     "year": 2024
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "50,2 ans (2025 est.)",
+    "parsed": {
+     "value": 50.2,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "48,3 ans",
+    "parsed": {
+     "value": 48.3,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "51,3 ans",
+    "parsed": {
+     "value": 51.3,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "-0,45% (2025 est.)",
+   "parsed": {
+    "value": -0.45,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "6.84 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 6.84,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "12.04 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 12.04,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "0.73 migrant(s)/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 0.73,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "toutes les régions primaires et secondaires à forte densité de population se trouvent sur la côte; un tiers de la population réside à Tokyo et aux alentours dans la plaine centrale (Plaine de Kanto)"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "92% de la population totale (2023)",
+    "parsed": {
+     "value": 92,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "-0,25% taux de variation annuel (2020-25 est.)",
+    "parsed": {
+     "value": -0.25,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "37,194 millions de TOKYO (capital), 19,013 millions d'Osaka, 9,569 millions de Nagoya, 5,490 millions de Kitakyushu-Fukuoka, 2,937 millions de Shizuoka-Hamamatsu, 2,666 millions de Sapporo (2023)",
+   "parsed": {
+    "value": 37194000,
+    "unit": "TOKYO",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.06 hommes/femmes",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.06 hommes/femmes",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.01 hommes/femmes",
+    "parsed": {
+     "value": 1.01,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.79 hommes/femmes",
+    "parsed": {
+     "value": 0.79,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.95 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 0.95,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "30,7 ans (2018 est.)",
+   "parsed": {
+    "value": 30.7,
+    "unit": "years",
+    "year": 2018
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "3 décès pour 100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 3,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "1,8 décès/1000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 1.8,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "2 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 2,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "1,7 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 1.7,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "85,2 ans (2024 est.)",
+    "parsed": {
+     "value": 85.2,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "82,3 ans",
+    "parsed": {
+     "value": 82.3,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "88,2 ans",
+    "parsed": {
+     "value": 88.2,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.41 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 1.41,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.68 (2025 est.)",
+   "parsed": {
+    "value": 0.68,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_total": {
+    "text": "total : 99,1 % de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,9% de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "10,8 % du PIB (2021)",
+    "parsed": {
+     "value": 10.8,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "23,4 % du budget national (2022 est.)",
+    "parsed": {
+     "value": 23.4,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "2.65 médecins pour 1 000 habitants (2022)",
+   "parsed": {
+    "value": 2.65,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "hospital_bed_density": {
+   "text": "12,7 lits/1 000 habitants (2020 est.)",
+   "parsed": {
+    "value": 12.7,
+    "unit": "beds/1",
+    "year": 2020
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_total": {
+    "text": "total: 99,9 % de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,1% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "4.3% (2016)",
+   "parsed": {
+    "value": 4.3,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "8.36 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 8.36,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "1.35 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 1.35,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0.29 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.29,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "1.63 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 1.63,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "5.09 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 5.09,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "15,5% (2025 est.)",
+    "parsed": {
+     "value": 15.5,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "24,4% (2025 est.)",
+    "parsed": {
+     "value": 24.4,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "7,2% (2025 est.)",
+    "parsed": {
+     "value": 7.2,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "50% (2020 est.)",
+   "parsed": {
+    "value": 50,
+    "unit": "%",
+    "year": 2020
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "3,3% du PIB (2021 est.)",
+    "parsed": {
+     "value": 3.3,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "budget national de 7,5 % (2022 est.)",
+    "parsed": {
+     "value": 7.5,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "16 ans (2022 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "16 ans (2022 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "16 ans (2022 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "years",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "la pollution atmosphérique causée par les centrales électriques entraîne des pluies acides; l'acidification des lacs et des réservoirs dégrade la qualité de l'eau; les problèmes de gestion des déchets; le nettoyage continu de l'environnement dans une petite zone de Fukushima après un accident nucléaire en 2011"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Antarctique-Protection de l'environnement, Antarctique-Marine Living Resources, Antarctique Seals, Traité sur l'Antarctique, Biodiversité, Changement climatique-Protocole de Kyoto, Changement climatique-Accord de Paris, Interdiction complète des essais nucléaires, désertification, espèces menacées, modification de l'environnement, déchets dangereux, droit de la mer, Convention de Londres sur l'immersion marine, Protocole de Londres sur l'immersion marine, interdiction des essais nucléaires, protection de la couche d'ozone, pollution des navires, bois tropicaux 2006, zones humides"
+   },
+   "signed_but_not_ratified": {
+    "text": "aucun des accords sélectionnés"
+   }
+  },
+  "climate": {
+   "text": "varie de tropical dans le sud à tempéré frais dans le nord"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "12,6% (2023 est.)",
+    "parsed": {
+     "value": 12.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 11,1% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0,7% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 0,9% (2023 est.)"
+   },
+   "forest": {
+    "text": "68,3% (2023 est.)",
+    "parsed": {
+     "value": 68.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "19 % (2023 est.)",
+    "parsed": {
+     "value": 19,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "92% de la population totale (2023)",
+    "parsed": {
+     "value": 92,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "-0,25% taux de variation annuel (2020-25 est.)",
+    "parsed": {
+     "value": -0.25,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "960,23 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 960230000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "367.144 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 367144000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "403,042 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 403042000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "190,043 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 190043000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "10,5 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 10.5,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "214,7 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 214.7,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "972.8 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 972.8,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "208.2 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 208.2,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "22.7 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 22.7,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "42,72 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 42720000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "11,5% (2022 est.)",
+    "parsed": {
+     "value": 11.5,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "13,5 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 13500000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "13 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 13000000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "53 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 53000000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "430 milliards de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 430000000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "10",
+    "parsed": {
+     "value": 10
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Aso UNESCO; Hakusan Tedorigawa; Itoigawa; Péninsule d'Izu; Mt. Apoi; Muroto; Oki Islands; San'in Kaigan; Toya - Usu; Unzen (2023)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "aucune"
+   },
+   "conventional_short_form": {
+    "text": "Japon"
+   },
+   "local_long_form": {
+    "text": "Nihon-koku/Nippon-koku"
+   },
+   "local_short_form": {
+    "text": "Nihon/Nippon"
+   },
+   "etymology": {
+    "text": "le mot anglais pour le Japon vient du nom chinois pour le pays, Cipangu; Nihon et Nippon viennent tous les deux des mots japonais nichi, ou \"sun\", et hon, ou \"origine\", qui est souvent traduit par \"Land of the Rising Sun\""
+   }
+  },
+  "government_type": {
+   "text": "monarchie constitutionnelle parlementaire"
+  },
+  "capital": {
+   "name": {
+    "text": "Tokyo"
+   },
+   "geographic_coordinates": {
+    "text": "35 41 N, 139 45 E"
+   },
+   "time_difference": {
+    "text": "UTC+9 (14 heures avant Washington, DC, pendant l'heure normale)"
+   },
+   "etymology": {
+    "text": "a l'origine connu sous le nom d'Edo, ce qui signifie \"estuaire\" en raison de son emplacement sur une baie; le nom a été changé à Tokyo, ce qui signifie \"capitale orientale\", en 1868, comme un contraste avec Kyoto, la capitale précédente à l'ouest"
+   }
+  },
+  "administrative_divisions": {
+   "text": "47 préfectures; Aichi, Akita, Aomori, Chiba, Ehime, Fukui, Fukuoka, Fukushima, Gifu, Gunma, Hiroshima, Hokkaido, Hyogo, Ibaraki, Ishikawa, Iwate, Kagawa, Kagoshima, Kanagawa, Kochi, Kumamoto, Kyoto, Mie, Miyagi, Miyazaki, Nagano, Nagano, Nagasaki, Nara, Niigata, Oita, Okama, Okinawa, Osaka, Saga, Saitama, Shiga, Shimane, Shizuoka, Tochigi, Tokushima, Tokyo, Tottori, Toyama, Wakayama, Yamagata, Yamaguchi, Yamanashi",
+   "parsed": {
+    "value": 47,
+    "unit": "prefectures"
+   }
+  },
+  "legal_system": {
+   "text": "système de droit civil basé sur le modèle allemand; reflète également l'influence anglo-américaine et les traditions japonaises; la Cour suprême examine les lois"
+  },
+  "constitution": {
+   "history": {
+    "text": "précédent de 1890; dernier approuvé le 6 octobre 1946, adopté le 3 novembre 1946, entré en vigueur le 3 mai 1947"
+   },
+   "amendment_process": {
+    "text": "proposé par la Diète; le passage exige l'approbation d'au moins deux tiers des deux chambres de la Diète et l'approbation de la majorité lors d'un référendum"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "accepte la juridiction obligatoire de la CIJ avec réserves; accepte la juridiction de la CICT"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent doit être citoyen japonais"
+   },
+   "dual_citizenship_recognized": {
+    "text": "aucun"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Empereur NARUHITO (depuis le 1er mai 2019)"
+   },
+   "head_of_government": {
+    "text": "Premier ministre Sanae TAKAICHI (depuis le 21 octobre 2025)"
+   },
+   "cabinet": {
+    "text": "Cabinet nommé par le Premier ministre"
+   },
+   "election_appointment_process": {
+    "text": "la monarchie est héréditaire; le chef du parti majoritaire ou de la coalition majoritaire à la Chambre des représentants devient habituellement premier ministre"
+   },
+   "election_results": {
+    "text": "2025: Sanae TAKAICHI (LDP) élu Premier ministre le 21 octobre 2025; vote à la chambre haute - 125 voix sur 171 (runoff); vote à la chambre basse - 237 voix sur 386\n\n2024: Shigeru ISHIBA (LDP) élu Premier ministre le 27 septembre 2024; vote à la chambre haute - 143 voix sur 242; vote à la chambre basse - 291 voix sur 461 voix",
+    "parsed": {
+     "value": 2025,
+     "unit": ": Sanae TAKAICHI"
+    }
+   },
+   "note": "note: Shigeru ISHIBA démissionne en tant que Premier ministre le 7 septembre 2025; le vote du parti sur le nouveau Premier ministre est attendu début octobre 2025"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Régime national (Kokhaï)"
+   },
+   "legislative_structure": {
+    "text": "bicaméral"
+   }
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "Chambre des représentants (Shugiin)"
+   },
+   "number_of_seats": {
+    "text": "465 (tous élus au scrutin direct)",
+    "parsed": {
+     "value": 465
+    }
+   },
+   "electoral_system": {
+    "text": "système mixte"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "4 ans",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "7/20/2025",
+    "parsed": {
+     "value": 7,
+     "unit": "/20/2025"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Parti libéral démocrate (LDP) (191); Parti constitutionnel démocrate du Japon (148); Nippon Ishin (Parti japonais de l'innovation) (38); Parti démocratique du peuple (28); Komeito (24); Autres (36)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "15.7%",
+    "parsed": {
+     "value": 15.7,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Octobre 2028"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Chambre des Conseillers (Sangiin)"
+   },
+   "number_of_seats": {
+    "text": "248 (tous élus au scrutin direct)",
+    "parsed": {
+     "value": 248
+    }
+   },
+   "electoral_system": {
+    "text": "système mixte"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement partiel"
+   },
+   "term_in_office": {
+    "text": "6 ans",
+    "parsed": {
+     "value": 6,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "10/27/2024",
+    "parsed": {
+     "value": 10,
+     "unit": "/27/2024"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Parti démocratique libéral (LDP) (39); Parti démocratique constitutionnel du Japon (22); Parti démocratique du peuple (17); Sanseito (14); Komeito (8); Nippon Ishin (Parti japonais de l'innovation) (7); Indépendants (8); Autres (10)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "29.4%",
+    "parsed": {
+     "value": 29.4,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Juin 2028"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour suprême ou Saiko saibansho (constitués du juge en chef et de 14 juges associés)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Juge en chef de la Cour suprême désigné par le Cabinet et nommé par le monarque; juges associés nommés par le Cabinet et confirmés par le monarque; tous les juges sont examinés lors d'un référendum populaire lors de la première élection générale de la Chambre des représentants après la nomination de chaque juge et tous les 10 ans après celle-ci"
+   },
+   "subordinate_courts": {
+    "text": "8 Hautes juridictions (Koto-saiban-sho), chacune dotée d ' un tribunal de la famille (Katei-saiban-sho); 50 tribunaux de district (Chiho saibansho), avec 203 chambres supplémentaires; 438 tribunaux sommaires (Kani saibansho)",
+    "parsed": {
+     "value": 8,
+     "unit": "High Courts"
+    }
+   },
+   "note": "note: La Cour suprême est compétente pour connaître des questions constitutionnelles"
+  },
+  "political_parties": {
+   "text": "Parti conservateur du Japon ou CPJ\nParti démocratique constitutionnel du Japon ou CDP\nParti démocratique pour le peuple ou DPFP ou DPP\nParti communiste japonais ou JCP\nJapan Innovation Party ou Nippon Ishin no kai ou Ishin\nKomeito ou Komei\nParti libéral-démocrate ou LDP\nOkinawa Social Mass Party ou Okinawa Whirlwind ou OW\nParti pour protéger la population de la NHK ou de la NHK\nReiwa Shinsengumi\nSanseito Party\nParti social-démocrate ou SDP"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur YAMADA Shigeo (depuis le 27 février 2024)"
+   },
+   "chancery": {
+    "text": "2520 Massachusetts Avenue NW, Washington, DC 20008",
+    "parsed": {
+     "value": 2520,
+     "unit": "Massachusetts Avenue NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 238-6700"
+   },
+   "fax": {
+    "text": "[1] (202) 328-2187"
+   },
+   "email_address_and_website": {
+    "text": "embr-consulate.dc@ws.mofa.go.jp\n\nhttps://www.us.emb-japan.go.jp/itprtop en/index.html"
+   },
+   "consulate_s_general": {
+    "text": "Chicago"
+   },
+   "consulate_s": {
+    "text": "Anchorage (AK), Atlanta, Boston, Denver (CO), Detroit (MI), Hagatna (Guam), Honolulu, Houston, Los Angeles, Miami, Nashville (TN), New York, Portland (OR), San Francisco, Saipan (îles Mariannes du Nord), Seattle (WA)"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur George GLASS (depuis le 17 juillet 2025)"
+   },
+   "embassy": {
+    "text": "1-10-5 Akasaka, Minato-ku, Tokyo 107-8420",
+    "parsed": {
+     "value": 1,
+     "unit": "-10-5 Akasaka"
+    }
+   },
+   "mailing_address": {
+    "text": "9800 Tokyo Place, Washington DC 20521-9800",
+    "parsed": {
+     "value": 9800,
+     "unit": "Tokyo Place"
+    }
+   },
+   "telephone": {
+    "text": "[81] (03) 3224-5000"
+   },
+   "fax": {
+    "text": "[81] (03) 3224-5856"
+   },
+   "email_address_and_website": {
+    "text": "TokyoACS@state.gov\n\nhttps://jp.usembassy.gov/"
+   },
+   "consulate_s_general": {
+    "text": "Naha (Okinawa), Osaka-Kobe, Sapporo"
+   },
+   "consulate_s": {
+    "text": "Fukuoka, Nagoya"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ADB, AfDB (membre non régional), APEC, Conseil de l'Arctique (observateur), ARF, ASEAN (partenaire de dialogue), Groupe Australie, BIS, CD, CE (observateur), CERN (observateur), CICA (observateur), CP, CPLP (associé), EAS, BERD, ITI (pays d'application), FAO, GAFI, G-5, G-7, G-8, G-10, G-20, IADB, AIEA, IBRD, OACI, CCI (comités nationaux), ICCt, ICRM, IDA, AIE, FIDA, CIF, IFRC, IGAD (partenaires), IHO, OIT, FMI, OMI, IMSO, Interpol, CIO, UIP, ISO, ITSO, UIT, CSI (ONG), LAIA (observateur), MIGA, NEA, NSG, OEA (observateur), OCDE, OIAC, OSCE (partenaire), Club de Paris, PCA, OPC (partenariat), UIT (ONG), OMPI, OMM, OMM, OMM, OMM, OMM, OMM, OMM"
+  },
+  "independence": {
+   "text": "3 mai 1947 (constitution actuelle adoptée en tant qu'amendement à la Constitution de Meiji); dates antérieures notables: 11 février 660 av. J.C. (date mythologique de la fondation de la nation par l'empereur JIMMU); 29 novembre 1890 (Constitution de Meiji prévoit la monarchie constitutionnelle)"
+  },
+  "national_holiday": {
+   "text": "Anniversaire de l'empereur NARUHITO, 23 février (1960)",
+   "note": "note: fête l'anniversaire de l'empereur actuel"
+  },
+  "flag": {
+   "text": "description: blanc avec un grand disque rouge qui symbolise le soleil sans rayons, au centre\n\nhistoire: le drapeau actuel a été adopté en 1854, mais un drapeau solaire a été utilisé au Japon depuis au moins 1184; le soleil a longtemps été un symbole national: selon la tradition, la déesse du soleil Amaterasu a fondé le pays au 7ème siècle avant JC."
+  },
+  "national_symbol_s": {
+   "text": "disque de soleil rouge, chrysanthème"
+  },
+  "national_color_s": {
+   "text": "rouge, blanc"
+  },
+  "national_coat_of_arms": {
+   "text": "le Kikumon est le blason de la famille de l'empereur japonais et date de 1183; l'emblème du chrysanthème impérial (Kikunogomon) est un chrysanthème jaune ou orange aux contours noirs ou rouges et à l'arrière-plan; un disque central est entouré d'un ensemble de 16 pétales avant; un ensemble de 16 pétales arrière sont à mi-agrégés par rapport à l'ensemble avant et sont visibles aux bords de la fleur"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Kimigayo\""
+   },
+   "lyrics_music": {
+    "text": "inconnu/Hiromori HAYASHI"
+   },
+   "history": {
+    "text": "adopté en 1999; hymne national non officiel depuis 1883; paroles d'hymne les plus anciennes du monde, datant du 10ème siècle ou plus tôt; certains s'opposent à l'hymne en raison de son association avec le militarisme et le culte de l'empereur"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "26 (21 culturels, 5 naturels)",
+    "parsed": {
+     "value": 26
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Monuments bouddhistes dans la région de Horyu-ji (c); Monuments historiques de l'ancienne Nara (c); Himeji-jo (c); Shiretoko (n); Mozu-Furuichi Kofun Group: tombes maculées de l'ancienne Japon (c); Sites préhistoriques de Jomon dans le nord du Japon (c); Yakushima (n); Monuments historiques de l'ancienne Kyoto (villes de Kyoto, d'Uji et d'Otsu) (c); Hiroshima Peace Memorial (Genbaku Dome) (c); Shirakami-Sanchi (n); Villages historiques de Shirakawa-go et de Gokayama (c); Temples historiques de l'ancienne Nara (c); Temples et temples de Nikko (c); Sites de Gusuku et propriétés connexes de l'île du Royaume de Ryukyu (c); Sites sacrés et itinéraires de pèlerinage dans la région de Kii (c); Hiraizumi – Temples, Jardins et sites archéologiques de l'ancienne Terre pure (c); Sites de l'île de l'Os"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "deuxième plus grande économie de l'Asie de l'Est; axé sur le commerce et fortement diversifié; niveau élevé de la dette publique; après des années de taux d'intérêt proches de zéro, augmentation progressive pour faire face à l'inflation et à la dépréciation du yen; forte reprise du tourisme; vieillissement de la population pose des défis à la participation à la population active"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "5 715 billions de dollars (2024 est.)",
+    "parsed": {
+     "value": 5715000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "5,71 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 5710000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "5,627 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 5627000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "0,1% (2024 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "1,5 % (2023 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "0,9 % (2022 est.)",
+    "parsed": {
+     "value": 0.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "46 100 $ (2024 est.)",
+    "parsed": {
+     "value": 46100,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "45 900 $ (2023 est.)",
+    "parsed": {
+     "value": 45900,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "45 000 $ (2022 est.)",
+    "parsed": {
+     "value": 45000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "4,026 billions de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 4026000000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "2,7% (2024 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "3,3% (2023 est.)",
+    "parsed": {
+     "value": 3.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "2,5 % (2022 est.)",
+    "parsed": {
+     "value": 2.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "0,9% (2023 est.)",
+    "parsed": {
+     "value": 0.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "industry": {
+    "text": "28,6% (2023 est.)",
+    "parsed": {
+     "value": 28.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "services": {
+    "text": "69,8 % (2023 est.)",
+    "parsed": {
+     "value": 69.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "55,5 % (2022 est.)",
+    "parsed": {
+     "value": 55.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "government_consumption": {
+    "text": "21,6% (2022 est.)",
+    "parsed": {
+     "value": 21.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "26,3% (2022 est.)",
+    "parsed": {
+     "value": 26.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "investment_in_inventories": {
+    "text": "0,5 % (2022 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "21,5 % (2022 est.)",
+    "parsed": {
+     "value": 21.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-25,3% (2022 est.)",
+    "parsed": {
+     "value": -25.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "riz, lait, betteraves à sucre, légumes, œufs, poulet, pommes de terre, oignons, choux, porc (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "véhicules à moteur, matériel électronique, machines-outils, acier et métaux non ferreux, navires, produits chimiques, textiles, produits alimentaires transformés"
+  },
+  "industrial_production_growth_rate": {
+   "text": "1,4% (2023 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": 1.4,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "labor_force": {
+   "text": "69,382 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 69382000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "2,6% (2024 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "2,6% (2023 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "2,6% (2022 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "3,9% (2024 est.)",
+    "parsed": {
+     "value": 3.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "4,2% (2024 est.)",
+    "parsed": {
+     "value": 4.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "3,7% (2024 est.)",
+    "parsed": {
+     "value": 3.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2020": {
+    "text": "32.3 (2020 est.)",
+    "parsed": {
+     "value": 32.3,
+     "year": 2020
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "15,8% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 15.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "2,5 % des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 2.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,4% (2020 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "highest_10": {
+    "text": "23,9% (2020 est.)",
+    "parsed": {
+     "value": 23.9,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "0,1 % du PIB (2024 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "0,1% du PIB (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0,1 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "661,986 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 661986000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "expenditures": {
+    "text": "897,03 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 897030000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: Recettes et dépenses de l'administration centrale (hors subventions et fonds de sécurité sociale) converties en dollars américains au taux de change officiel moyen de l'année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2022": {
+    "text": "215,9% du PIB (2022 est.)",
+    "parsed": {
+     "value": 215.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Dette publique centrale en % du PIB"
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "194,257 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 194257000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "current_account_balance_2023": {
+    "text": "156,592 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 156592000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "current_account_balance_2022": {
+    "text": "90,21 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 90210000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "922,447 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 922447000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "923,488 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 923488000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "922,813 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 922813000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "États-Unis 19%, Chine 18%, Taïwan 6%, Corée du Sud 6%, Hong Kong 4% (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "voitures, circuits intégrés, machines, pièces/accessoires de véhicules, véhicules de construction (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "965,047 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 965047000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "$996,364 milliards (2023 est.)",
+    "parsed": {
+     "value": 996364000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "1 081 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 1081000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Chine 22 %, États-Unis 11 %, Australie 8 %, Émirats arabes unis 5 %, Arabie saoudite 5 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "pétrole brut, gaz naturel, charbon, circuits intégrés, matériel de radiodiffusion (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "1,231 billion de dollars (2024 est.)",
+    "parsed": {
+     "value": 1231000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "1,295 billion de dollars (2023 est.)",
+    "parsed": {
+     "value": 1295000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "1 228 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 1228000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "yen (JPY) par dollar des États-Unis -"
+   },
+   "exchange_rates_2024": {
+    "text": "151.366 (2024 est.)",
+    "parsed": {
+     "value": 151.366,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "140,491 (2023 est.)",
+    "parsed": {
+     "value": 140.491,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "131.498 (2022 est.)",
+    "parsed": {
+     "value": 131.498,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "109.754 (2021 est.)",
+    "parsed": {
+     "value": 109.754,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "106.775 (2020 est.)",
+    "parsed": {
+     "value": 106.775,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "361,617 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 361617000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "902,769 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 902769000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "41,79 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 41790000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "65,8 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 65.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "nuclear": {
+    "text": "8,9 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 8.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "10,3% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 10.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "1,1 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "7,1 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 7.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "geothermal": {
+    "text": "0,3 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 0.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "6,5 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 6.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
+    "text": "14 (2025)",
+    "parsed": {
+     "value": 14,
+     "year": 2025
+    }
+   },
+   "number_of_nuclear_reactors_under_construction": {
+    "text": "2 (2025)",
+    "parsed": {
+     "value": 2,
+     "year": 2025
+    }
+   },
+   "net_capacity_of_operational_nuclear_reactors": {
+    "text": "12.63GW (2025 est.)",
+    "parsed": {
+     "value": 12.63,
+     "unit": "GW",
+     "year": 2025
+    }
+   },
+   "percent_of_total_electricity_production": {
+    "text": "5,5% (2023 est.)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "number_of_nuclear_reactors_permanently_shut_down": {
+    "text": "27 (2025)",
+    "parsed": {
+     "value": 27,
+     "year": 2025
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "27.657 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 27657000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "197.612 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 197612000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "1,615 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 1615000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "170.874 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 170874000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "350 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 350000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "8 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 8000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "3,14 millions de bbl/jour (2024 est.)",
+    "parsed": {
+     "value": 3140000,
+     "unit": "bbl/day",
+     "year": 2024
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "44,115 millions de barils (2021 est.)",
+    "parsed": {
+     "value": 44115000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "2,019 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 2019000000.0000002,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "88.317 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 88317000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "271,607 millions de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 271607000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "imports": {
+    "text": "85,003 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 85003000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "20.898 milliards de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 20898000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "129,504 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 129503999.99999999,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "59,758 millions (2023 est.)",
+    "parsed": {
+     "value": 59758000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "48 (2023 est.)",
+    "parsed": {
+     "value": 48,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "219 millions (2023 est.)",
+    "parsed": {
+     "value": 219000000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "168 (2022 est.)",
+    "parsed": {
+     "value": 168,
+     "year": 2022
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "une combinaison de stations de télévision et de radio publiques et commerciales; 5 réseaux nationaux de télévision terrestre, dont un radiodiffuseur public; un grand nombre de stations de radio et de télévision; des services par satellite et par câble offrent un accès aux chaînes internationales (2023)"
+  },
+  "internet_country_code": {
+   "text": ".jp"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "87% (2023 est.)",
+    "parsed": {
+     "value": 87,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "47,9 millions (2023 est.)",
+    "parsed": {
+     "value": 47900000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "39 (2023 est.)",
+    "parsed": {
+     "value": 39,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "JA"
+  },
+  "airports": {
+   "text": "280 (2025)",
+   "parsed": {
+    "value": 280,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "3,036 (2025)",
+   "parsed": {
+    "value": 3036,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "27 311 km (2015)",
+    "parsed": {
+     "value": 27311,
+     "unit": "km",
+     "year": 2015
+    }
+   },
+   "standard_gauge": {
+    "text": "4 800 km (2015) 1 435 m (4 800 km électrifié)",
+    "parsed": {
+     "value": 4800,
+     "unit": "km",
+     "year": 2015
+    }
+   },
+   "narrow_gauge": {
+    "text": "124 km (2015) 1 372 m (124 km électrifié)",
+    "parsed": {
+     "value": 124,
+     "unit": "km",
+     "year": 2015
+    }
+   },
+   "dual_gauge": {
+    "text": "132 km (2015) 1 435-1,067 m (132 km électrifié)",
+    "parsed": {
+     "value": 132,
+     "unit": "km",
+     "year": 2015
+    }
+   },
+   "note": "22 207 km 1 067 mm (15,430 km électrifié)\nmanomètre de 48 km 0,762 m (48 km électrifié)"
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "5,229 (2023)",
+    "parsed": {
+     "value": 5229,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "vraquier 166, navire-conteneur 49, fret général 1 893, pétrolier 666, autre 2 455"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "163 (2024)",
+    "parsed": {
+     "value": 163,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "11",
+    "parsed": {
+     "value": 11
+    }
+   },
+   "medium": {
+    "text": "26",
+    "parsed": {
+     "value": 26
+    }
+   },
+   "small": {
+    "text": "54",
+    "parsed": {
+     "value": 54
+    }
+   },
+   "very_small": {
+    "text": "71",
+    "parsed": {
+     "value": 71
+    }
+   },
+   "size_unknown": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "99",
+    "parsed": {
+     "value": 99
+    }
+   },
+   "key_ports": {
+    "text": "Kawasaki Ko, Kobe, Mikawa, Nagasaki, Nagoya Ko, Onomichi-Itozaki, Osaka, Tokyo Ko, Wakamatsu Ko, Wakayama-Shimotsu Ko, Yokohama Ko"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Japon Force d'autodéfense (JSDF): Force d'autodéfense au sol (Rikjou Jieitai, GSDF; comprend l'aviation), Force d'autodéfense maritime (Kaijou Jieitai, MSDF; comprend l'aviation navale), Force d'autodéfense aérienne (Kouku Jieitai, ASDF) (2025)",
+   "note": "note: la Garde côtière relève du Ministère de la terre, de l'infrastructure, des transports et du tourisme; elle est interdite par la loi de fonctionner comme une force militaire, mais en temps de conflit l'article 80 de la loi de 1954 sur les forces d'autodéfense permet le transfert du contrôle de la garde côtière au Ministère de la défense avec l'approbation du Cabinet"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "1,4% du PIB (2024 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1,2% du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1,1 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1% du PIB (2021 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "1% du PIB (2020 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 230-240,000 Forces d'autodéfense actives (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "la JSDF est en grande partie équipée de plates-formes d'armes produites au pays; la plupart de ses armes importées proviennent des États-Unis; l'industrie japonaise de la défense est capable de produire une large gamme de systèmes d'armes aériennes, terrestres et navales; certaines armes produites au pays sont d'origine américaine et fabriquées sous licence (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18 à 32 ans pour le service militaire volontaire des hommes et des femmes; aucune conscription (2025)",
+   "note": "note: en 2023, les femmes représentaient environ 9% du personnel militaire à temps plein",
+   "parsed": {
+    "value": 18,
+    "year": 2025
+   }
+  },
+  "military_deployments": {
+   "text": "maintient une présence d'environ 400 militaires dans une base permanente à Djibouti (2025)"
+  },
+  "military_note": {
+   "text": "la Force japonaise d'autodéfense (JSDF) a une série de missions, y compris la défense territoriale, la surveillance des espaces aériens et maritimes du pays, la lutte contre la piraterie et le terrorisme, et la conduite d'opérations humanitaires; la JSDF exerce régulièrement avec l'armée américaine et de plus en plus avec d'autres pays régionaux, y compris l'Australie et les Philippines\n\nL'alliance entre le Japon et les États-Unis est l'une des pierres angulaires de la sécurité du pays, ainsi qu'une importante composante de la position des États-Unis en matière de sécurité en Asie; le traité de défense mutuelle entre les États-Unis et le Japon accorde aux États-Unis le droit de baser les forces militaires américaines au Japon, y compris les avions et les navires, en échange de garanties de sécurité américaines; le gouvernement japonais fournit en moyenne 3 milliards de dollars par an pour compenser le coût du déploiement des forces américaines au Japon; en outre, il verse une compensation aux localités accueillant des troupes américaines, des loyers pour les bases et des coûts pour de nouvelles installations pour soutenir la présence des États-Unis; le Japon a également le statut de Major Non-OTAN Ally (MNA) avec les États-Unis, une désignation en vertu de la loi américaine qui fournit aux partenaires étrangers certains avantages dans les domaines du commerce de défense et de la coopération en matière de sécurité\n\nLe Japon a été désarmé après sa défaite au cours de la Seconde Guerre mondiale; peu après le début de la guerre de Corée en 1950, les forces d'occupation américaines au Japon ont créé une force légère de 75 000 membres appelée la Réserve nationale de la police; la JSDF a été fondée en 1954; l'article 9 de la Constitution japonaise de 1947 a renoncé à l'usage de la force comme moyen de règlement des différends internationaux; cependant, le Japon a interprété l'article 9 comme signifiant qu'il peut maintenir une armée à des fins de défense nationale et, depuis 1991, a permis à la JSDF de participer à des rôles de non-combat à l'étranger dans un certain nombre de missions de maintien de la paix des Nations Unies et dans la coalition dirigée par les États-Unis en Iraq; en 2014-2015, le Gouvernement japonais a réinterprété la Constitution comme permettant « l'autodéfense collective », décrite comme l'usage de la force pour d'autres personnes, si la sécurité du Japon était menacée; en 2022, le Gouvernement a publié des documents de politique de sécurité qui ont déclaré l'intention du Japon de développer « des capacités de contre-trike », y compris des drones armés et des missiles de"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Agence japonaise d ' exploration aérospatiale (JAXA; créée en 2003) (2025)"
+  },
+  "space_launch_site_s": {
+   "text": "Centre spatial de Tanegashima/Complexe de lancement de Yoshinobu (Kagoshima), Centre spatial d ' Uchinoura (Kagoshima), Centre d ' essais de Noshiro (Akita) (2025)"
+  },
+  "space_program_overview": {
+   "text": "a un des programmes spatiaux les plus importants et les plus avancés au monde, avec des capacités indépendantes dans tous les domaines, à l'exception des vols spatiaux habités autonomes; conçoit, construit, lance et exploite tout le spectre des satellites; conçoit, construit et lance de manière indépendante des lanceurs de satellites et d'autres engins spatiaux; a une vaste gamme de programmes de recherche et de développement; a un programme de formation des astronautes; participe à des programmes internationaux tels que la Station spatiale internationale et le projet de télescope radio Square Kilomètre Array; dirige le Forum régional Asie-Pacifique de l'Agence spatiale et codirige le Système mondial de systèmes d'observation de la Terre; coopère avec diverses agences et industries spatiales étrangères, y compris celles du Canada, de l'ESA et de ses États membres, l'Inde, la Russie, les Émirats arabes unis, les États-Unis; a une industrie spatiale commerciale qui développe des capacités et des technologies liées à l'espace, y compris des satellites, des charges utiles satellitaires et des sous-composants, et des VLE; ces dernières années, le gouvernement japonais a soutenu des entreprises de démarrage spatial (2025)"
+  },
+  "key_space_program_milestones": {
+   "text": "1966-1970 - lancement du programme de lanceurs de satellites (SLV) et lancement du premier satellite de production nationale (OHSUMI)\n\n1985 - lancé deux satellites d'observation de la comète Halley (premières missions japonaises au-delà de l'orbite terrestre)\n\n1992 - premier astronaute dans l'espace sur la navette spatiale américaine\n\n1998 - a lancé son premier orbiteur Mars (défaut d'entrer en orbite)\n\n2003 - lancement du premier vaisseau spatial dévêché (Hayabusa 1) avec un échantillon d'astéroïde (2010)\n\n2007 - lancement de la mission de l ' orbite lunaire (Kaguya)\n\n2010 - lancement de la mission Vénus orbiter (Akatsuki)\n\n2014 - lancement d'une sonde d'astéroïde avec atterrissage/rover (Hayabusa 2); premier commandant de la Station spatiale internationale japonaise\n\n2018 - lancement d'une sonde conjointe Japon-ESA sur Mercure (BepiColombo); mise en service d'une constellation de satellites de navigation/positionnement (Système de satellites Quasi-Zenith, QZSS)\n\n2019 - a commencé à participer à des programmes d'exploration de la station orbitale lunaire et de la Lune menés par les États-Unis\n\n2024 - vaisseau spatial sans pilote à atterrissage mou (Smart Lander for Investigating Moon ou SLIM) sur la Lune; a effectué le premier lancement d'essai réussi de la VLE de transport moyen H3 produite au pays",
+   "parsed": {
+    "value": 1966,
+    "year": 2010
+   }
+  }
+ },
+ "terrorism": {},
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "60 361 (2024 est.)",
+    "parsed": {
+     "value": 60361,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "29 244 (2024 est.)",
+    "parsed": {
+     "value": 29244,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "505 (2024 est.)",
+    "parsed": {
+     "value": 505,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

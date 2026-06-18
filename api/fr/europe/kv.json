@@ -1,0 +1,1553 @@
+{
+ "introduction": {
+  "background": {
+   "text": "L'Empire ottoman a pris le contrôle du Kosovo en 1389 après avoir vaincu les forces serbes. De nombreux Turcs et Albanais se sont installés dans la région et, à la fin du XIXe siècle, les Albanais ont remplacé les Serbes en tant que groupe ethnique majoritaire au Kosovo. La Serbie a repris le contrôle du Kosovo pendant la première guerre balkanique de 1912, et après la Seconde Guerre mondiale, le Kosovo est devenu une province autonome de Serbie en République socialiste fédérative de Yougoslavie (SFRY). L'augmentation du nationalisme albanais dans les années 80 a entraîné des émeutes et des appels à l'indépendance du Kosovo, mais en 1989, Belgrade - qui a été à son tour la capitale de la Serbie et de la Yougoslavie - a révoqué le statut autonome du Kosovo. Lorsque la RSFY a rompu en 1991, les dirigeants albanais du Kosovo ont organisé un référendum sur l'indépendance, et la réaction répressive de Belgrade a conduit à une insurrection. Le Kosovo fait toujours partie de la Serbie, qui s'est jointe au Monténégro pour déclarer une nouvelle République fédérale de Yougoslavie (RFY) en 1992.\n\nEn 1998, Belgrade a lancé une campagne brutale de lutte contre l'insurrection, avec quelque 800 000 Albanais de souche expulsés de leurs foyers au Kosovo. Après l'échec de la médiation internationale, une opération militaire de l'OTAN a commencé en mars 1999 et a forcé Belgrade à retirer ses forces du Kosovo. La résolution 1244 (1999) du Conseil de sécurité des Nations unies a placé le Kosovo sous le contrôle temporaire de la Mission d'administration intérimaire des Nations unies au Kosovo (MINUK). En 2006-2007, les négociations se sont achevées sans accord entre la Serbie et le Kosovo, bien que l'ONU ait publié un rapport complet qui approuvait l'indépendance. Le 17 février 2008, l'Assemblée du Kosovo a déclaré le Kosovo indépendant.\n\nLa Serbie continue de rejeter l'indépendance du Kosovo, mais les deux pays ont entamé en 2013 des discussions facilitées par l'UE en vue de normaliser les relations, qui ont abouti à plusieurs accords. D'autres accords ont été conclus en 2015 et 2023, mais leur mise en œuvre reste incomplète. En 2022, le Kosovo a présenté officiellement une demande d'adhésion à l'UE, laquelle est subordonnée au respect des critères d'adhésion, et au Conseil de l'Europe. Le Kosovo cherche également à devenir membre de l'ONU et de l'OTAN."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Europe du Sud-Est, entre la Serbie et la Macédoine"
+  },
+  "geographic_coordinates": {
+   "text": "42 35 N, 21 00 E"
+  },
+  "map_references": {
+   "text": "Europe"
+  },
+  "area": {
+   "total": {
+    "text": "10 887 km2",
+    "parsed": {
+     "value": 10887,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "10 887 km2",
+    "parsed": {
+     "value": 10887,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "0 km2",
+    "parsed": {
+     "value": 0,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "légèrement plus grand que Delaware"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "714 km",
+    "parsed": {
+     "value": 714,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Albanie 112 km; Macédoine du Nord 160 km; Monténégro 76 km; Serbie 366 km"
+   }
+  },
+  "coastline": {
+   "text": "0 km (fermé)",
+   "parsed": {
+    "value": 0,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "text": "aucune (fermée)"
+  },
+  "climate": {
+   "text": "influencé par les masses d'air continentales entraînant des hivers relativement froids avec de fortes chutes de neige et des étés chauds et secs et des automnes; influences méditerranéennes et alpines créent des variations régionales; précipitations maximales entre octobre et décembre"
+  },
+  "terrain": {
+   "text": "bassin fluvial plat à une altitude de 400-700 m au-dessus du niveau de la mer entouré de plusieurs hautes chaînes de montagnes avec des altitudes de 2 000 à 2 500 m"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Gjeravica/Deravica 2 656 m"
+   },
+   "lowest_point": {
+    "text": "Drini i Bardhe/Beli Drim (situé à la frontière avec l'Albanie) 297 m"
+   },
+   "mean_elevation": {
+    "text": "450 m",
+    "parsed": {
+     "value": 450,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "nickel, plomb, zinc, magnésium, lignite, kaolin, chrome, bauxite"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "52,8 % (estimation de 2018)",
+    "parsed": {
+     "value": 52.8,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 27,4% (est. 2018)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 1,9% (est. 2018)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 23,5% (est. 2018)"
+   },
+   "forest": {
+    "text": "41,7 % (estimation de 2018)",
+    "parsed": {
+     "value": 41.7,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "other": {
+    "text": "5,5 % (estimation de 2018)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2018
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "N.A"
+  },
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
+    "text": "Danube (795 656 km2)"
+   }
+  },
+  "population_distribution": {
+   "text": "il existe des groupements de population dans tout le pays, les plus importants à l ' est de Pristina et aux alentours"
+  },
+  "geography_note": {
+   "text": "le fleuve Nerodimka se divise en deux branches, chacune se déversant dans une mer différente: la branche nord se déverse dans le fleuve Sitnica, qui, par les fleuves Ibar, Morava et Danube, se déverse finalement dans la mer Noire; la branche sud se déverse dans la mer Égée par les fleuves Lepenac et Vardar"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "1 977 093 (2024 est.)",
+    "parsed": {
+     "value": 1977093,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "1,017,992",
+    "parsed": {
+     "value": 1017992
+    }
+   },
+   "female": {
+    "text": "959,101",
+    "parsed": {
+     "value": 959101
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Kosovan"
+   },
+   "adjective": {
+    "text": "Kosovan"
+   },
+   "note": "note : Le Kosovo, terme neutre, est parfois aussi utilisé comme nom ou adjectif, comme dans le cas des Albanais du Kosovo, des Serbes du Kosovo, de la minorité du Kosovo ou des citoyens du Kosovo"
+  },
+  "ethnic_groups": {
+   "text": "Albanais 92,9 %, Bosniaques 1,6 %, Serbes 1,5 %, Turk 1,1 %, Ashkali 0,9 %, Égyptiens 0,7 %, Gorani 0,6 %, Romani 0,5 %, autres/non spécifiés 0,2 % (estimation de 2011)",
+   "note": "note : Ces estimations peuvent sous-représenter des Serbes, des Roms et d'autres minorités ethniques parce qu'elles sont fondées sur le recensement national du Kosovo de 2011, qui excluait le nord du Kosovo (une région habitée en grande partie par les Serbes), et ont été partiellement boycottées par les communautés serbes et roms du sud du Kosovo"
+  },
+  "languages": {
+   "languages": {
+    "text": "Albanais (officiels) 94,5 %, Bosniaques 1,7 %, Serbes (officiels) 1,6 %, Turcs 1,1 %, autres 0,9 % (inclus Romani), non spécifiés 0,1 % (estimation de 2011)"
+   },
+   "major_language_sample_s": {
+    "text": "Libri i fakteve boterore, burimi i pazevendesueshem per informacione elementare (Albanais)\n\nKnjiga svetskih činjenica, néophodan izvor osnovnih informacija. (Serbie)\n\nLe World Factbook, source indispensable d'information de base."
+   },
+   "note": "note: Ces estimations peuvent être sous-représentées dans les langues serbes, roms et autres minorités ethniques parce qu ' elles sont fondées sur le recensement national du Kosovo de 2011, qui excluait le nord du Kosovo (une région habitée en grande partie par les Serbes), et ont été partiellement boycottées par les communautés serbes et roms du sud du Kosovo"
+  },
+  "religions": {
+   "text": "Musulmans 95,6 %, catholiques romains 2,2 %, orthodoxes 1,5 %, autres 0,1 %, aucun 0,1 %, non spécifiés 0,6 % (2011 est.)",
+   "note": "note : Ces estimations peuvent sous-représenter des Serbes, des Roms et d'autres minorités ethniques parce qu'elles sont fondées sur le recensement national du Kosovo de 2011, qui excluait le nord du Kosovo (une région habitée en grande partie par les Serbes), et ont été partiellement boycottées par les communautés serbes et roms du sud du Kosovo"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "22,7% (hommes 233 010/femmes 216 304)",
+    "parsed": {
+     "value": 22.7,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "68,9% (hommes 712 403/femmes 649 932)",
+    "parsed": {
+     "value": 68.9,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "8,4% (2024 est.) (hommes 72 579/femmes 92 865)",
+    "parsed": {
+     "value": 8.4,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "45.1 (2024 est.)",
+    "parsed": {
+     "value": 45.1,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "33 (2024 est.)",
+    "parsed": {
+     "value": 33,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "12.1 (2024 est.)",
+    "parsed": {
+     "value": 12.1,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "8.2 (2024 est.)",
+    "parsed": {
+     "value": 8.2,
+     "year": 2024
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "32,3 ans (2025 est.)",
+    "parsed": {
+     "value": 32.3,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "31,7 ans",
+    "parsed": {
+     "value": 31.7,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "32,4 ans",
+    "parsed": {
+     "value": 32.4,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,73% (2025 est.)",
+   "parsed": {
+    "value": 0.73,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "14.16 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 14.16,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "6.88 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 6.88,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "0 migrant(s)/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 0,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "il existe des groupements de population dans tout le pays, les plus importants à l ' est de Pristina et aux alentours"
+  },
+  "major_urban_areas_population": {
+   "text": "218 782 PRISTINE (capital) (2020)",
+   "parsed": {
+    "value": 218782,
+    "unit": "PRISTINA",
+    "year": 2020
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.08 hommes/femmes",
+    "parsed": {
+     "value": 1.08,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.08 hommes/femmes",
+    "parsed": {
+     "value": 1.08,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.1 hommes/femmes",
+    "parsed": {
+     "value": 1.1,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.78 hommes/femmes",
+    "parsed": {
+     "value": 0.78,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.06 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "21 décès/1000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 21,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "24,2 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 24.2,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "21,5 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 21.5,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "73,1 ans (2024 est.)",
+    "parsed": {
+     "value": 73.1,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "71 ans",
+    "parsed": {
+     "value": 71,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "75,5 ans",
+    "parsed": {
+     "value": 75.5,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.85 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 1.85,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0,89 (2025 est.)",
+   "parsed": {
+    "value": 0.89,
+    "year": 2025
+   }
+  },
+  "physician_density": {
+   "text": "0,2 médecin/1 000 habitants (2015)",
+   "parsed": {
+    "value": 0.2,
+    "unit": "physicians/1",
+    "year": 2015
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "61,6 % (2020 est.)",
+   "parsed": {
+    "value": 61.6,
+    "unit": "%",
+    "year": 2020
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "pollution de l'air par les centrales électriques et les mines de lignite; pénurie d'eau et pollution; dégradation des sols"
+  },
+  "climate": {
+   "text": "influencé par les masses d'air continentales entraînant des hivers relativement froids avec de fortes chutes de neige et des étés chauds et secs et des automnes; influences méditerranéennes et alpines créent des variations régionales; précipitations maximales entre octobre et décembre"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "52,8 % (estimation de 2018)",
+    "parsed": {
+     "value": 52.8,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 27,4% (est. 2018)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 1,9% (est. 2018)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 23,5% (est. 2018)"
+   },
+   "forest": {
+    "text": "41,7 % (estimation de 2018)",
+    "parsed": {
+     "value": 41.7,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "other": {
+    "text": "5,5 % (estimation de 2018)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2018
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "7,444 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 7444000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "5,005 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 5005000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "2,439 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 2439000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "319 000 tonnes (2024 est.)",
+    "parsed": {
+     "value": 319000,
+     "unit": "tons",
+     "year": 2024
+    }
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "République du Kosovo"
+   },
+   "conventional_short_form": {
+    "text": "Kosovo"
+   },
+   "local_long_form": {
+    "text": "Republika Srpska e Kosoves (Albanie)/ Republika Srpska Kosovo (Serbie)"
+   },
+   "local_short_form": {
+    "text": "Kosovo (Serbie)"
+   },
+   "etymology": {
+    "text": "nom peut dériver du mot serbe kos, ce qui signifie \"oiseau noir\", ou d'un nom personnel"
+   }
+  },
+  "government_type": {
+   "text": "république parlementaire"
+  },
+  "capital": {
+   "name": {
+    "text": "Pristina (Prishtine, Prishtina)"
+   },
+   "geographic_coordinates": {
+    "text": "42 40 N, 21 10 E"
+   },
+   "time_difference": {
+    "text": "UTC+1 (6 heures d'avance sur Washington, DC, pendant l'heure normale)"
+   },
+   "daylight_saving_time": {
+    "text": "+1h, commence dimanche dernier en mars; se termine dimanche dernier en octobre"
+   },
+   "etymology": {
+    "text": "la ville prend son nom de la rivière; l'origine du nom de la rivière est peu claire mais pourrait venir d'une langue pré-slave"
+   }
+  },
+  "administrative_divisions": {
+   "text": "38 municipalités (komunat, singulier - komouna (Albanais); opstine, singulier - opstina (Serbie)); Decan (Decani), Dragash (Dragas), Ferizaj (Urosevac), Fushe Kosove (Kosovo Polje), Gjakove (Dakovica), Gjilan (Gnjilane), Gllogovc (Glogovac), Gracanice (Gracanica), Hani i Elezit (Dénéral Jankovic), Istog (Istok), Junik, Kacanik, Kamenice (Kamenica), Kline (Klina), Klokot (Klokot), Leposaviq (Leposavic), Lipjan (Lipljan), Malisheve (Malisevo), Mamushe (Mamusa), Mitrovice e Jugut (Juzna Mitrovica), Mitrovic (Mitrovica), Mitrovice e Veriut (Severna Mitrovica), Movitche (Mitrovica), Novoberde (Phuvina), Movitche (Pou",
+   "parsed": {
+    "value": 38,
+    "unit": "municipalities"
+   }
+  },
+  "legal_system": {
+   "text": "système de droit civil"
+  },
+  "constitution": {
+   "history": {
+    "text": "précédent 1974, 1990; dernier projet (après l'indépendance) finalisé le 2 avril 2008, signé le 7 avril 2008, ratifié le 9 avril 2008, entré en vigueur le 15 juin 2008"
+   },
+   "amendment_process": {
+    "text": "proposé par le gouvernement, par le président de la république, ou par un quart des députés de l'Assemblée; le passage nécessite le vote à la majorité des deux tiers de l'Assemblée, y compris le vote à la majorité des deux tiers des députés représentant des communautés non majoritaires, suivi d'une appréciation favorable de la Cour constitutionnelle"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "n'a pas soumis de déclaration de compétence de la CIJ; État non partie à la CICt"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent doit être citoyen du Kosovo"
+   },
+   "dual_citizenship_recognized": {
+    "text": "oui"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président Vjosa OSMANI-Sadriu (depuis le 4 avril 2021)"
+   },
+   "head_of_government": {
+    "text": "Premier ministre par intérim Albin KURTI (depuis le 15 avril 2025)"
+   },
+   "cabinet": {
+    "text": "Cabinet élu par l ' Assemblée"
+   },
+   "election_appointment_process": {
+    "text": "le président élu indirectement pour un mandat de cinq ans (éligible pour un second mandat) à la majorité des deux tiers au moins de l'Assemblée; si un candidat n'atteint pas ce seuil lors des deux premiers tours de scrutin, le candidat ayant obtenu une majorité simple au troisième tour de scrutin est élu; le premier ministre élu indirectement par l'Assemblée"
+   },
+   "most_recent_election_date": {
+    "text": "3-4 avril 2021",
+    "parsed": {
+     "value": 3,
+     "unit": "-4 April 2021"
+    }
+   },
+   "election_results": {
+    "text": "2021: Vjosa OSMANI-Sadriu élu président au troisième tour de scrutin; vote de l'Assemblée - Vjosa OSMANI-Sadriu (Guxo!) 71 voix; Albin KURTI (LVV) élu premier ministre; vote de l'Assemblée - 67 voix pour, 30 contre\n\n2017: Ramush HARADINAJ (AAK) élu Premier ministre; vote de l'Assemblée - 61 pour, 1 abstention, 0 contre ( boycott d'opposition)\n\n2016 : Hashim THACI élu président au troisième tour de scrutin ; vote de l'Assemblée - Hashim THACI (PDK) 71 votes",
+    "parsed": {
+     "value": 2021
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2026",
+    "parsed": {
+     "value": 2026
+    }
+   },
+   "note": "note: Le Premier Ministre Albin KURTI a démissionné le 15 avril 2025; un remplaçant n'a pas encore été choisi"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Assemblée (Kuvendi i Kosoves/Skuptina Kosova)"
+   },
+   "legislative_structure": {
+    "text": "unicaméral"
+   },
+   "number_of_seats": {
+    "text": "120 (tous élus au scrutin direct)",
+    "parsed": {
+     "value": 120
+    }
+   },
+   "electoral_system": {
+    "text": "représentation proportionnelle"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "4 ans",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "2/14/2021",
+    "parsed": {
+     "value": 2,
+     "unit": "/14/2021"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Mouvement pour l'autodétermination (LVV) (58), Parti démocratique du Kosovo (19), Ligue démocratique du Kosovo (15), Liste des Serbes (10), Alliance pour l'avenir du Kosovo (AAK) (8), autre (10)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "34%",
+    "parsed": {
+     "value": 34,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2025",
+    "parsed": {
+     "value": 2025
+    }
+   },
+   "note": "note: 20 sièges réservés aux minorités ethniques - 10 pour les Serbes et 10 pour les autres minorités"
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour suprême (composée du président de la cour et de 18 juges et organisée en commission d ' appel de l ' Agence kosovar de la propriété et de la Chambre spéciale); Cour constitutionnelle (composée du président de la cour, du vice-président et de 7 juges)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Juges de la Cour suprême nommés par le Conseil judiciaire du Kosovo, organe indépendant composé de 13 membres, composé de juges et de membres non professionnels, et également chargé de l'administration générale du système judiciaire du Kosovo; juges nommés par le Président de la République du Kosovo; juges nommés jusqu'à l'âge de la retraite obligatoire; juges de la Cour constitutionnelle nommés par l'Assemblée du Kosovo et nommés par le Président de la République pour un mandat unique de neuf ans"
+   },
+   "subordinate_courts": {
+    "text": "Cour d ' appel (organisée en 4 départements : affaires générales, infractions graves, affaires commerciales et questions administratives); Cour de première instance (située dans 7 municipalités, chacune ayant plusieurs services)"
+   },
+   "note": "note : en 2015, l'Assemblée du Kosovo a approuvé un amendement constitutionnel portant création de l'Institution judiciaire spécialisée du Kosovo, également appelée « Chambre spécialisée du Kosovo » ; la Cour, située à La Haye, aux Pays-Bas, a commencé à fonctionner en 2016 et a compétence pour juger les crimes contre l'humanité, les crimes de guerre et les autres crimes commis en vertu du droit du Kosovo au cours de la période 1998-2000"
+  },
+  "political_parties": {
+   "text": "Alliance pour l'avenir du Kosovo ou AAK\nAshkali Parti pour l'intégration ou PAI\nInitiative civique pour la liberté, la justice et la survie\nLigue démocratique du Kosovo ou LDK\nParti démocratique du Kosovo ou PDK\nNouvelle initiative démocratique du Kosovo ou de l'IRDK\nNouveau Parti démocratique ou NDS\nMouvement progressif des Roms kosovars ou LPRK\nInitiative pour les Roms\nMouvement d'autodétermination (Lëvizja Vetevendosje ou Vetevendosie) ou LVV ou VV\nListe des Serbes ou SL\nUnion sociale-démocrate ou SDU\nParti démocratique turc du Kosovo ou KDTP\nParti unique Gorani ou JGP\nCoalition de Vakat ou VAKAT"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Ilir DUGOLLI (depuis le 13 janvier 2022)"
+   },
+   "chancery": {
+    "text": "3612 Massachusetts Ave NW, Washington, D.C. 20007",
+    "parsed": {
+     "value": 3612,
+     "unit": "Massachusetts Ave NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 450-2130"
+   },
+   "fax": {
+    "text": "[1] (202) 735-0609"
+   },
+   "email_address_and_website": {
+    "text": "ambassade.usa@rks-gov.net\n\nAmbassades des États-Unis de la République du Kosovo (ambasadat.net)"
+   },
+   "consulate_s_general": {
+    "text": "New York"
+   },
+   "consulate_s": {
+    "text": "Des Moines (IA)"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur (vacant); Chargé d'affaires Anu PRATTIPATI (depuis janvier 2025)"
+   },
+   "embassy": {
+    "text": "Arberia/Dragodan, Rr. 4 KORRIKU Nr. 25, Pristina"
+   },
+   "mailing_address": {
+    "text": "9520 Pristina Place, Washington DC 20521-9520",
+    "parsed": {
+     "value": 9520,
+     "unit": "Pristina Place"
+    }
+   },
+   "telephone": {
+    "text": "[383] 38-59-59-3000"
+   },
+   "fax": {
+    "text": "[383] 38-604-890"
+   },
+   "email_address_and_website": {
+    "text": "PristinaACS@state.gov\n\nhttps://xk.usembassy.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "FIFA, BIRD, IDA, IFC, FMI, CIO, CSI (ONG), MIGA, OIF (observateur)"
+  },
+  "independence": {
+   "text": "17 février 2008 (de la Serbie)"
+  },
+  "national_holiday": {
+   "text": "Journée de l ' indépendance, 17 février (2008)"
+  },
+  "flag": {
+   "text": "description: un champ bleu foncé avec une silhouette dorée du Kosovo au centre, avec six étoiles blanches à cinq pointes dans un petit arc au-dessus\n\nsignification: chaque étoile représente l'un des principaux groupes ethniques du Kosovo: Albanais, Serbes, Turcs, Gorani, Roms et Bosniaques",
+   "note": "note: l'un des deux drapeaux nationaux qui utilise une carte comme élément de conception; le drapeau de Chypre est l'autre"
+  },
+  "national_symbol_s": {
+   "text": "six étoiles blanches à cinq points"
+  },
+  "national_color_s": {
+   "text": "bleu, or, blanc"
+  },
+  "national_coat_of_arms": {
+   "text": "la carte d'or symbolise un Kosovo riche et paisible, avec un fond bleu qui représente les aspirations du pays à l'intégration euro-atlantique; les six étoiles blanches représentent les principaux groupes ethniques du Kosovo: Albanais, Serbes, Bosniaques, Turcs, Roms (y compris Ashkali et Egyptiens), et Gorani"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Europe\""
+   },
+   "lyrics_music": {
+    "text": "pas de paroles/Mendi MENGJIQI"
+   },
+   "history": {
+    "text": "adopté en 2008; le Kosovo a choisi de ne pas inclure de paroles dans son hymne pour éviter de offenser les groupes ethniques minoritaires du pays"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "1 (culturel)",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Monuments médiévaux au Kosovo"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "une économie européenne à faible croissance, un utilisateur non membre de l'UE mais unilatéral de l'euro, un taux de chômage très élevé, en particulier chez les jeunes, une dépendance vulnérable à l'égard des services touristiques de la diaspora, réduite par les perturbations de la COVID-19, un portefeuille de prêts publics peu clair santé"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "25,019 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 25019000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "23,962 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 23962000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "23,025 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 23025000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "4,4 % (2024 est.)",
+    "parsed": {
+     "value": 4.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "4,1 % (2023 est.)",
+    "parsed": {
+     "value": 4.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "4,3 % (2022 est.)",
+    "parsed": {
+     "value": 4.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "16 400 $ (2024 est.)",
+    "parsed": {
+     "value": 16400,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "14 200 $ (2023 est.)",
+    "parsed": {
+     "value": 14200,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "13 000 $ (2022 est.)",
+    "parsed": {
+     "value": 13000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "11,149 milliards de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 11149000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "1,6% (2024 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "4,9 % (2023 est.)",
+    "parsed": {
+     "value": 4.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "11,6 % (2022 est.)",
+    "parsed": {
+     "value": 11.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "6,9% (2024 est.)",
+    "parsed": {
+     "value": 6.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "26,2% (2024 est.)",
+    "parsed": {
+     "value": 26.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "45,7% (2024 est.)",
+    "parsed": {
+     "value": 45.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "84,3 % (2024 est.)",
+    "parsed": {
+     "value": 84.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "12,3% (2024 est.)",
+    "parsed": {
+     "value": 12.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "33,8% (2024 est.)",
+    "parsed": {
+     "value": 33.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "0% (2024 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "41,9 % (2024 est.)",
+    "parsed": {
+     "value": 41.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-72,3% (2024 est.)",
+    "parsed": {
+     "value": -72.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "blé, maïs, baies, pommes de terre, poivrons, fruits; produits laitiers, bétail; poisson"
+  },
+  "industries": {
+   "text": "mines minérales, matériaux de construction, métaux communs, cuir, machines, appareils, denrées alimentaires et boissons, textiles"
+  },
+  "industrial_production_growth_rate": {
+   "text": "4% (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": 4,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "500 300 (2017 est.)",
+   "note": "note: comprend ceux qui sont estimés être employés dans l'économie grise",
+   "parsed": {
+    "value": 500300,
+    "year": 2017
+   }
+  },
+  "population_below_poverty_line": {
+   "text": "17,6% (est. 2015)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 17.6,
+    "unit": "%",
+    "year": 2015
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
+    "text": "49.4 (2021 est.)",
+    "parsed": {
+     "value": 49.4,
+     "year": 2021
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "0,4% (2021 est.)",
+    "parsed": {
+     "value": 0.4,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "highest_10": {
+    "text": "32,9% (2021 est.)",
+    "parsed": {
+     "value": 32.9,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2023": {
+    "text": "17,5 % du PIB (2023 est.)",
+    "parsed": {
+     "value": 17.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "17,2% du PIB (2022 est.)",
+    "parsed": {
+     "value": 17.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "remittances_2021": {
+    "text": "18% du PIB (2021 est.)",
+    "parsed": {
+     "value": 18,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "1,951 milliard de dollars (2020 est.)",
+    "parsed": {
+     "value": 1951000000,
+     "unit": "USD",
+     "year": 2020
+    }
+   },
+   "expenditures": {
+    "text": "2,547 milliards de dollars (2020 est.)",
+    "parsed": {
+     "value": 2547000000,
+     "unit": "USD",
+     "year": 2020
+    }
+   }
+  },
+  "public_debt": {
+   "public_debt_2016": {
+    "text": "19,4 % du PIB (est. 2016)",
+    "parsed": {
+     "value": 19.4,
+     "unit": "%",
+     "year": 2016
+    }
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2023": {
+    "text": "-785,09 millions de dollars (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "-983,283 millions de dollars (2022 est.)"
+   },
+   "current_account_balance_2021": {
+    "text": "-818,351 millions de dollars (2021 est.)"
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2023": {
+    "text": "4 156 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 4155999999.9999995,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "3,579 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 3579000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "exports_2021": {
+    "text": "3 138 milliards de dollars (2021 est.)",
+    "parsed": {
+     "value": 3138000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "États-Unis 16%, Albanie 15%, Macédoine du Nord 12%, Allemagne 8%, Italie 8% (2021)"
+  },
+  "exports_commodities": {
+   "text": "matériaux de matelas, alliages de fer, tuyauteries métalliques, ferrailles de fer, plastiques de construction (2021)",
+   "note": "les cinq principaux produits d'exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2023": {
+    "text": "7,362 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 7362000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "6,661 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 6661000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "imports_2021": {
+    "text": "6 128 milliards de dollars (2021 est.)",
+    "parsed": {
+     "value": 6128000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Allemagne 13%, Turquie 13%, Chine 10%, Serbie 7%, Italie 6% (2021)"
+  },
+  "imports_commodities": {
+   "text": "pétrole raffiné, voitures, barres de fer, électricité, cigares, médicaments emballés (2021)"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "1,31 milliard de dollars (2024 est.)",
+    "parsed": {
+     "value": 1310000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "1,245 milliard de dollars (2023 est.)",
+    "parsed": {
+     "value": 1245000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "1,248 milliard de dollars (2022 est.)",
+    "parsed": {
+     "value": 1248000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "785.739 millions de dollars (2023 est.)",
+    "parsed": {
+     "value": 785739000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Valeur actuelle de la dette extérieure en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "(EUR) par dollar des États-Unis -"
+   },
+   "exchange_rates_2024": {
+    "text": "0.924 (2024 est.)",
+    "parsed": {
+     "value": 0.924,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "0.925 (2023 est.)",
+    "parsed": {
+     "value": 0.925,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "0.951 (2022 est.)",
+    "parsed": {
+     "value": 0.951,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "0.845 (2021 est.)",
+    "parsed": {
+     "value": 0.845,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "0.877 (2020 est.)",
+    "parsed": {
+     "value": 0.877,
+     "year": 2020
+    }
+   },
+   "note": "note: Le Kosovo, qui n'est ni un État membre de l'UE ni partie à un accord monétaire officiel de l'UE, utilise l'euro comme monnaie de facto"
+  }
+ },
+ "energy": {
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "1,555 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 1555000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "6,571 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 6571000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "2,442 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 2442000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "3,449 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 3449000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "789.167 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 789167000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "87,3 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 87.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "0,1 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "6,3% de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 6.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "6,2 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 6.2,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "6,924 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 6924000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "6,931 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 6931000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "13 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 13000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "20 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 20000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "1,564 milliard de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 1564000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "refined_petroleum_consumption": {
+    "text": "16 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 16000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "52,085 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 52085000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "383 763 (2022 est.)",
+    "parsed": {
+     "value": 383763,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "7 (2022 est.)",
+    "parsed": {
+     "value": 7,
+     "year": 2022
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "593 000 (2022 est.)",
+    "parsed": {
+     "value": 593000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "35 (2022 est.)",
+    "parsed": {
+     "value": 35,
+     "year": 2022
+    }
+   }
+  },
+  "internet_country_code": {
+   "text": ".xk",
+   "note": "note : désigné comme code temporaire en vertu de la résolution 1244/99 du Conseil de sécurité"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "89% (estimation de 2018)",
+    "parsed": {
+     "value": 89,
+     "unit": "%",
+     "year": 2018
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "Z6"
+  },
+  "airports": {
+   "text": "2 (2025)",
+   "parsed": {
+    "value": 2,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "11 (2025)",
+   "parsed": {
+    "value": 11,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "437 km (2020)",
+    "parsed": {
+     "value": 437,
+     "unit": "km",
+     "year": 2020
+    }
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Force de sécurité du Kosovo (KSF; Forca e Sigurisë së Kosovës ou FSK): Force terrestre, Garde nationale (2025)",
+   "note": "note : La police du Kosovo relève du Ministère de l ' intérieur"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "1,5% du PIB (2024 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1,3 % du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1,1 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1,1 % du PIB (2021 est.)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "1% du PIB (2020 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 3 300 membres des Forces de sécurité du Kosovo, dont environ 800 réserves (2024)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "le KSF est équipé d'armes légères et a compté sur des quantités limitées d'équipements donnés de plusieurs pays, notamment Türkiye et les États-Unis (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "tout citoyen du Kosovo âgé de plus de 18 ans est admissible au service de la Force de sécurité du Kosovo; l'âge maximum pour s'enrôler est de 30 ans pour les officiers, de 25 ans pour les autres grades, bien qu'il soit possible d'y renoncer pour les recrues ayant des compétences essentielles jugées essentielles pour le FSC\n(2025)"
+  },
+  "military_note": {
+   "text": "la Force de sécurité du Kosovo (KSF) a été créée en 2009 en tant que petite (1 500 personnes), force d ' intervention en cas de catastrophe légèrement armée; la Force de sécurité du Kosovo (KFOR) dirigée par l ' OTAN a été chargée d ' aider au développement de la KSF et de la mettre en conformité avec les normes désignées par l ' OTAN; la KSF a été certifiée pleinement opérationnelle par le Conseil de l ' Atlantique Nord en 2013, ce qui indique que la KSF, alors forte de 2 200 personnes, était tout à fait capable de s ' acquitter des tâches assignées en vertu de son mandat, qui comprenaient des fonctions de sécurité non militaires qui n ' étaient pas appropriées pour la police, ainsi que des missions telles que la recherche et le sauvetage, l ' élimination des munitions explosives, le contrôle et l ' enlèvement des matières dangereuses, la lutte contre les incendies et d ' autres tâches d ' assistance humanitaire\n\nEn 2019, le Kosovo a approuvé une législation qui a commencé à transformer la KSF en une armée professionnelle (les Forces armées du Kosovo) dirigée par un état-major général et composée d'une force terrestre, d'une garde nationale, d'un commandement de la logistique et d'un commandement de la doctrine et de l'instruction; elle aurait jusqu'à 5 000 hommes avec environ 3 000 réserves; en même temps, la mission de la KSF a été élargie pour inclure des fonctions militaires traditionnelles, telles que la défense territoriale et le maintien de la paix internationale; la première mission internationale de la KSF a été le déploiement d'une petite force au Koweït en 2021.\n\nla KFOR, dirigée par l'OTAN, opère dans le pays en tant que force de soutien à la paix depuis 1999; outre qu'elle contribue au développement de la KSF, la KFOR est chargée de fournir un environnement sûr et sûr et d'assurer la liberté de circulation de tous les citoyens; en 2025, elle comptait environ 4 700 soldats de plus de 30 pays (2025)"
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "État islamique d'Iraq et Ash-Sham (ISIS)",
+   "note": "note : des détails sur l'histoire, les buts, le leadership, l'organisation, les zones d'opérations, les tactiques, les cibles, les armes, la taille et les sources de soutien des groupes apparaissent dans le guide de référence sur le terrorisme"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "idps": {
+    "text": "15 582 (2024 est.)",
+    "parsed": {
+     "value": 15582,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

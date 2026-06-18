@@ -1,0 +1,2405 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Fundada en el siglo XII, el Principado de Muscovy surgió de más de 200 años de dominación mongol (siglos XIII-15) y gradualmente conquistado y absorbido principados circundantes. A principios del siglo XVII, una nueva dinastía ROMANOV continuó esta política de expansión en Siberia al Pacífico. Bajo PETER I (1682-1725), la hegemonía se extendió al Mar Báltico y el país fue renombrado el Imperio Ruso. Durante el siglo XIX se realizaron más adquisiciones territoriales en Europa y Asia. La derrota en la guerra ruso-japonesa de 1904-05 contribuyó a la revolución de 1905, que dio lugar a la formación de un parlamento y otras reformas. Devastantes derrotas y escasez de alimentos en la Primera Guerra Mundial condujeron a disturbios en las principales ciudades del Imperio Ruso y al derrocamiento de la dinastía ROMANOV en 1917. Los comunistas bajo Vladimir LENIN tomaron el poder poco después y formaron la Unión de Repúblicas Socialistas Soviéticas (URSS).\n\nLa brutal regla de Iosif STALIN (1928-53) fortaleció el control comunista y el dominio ruso de la Unión Soviética a un costo de decenas de millones de vidas. Después de derrotar a Alemania en la Segunda Guerra Mundial como parte de una alianza con EE.UU. (1939-1945), la URSS expandió su territorio e influencia en Europa del Este y surgió como un poder global. La URSS fue el principal adversario estadounidense durante la Guerra Fría (1947-1991). La economía y la sociedad soviética se estancaron en las décadas siguientes a la regla de Stalin, hasta que el Secretario General Mikhail GORBACHEV (1985-91) introdujo glasnost (abierto) y perestroika (reestructuración) en un intento de modernizar el comunismo. Sus iniciativas liberaron inadvertidamente fuerzas políticas y económicas que para diciembre de 1991 llevaron a la disolución de la URSS en Rusia y otros 14 estados independientes. En respuesta a la continua turbulencia durante el mandato del Presidente Boris YELTSIN (1991-99), Rusia se dirigió hacia un estado autoritario centralizado bajo el Presidente Vladimir PUTIN (2000-2008, 2012-presente) en el que el régimen busca legitimar su gobierno mediante elecciones administradas, llamamientos populistas, una política exterior centrada en mejorar la influencia geopolítica del país y el crecimiento económico basado en los productos básicos.\n\nEn 2014, Rusia pretendía anexar la península de Crimea de Ucrania y ocupó grandes porciones de dos oblasts ucranianos orientales. En los combates esporádicos durante los próximos ocho años, más de 14.000 civiles resultaron muertos o heridos como resultado de la invasión rusa en el este de Ucrania. El 24 de febrero de 2022, Rusia intensifica su conflicto con Ucrania invadiendo al país en varios frentes en lo que se ha convertido en el mayor ataque militar convencional contra un estado soberano en Europa desde la Segunda Guerra Mundial. La invasión recibió condena internacional casi universal, y muchos países impusieron sanciones a Rusia y suministró ayuda humanitaria y militar a Ucrania. En septiembre de 2022, Rusia declaró unilateralmente su anexión de cuatro oblasts ucranianos, Donetsk, Kherson, Luhansk y Zaporizhzhia, aunque ninguno estaba totalmente bajo control ruso. Las anexiones siguen sin reconocerse por la comunidad internacional."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Asia septentrional que limita con el Océano Ártico, que se extiende desde Europa oriental (la porción al oeste de los Urales) al Océano Pacífico Norte"
+  },
+  "geographic_coordinates": {
+   "text": "60 00 N, 100 00 E"
+  },
+  "map_references": {
+   "text": "Asia"
+  },
+  "area": {
+   "total": {
+    "text": "17,098,242 km2",
+    "parsed": {
+     "value": 17098242,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "16.337.742 km2",
+    "parsed": {
+     "value": 16377742,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "720.500 km2",
+    "parsed": {
+     "value": 720500,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "aproximadamente 1,8 veces el tamaño de los EE.UU"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "22.407 km",
+    "parsed": {
+     "value": 22407,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Azerbaiyán 338 km; Belarús 1,312 km; China (sur) 4,133 km y China (sur) 46 km; Estonia 324 km; Finlandia 1,309 km; Georgia 894 km; Kazajstán 7,644 km; Corea del Norte 18 km; Letonia 332 km; Lituania (Kaliningrad Oblast) 261 km; Mongolia 3,452 km; Noruega 191 km; Polonia (Kaliningrad km Oblast)"
+   }
+  },
+  "coastline": {
+   "text": "37.653 km",
+   "parsed": {
+    "value": 37653,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "24 nm",
+    "parsed": {
+     "value": 24,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 m de profundidad o a la profundidad de la explotación",
+    "parsed": {
+     "value": 200,
+     "unit": "-m depth or to the depth of exploitation"
+    }
+   }
+  },
+  "climate": {
+   "text": "rangos desde estepas en el sur a través de continental húmedo en gran parte de Rusia europea; subarctic en Siberia a clima tundra en el norte polar; inviernos varían de frío a lo largo de la costa del Mar Negro a frigido en Siberia; veranos varían de cálido en las estepas a refrescar a lo largo de la costa ártica"
+  },
+  "terrain": {
+   "text": "amplia llanura con colinas bajas al oeste de Urals; gran bosque conífero y tundra en Siberia; tierras altas y montañas a lo largo de las regiones fronterizas meridionales"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Gora El'brus (punto más alto de Europa) 5,642 m"
+   },
+   "lowest_point": {
+    "text": "Mar Caspio -28 m"
+   },
+   "mean_elevation": {
+    "text": "600 m",
+    "parsed": {
+     "value": 600,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "amplia base de recursos naturales incluyendo grandes depósitos de petróleo, gas natural, carbón, y muchos minerales estratégicos, bauxita, reservas de elementos de tierra raras, madera",
+   "note": "nota: obstáculos formidables del clima, el terreno y la distancia obstaculizan la explotación de los recursos naturales"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "13,2% (2023 est.)",
+    "parsed": {
+     "value": 13.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 7,4% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 0,1% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 5,6% (2023 est.)"
+   },
+   "forest": {
+    "text": "50,7% (2023 est.)",
+    "parsed": {
+     "value": 50.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "35.9% (2023 est.)",
+    "parsed": {
+     "value": 35.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "43.000 km2 (2012)",
+   "parsed": {
+    "value": 43000,
+    "unit": "sq km",
+    "year": 2012
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
+    "text": "Lago Baikal - 31,500 km2; Lago Ladoga - 18,130 km2; Lago Onega - 9,720 km2; Lago Khanka (compartido con China) - 5,010 km2; Lago Peipus - 4.300 km2 (compartido con Estonia); Ozero Vygozero - 1,250 km2; Ozero Beloye - 1,120 km2"
+   },
+   "salt_water_lake_s": {
+    "text": "Mar Caspio (compartido con Irán, Azerbaiyán, Turkmenistán y Kazajstán) - 374.000 km2; Ozero Malyye Chany - 2.500 km2; Laguna Curoniana (compartida con Lituania) - 1.620 km2\nnota - el Mar Caspio es el lago más grande del mundo"
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Yenisey-Angara - 5,539 km; Ob-Irtysh - 5,410 km; Amur river mouth (shared with China [s] and Mongolia) - 4,444 km; Lena - 4,400 km; Volga - 3,645 km; Kolyma - 2,513 km; Ural river source (shared with Kazakhstan [m]) - 2,428 km; Dnepr\n\nnota: [s] después del nombre del país indica la fuente del río; [m] después del nombre del país indica la boca del río"
+  },
+  "major_watersheds_area_sq_km": {
+   "arctic_ocean_drainage": {
+    "text": "Kolyma (679.934 km2), Lena (2.306,743 km2), Ob (2.972.493 km2, Pechora (289.532 km2), Yenisei (2.554.388 km2)"
+   },
+   "atlantic_ocean_drainage": {
+    "text": "(Mar Negro) Don (458.694 km2), Dnieper (533.966 km2)"
+   },
+   "pacific_ocean_drainage": {
+    "text": "Amur (1.929.955 km2)"
+   },
+   "internal_endorheic_basin_drainage": {
+    "text": "Volga (1.410.951 km2)"
+   }
+  },
+  "major_aquifers": {
+   "text": "Cuenca Angara-Lena, Cuenca Pechora, Cuenca del Cáucaso Norte, Sistema de Aquifer de Europa Oriental, Cuenca Siberiana Occidental, Cuenca de Tunguss, Cuenca de Yakut"
+  },
+  "population_distribution": {
+   "text": "la población está muy concentrada en la quinta parte occidental del país, que se extiende desde el Mar Báltico hacia el sur hasta el Mar Caspio, y hacia el este, paralelamente a la frontera kazaja; en otros lugares, los bolsillos de población son aislados y generalmente se encuentran en el sur"
+  },
+  "natural_hazards": {
+   "text": "permafrost sobre gran parte de Siberia es un obstáculo importante para el desarrollo; actividad volcánica en las Islas Kuril; volcanes y terremotos en la Península de Kamchatka; inundaciones de primavera y incendios forestales de verano y otoño en Siberia y partes de la Rusia europea\n\nEl volcanismo: la península de Kamchatka es el hogar de 29 volcanes históricamente activos, con docenas más en las Islas Kuril; Kliuchevskoi (4.835 m) es el volcán más activo de Kamchatka; los volcanes de Avachinsky y Koryaksky, que representan una amenaza para la ciudad de Petropavlovsk-Kamchatsky, han sido considerados Década"
+  },
+  "geography_note": {
+   "text": "nota 1: país más grande del mundo en términos de área; a pesar de su tamaño, gran parte del país carece del suelo y del clima (ya sea demasiado frío o demasiado seco) para la agricultura\n\nNota 2: El lejano este de Rusia, en particular la península de Kamchatka, se encuentra a lo largo del Anillo de Fuego, que es un cinturón que bordea el Océano Pacífico que contiene alrededor del 75% de los volcanes del mundo y hasta el 90% de los terremotos del mundo\n\nNota 3: El Monte El'brus es el pico más alto de Europa; el lago Baikal, el lago más profundo del mundo, se estima que tiene una quinta parte del agua de superficie fresca del mundo\n\nNota 4: Kaliningrad oblast es un exclave anexado de Alemania después de la Segunda Guerra Mundial; su ciudad capital de Kaliningrad, antiguamente Koenigsberg, es el único puerto báltico en Rusia que permanece libre de hielo en el invierno"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "140.134.279 (2025 est.)",
+    "parsed": {
+     "value": 140134279,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "65,166,555",
+    "parsed": {
+     "value": 65166555
+    }
+   },
+   "female": {
+    "text": "74,967,724",
+    "parsed": {
+     "value": 74967724
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Russian(s)"
+   },
+   "adjective": {
+    "text": "Ruso"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Ruso 77,7%, Tatar 3,7%, Ucrania 1,4%, Bashkir 1,1%, Chuvash 1%, Chechen 1%, otros 10,2%, no especificado 3,9% (2010 est.)",
+   "note": "nota: cerca de 200 grupos nacionales y/o étnicos están representados en el censo de Rusia de 2010"
+  },
+  "languages": {
+   "languages": {
+    "text": "Ruso (oficial) 85,7%, tártaro 3,2%, checheno 1%, otro 10,1% (2010 est.)"
+   },
+   "major_language_sample_s": {
+    "text": "Книга фактов о мире - незаменимый источник базой информаци. (ruso)\n\nEl World Factbook, la fuente indispensable de información básica."
+   },
+   "note": "nota: los datos representan el idioma nativo hablado"
+  },
+  "religions": {
+   "text": "Ruso ortodoxo 15-20%, Musulmán 10-15%, otro cristiano 2% (2006 est.)",
+   "note": "nota: las estimaciones son de fieles practicantes; Rusia tiene grandes poblaciones de creyentes no practicantes y no creyentes, un legado de más de siete décadas de ateísmo oficial bajo el gobierno soviético; Rusia reconoce oficialmente el cristianismo ortodoxo, el islam, el judaísmo y el budismo como las religiones tradicionales del país"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "16.5% (hombre 11,956,284/mujer 11,313,829)",
+    "parsed": {
+     "value": 16.5,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "65.7% (hombre 45,007,073/femenino 47,518,221)",
+    "parsed": {
+     "value": 65.7,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "17.8% (2024 est) (hombre 8,533,448/mujer 16,491,955)",
+    "parsed": {
+     "value": 17.8,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "52.6 (2025 est.)",
+    "parsed": {
+     "value": 52.6,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "24.7 (2025 est.)",
+    "parsed": {
+     "value": 24.7,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "27.9 (2025 est.)",
+    "parsed": {
+     "value": 27.9,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 3.6,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "42.3 años (2025 est.)",
+    "parsed": {
+     "value": 42.3,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "39,4 años",
+    "parsed": {
+     "value": 39.4,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "44,5 años",
+    "parsed": {
+     "value": 44.5,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "-0,49% (2025 est.)",
+   "parsed": {
+    "value": -0.49,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "8.27 nacimientos/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 8.27,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "13.93 muertes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 13.93,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "0,76 migrantes(s)/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 0.76,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la población está muy concentrada en la quinta parte occidental del país, que se extiende desde el Mar Báltico hacia el sur hasta el Mar Caspio, y hacia el este, paralelamente a la frontera kazaja; en otros lugares, los bolsillos de población son aislados y generalmente se encuentran en el sur"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "75,3% de la población total (2023)",
+    "parsed": {
+     "value": 75.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "0.11% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 0.11,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "12.680 millones de MOSCOW (capital), 5.561 millones de San Petersburgo, 1.695 millones de Novosibirsk, 1.528 millones de Yekaterinburg, 1.292 millones de Kazan, 1.251 millones de Nizhniy Novgorod (2023)",
+   "parsed": {
+    "value": 12680000,
+    "unit": "MOSCOW",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1,06 macho(s)/mujer",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1,06 macho(s)/mujer",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "0,95 hombres/mujeres",
+    "parsed": {
+     "value": 0.95,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,52 hombres/mujeres",
+    "parsed": {
+     "value": 0.52,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0,87 macho(s)/mujer (2024 est.)",
+    "parsed": {
+     "value": 0.87,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "25.2 años (2013 est.)",
+   "parsed": {
+    "value": 25.2,
+    "unit": "years",
+    "year": 2013
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "9 muertes/100.000 nacidos vivos (2023 est.)",
+   "parsed": {
+    "value": 9,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "6.4 muertes/1,000 nacidos vivos (2025 est.)",
+    "parsed": {
+     "value": 6.4,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "7.2 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 7.2,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "5.8 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 5.8,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "72,3 años (2024 est.)",
+    "parsed": {
+     "value": 72.3,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "67,4 años",
+    "parsed": {
+     "value": 67.4,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "77,4 años",
+    "parsed": {
+     "value": 77.4,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.52 niños nacidos/mujer (2025 est.)",
+   "parsed": {
+    "value": 1.52,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0,74 (2025 est.)",
+   "parsed": {
+    "value": 0.74,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbana: 98,9% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 91,5% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 97,1% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 1,1% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 8,5% de población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 2,9% de la población (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "7.4% del PIB (2021)",
+    "parsed": {
+     "value": 7.4,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "13.8% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 13.8,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "5.11 médicos/1,000 habitantes (2022)",
+   "parsed": {
+    "value": 5.11,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "hospital_bed_density": {
+   "text": "7 camas/1,000 habitantes (2021 est.)",
+   "parsed": {
+    "value": 7,
+    "unit": "beds/1",
+    "year": 2021
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbana: 95,4% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 71,4% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 89,4% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 4,6% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 28,6% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 10,6% de la población (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "23.1% (2016)",
+   "parsed": {
+    "value": 23.1,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "7.29 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 7.29,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "3.04 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 3.04,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0.97 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.97,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "3.16 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 3.16,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0.12 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.12,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "26.5% (2025 est.)",
+    "parsed": {
+     "value": 26.5,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "40.2% (2025 est.)",
+    "parsed": {
+     "value": 40.2,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "15.1% (2025 est.)",
+    "parsed": {
+     "value": 15.1,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "57,6% (2021 est.)",
+   "parsed": {
+    "value": 57.6,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "0.3% (2017)",
+    "parsed": {
+     "value": 0.3,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "6.2% (2017)",
+    "parsed": {
+     "value": 6.2,
+     "unit": "%",
+     "year": 2017
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "4.2% del PIB (2023 est.)",
+    "parsed": {
+     "value": 4.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "14.3% del presupuesto nacional (2018 est.)",
+    "parsed": {
+     "value": 14.3,
+     "unit": "%",
+     "year": 2018
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "99,9% (2021 est.)",
+    "parsed": {
+     "value": 99.9,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "male": {
+    "text": "99,9% (2021 est.)",
+    "parsed": {
+     "value": 99.9,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "female": {
+    "text": "99,9% (2021 est.)",
+    "parsed": {
+     "value": 99.9,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "15 años (2023 est)",
+    "parsed": {
+     "value": 15,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "male": {
+    "text": "15 años (2023 est)",
+    "parsed": {
+     "value": 15,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "female": {
+    "text": "15 años (2023 est)",
+    "parsed": {
+     "value": 15,
+     "unit": "years",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "contaminación atmosférica procedente de la industria pesada, las centrales eléctricas de carbón y el transporte en las principales ciudades; contaminación industrial, municipal y agrícola de las vías fluviales interiores y los cocos marinos; deforestación; erosión del suelo; contaminación del suelo por productos químicos agrícolas; eliminación de desechos nucleares; zonas dispersas de contaminación radiactiva; contaminación de aguas subterráneas por desechos tóxicos; gestión urbana de desechos sólidos; existencias abandonadas de plaguicidas"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Contaminación del aire, Eóxidos de nitrógeno, Contaminación del aire-Sulphur 85, Protección Antártica-Environmental, Recursos Vivos Antárticos-Marinos, Sellos Antárticos, Tratado Antártico, Biodiversidad, Cambio Climático, Protocolo sobre el Cambio Climático, Acuerdo sobre el Cambio Climático-París, Prohibición Completa de los Ensayos Nucleares, Modificación del Medio Ambiente, Prohibición de Contaminación Marítima"
+   },
+   "signed_but_not_ratified": {
+    "text": "Contaminación del aire-Sulfur 94"
+   }
+  },
+  "climate": {
+   "text": "rangos desde estepas en el sur a través de continental húmedo en gran parte de Rusia europea; subarctic en Siberia a clima tundra en el norte polar; inviernos varían de frío a lo largo de la costa del Mar Negro a frigido en Siberia; veranos varían de cálido en las estepas a refrescar a lo largo de la costa ártica"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "13,2% (2023 est.)",
+    "parsed": {
+     "value": 13.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 7,4% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 0,1% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 5,6% (2023 est.)"
+   },
+   "forest": {
+    "text": "50,7% (2023 est.)",
+    "parsed": {
+     "value": 50.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "35.9% (2023 est.)",
+    "parsed": {
+     "value": 35.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "75,3% de la población total (2023)",
+    "parsed": {
+     "value": 75.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "0.11% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 0.11,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "1.844 mil millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 1844000000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "479.311 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 479311000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "453.103 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 453103000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "912.076 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 912076000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "9.1 microgramos por metro cúbico (2019 est.)",
+   "parsed": {
+    "value": 9.1,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "13,815.3 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 13815.3,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "1,972.6 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 1972.6,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "4.069.8 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 4069.8,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "363.2 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 363.2,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "60 millones de toneladas (2024 est.)",
+    "parsed": {
+     "value": 60000000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "5,3% (2022 est.)",
+    "parsed": {
+     "value": 5.3,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "17.15 mil millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 17149999999.999998,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "29.03 billones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 29030000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "18.64 mil millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 18640000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "4.53 trillones de metros cúbicos (2022 est.)",
+   "parsed": {
+    "value": 4530000000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Yangan-Tau (2023)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "Russian Federation"
+   },
+   "conventional_short_form": {
+    "text": "Rusia"
+   },
+   "local_long_form": {
+    "text": "Rossiyskaya Federatsiya"
+   },
+   "local_short_form": {
+    "text": "Rossiya"
+   },
+   "former": {
+    "text": "Russian Empire, Russian Soviet Federative Socialist Republic"
+   },
+   "etymology": {
+    "text": "Las tierras rusas fueron referidas como Muscovy hasta que PETER declaró el Imperio de Todas las Rusias en 1721; el nuevo nombre apuntaba a identificar la nueva Rusia con la tradición política europea; \"Rus\" fue el antiguo nombre finlandés dado a Varangians (East Vikings) que entró en la zona en el siglo IX"
+   }
+  },
+  "government_type": {
+   "text": "semipresidencia"
+  },
+  "capital": {
+   "name": {
+    "text": "Moscú"
+   },
+   "geographic_coordinates": {
+    "text": "55 45 N, 37 36 E"
+   },
+   "time_difference": {
+    "text": "UTC+3 (8 horas antes de Washington, DC, durante el tiempo estándar)"
+   },
+   "daylight_saving_time": {
+    "text": "no observa el tiempo de ahorro de la luz del día (DST)"
+   },
+   "time_zone_note": {
+    "text": "Rusia tiene 11 zonas horarias, el mayor número de zonas horarias contiguas de cualquier país del mundo; en 2014, se agregaron dos zonas horarias y el DST cayó"
+   },
+   "etymology": {
+    "text": "nombre del río Moskva; el origen del nombre del río no está claro"
+   }
+  },
+  "administrative_divisions": {
+   "text": "46 provincias (oblasti, singular - oblast), 21 repúblicas (respubliki, singular - respublika), 4 distritos autónomos (avtonomnyye okrugi, singular - avtonomnyy okrug), 9 sujetos federales (kraya, singular - kray), 2 ciudades federales (goroda, singular - gorod), y 1 provincia autónoma (avtonomnaya oblast')\n\nTárgola, Támetro, Támesis, Támesis, Támetro, Támesis, Támetro, Támesis, Támesis, Támesis, Támesis, Támesis, Támesis, Támesis, Támesis, Támesis, Támesis\n\n(Yakish)\n\ndistritos autónomos: Chukotka (Anadyr), Khanty-Mansi-Yugra (Khanty-Mansiysk), Nenets (Nar'yan-Mar), Yamalo-Nenets (Salekhard)\n\nsujetos federales: Altay (Barnaul), Kamchatka (Petropavlovsk-Kamchatskiy), Khabarovsk, Krasnodar, Krasnoyarsk, Perm, Primorskiy [Maritime] (Vladivostok), Stavropol, Zabaykalsk [Transbaikal] (Chita)\n\nciudades federales: Moscú [Moskva], San Petersburgo [Sankt-Peterburg]\n\nprovincia autónoma: Yevreyskaya [judíos] (Birobidzhan)",
+   "note": "nota 1: las divisiones administrativas tienen los mismos nombres que sus centros administrativos; las excepciones muestran el nombre del centro administrativo entre paréntesis\n\nNota 2: Estados Unidos no reconoce la anexión o renombramiento de Rusia de la República Autónoma de Crimea y el municipio de Sebastopol de Ucrania; tampoco reconoce la anexión de los oblasts ucranianos Donetsk, Luhansk, Zaporizhzhia y Kherson",
+   "parsed": {
+    "value": 46,
+    "unit": "provinces"
+   }
+  },
+  "legal_system": {
+   "text": "sistema de derecho civil; revisión judicial de los actos legislativos"
+  },
+  "constitution": {
+   "history": {
+    "text": "varios anteriores (durante el Imperio ruso y la era soviética); los últimos proyectos de 12 de julio de 1993, aprobados por el referéndum 12 de diciembre de 1993, con efecto a partir del 25 de diciembre de 1993"
+   },
+   "amendment_process": {
+    "text": "propuesta por el presidente de la Federación de Rusia, por cualquiera de las cámaras de la Asamblea Federal, por el gobierno de la Federación de Rusia, o por órganos legislativos (representativos) de las entidades constitutivas de la Federación; propuestas para enmendar el sistema constitucional del gobierno, derechos humanos y civiles y procedimientos para enmendar o redactar una nueva constitución requieren la formación de una Asamblea Constitucional; aprobación de tales enmiendas requiere dos tercios de voto mayoritario total; aprobación en un referéndum requiere la mayoría absoluta"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "no ha presentado una declaración de jurisdicción de la CIJ; Estado no miembro de la Corte Penal Internacional"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "no"
+   },
+   "citizenship_by_descent_only": {
+    "text": "al menos un padre debe ser ciudadano de Rusia"
+   },
+   "dual_citizenship_recognized": {
+    "text": "sí"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "3 a 5 años",
+    "parsed": {
+     "value": 3,
+     "unit": "-5 years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 años; universal",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Presidente Vladimir Vladimirovich PUTIN (desde el 7 de mayo de 2012)"
+   },
+   "head_of_government": {
+    "text": "Premier Mikhail Vladimirovich MISHUSTIN (desde el 16 de enero de 2020)"
+   },
+   "cabinet": {
+    "text": "el gobierno está compuesto por el estreno, sus diputados y ministros, todos designados por el presidente; el estreno también es confirmado por la Duma"
+   },
+   "election_appointment_process": {
+    "text": "presidente elegido directamente por voto popular de mayoría absoluta en 2 rondas, si es necesario, por un mandato de 6 años (eligible por un segundo mandato consecutivo)"
+   },
+   "most_recent_election_date": {
+    "text": "15 a 17 de marzo de 2024",
+    "parsed": {
+     "value": 15,
+     "unit": "-17 March 2024"
+    }
+   },
+   "election_results": {
+    "text": "2024: Vladimir PUTIN reelected president; percent of vote - Vladimir PUTIN (independiente) 88,5%, Nikolay KHARITONOV (Partido Comunista) 4,4%, Vladislav DAVANKOV (Partido Nuevo Pueblo) 3,9%, Leonid SLUTSKY (Demócratas Liberales) 3,2%\n\n2018: Vladimir PUTIN reelected president; percent of vote - Vladimir PUTIN (independiente) 77,5%, Pavel GRUDINININ (CPRF) 11,9%, Vladimir ZHIRINOVSKIY (LDPR) 5,7%, otro 4,9%; Mikhail MISHUSTIN (independiente) aprobado como premier por Duma; vote - 383 a 0",
+    "parsed": {
+     "value": 2024,
+     "unit": ": Vladimir PUTIN reelected president"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2030",
+    "parsed": {
+     "value": 2030
+    }
+   },
+   "note": "nota: una Administración Presidencial proporciona apoyo al presidente, redacta decretos presidenciales y coordina la política entre los organismos gubernamentales; un Consejo de Seguridad también informa directamente al presidente"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Federal Assembly (Federalnoye Sobraniye)"
+   },
+   "legislative_structure": {
+    "text": "bicameral"
+   },
+   "note": "nota 1: la Duma Estatal ahora incluye 3 representantes de la \"República de Crimea\", mientras que el Consejo de la Federación incluye 2 cada uno de la \"República de Crimea\" y la \"Ciudad Federal de Sebastopol\", ambas regiones que Rusia ocupó e intentó anexar de Ucrania y que Estados Unidos no reconoce como parte de Rusia"
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "State Duma (Gossoudarstvennaya Duma)"
+   },
+   "number_of_seats": {
+    "text": "450 (todos elegidos directamente)",
+    "parsed": {
+     "value": 450
+    }
+   },
+   "electoral_system": {
+    "text": "sistema mixto"
+   },
+   "scope_of_elections": {
+    "text": "plena renovación"
+   },
+   "term_in_office": {
+    "text": "5 años",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "9/19/2021",
+    "parsed": {
+     "value": 9,
+     "unit": "/19/2021"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "United Russia (326); Communist Party (KPRF) (57); A Just Russia (28); Liberal Democratic Party of Russia (LDPR) (23); Other (16)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "16.4%",
+    "parsed": {
+     "value": 16.4,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Septiembre 2026"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Council of the Federation (Soviet Federatsii)"
+   },
+   "number_of_seats": {
+    "text": "170 (todos designados)",
+    "parsed": {
+     "value": 170
+    }
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "18.5%",
+    "parsed": {
+     "value": 18.5,
+     "unit": "%"
+    }
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Tribunal Supremo de la Federación de Rusia (consistencia de 170 miembros organizados en el Grupo Judicial de Asuntos Civiles, el Grupo Judicial de Asuntos Penales y el Grupo Militar); Tribunal Constitucional (consistencia de 11 miembros, incluido el Presidente y el diputado)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "todos los miembros de los 3 tribunales más altos de Rusia nombrados por el presidente y nombrados por el Consejo de la Federación (la casa superior de la legislatura); miembros de los 3 tribunales nombrados para la vida"
+   },
+   "subordinate_courts": {
+    "text": "regional (kray) and provincial (oblast) courts; Moscow and St. Petersburg city courts; autonomous province and district courts (the 21 Russian republics have court systems specified by their own constitutions)"
+   }
+  },
+  "political_parties": {
+   "text": "A Just Russia for Truth or SRZP\nPlataforma cívica o CP\nComunistas de Rusia o CPCR\nPartido Comunista de la Federación de Rusia o CPRF\nCossack Party of the Russian Federation or CosPRF\nPartido Democrático de Rusia o DPR\nGreen Alternative or GA\nLiberal Democratic Party of Russia or LDPR\nNew People or NP\n¡Fiesta por la equidad! ¡O PARZAS!\nPartido de Democracia Directa o PDD\nPartido de Progreso o PP\nPartido de Pensionistas o RPPSJ\nPartido del Renacimiento o PRR de Rusia\nPartido de Protección Social o PSP\nRodina\nPartido Ecológico Ruso o Los Verdes\nRussian Party of Freedom and Justice or RPFJ\nRusia Partido Democrático Unido o Yabloko\nUnited Russia or UR"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador Alexander Nikitich DARCHIEV (desde el 11 de junio de 2025)"
+   },
+   "chancery": {
+    "text": "2650 Wisconsin Avenue NW, Washington, DC 20007",
+    "parsed": {
+     "value": 2650,
+     "unit": "Wisconsin Avenue NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 298-5700"
+   },
+   "fax": {
+    "text": "[1] (202) 298-5735"
+   },
+   "email_address_and_website": {
+    "text": "rusembusa@mid.ru\n\nhttps://washington.mid.ru/en/"
+   },
+   "consulate_s_general": {
+    "text": "Houston, Nueva York"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassador (vacant); Chargé d’Affaires J. Douglas DYKHOUSE (since June 2025)"
+   },
+   "embassy": {
+    "text": "55,75566° N, 37,58028° E",
+    "parsed": {
+     "value": 5575566,
+     "unit": "° N"
+    }
+   },
+   "mailing_address": {
+    "text": "5430 Moscú Place, Washington DC 20521-5430",
+    "parsed": {
+     "value": 5430,
+     "unit": "Moscow Place"
+    }
+   },
+   "telephone": {
+    "text": "[7] (495) 728-5000"
+   },
+   "fax": {
+    "text": "[7] (495) 728-5090"
+   },
+   "email_address_and_website": {
+    "text": "MoscowACS@state.gov\n\nhttps://ru.usembassy.gov/"
+   },
+   "consulate_s_general": {
+    "text": "Vladivostok (estatus sostenido), Yekaterinburg (estatus sostenido)"
+   }
+  },
+  "international_organization_participation": {
+   "text": "APEC, Arctic Council, ARF, ASEAN (diálogo partner), BIS, BRICS, BSEC, CBSS, CD, CE, CERN (observador), CICA, CIS, CSTO, EAEC, EAEU, EAPC, MINURSO, EBRD, FAO, FATF, G-20, GCTU, IAEA, IBRD"
+  },
+  "independence": {
+   "text": "25 de diciembre de 1991 (de la Unión Soviética; la Federación de Rusia renombrada); fechas anteriores notables: 1157 (Principalidad de Vladimir-Suzdal creado); 16 de enero de 1547 (Tsardom de Muscovy establecido); 22 de octubre de 1721 (El Imperio Ruso proclamado); 30 de diciembre de 1922 (la Unión Soviética establecida)"
+  },
+  "national_holiday": {
+   "text": "Día de Rusia, 12 de junio (1990)",
+   "note": "nota: conmemora la Declaración de Soberanía Estatal de la República Socialista Federativa Soviética de Rusia (RSFSR)"
+  },
+  "flag": {
+   "text": "descripción: tres bandas horizontales iguales de blanco (top), azul y rojo\n\nsignificado: los colores pueden haberse basado en la bandera holandesa, pero no se asigna ningún significado oficial\n\nhistoria: creado cuando Rusia construyó sus primeros buques navales, y fue utilizado principalmente como bandera naval hasta el siglo XIX",
+   "note": "nota: inspiró a varios otros países eslavos a adoptar tricolores horizontales de los mismos colores en diferentes arreglos"
+  },
+  "national_symbol_s": {
+   "text": "oso, águila doble cabeza"
+  },
+  "national_color_s": {
+   "text": "blanco, azul, rojo"
+  },
+  "national_coat_of_arms": {
+   "text": "el actual escudo de armas de Rusia fue adoptado por decreto presidencial el 30 de noviembre de 1993; el águila de doble cabeza fue adoptado como símbolo ruso en 1472 cuando Ivan III se casó con Sophia Palaiologina, sobrina del último emperador bizantino en Constantinopla - el águila era el emblema de su familia"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "“Gosudarstvenny Gimn Rossiyskoy Federatsii” (Antem Nacional de la Federación de Rusia)"
+   },
+   "lyrics_music": {
+    "text": "Sergey Vladimirovich MIKHALKOV/Aleksandr Vasilyevich ALEKSANDROV"
+   },
+   "history": {
+    "text": "adoptado 2000; Rusia adoptó la melodía del himno de la Unión Soviética (compuesta en 1939), así como nuevas letras; MIKHALKOV, quien escribió las nuevas letras, también autorizó las letras soviéticas en 1943"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "33 (22 culturales, 11 naturales)",
+    "parsed": {
+     "value": 33
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Centro Histórico de San Petersburgo y Grupos Relacionados de Monumentos (c); Kizhi Pogost (c); Kremlin y Red Square, Moscú (c); Monumentos Históricos de Novgorod y Surroundings (c); White Monuments of Vladimir and Suzdal (c); Architectural Ensemble of the Trinity Sergius Lavra in Sergiev Posad (c); Iglesia de la Ascensión"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "economía eurasiática rica en recursos naturales; principal exportador de energía a Europa y Asia; disminución de la dependencia de las exportaciones de petróleo; corrupción endémica, invasión ucraniana y falta de infraestructura verde limitan la inversión y han conducido a sanciones"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "$6.089 trillion (2024 est.)",
+    "parsed": {
+     "value": 6089000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "$5.835 billones (2023 est.)",
+    "parsed": {
+     "value": 5835000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "$5.607 trillones (2022 est.)",
+    "parsed": {
+     "value": 5607000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "4,3% (2024 est.)",
+    "parsed": {
+     "value": 4.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "4,1% (2023 est.)",
+    "parsed": {
+     "value": 4.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "-1.4% (2022 est.)",
+    "parsed": {
+     "value": -1.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "41.700 dólares (2024 est.)",
+    "parsed": {
+     "value": 41700,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "39.900 dólares (2023 est.)",
+    "parsed": {
+     "value": 39900,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "$38,200 (2022 est.)",
+    "parsed": {
+     "value": 38200,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "$2.174 trillones (2024 est.)",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "parsed": {
+    "value": 2174000000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2021": {
+    "text": "6,7% (2021 est.)",
+    "parsed": {
+     "value": 6.7,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "inflation_rate_consumer_prices_2020": {
+    "text": "3.4% (2020 est.)",
+    "parsed": {
+     "value": 3.4,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "inflation_rate_consumer_prices_2019": {
+    "text": "4.5% (2019 est.)",
+    "parsed": {
+     "value": 4.5,
+     "unit": "%",
+     "year": 2019
+    }
+   },
+   "note": "nota: cambio anual % basado en los precios del consumidor"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "2,7% (2024 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "30,7% (2024 est.)",
+    "parsed": {
+     "value": 30.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "57,5% (2024 est.)",
+    "parsed": {
+     "value": 57.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "49,4% (2024 est.)",
+    "parsed": {
+     "value": 49.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "18.6% (2024 est.)",
+    "parsed": {
+     "value": 18.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "22.1% (2024 est.)",
+    "parsed": {
+     "value": 22.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "4,2% (2024 est.)",
+    "parsed": {
+     "value": 4.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "21.9% (2024 est.)",
+    "parsed": {
+     "value": 21.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-17,6% (2024 est.)",
+    "parsed": {
+     "value": -17.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no totalizar el 100% debido a redondeo o lagunas en la recopilación de datos"
+  },
+  "agricultural_products": {
+   "text": "trigo, remolacha de azúcar, leche, cebada, patatas, semillas de girasol, maíz, soja, pollo, cerdo (2023)",
+   "note": "nota: 10 productos agrícolas de primera calidad basados en tonnage"
+  },
+  "industries": {
+   "text": "completa gama de industrias mineras y extractivas que producen carbón, petróleo, gas, productos químicos y metales; todas las formas de construcción de máquinas desde molinos rodantes hasta vehículos espaciales y aviones de alto rendimiento; industrias de defensa (incluidos radares, producción de misiles, componentes electrónicos avanzados), construcción naval; equipo de transporte por carretera y ferrocarril; equipo de comunicaciones; maquinaria agrícola, tractores y equipo de construcción; equipo de generación y transmisión de energía eléctrica; instrumentos médicos y científicos; duraderos de consumo; textiles, textiles, textiles, textiles"
+  },
+  "industrial_production_growth_rate": {
+   "text": "4,1% (2024 est.)",
+   "note": "nota: cambio anual del valor industrial añadido basado en moneda local constante",
+   "parsed": {
+    "value": 4.1,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "72.517 millones (2024 est.)",
+   "note": "nota: número de personas mayores de 15 años que trabajan o buscan trabajo",
+   "parsed": {
+    "value": 72517000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "2,6% (2024 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "3.1% (2023 est.)",
+    "parsed": {
+     "value": 3.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "3,9% (2022 est.)",
+    "parsed": {
+     "value": 3.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: % de la fuerza laboral que busca empleo"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "9,3% (2024 est.)",
+    "parsed": {
+     "value": 9.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "8.8% (2024 est.)",
+    "parsed": {
+     "value": 8.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "9.8% (2024 est.)",
+    "parsed": {
+     "value": 9.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: % de la fuerza laboral de 15 a 24 años buscando empleo"
+  },
+  "population_below_poverty_line": {
+   "text": "12.1% (2020 est.)",
+   "note": "nota: porcentaje de la población con ingresos por debajo del umbral nacional de pobreza",
+   "parsed": {
+    "value": 12.1,
+    "unit": "%",
+    "year": 2020
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
+    "text": "(2021 est.)",
+    "parsed": {
+     "value": 35.1,
+     "year": 2021
+    }
+   },
+   "note": "nota: índice (0-100) de la distribución de los ingresos; valores superiores representan una mayor desigualdad"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "25.3% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 25.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "5,9% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 5.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,7% (2021 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "highest_10": {
+    "text": "26,6% (2021 est.)",
+    "parsed": {
+     "value": 26.6,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "nota: porcentaje de ingresos acumulados al 10% más bajo y más alto de la población"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "0,1% del PIB (2024 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "0,1% del PIB (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0,1% del PIB (2022 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: transferencias personales y compensación entre personas/personas/personas residentes y no residentes"
+  },
+  "budget": {
+   "revenues": {
+    "text": "$704.613 mil millones (2023 est.)",
+    "parsed": {
+     "value": 704613000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "$635.809 mil millones (2023 est.)",
+    "parsed": {
+     "value": 635809000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: los ingresos del gobierno central (excluidos los subsidios) y los gastos convertidos a dólares de los EE.UU. al tipo de cambio oficial promedio para el año indicado"
+  },
+  "public_debt": {
+   "public_debt_2023": {
+    "text": "18.5% del PIB (2023 est.)",
+    "parsed": {
+     "value": 18.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "nota: la deuda del gobierno central como porcentaje del PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "12.1% (del PIB) (2023 est.)",
+   "note": "nota: ingresos fiscales del gobierno central como porcentaje del PIB",
+   "parsed": {
+    "value": 12.1,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "62.287 millones de dólares (2024 est.)",
+    "parsed": {
+     "value": 62287000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "current_account_balance_2023": {
+    "text": "49.439 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 49439000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "current_account_balance_2022": {
+    "text": "$237.735 mil millones (2022 est.)",
+    "parsed": {
+     "value": 237735000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - comercio neto e ingresos primarios y secundarios en dólares corrientes"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "$475.277 mil millones (2024 est.)",
+    "parsed": {
+     "value": 475277000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "$465.22 billion (2023 est.)",
+    "parsed": {
+     "value": 465220000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "$640.878 mil millones (2022 est.)",
+    "parsed": {
+     "value": 640878000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - exportaciones de bienes y servicios en dólares corrientes"
+  },
+  "exports_partners": {
+   "text": "China 33%, India 17%, Turquía 8%, Kazajstán 4%, Brasil 3% (2023)",
+   "note": "nota: los cinco principales asociados exportadores basados en porcentajes de las exportaciones"
+  },
+  "exports_commodities": {
+   "text": "petróleo crudo, petróleo refinado, gas natural, carbón, fertilizantes (2023)",
+   "note": "nota: los cinco principales productos básicos de exportación basados en el valor en dólares"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "311.45 millones de dólares (2024 est.)",
+    "parsed": {
+     "value": 381450000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "379.659 millones (2023 est.)",
+    "parsed": {
+     "value": 379659000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "$347.384 billion (2022 est.)",
+    "parsed": {
+     "value": 347384000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - importaciones de bienes y servicios en dólares corrientes"
+  },
+  "imports_partners": {
+   "text": "China 53%, Turquía 5%, Alemania 5%, Kazajstán 5%, Italia 2% (2023)",
+   "note": "nota: los cinco principales socios de importación basados en porcentajes de las importaciones"
+  },
+  "imports_commodities": {
+   "text": "vehículos, medicina envasada, equipos de radiodifusión, prendas de vestir, productos plásticos (2023)",
+   "note": "nota: los cinco principales productos básicos de importación basados en el valor en dólares"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "$597.217 mil millones (2023 est.)",
+    "parsed": {
+     "value": 597217000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "$581.71 billion (2022 est.)",
+    "parsed": {
+     "value": 581710000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2021": {
+    "text": "$632.242 mil millones (2021 est.)",
+    "parsed": {
+     "value": 632242000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "nota: tenencias de oro (precios de fin de año)/intercambio extranjero/derechos especiales de dibujo en dólares corrientes"
+  },
+  "debt_external": {
+   "debt_external_2022": {
+    "text": "$135.301 billion (2022 est.)",
+    "parsed": {
+     "value": 135300999999.99998,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: valor actual de la deuda externa en dólares estadounidenses corrientes"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Rublos rusos (RUB) por dólar de los Estados Unidos -"
+   },
+   "exchange_rates_2023": {
+    "text": "85.162 (2023 est.)",
+    "parsed": {
+     "value": 85.162,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "68.485 (2022 est.)",
+    "parsed": {
+     "value": 68.485,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "(2021 est.)",
+    "parsed": {
+     "value": 73.654,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "72.105 (2020 est.)",
+    "parsed": {
+     "value": 72.105,
+     "year": 2020
+    }
+   },
+   "exchange_rates_2019": {
+    "text": "64.738 (2019 est.)",
+    "parsed": {
+     "value": 64.738,
+     "year": 2019
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100% (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "electrification_urban_areas": {
+    "text": "99.1%",
+    "parsed": {
+     "value": 99.1,
+     "unit": "%"
+    }
+   },
+   "electrification_rural_areas": {
+    "text": "100%",
+    "parsed": {
+     "value": 100,
+     "unit": "%"
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "301.926 millones de kW (2023 est.)",
+    "parsed": {
+     "value": 301926000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "1.011 trillones kWh (2023 est.)",
+    "parsed": {
+     "value": 1010999999999.9999,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "18.66 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 18660000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "2.852 billones de kWh (2023 est.)",
+    "parsed": {
+     "value": 2852000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "97.301 mil millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 97301000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "61,8% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 61.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "nuclear": {
+    "text": "19.3% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 19.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "0,2% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "0,7% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "17.6% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 17.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "0,3% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
+    "text": "36 (2025)",
+    "parsed": {
+     "value": 36,
+     "year": 2025
+    }
+   },
+   "number_of_nuclear_reactors_under_construction": {
+    "text": "4 (2025)",
+    "parsed": {
+     "value": 4,
+     "year": 2025
+    }
+   },
+   "net_capacity_of_operational_nuclear_reactors": {
+    "text": "26.8GW (2025 est.)",
+    "parsed": {
+     "value": 26.8,
+     "unit": "GW",
+     "year": 2025
+    }
+   },
+   "percent_of_total_electricity_production": {
+    "text": "18.4% (2023 est.)",
+    "parsed": {
+     "value": 18.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "number_of_nuclear_reactors_permanently_shut_down": {
+    "text": "11 (2025)",
+    "parsed": {
+     "value": 11,
+     "year": 2025
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "531,13 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 531130000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "290.763 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 290763000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "211.944 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 211944000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "20.765 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 20765000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "162.166 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 162166000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "10.879 millones de bbl/day (2023 est.)",
+    "parsed": {
+     "value": 10879000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "3.863 millones de bbl/day (2023 est.)",
+    "parsed": {
+     "value": 3863000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "80 mil millones de barriles (2021 est.)",
+    "parsed": {
+     "value": 80000000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "613.447 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 613447000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "474.448 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 474448000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "124.479 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 124479000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "5.724 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 5724000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "47.805 billones de metros cúbicos (2021 est.)",
+    "parsed": {
+     "value": 47805000000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "224.858 millones de Btu/person (2023 est.)",
+    "parsed": {
+     "value": 224858000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "20.816.300 (2023 est.)",
+    "parsed": {
+     "value": 20816300,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "15 (2022 est.)",
+    "parsed": {
+     "value": 15,
+     "year": 2022
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "270 millones (2024 est.)",
+    "parsed": {
+     "value": 270000000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "186 (2024 est.)",
+    "parsed": {
+     "value": 186,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "13 estaciones de televisión nacionales: el gobierno federal posee 1 y controla un segundo control estatal de Gazprom 2, control estatal del Banco Rossiya 2, administración de la ciudad de Moscú 1, la iglesia rusa ortodoxa posee 1, y el ejército ruso posee 1; alrededor de 3.300 estaciones nacionales, regionales y locales de televisión, con más de dos tercios completamente o parcialmente controlados por el Estado; 400 televisión por satélite; 2 redes nacionales de radio estatales, con una tercera mayoría comercial",
+   "parsed": {
+    "value": 13
+   }
+  },
+  "internet_country_code": {
+   "text": ".ru"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "92% (2023 est.)",
+    "parsed": {
+     "value": 92,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "35,9 millones (2022 est.)",
+    "parsed": {
+     "value": 35900000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "25 (2022 est.)",
+    "parsed": {
+     "value": 25,
+     "year": 2022
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "RA"
+  },
+  "airports": {
+   "text": "905 (2025)",
+   "parsed": {
+    "value": 905,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "494 (2025)",
+   "parsed": {
+    "value": 494,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "85.494 km (2019)",
+    "parsed": {
+     "value": 85494,
+     "unit": "km",
+     "year": 2019
+    }
+   },
+   "narrow_gauge": {
+    "text": "957 km",
+    "parsed": {
+     "value": 957,
+     "unit": "km"
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "2,910 (2023)",
+    "parsed": {
+     "value": 2910,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "transporte a granel 15, buque contenedores 20, carga general 976, petrolero 387, otros 1.512"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "67 (2024)",
+    "parsed": {
+     "value": 67,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "4",
+    "parsed": {
+     "value": 4
+    }
+   },
+   "medium": {
+    "text": "5",
+    "parsed": {
+     "value": 5
+    }
+   },
+   "small": {
+    "text": "19",
+    "parsed": {
+     "value": 19
+    }
+   },
+   "very_small": {
+    "text": "38",
+    "parsed": {
+     "value": 38
+    }
+   },
+   "size_unknown": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "32",
+    "parsed": {
+     "value": 32
+    }
+   },
+   "key_ports": {
+    "text": "Arkhangels'k, De Kastri, Dudinka, Kaliningrad, Murmansk, Novorossiysk, Sankt-Peterburg, Vladivostok, Vyborg"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Fuerzas Armadas de la Federación de Rusia: Fuerzas Terrestres (SV), Fuerzas Aeroespaciales (VKS), Armada (VMF); subdivisiones de tropas separadas o independientes incluyen las Fuerzas Aéreas (VDV), Tropas Misiles de Propósito Estratégico (RVSN; comúnmente como Fuerzas Estratégicas de Cohetes), Fuerzas Especiales de Operaciones y Fuerzas de Sistemas no tripulados\n\nFederal National Guard Troops Service of the Russian Federation (FSVNG, National Guard, Russian Guard, or Rosgvardiya)\n\nFederal Security Services (FSB): Federal Border Guard Service (includes land and maritime forces) (2025)",
+   "note": "nota 1: La Guardia Nacional fue creada en 2016 como un organismo independiente para la seguridad interna y del régimen, la lucha contra el terrorismo y el tráfico de estupefacientes, la protección de importantes instalaciones estatales y personal gubernamental, y el apoyo a la seguridad fronteriza; también colabora estrechamente con las Fuerzas Armadas; las fuerzas bajo la Guardia Nacional incluyen las Unidades Móviles de Propósito Especial (OMON), el destacamento de Respuesta Rápida Especial (SOBR) y los Tropas del Interior (V)\n\nnota 2: el Ministerio del Interior, el Servicio Federal de Seguridad, el Comité de Investigación, la Fiscalía General y la Guardia Nacional son responsables de la aplicación de la ley; el Servicio Federal de Seguridad es responsable de la seguridad del Estado, la lucha contra la delincuencia organizada y la corrupción; el Ministerio del Interior incluye a la policía nacional"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "7% del PIB (2024 est.)",
+    "parsed": {
+     "value": 7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "5% del PIB (2023 est.)",
+    "parsed": {
+     "value": 5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "4.5% del PIB (2022 est.)",
+    "parsed": {
+     "value": 4.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "4% del PIB (2021 est.)",
+    "parsed": {
+     "value": 4,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "4% del PIB (2020 est.)",
+    "parsed": {
+     "value": 4,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "estimados 1.1-1,2 millones de Fuerzas Armadas activas; estimados 350.000 efectivos de la Guardia Nacional Federal (2025)",
+   "note": "nota: en septiembre de 2024, el Presidente PUTIN ordenó a los militares rusos aumentar su tamaño a 1,5 millones de efectivos"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "los servicios militares y paramilitares de la Federación Rusa están equipados con sistemas de armas de producción nacional, aunque en los últimos años Rusia ha importado hardware militar de proveedores externos como Irán y Corea del Norte para apoyar su guerra contra Ucrania; la industria de defensa rusa es capaz de producir una gama completa de sistemas aéreos, terrestres, misiles y navales avanzados; Rusia es uno de los mayores exportadores de hardware militar (2025) del mundo"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18 a 30 años de edad para el servicio obligatorio para los hombres; 18 a 65 años de edad para el servicio voluntario/contractual; las mujeres y los ciudadanos no rusos (18 a 30) pueden ser voluntarios; obligación mínima de servicio de 12 meses (2025)",
+   "note": "nota 1: en 2022, Rusia eliminó el límite de edad superior anterior de 30 años para el servicio contractual en los militares; ese mismo año, comenzó a redactar rusos de doble nacionalidad y aquellos con residencia permanente en países extranjeros para el servicio militar\n\nnota 2: desde 2015, los extranjeros 18-30 con un buen mando del ruso han sido autorizados a unirse a los militares con contratos de cinco años y a ser elegibles para la ciudadanía rusa después de cumplir tres años; en 2022, Rusia comenzó a reclutar extranjeros para contratos de servicio de un año con fuerzas armadas participando en la invasión de Ucrania con la promesa de simplificar el proceso de obtención de la ciudadanía rusa",
+   "parsed": {
+    "value": 18,
+    "year": 2025
+   }
+  },
+  "military_deployments": {
+   "text": "se estima que hay 600.000 en Ucrania; más de 20.000 efectivos militares adicionales desplegados en los antiguos estados soviéticos y otros lugares, entre ellos Armenia, Belarús, Georgia, Kirguistán, Libia, Moldova, Siria, África subsahariana y Tayikistán (2025)",
+   "note": "nota: Rusia también se considera que hay miles de efectivos de seguridad paramilitares y contratistas militares privados desplegados en África, en particular en Burkina Faso, Libia, Malí, Níger y Sudán"
+  },
+  "military_note": {
+   "text": "el ejército ruso es responsable de proteger la soberanía y la integridad territorial del país, proporcionar seguridad marítima y apoyar los objetivos de seguridad nacional de Moscú, incluyendo proyectar influencia y poder en el extranjero y disuadir de las amenazas externas percibidas; sus misiones incluyen operaciones aéreas, terrestres, marítimas, estratégicas de misiles y expedicionarias; también está activo en las áreas de la guerra cibernética, la guerra electrónica y el espacio; el foco militar ruso es su guerra en Ucrania y la amenaza percibida\n\nen febrero de 2022, Rusia lanzó una invasión militar a gran escala de Ucrania, comenzando la guerra más grande de Europa desde que la Segunda Guerra Mundial terminó en 1945; las fuerzas militares rusas ocuparon la provincia de Crimea de Ucrania en 2014, y Moscú posteriormente apoyó a las fuerzas separatistas en la región de Donbas de Ucrania con armas, equipo y entrenamiento, así como tropas militares rusas, aunque Moscú negó su presencia antes de 2022\n\nRusia intervino en la guerra civil siria a petición del Gobierno sirio desde septiembre de 2015 hasta el colapso del régimen de la ASAD en diciembre de 2024; fue la primera operación de expediciones militares de Moscú desde la era soviética; la asistencia rusa incluyó apoyo aéreo, armas y equipo, inteligencia, asesores militares, contratistas militares privados, fuerzas de operaciones especiales y capacitación; Rusia incautó las regiones georgianas de Abjasia y Osetia del Sur en 2008 (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "State Space Corporation of the Russian Federation (Roscosmos; established 2015); Russian Space Forces (Kosmicheskie voyska Rossii, KV; under the Russian Aerospace Forces) (2025)",
+   "note": "nota 1: La estrategia espacial de Rusia está definida conjuntamente por Roscosmos y el Ministerio de Defensa\n\nNota 2: Roscosmos fue establecido a partir de una fusión de la Agencia Espacial Federal y de la United Rocket and Space Corporation de propiedad estatal; comenzó como la Agencia Espacial Rusa (RSA o RKA) en 1992 y reestructurada en 1999 y 2004 como la Agencia de Aviación y Espacio de Rusia y luego la Agencia Federal del Espacio"
+  },
+  "space_launch_site_s": {
+   "text": "Baikonur Cosmodrome (Kazajstán); Vostochny Cosmodrome (Amur Oblast); Plesetsk Cosmodrome (Arkhangel'sk Oblast) (2025)",
+   "note": "nota 1: el cosmodromo de Baikonur y los alrededores son alquilados y administrados por Rusia hasta 2050 por aproximadamente $115 millones/año; el cosmodromo fue construido originalmente por la Unión Soviética a mediados de los años 50 y es el sitio del primer lanzamiento exitoso de satélites del mundo (Sputnik) en 1957; es también la mayor instalación de lanzamiento espacial en el mundo, que comprende 15 plataformas de lanzamiento para vehículos de lanzamiento espacial, cuatro plataformas de lanzamiento intercontinental para ensayos de misiles\n\nNota 2: en 2018, Kazajstán y Rusia acordaron que Kazajstán construiría, mantendría y operaría una nueva instalación de lanzamiento espacial (Baiterek) en el centro espacial de Baikonur (estimado para estar listo para operaciones en 2025)"
+  },
+  "space_program_overview": {
+   "text": "los sistemas espaciales más grandes del mundo y los sistemas espaciales, incluidos los sistemas espaciales, cuentan con un programa de capacitación de astronautas (cosmonaut) y una serie de sistemas espaciales, que abarcan la mayor parte de los sistemas espaciales"
+  },
+  "key_space_program_milestones": {
+   "text": "1957 - coloca el primer satélite mundial (Sputnik-1) en órbita\n\n1961-1964 - lanzado primer hombre, primera mujer y primer equipo multi-miembro en el espacio\n\n1965 - lanzado primera sonda para aterrizar con éxito en la Luna\n\n1967 - lanzamiento inicial del vehículo de lanzamiento espacial de la serie Soyuz de fabricación soviética (SLV)\n\n1971 - colocó la primera estación espacial (Salyut) en órbita y aterrizó con éxito una sonda en Venus\n\n1975 - misión espacial conjunta soviética (Soyuz)-Estados Unidos (Apollo)\n\n1986 - comenzó a funcionar la estación espacial Mir (en órbita hasta 2001)\n\n1995 - Constelación completada del Sistema Mundial de Navegación Satélite (GLObalnaya NAvigatsionnaya Sputnikovaya Sistema o GLONASS)\n\n2014 - lanzamiento inicial de la serie Angara SLV\n\n2021 - anunció acuerdos con China para enviar una sonda robótica a un asteroide y establecer conjuntamente una estación en la Luna\n\n2023 - lanzamiento de una serie planeada de aterrizajes de Luna (Luna-25; estrellado en la superficie de la Luna); anunció la intención de colocar el primer módulo de una nueva estación espacial en órbita para 2027",
+   "parsed": {
+    "value": 1957,
+    "unit": "- placed world’s first satellite"
+   }
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Estado Islámico del Iraq y Ash-Sham (ISIS)",
+   "note": "nota: en la guía de referencia sobre terrorismo aparecen detalles sobre la historia, objetivos, liderazgo, organización, áreas de operación, tácticas, objetivos, armas, tamaño y fuentes de apoyo del grupo(s)"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "11.440 (2024 est.)",
+    "parsed": {
+     "value": 11440,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "172,783 (2024 est.)",
+    "parsed": {
+     "value": 172783,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 90185,
+     "year": 2024
+    }
+   }
+  },
+  "trafficking_in_persons": {
+   "tier_rating": {
+    "text": "Tier 3 — Russia does not fully meet the minimum standards for the elimination of trafficking and is not making significant efforts to do so, therefore, Russia remained on Tier 3; for more details, go to: https://www.state.gov/reports/2025-trafficking-in-persons-report/russia/"
+   }
+  }
+ }
+}

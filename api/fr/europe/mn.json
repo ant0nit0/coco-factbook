@@ -1,35 +1,35 @@
 {
- "Présentation": {
-  "Historique": {
+ "introduction": {
+  "background": {
    "text": "Les Génois construisirent une forteresse sur le site actuel de Monaco en 1215. La famille GRIMALDI, au pouvoir, a d'abord pris le contrôle en 1297, mais n'a pu sécuriser définitivement son exploitation qu'en 1419. Le développement économique a été stimulé à la fin du XIXe siècle avec une liaison ferroviaire avec la France et l'ouverture d'un casino. Depuis lors, le climat doux de la principauté, les paysages méditerranéens côtiers et les installations de jeu ont fait de Monaco un centre touristique et récréatif de renommée mondiale."
   }
  },
- "Géographie": {
-  "Lieu": {
+ "geography": {
+  "location": {
    "text": "Europe de l'Ouest, bordant la mer Méditerranée sur la côte sud de la France, près de la frontière avec l'Italie"
   },
-  "Coordonnées géographiques": {
+  "geographic_coordinates": {
    "text": "43 44 N, 7 24 E"
   },
-  "Références cartographiques": {
+  "map_references": {
    "text": "Europe"
   },
-  "Domaine": {
-   "total général": {
+  "area": {
+   "total": {
     "text": "2 km2",
     "parsed": {
      "value": 2,
      "unit": "sq km"
     }
    },
-   "terre": {
+   "land": {
     "text": "2 km2",
     "parsed": {
      "value": 2,
      "unit": "sq km"
     }
    },
-   "eau": {
+   "water": {
     "text": "0 km2",
     "parsed": {
      "value": 0,
@@ -37,37 +37,37 @@
     }
    }
   },
-  "Domaine - comparatif": {
+  "area_comparative": {
    "text": "environ trois fois la taille du National Mall à Washington, D.C."
   },
-  "Limites des terres": {
-   "total général": {
+  "land_boundaries": {
+   "total": {
     "text": "6 km",
     "parsed": {
      "value": 6,
      "unit": "km"
     }
    },
-   "pays frontaliers": {
+   "border_countries": {
     "text": "France 6 km"
    }
   },
-  "Côte": {
+  "coastline": {
    "text": "4.1 km",
    "parsed": {
     "value": 4.1,
     "unit": "km"
    }
   },
-  "Réclamations maritimes": {
-   "mer territoriale": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "zone économique exclusive": {
+   "exclusive_economic_zone": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
@@ -75,25 +75,25 @@
     }
    }
   },
-  "Climat": {
+  "climate": {
    "text": "Méditerranée avec des hivers doux et humides et des étés chauds et secs"
   },
-  "Terrain": {
+  "terrain": {
    "text": "vallonné, accidenté, rocheux"
   },
-  "Élévation": {
-   "point le plus haut": {
+  "elevation": {
+   "highest_point": {
     "text": "Chemin des Revoires sur Mont Agel 162 m"
    },
-   "point le plus bas": {
+   "lowest_point": {
     "text": "Mer Méditerranée 0 m"
    }
   },
-  "Ressources naturelles": {
+  "natural_resources": {
    "text": "aucune"
   },
-  "Utilisation des sols": {
-   "terres agricoles": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2022 est.)",
     "parsed": {
      "value": 0,
@@ -101,16 +101,16 @@
      "year": 2022
     }
    },
-   "terres agricoles: terres arables": {
+   "agricultural_land_arable_land": {
     "text": "terres arables: 0% (2018 est.)"
    },
-   "terres agricoles: cultures permanentes": {
+   "agricultural_land_permanent_crops": {
     "text": "cultures permanentes: 1 % (est. 2018)"
    },
-   "terres agricoles: pâturages permanents": {
+   "agricultural_land_permanent_pasture": {
     "text": "pâturage permanent: 0% (est. 2018)"
    },
-   "forêt": {
+   "forest": {
     "text": "0% (2022 est.)",
     "parsed": {
      "value": 0,
@@ -118,7 +118,7 @@
      "year": 2022
     }
    },
-   "autres": {
+   "other": {
     "text": "100 % (2022 est.)",
     "parsed": {
      "value": 100,
@@ -127,7 +127,7 @@
     }
    }
   },
-  "Terrains irrigués": {
+  "irrigated_land": {
    "text": "0 km2 (2022)",
    "parsed": {
     "value": 0,
@@ -135,77 +135,77 @@
     "year": 2022
    }
   },
-  "Répartition de la population": {
+  "population_distribution": {
    "text": "le deuxième pays le plus densément peuplé au monde (après Macao); toute sa population vit sur 2 km2 (0,8 mi2)"
   },
-  "Risques naturels": {
+  "natural_hazards": {
    "text": "aucune"
   },
-  "Géographie - note": {
+  "geography_note": {
    "text": "deuxième plus petit état indépendant dans le monde (après le Saint-Siège); plus petit pays avec une côte; presque entièrement urbain"
   }
  },
- "Personnes et société": {
-  "Population": {
-   "total général": {
+ "people_and_society": {
+  "population": {
+   "total": {
     "text": "32 047 (2025 est.)",
     "parsed": {
      "value": 32047,
      "year": 2025
     }
    },
-   "hommes": {
+   "male": {
     "text": "15,467",
     "parsed": {
      "value": 15467
     }
    },
-   "femmes": {
+   "female": {
     "text": "16,580",
     "parsed": {
      "value": 16580
     }
    }
   },
-  "Nationalité": {
-   "nom": {
+  "nationality": {
+   "noun": {
     "text": "Monégasque(s) ou Monacan(s)"
    },
-   "adjectif": {
+   "adjective": {
     "text": "Monégasque ou Monacan"
    }
   },
-  "Groupes ethniques": {
+  "ethnic_groups": {
    "text": "Monégasque 32,1%, français 19,9%, italien 15,3%, britannique 5%, belge 2,3%, suisse 2%, allemand 1,9%, russe 1,8%, américain 1,1%, néerlandais 1,1%, marocain 1%, autre 16,6% (2016 est.)",
-   "remarque": "note: les données représentent la population par pays de naissance"
+   "note": "note: les données représentent la population par pays de naissance"
   },
-  "Langues": {
-   "Langues": {
+  "languages": {
+   "languages": {
     "text": "Français (officiel), anglais, italien, monégasque"
    },
-   "échantillon(s) en langue majeure": {
+   "major_language_sample_s": {
     "text": "Le World Factbook, une source indispensable d'informations de base. (français)\n\nLe World Factbook, source indispensable d'information de base."
    }
   },
-  "Religions": {
+  "religions": {
    "text": "Catholique romain 90% (officiel), autres 10%"
   },
-  "Structure par âge": {
-   "0-14 ans": {
+  "age_structure": {
+   "0_14_years": {
     "text": "9,1 % (hommes 1 485 femmes 1 408)",
     "parsed": {
      "value": 9.1,
      "unit": "%"
     }
    },
-   "15-64 ans": {
+   "15_64_years": {
     "text": "53,8 % (hommes 8 620/femmes 8 490)",
     "parsed": {
      "value": 53.8,
      "unit": "%"
     }
    },
-   "65 ans et plus": {
+   "65_years_and_over": {
     "text": "37,1 % (2024 est.) (hommes 5 261/femmes 6 549)",
     "parsed": {
      "value": 37.1,
@@ -214,29 +214,29 @@
     }
    }
   },
-  "Taux de dépendance": {
-   "taux de dépendance totale": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "88.7 (2025 est.)",
     "parsed": {
      "value": 88.7,
      "year": 2025
     }
    },
-   "taux de dépendance des jeunes": {
+   "youth_dependency_ratio": {
     "text": "16.6 (2025 est.)",
     "parsed": {
      "value": 16.6,
      "year": 2025
     }
    },
-   "taux de dépendance des personnes âgées": {
+   "elderly_dependency_ratio": {
     "text": "72.1 (2025 est.)",
     "parsed": {
      "value": 72.1,
      "year": 2025
     }
    },
-   "taux de soutien potentiel": {
+   "potential_support_ratio": {
     "text": "1.4 (2025 est.)",
     "parsed": {
      "value": 1.4,
@@ -244,8 +244,8 @@
     }
    }
   },
-  "Âge médian": {
-   "total général": {
+  "median_age": {
+   "total": {
     "text": "57,5 ans (2025 est.)",
     "parsed": {
      "value": 57.5,
@@ -253,14 +253,14 @@
      "year": 2025
     }
    },
-   "hommes": {
+   "male": {
     "text": "55 ans",
     "parsed": {
      "value": 55,
      "unit": "years"
     }
    },
-   "femmes": {
+   "female": {
     "text": "58,4 ans",
     "parsed": {
      "value": 58.4,
@@ -268,7 +268,7 @@
     }
    }
   },
-  "Taux de croissance démographique": {
+  "population_growth_rate": {
    "text": "0,76% (2025 est.)",
    "parsed": {
     "value": 0.76,
@@ -276,7 +276,7 @@
     "year": 2025
    }
   },
-  "Taux de natalité": {
+  "birth_rate": {
    "text": "6.46 naissances/1 000 habitants (2025 est.)",
    "parsed": {
     "value": 6.46,
@@ -284,7 +284,7 @@
     "year": 2025
    }
   },
-  "Taux de mortalité": {
+  "death_rate": {
    "text": "11.36 décès pour 1 000 habitants (2025 est.)",
    "parsed": {
     "value": 11.36,
@@ -292,7 +292,7 @@
     "year": 2025
    }
   },
-  "Taux net de migration": {
+  "net_migration_rate": {
    "text": "12,48 migrants/1 000 habitants (2025 est.)",
    "parsed": {
     "value": 12.48,
@@ -300,11 +300,11 @@
     "year": 2025
    }
   },
-  "Répartition de la population": {
+  "population_distribution": {
    "text": "le deuxième pays le plus densément peuplé au monde (après Macao); toute sa population vit sur 2 km2 (0,8 mi2)"
   },
-  "Urbanisation": {
-   "population urbaine": {
+  "urbanization": {
+   "urban_population": {
     "text": "100 % de la population totale (2023)",
     "parsed": {
      "value": 100,
@@ -312,7 +312,7 @@
      "year": 2023
     }
    },
-   "taux d ' urbanisation": {
+   "rate_of_urbanization": {
     "text": "0,5% taux de variation annuel (2020-25 est.)",
     "parsed": {
      "value": 0.5,
@@ -320,7 +320,7 @@
     }
    }
   },
-  "Grandes zones urbaines - population": {
+  "major_urban_areas_population": {
    "text": "39 000 MONACO (capital) (2018)",
    "parsed": {
     "value": 39000,
@@ -328,36 +328,36 @@
     "year": 2018
    }
   },
-  "Proportion de femmes": {
-   "à la naissance": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.04 hommes/femmes",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "0-14 ans": {
+   "0_14_years": {
     "text": "1.05 hommes/femmes",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15-64 ans": {
+   "15_64_years": {
     "text": "1.02 hommes/femmes",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "65 ans et plus": {
+   "65_years_and_over": {
     "text": "0,8 homme(s)/femme",
     "parsed": {
      "value": 0.8,
      "unit": "male"
     }
    },
-   "population totale": {
+   "total_population": {
     "text": "0.93 hommes/femmes (2024 est.)",
     "parsed": {
      "value": 0.93,
@@ -366,7 +366,7 @@
     }
    }
   },
-  "Taux de mortalité maternelle": {
+  "maternal_mortality_ratio": {
    "text": "5 décès pour 100 000 naissances vivantes (2023 est.)",
    "parsed": {
     "value": 5,
@@ -374,8 +374,8 @@
     "year": 2023
    }
   },
-  "Taux de mortalité infantile": {
-   "total général": {
+  "infant_mortality_rate": {
+   "total": {
     "text": "1,7 décès/1000 naissances vivantes (2025 est.)",
     "parsed": {
      "value": 1.7,
@@ -383,14 +383,14 @@
      "year": 2025
     }
    },
-   "hommes": {
+   "male": {
     "text": "2 décès/1 000 naissances vivantes",
     "parsed": {
      "value": 2,
      "unit": "deaths/1"
     }
    },
-   "femmes": {
+   "female": {
     "text": "1,4 décès/1000 naissances vivantes",
     "parsed": {
      "value": 1.4,
@@ -398,8 +398,8 @@
     }
    }
   },
-  "Espérance de vie à la naissance": {
-   "population totale": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "89,8 ans (2024 est.)",
     "parsed": {
      "value": 89.8,
@@ -407,14 +407,14 @@
      "year": 2024
     }
    },
-   "hommes": {
+   "male": {
     "text": "86 ans",
     "parsed": {
      "value": 86,
      "unit": "years"
     }
    },
-   "femmes": {
+   "female": {
     "text": "93,7 ans",
     "parsed": {
      "value": 93.7,
@@ -422,7 +422,7 @@
     }
    }
   },
-  "Taux de fécondité total": {
+  "total_fertility_rate": {
    "text": "1.55 enfants nés/femmes (2025 est.)",
    "parsed": {
     "value": 1.55,
@@ -430,29 +430,29 @@
     "year": 2025
    }
   },
-  "Taux brut de reproduction": {
+  "gross_reproduction_rate": {
    "text": "0.76 (2025 est.)",
    "parsed": {
     "value": 0.76,
     "year": 2025
    }
   },
-  "Eau potable": {
-   "amélioré: urbain": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urbain: 100% de la population (2022 est.)"
    },
-   "amélioration : total": {
+   "improved_total": {
     "text": "total: 100% de la population (2022 est.)"
    },
-   "non amélioré: urbain": {
+   "unimproved_urban": {
     "text": "urbain: 0% de la population (2022 est.)"
    },
-   "non amélioré: total": {
+   "unimproved_total": {
     "text": "total: 0% de la population (2022 est.)"
    }
   },
-  "Dépenses de santé": {
-   "Dépenses de santé (en % du PIB)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "3,7 % du PIB (2021)",
     "parsed": {
      "value": 3.7,
@@ -460,7 +460,7 @@
      "year": 2021
     }
    },
-   "Dépenses de santé (en % du budget national)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "12 % du budget national (2022 est.)",
     "parsed": {
      "value": 12,
@@ -469,7 +469,7 @@
     }
    }
   },
-  "Densité du médecin": {
+  "physician_density": {
    "text": "8,61 médecins pour 1 000 habitants (2020)",
    "parsed": {
     "value": 8.61,
@@ -477,22 +477,22 @@
     "year": 2020
    }
   },
-  "Accès aux installations sanitaires": {
-   "amélioré: urbain": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urbain: 100% de la population (2022 est.)"
    },
-   "amélioration : total": {
+   "improved_total": {
     "text": "total: 100% de la population (2022 est.)"
    },
-   "non amélioré: urbain": {
+   "unimproved_urban": {
     "text": "urbain: 0% de la population (2022 est.)"
    },
-   "non amélioré: total": {
+   "unimproved_total": {
     "text": "total: 0% de la population (2022 est.)"
    }
   },
-  "Dépenses d'éducation": {
-   "Dépenses d'éducation (% du PIB)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "1,7% du PIB (2023 est.)",
     "parsed": {
      "value": 1.7,
@@ -500,7 +500,7 @@
      "year": 2023
     }
    },
-   "Dépenses d'éducation (% du budget national)": {
+   "education_expenditure_national_budget": {
     "text": "7,7% du budget national (2023 est.)",
     "parsed": {
      "value": 7.7,
@@ -509,8 +509,8 @@
     }
    }
   },
-  "Espérance de vie scolaire (enseignement primaire et supérieur)": {
-   "total général": {
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
     "text": "21 ans (2024 est.)",
     "parsed": {
      "value": 21,
@@ -518,7 +518,7 @@
      "year": 2024
     }
    },
-   "hommes": {
+   "male": {
     "text": "20 ans (2024 est.)",
     "parsed": {
      "value": 20,
@@ -526,7 +526,7 @@
      "year": 2024
     }
    },
-   "femmes": {
+   "female": {
     "text": "22 ans (2024 est.)",
     "parsed": {
      "value": 22,
@@ -536,20 +536,20 @@
    }
   }
  },
- "Environnement": {
-  "Accords internationaux sur l ' environnement": {
-   "partie à": {
+ "environment": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Pollution atmosphérique, Pollution atmosphérique - Métaux lourds, Pollution atmosphérique - sulfure 94, Pollution atmosphérique - Composés organiques volatils, Protection de l'environnement et de l'Antarctique, Traité sur l'Antarctique, Biodiversité, Changement climatique, Protocole de Kyoto, Changement climatique - Accord de Paris, Interdiction complète des essais nucléaires, désertification, espèces menacées, déchets dangereux, droit de la mer, Convention de Londres sur l'immersion en mer, Protection de la couche d'ozone, Pollution des navires, Zones humides, Whaleing"
    },
-   "signée, mais non ratifiée": {
+   "signed_but_not_ratified": {
     "text": "aucun des accords sélectionnés"
    }
   },
-  "Climat": {
+  "climate": {
    "text": "Méditerranée avec des hivers doux et humides et des étés chauds et secs"
   },
-  "Utilisation des sols": {
-   "terres agricoles": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2022 est.)",
     "parsed": {
      "value": 0,
@@ -557,16 +557,16 @@
      "year": 2022
     }
    },
-   "terres agricoles: terres arables": {
+   "agricultural_land_arable_land": {
     "text": "terres arables: 0% (2018 est.)"
    },
-   "terres agricoles: cultures permanentes": {
+   "agricultural_land_permanent_crops": {
     "text": "cultures permanentes: 1 % (est. 2018)"
    },
-   "terres agricoles: pâturages permanents": {
+   "agricultural_land_permanent_pasture": {
     "text": "pâturage permanent: 0% (est. 2018)"
    },
-   "forêt": {
+   "forest": {
     "text": "0% (2022 est.)",
     "parsed": {
      "value": 0,
@@ -574,7 +574,7 @@
      "year": 2022
     }
    },
-   "autres": {
+   "other": {
     "text": "100 % (2022 est.)",
     "parsed": {
      "value": 100,
@@ -583,8 +583,8 @@
     }
    }
   },
-  "Urbanisation": {
-   "population urbaine": {
+  "urbanization": {
+   "urban_population": {
     "text": "100 % de la population totale (2023)",
     "parsed": {
      "value": 100,
@@ -592,7 +592,7 @@
      "year": 2023
     }
    },
-   "taux d ' urbanisation": {
+   "rate_of_urbanization": {
     "text": "0,5% taux de variation annuel (2020-25 est.)",
     "parsed": {
      "value": 0.5,
@@ -600,7 +600,7 @@
     }
    }
   },
-  "Émissions de particules": {
+  "particulate_matter_emissions": {
    "text": "9,2 microgrammes par mètre cube (2019 est.)",
    "parsed": {
     "value": 9.2,
@@ -608,8 +608,8 @@
     "year": 2019
    }
   },
-  "Déchets et recyclage": {
-   "déchets solides municipaux produits annuellement": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "46 000 tonnes (2024 est.)",
     "parsed": {
      "value": 46000,
@@ -617,7 +617,7 @@
      "year": 2024
     }
    },
-   "pourcentage de déchets solides municipaux recyclés": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "5,4 % (estimation 2012)",
     "parsed": {
      "value": 5.4,
@@ -626,8 +626,8 @@
     }
    }
   },
-  "Retrait total d'eau": {
-   "municipaux": {
+  "total_water_withdrawal": {
+   "municipal": {
     "text": "10 millions de mètres cubes (2020 est.)",
     "parsed": {
      "value": 10000000,
@@ -635,7 +635,7 @@
      "year": 2020
     }
    },
-   "industrielle": {
+   "industrial": {
     "text": "0 mètre cube (2017 est.)",
     "parsed": {
      "value": 0,
@@ -643,7 +643,7 @@
      "year": 2017
     }
    },
-   "agricole": {
+   "agricultural": {
     "text": "0 mètre cube (2017 est.)",
     "parsed": {
      "value": 0,
@@ -653,73 +653,73 @@
    }
   }
  },
- "Gouvernement": {
-  "Nom du pays": {
-   "forme longue conventionnelle": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Principauté de Monaco"
    },
-   "forme courte conventionnelle": {
+   "conventional_short_form": {
     "text": "Monaco"
    },
-   "forme longue locale": {
+   "local_long_form": {
     "text": "Principe de Monaco"
    },
-   "forme courte locale": {
+   "local_short_form": {
     "text": "Monaco"
    },
-   "etymologie": {
+   "etymology": {
     "text": "fondée en tant que colonie grecque au VIe siècle avant J.-C., l'origine du nom n'est pas claire; il pourrait dériver du terme grec monoikos (solitaire), le mot ligurien monegu (rock), ou le mot basque muno (montagne)"
    }
   },
-  "Type de gouvernement": {
+  "government_type": {
    "text": "monarchie constitutionnelle"
   },
-  "Capitaux": {
-   "nom": {
+  "capital": {
+   "name": {
     "text": "Monaco"
    },
-   "coordonnées géographiques": {
+   "geographic_coordinates": {
     "text": "43 44 N, 7 25 E"
    },
-   "différence de temps": {
+   "time_difference": {
     "text": "UTC+1 (6 heures d'avance sur Washington, DC, pendant l'heure normale)"
    },
-   "heure avancée": {
+   "daylight_saving_time": {
     "text": "+1h, commence dimanche dernier en mars; se termine dimanche dernier en octobre"
    },
-   "etymologie": {
+   "etymology": {
     "text": "fondée en tant que colonie grecque au VIe siècle avant J.-C., l'origine du nom n'est pas claire; il pourrait dériver du terme grec monoikos (solitaire), le mot ligurien monegu (rock), ou le mot basque muno (montagne)"
    }
   },
-  "Divisions administratives": {
+  "administrative_divisions": {
    "text": "pas de division administrative de premier ordre telle que définie par le gouvernement américain, mais 4 quarts (quartiers, singulier - quartier); Fontvieille, La Condamine, Monaco-Ville, Monte-Carlo",
-   "remarque": "note: Moneghetti, une partie de la Condamine, est parfois appelée le cinquième trimestre de Monaco"
+   "note": "note: Moneghetti, une partie de la Condamine, est parfois appelée le cinquième trimestre de Monaco"
   },
-  "Système juridique": {
+  "legal_system": {
    "text": "système de droit civil influencé par la tradition juridique française"
   },
-  "Constitution": {
-   "historique": {
+  "constitution": {
+   "history": {
     "text": "précédent 1911 (suspendu 1959); dernier adopté 17 décembre 1962"
    },
-   "le processus d'amendement": {
+   "amendment_process": {
     "text": "proposé par accord conjoint du chef d'État (le prince) et du Conseil national; l'adoption nécessite le vote à la majorité des deux tiers des membres du Conseil national"
    }
   },
-  "Participation des organisations de droit international": {
+  "international_law_organization_participation": {
    "text": "n'a pas soumis de déclaration de compétence de la CIJ; État non partie à la CICt"
   },
-  "Citoyenneté": {
-   "citoyenneté de naissance": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "aucun"
    },
-   "citoyenneté par ascendance seulement": {
+   "citizenship_by_descent_only": {
     "text": "le père doit être citoyen de Monaco; dans le cas d'un enfant né hors mariage, la mère doit être citoyenne et le père inconnu"
    },
-   "double citoyenneté reconnue": {
+   "dual_citizenship_recognized": {
     "text": "aucun"
    },
-   "exigences de résidence pour la naturalisation": {
+   "residency_requirement_for_naturalization": {
     "text": "10 ans",
     "parsed": {
      "value": 10,
@@ -727,153 +727,153 @@
     }
    }
   },
-  "Quantité": {
+  "suffrage": {
    "text": "18 ans; universel",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Pouvoir exécutif": {
-   "chef d'état": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "Prince ALBERT II (depuis le 6 avril 2005)"
    },
-   "chef du gouvernement": {
+   "head_of_government": {
     "text": "Ministre d'État Christophe MIRMAND (depuis le 21 juillet 2025)"
    },
    "cabinet": {
     "text": "Conseil de gouvernement sous l'autorité du monarque"
    },
-   "processus d ' élection et de nomination": {
+   "election_appointment_process": {
     "text": "la monarchie est héréditaire; ministre d'État nommé par le monarque sur une liste de trois candidats nationaux français présentée par le gouvernement français"
    }
   },
-  "Pouvoir législatif": {
-   "dénomination législative": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "Conseil national"
    },
-   "structure législative": {
+   "legislative_structure": {
     "text": "unicaméral"
    },
-   "nombre de sièges": {
+   "number_of_seats": {
     "text": "24 (tous élus au suffrage direct)",
     "parsed": {
      "value": 24
     }
    },
-   "système électoral": {
+   "electoral_system": {
     "text": "représentation proportionnelle"
    },
-   "portée des élections": {
+   "scope_of_elections": {
     "text": "renouvellement complet"
    },
-   "durée du mandat": {
+   "term_in_office": {
     "text": "5 ans",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "date d'élection la plus récente": {
+   "most_recent_election_date": {
     "text": "2/5/2023",
     "parsed": {
      "value": 2,
      "unit": "/5/2023"
     }
    },
-   "partis élus et sièges par parti": {
+   "parties_elected_and_seats_per_party": {
     "text": "Union nationale monégasque"
    },
-   "pourcentage de femmes dans les chambres": {
+   "percentage_of_women_in_chamber": {
     "text": "45.8%",
     "parsed": {
      "value": 45.8,
      "unit": "%"
     }
    },
-   "date prévue de la prochaine élection": {
+   "expected_date_of_next_election": {
     "text": "Février 2028"
    }
   },
-  "Pouvoir judiciaire": {
-   "tribunal(s) supérieur(s)": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Cour suprême (composée de 5 membres permanents et de 2 suppléants)"
    },
-   "sélection des juges et mandat": {
+   "judge_selection_and_term_of_office": {
     "text": "Membres de la Cour suprême nommés par le monarque sur proposition du Conseil national, du Conseil d ' État, du Conseil de la Couronne, de la Cour d ' appel et de la Cour de première instance"
    },
-   "juridictions inférieures": {
+   "subordinate_courts": {
     "text": "Cour d'appel; Tribunal civil de première instance"
    }
   },
-  "Partis politiques": {
+  "political_parties": {
    "text": "Union nationale monégasque (comprend Horizon Monaco, Primo!, Union monégasque)\nHorizon Monaco\nPriorite Monaco ou Primo !\nUnion monégasque"
   },
-  "Représentation diplomatique aux États-Unis": {
-   "chef de mission": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Ambassadeur Maguy MACCARIO DOYLE (depuis le 3 décembre 2013)"
    },
-   "chancellerie": {
+   "chancery": {
     "text": "888 17th Street NW, Suite 500, Washington, DC 20006"
    },
-   "téléphone": {
+   "telephone": {
     "text": "[1] (202) 234-1530"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 244-7656"
    },
-   "adresse électronique et site web": {
+   "email_address_and_website": {
     "text": "informations générales\n\nhttps://monacodc.org/index.html"
    },
-   "consulat(s) général(s)": {
+   "consulate_s_general": {
     "text": "New York"
    }
   },
-  "Représentation diplomatique américaine": {
-   "ambassade": {
+  "diplomatic_representation_from_the_us": {
+   "embassy": {
     "text": "Les États-Unis n'ont pas d'ambassade à Monaco; l'ambassadeur des États-Unis en France est accrédité à Monaco; le consul général des États-Unis à Marseille (France), sous l'autorité de l'ambassadeur des États-Unis en France, s'occupe des questions diplomatiques et consulaires concernant Monaco; +(33)(1) 43-12-22-22, entrer zéro \"0\" après l'accueil automatisé; l'ambassade des États-Unis à Paris, 2 Avenue Gabriel, 75008 Paris, France"
    }
   },
-  "Participation des organisations internationales": {
+  "international_organization_participation": {
    "text": "CD, CE, FAO, AIEA, OACI, CCI (comités nationaux), ICRM, IFRCS, IHO, OMI, IMSO, Interpol, CIO, UIP, ITSO, UIT, OEA (observateur), OIF, OIAC, OSCE, Convention de Schengen (membre de facto), ONU, CNUCED, UNESCO, ONUDI, Union latine, OMT, UPU, OMS, OMPI, OMM"
   },
-  "L'indépendance": {
+  "independence": {
    "text": "1419 (début du régime permanent par la Chambre de GRIMALDI)",
    "parsed": {
     "value": 1419
    }
   },
-  "Fête nationale": {
+  "national_holiday": {
    "text": "Journée nationale (Journée de Saint Rainier), 19 novembre 1857)"
   },
-  "Drapeau": {
+  "flag": {
    "text": "description: deux bandes horizontales égales de rouge (en haut) et de blanc\n\nhistoire: utilise les couleurs de la Maison de Grimaldi au pouvoir; les couleurs sont en usage depuis 1339, ce qui en fait l'un des plus anciens drapeaux nationaux du monde",
-   "remarque": "note: similaire aux drapeaux de l'Indonésie (plus longue) et de la Pologne (couleurs inversés)"
+   "note": "note: similaire aux drapeaux de l'Indonésie (plus longue) et de la Pologne (couleurs inversés)"
   },
-  "Symbole(s) national(s)": {
+  "national_symbol_s": {
    "text": "losanges rouges et blanches (forme de diamant)"
   },
-  "Couleur(s) nationale(s)": {
+  "national_color_s": {
    "text": "rouge, blanc"
   },
-  "Hymnes nationaux": {
-   "titre": {
+  "national_anthem_s": {
+   "title": {
     "text": "\"A Marcia de Muneghu\" (La Marche de Monaco)"
    },
-   "paroles/musique": {
+   "lyrics_music": {
     "text": "Louis NOTARI/Charles ALBRECHT"
    },
-   "historique": {
+   "history": {
     "text": "musique adoptée en 1867, paroles adoptées en 1931; seules les paroles monégasques sont officielles; la version française est connue sous le nom de \"Hymne Monégasque\" (Anthem monégasque); les mots ne sont généralement chantés qu'à des occasions officielles"
    }
   }
  },
- "Économie": {
-  "Aperçu économique": {
+ "economy": {
+  "economic_overview": {
    "text": "économie européenne à revenu élevé; non-utilisateur de l'euro de l'UE; considéré comme un paradis fiscal; tourisme et banques sont des secteurs les plus importants; impact négatif de COVID-19; grand musée océanographique; parmi les biens immobiliers les plus chers; grandes entreprises publiques"
   },
-  "PIB réel (parité de pouvoir d'achat)": {
-   "PIB réel (parité de pouvoir d'achat) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "8,924 milliards de dollars (2024 est.)",
     "parsed": {
      "value": 8924000000,
@@ -881,7 +881,7 @@
      "year": 2024
     }
    },
-   "PIB réel (parité de pouvoir d'achat) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "8,749 milliards de dollars (2023 est.)",
     "parsed": {
      "value": 8749000000,
@@ -889,7 +889,7 @@
      "year": 2023
     }
    },
-   "PIB réel (parité de pouvoir d'achat) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "8,329 milliards de dollars (2022 est.)",
     "parsed": {
      "value": 8329000000.000001,
@@ -897,10 +897,10 @@
      "year": 2022
     }
    },
-   "remarque": "note : données en dollars 2015"
+   "note": "note : données en dollars 2015"
   },
-  "Taux de croissance du PIB réel": {
-   "Taux de croissance du PIB réel 2023": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
     "text": "5% (2023 est.)",
     "parsed": {
      "value": 5,
@@ -908,7 +908,7 @@
      "year": 2023
     }
    },
-   "Taux de croissance du PIB réel 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "11 % (2022 est.)",
     "parsed": {
      "value": 11,
@@ -916,7 +916,7 @@
      "year": 2022
     }
    },
-   "Taux de croissance du PIB réel 2021": {
+   "real_gdp_growth_rate_2021": {
     "text": "22,2% (2021 est.)",
     "parsed": {
      "value": 22.2,
@@ -924,10 +924,10 @@
      "year": 2021
     }
    },
-   "remarque": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
   },
-  "PIB réel par habitant": {
-   "PIB réel par habitant 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "270 100 $ (2024 est.)",
     "parsed": {
      "value": 270100,
@@ -935,7 +935,7 @@
      "year": 2024
     }
    },
-   "PIB réel par habitant 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "256 600 $ (2023 est.)",
     "parsed": {
      "value": 256600,
@@ -943,7 +943,7 @@
      "year": 2023
     }
    },
-   "PIB réel par habitant 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "226 100 $ (2022 est.)",
     "parsed": {
      "value": 226100,
@@ -951,19 +951,19 @@
      "year": 2022
     }
    },
-   "remarque": "note : données en dollars 2015"
+   "note": "note : données en dollars 2015"
   },
-  "PIB (taux de change officiel)": {
+  "gdp_official_exchange_rate": {
    "text": "10,434 milliards de dollars (2024 est.)",
-   "remarque": "note : données en dollars courants au taux de change officiel",
+   "note": "note : données en dollars courants au taux de change officiel",
    "parsed": {
     "value": 10434000000,
     "unit": "USD",
     "year": 2024
    }
   },
-  "Taux d'inflation (prix à la consommation)": {
-   "Taux d'inflation (prix à la consommation) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "5,9 % (2022 est.)",
     "parsed": {
      "value": 5.9,
@@ -971,7 +971,7 @@
      "year": 2022
     }
    },
-   "Taux d'inflation (prix à la consommation) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "2,1 % (2021 est.)",
     "parsed": {
      "value": 2.1,
@@ -979,7 +979,7 @@
      "year": 2021
     }
    },
-   "Taux d'inflation (prix à la consommation) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "0,5% (2020 est.)",
     "parsed": {
      "value": 0.5,
@@ -987,10 +987,10 @@
      "year": 2020
     }
    },
-   "remarque": "note: variation annuelle en % sur la base des prix à la consommation"
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
   },
-  "PIB - composition, par secteur d'origine": {
-   "industrie": {
+  "gdp_composition_by_sector_of_origin": {
+   "industry": {
     "text": "11,5% (2023 est.)",
     "parsed": {
      "value": 11.5,
@@ -1006,72 +1006,72 @@
      "year": 2023
     }
    },
-   "remarque": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
   },
-  "Produits agricoles": {
+  "agricultural_products": {
    "text": "aucune"
   },
-  "Secteurs": {
+  "industries": {
    "text": "banque, assurance, tourisme, construction, petits produits industriels et de consommation"
   },
-  "Exportations - partenaires": {
+  "exports_partners": {
    "text": "Italie, Suisse, Allemagne, Belgique, Espagne\n\n(2021)"
   },
-  "Exportations - produits de base": {
+  "exports_commodities": {
    "text": "bijoux, parfums, montres, médicaments emballés, voitures (2021)",
-   "remarque": "les cinq principaux produits d'exportation basés sur la valeur en dollars"
+   "note": "les cinq principaux produits d'exportation basés sur la valeur en dollars"
   },
-  "Importations - partenaires": {
+  "imports_partners": {
    "text": "Italie, Suisse, Royaume-Uni, Allemagne, Chine (2021)"
   },
-  "Importations - produits de base": {
+  "imports_commodities": {
    "text": "bijoux, voitures et pièces de véhicules, bateaux de plaisance, produits en plastique, art (2021)"
   },
-  "Taux de change": {
-   "Monnaie": {
+  "exchange_rates": {
+   "currency": {
     "text": "(EUR) par dollar des États-Unis -"
    },
-   "Taux de change 2024": {
+   "exchange_rates_2024": {
     "text": "0.924 (2024 est.)",
     "parsed": {
      "value": 0.924,
      "year": 2024
     }
    },
-   "Taux de change 2023": {
+   "exchange_rates_2023": {
     "text": "0.925 (2023 est.)",
     "parsed": {
      "value": 0.925,
      "year": 2023
     }
    },
-   "Taux de change 2022": {
+   "exchange_rates_2022": {
     "text": "0.95 (2022 est.)",
     "parsed": {
      "value": 0.95,
      "year": 2022
     }
    },
-   "Taux de change 2021": {
+   "exchange_rates_2021": {
     "text": "0.845 (2021 est.)",
     "parsed": {
      "value": 0.845,
      "year": 2021
     }
    },
-   "Taux de change 2020": {
+   "exchange_rates_2020": {
     "text": "0.876 (2020 est.)",
     "parsed": {
      "value": 0.876,
      "year": 2020
     }
    },
-   "remarque": "note: bien qu'il ne soit pas membre de l'UE, Monaco, en raison de ses accords monétaires et bancaires préexistants avec la France, a conclu un accord monétaire de 1998 avec l'UE pour produire des pièces en euros limitées, mais non des billets, qui ont commencé à être appliquées en janvier 2002 et ont été remplacées par un nouvel accord de l'UE en 2012"
+   "note": "note: bien qu'il ne soit pas membre de l'UE, Monaco, en raison de ses accords monétaires et bancaires préexistants avec la France, a conclu un accord monétaire de 1998 avec l'UE pour produire des pièces en euros limitées, mais non des billets, qui ont commencé à être appliquées en janvier 2002 et ont été remplacées par un nouvel accord de l'UE en 2012"
   }
  },
- "Énergie": {
-  "Accès à l'électricité": {
-   "électrification - population totale": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100 % (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1081,16 +1081,16 @@
    }
   }
  },
- "Communications": {
-  "Téléphones - lignes fixes": {
-   "total des abonnements": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "43 000 (2023 est.)",
     "parsed": {
      "value": 43000,
      "year": 2023
     }
    },
-   "abonnements pour 100 habitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "111 (2023 est.)",
     "parsed": {
      "value": 111,
@@ -1098,15 +1098,15 @@
     }
    }
   },
-  "Téléphones mobiles": {
-   "total des abonnements": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "41 500 (2024 est.)",
     "parsed": {
      "value": 41500,
      "year": 2024
     }
    },
-   "abonnements pour 100 habitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "107 (2024 est.)",
     "parsed": {
      "value": 107,
@@ -1114,14 +1114,14 @@
     }
    }
   },
-  "Médias audiovisuels": {
+  "broadcast_media": {
    "text": "TV Monte-Carlo exploite une chaîne de télévision; la télévision par câble est disponible; Radio Monte-Carlo dispose de vastes réseaux de radio en France et en Italie, avec des émissions de langue française en France à partir des années 60 et des émissions de langue italienne en Italie à partir des années 70; d'autres stations de radio comprennent Riviera Radio et Radio Monaco"
   },
-  "Code pays Internet": {
+  "internet_country_code": {
    "text": ".mc"
   },
-  "Internautes": {
-   "pourcentage de la population": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "99 % (2023 est.)",
     "parsed": {
      "value": 99,
@@ -1130,15 +1130,15 @@
     }
    }
   },
-  "Haut débit - abonnements fixes": {
-   "total général": {
+  "broadband_fixed_subscriptions": {
+   "total": {
     "text": "22 000 (2023 est.)",
     "parsed": {
      "value": 22000,
      "year": 2023
     }
    },
-   "abonnements pour 100 habitants": {
+   "subscriptions_per_100_inhabitants": {
     "text": "56 (2023 est.)",
     "parsed": {
      "value": 56,
@@ -1147,87 +1147,87 @@
    }
   }
  },
- "Transports": {
-  "Préfixe du code du pays d'immatriculation des aéronefs civils": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "3A",
    "parsed": {
     "value": 3,
     "unit": "A"
    }
   },
-  "Hélicoptères": {
+  "heliports": {
    "text": "3 (2025)",
    "parsed": {
     "value": 3,
     "year": 2025
    }
   },
-  "Chemins de fer": {
+  "railways": {
    "text": "note: Monaco a une seule gare mais n'exploite pas son propre service ferroviaire; l'opérateur français SNCF exploite des services ferroviaires à Monaco"
   },
-  "Merchant maritime": {
-   "total général": {
+  "merchant_marine": {
+   "total": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    }
   },
-  "Ports": {
-   "total des ports": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
      "year": 2024
     }
    },
-   "grande": {
+   "large": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "moyenne": {
+   "medium": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "petite": {
+   "small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "très petite": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "ports avec terminaux pétroliers": {
+   "ports_with_oil_terminals": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "ports clés": {
+   "key_ports": {
     "text": "Monaco"
    }
   }
  },
- "Militaire et sécurité": {
-  "Forces militaires et de sécurité": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "pas de forces militaires régulières; Princes Company of Carabiniers (Compagnie des carabiniers du Prince, Direction de la Sûreté Publique), Service d'incendie et d'urgence (Corps des Sapeurs-pompiers de Monaco) (2025)",
-   "remarque": "note: la responsabilité première de la Compagnie des Carabiniers du Prince est de protéger le palais; la police maintient l'ordre public"
+   "note": "note: la responsabilité première de la Compagnie des Carabiniers du Prince est de protéger le palais; la police maintient l'ordre public"
   },
-  "Militaire - note": {
+  "military_note": {
    "text": "par traité, la France est chargée de défendre l'indépendance et la souveraineté de Monaco"
   }
  },
- "Questions transnationales": {
-  "Réfugiés et déplacés": {
-   "réfugiés": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
     "text": "17 (2024 est.)",
     "parsed": {
      "value": 17,

@@ -1,0 +1,1875 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Le Venezuela est l'un des trois pays qui ont émergé de l'effondrement de la Grande Colombie en 1830, les autres étant l'Équateur et la Nouvelle Grenade (Colombie). Pendant la majeure partie de la première moitié du XXe siècle, des hommes forts militaires ont gouverné le Venezuela et favorisé l'industrie pétrolière tout en permettant certaines réformes sociales. Jusqu'en 1999, les gouvernements démocratiquement élus se déroulaient en grande partie, mais Hugo CHAVEZ, président de 1999 à 2013, exerçait un contrôle autoritaire sur les autres branches du gouvernement. Cette tendance s'est poursuivie en 2018 lorsque Nicolas MADURO a revendiqué la présidence pour son deuxième mandat dans une élection boycottée par la plupart des partis d'opposition et largement considérée comme frauduleuse. Les élections législatives de 2020 ont également été considérées comme frauduleuses, et la plupart des partis d'opposition et de nombreux acteurs internationaux considèrent l'Assemblée nationale comme illégitime. En 2021, de nombreux partis d'opposition ont rompu un boycott électoral de trois ans et ont participé à des élections mauriciennes et gibératoires, malgré des conditions erronées. En conséquence, l'opposition a plus que doublé sa représentation au niveau des maires et a conservé quatre des 23 gouverneurs. Les élections régionales de 2021 ont marqué la première fois depuis 2006 que l'UE a été autorisée à envoyer une mission d'observation électorale au Venezuela.\n\nMADURO a imposé de fortes restrictions à la liberté d'expression et à la presse. Depuis CHAVEZ, le parti au pouvoir a élargi le rôle de l'État dans l'économie par des expropriations de grandes entreprises, des contrôles stricts des changes et des prix et une dépendance excessive à l'égard des revenus de l'industrie pétrolière. Des années de mauvaise gestion économique ont laissé le Venezuela mal préparé à faire face à la baisse mondiale des prix du pétrole en 2014, ce qui a entraîné une baisse des dépenses sociales publiques, une pénurie de biens de base et une inflation élevée. Les mauvaises conditions de vie ont incité près de 8 millions de Vénézuéliens à émigrer, principalement dans les pays voisins. Les États-Unis ont imposé des sanctions financières à MADURO et à ses représentants en 2017 et aux secteurs de l'économie vénézuélienne en 2018. L'allégement limité des sanctions a suivi lorsque l'administration MADURO a commencé à faire des concessions démocratiques et électorales.\n\nLa mauvaise gestion du gouvernement et le manque d'investissement dans les infrastructures ont également affaibli le secteur énergétique du pays. Caracas a assoupli certains contrôles pour atténuer l'impact de sa crise économique soutenue, par exemple en permettant une plus grande flexibilité des importations pour le secteur privé et l'utilisation informelle du dollar américain et d'autres devises internationales. Les violations des droits de l'homme, les crimes violents qui sévissent, les manipulations politiques des systèmes judiciaire et électoral et la corruption sont des sujets de préoccupation permanents."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Amérique du Sud Nord, bordant la mer des Caraïbes et l ' océan Atlantique Nord, entre la Colombie et le Guyana"
+  },
+  "geographic_coordinates": {
+   "text": "8 00 N, 66 00 W"
+  },
+  "map_references": {
+   "text": "Amérique du Sud"
+  },
+  "area": {
+   "total": {
+    "text": "912 050 km2",
+    "parsed": {
+     "value": 912050,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "882 050 km2",
+    "parsed": {
+     "value": 882050,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "30 000 km2",
+    "parsed": {
+     "value": 30000,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "presque six fois la taille de la Géorgie; un peu plus de deux fois la taille de la Californie"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "5 267 km",
+    "parsed": {
+     "value": 5267,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Brésil 2 137 km; Colombie 2 341 km; Guyana 789 km"
+   }
+  },
+  "coastline": {
+   "text": "2 800 km",
+   "parsed": {
+    "value": 2800,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "15 nm",
+    "parsed": {
+     "value": 15,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 m de profondeur ou jusqu'à la profondeur d'exploitation",
+    "parsed": {
+     "value": 200,
+     "unit": "-m depth or to the depth of exploitation"
+    }
+   }
+  },
+  "climate": {
+   "text": "tropical; chaud, humide; plus modéré dans les hautes terres"
+  },
+  "terrain": {
+   "text": "Les monts Andes et les basses terres de Maracaibo dans le nord-ouest; les plaines centrales (lanos); les hautes terres de la Guyane dans le sud-est"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Pico Bolivar 4,978 m"
+   },
+   "lowest_point": {
+    "text": "Mer des Caraïbes 0 m"
+   },
+   "mean_elevation": {
+    "text": "450 m",
+    "parsed": {
+     "value": 450,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "pétrole, gaz naturel, minerai de fer, or, bauxite, autres minéraux, hydroélectricité, diamants"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "24,4 % (2023 est.)",
+    "parsed": {
+     "value": 24.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 2,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 20,6% (2023 est.)"
+   },
+   "forest": {
+    "text": "53,5% (2023 est.)",
+    "parsed": {
+     "value": 53.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "22,1% (2023 est.)",
+    "parsed": {
+     "value": 22.1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "10,550 km2 (2012)",
+   "parsed": {
+    "value": 10550,
+    "unit": "sq km",
+    "year": 2012
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "salt_water_lake_s": {
+    "text": "Lago de Maracaibo - 13 010 km2"
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Rio Negro (partagé avec la Colombie [s] et le Brésil [m]) - 2 250 km; source et embouchure de la rivière Orinoco (partagé avec la Colombie) - 2 101 km\n\nnote: [s] après le nom du pays indique la source du fleuve; [m] après le nom du pays indique l'embouchure du fleuve"
+  },
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
+    "text": "Amazonie (6 145 186 km2), Orinoco (953 675 km2)"
+   }
+  },
+  "population_distribution": {
+   "text": "la majeure partie de la population est concentrée dans les hautes terres du nord et de l'ouest le long d'un éperon est à l'extrémité nord des Andes, une région qui comprend la capitale de Caracas"
+  },
+  "natural_hazards": {
+   "text": "sujets à des inondations, à des glissements de roches, à des glissements de boue; sécheresses périodiques"
+  },
+  "geography_note": {
+   "text": "note 1: Le pays se trouve sur les principales routes maritimes et aériennes reliant l'Amérique du Nord et du Sud\n\nNote 2: Le Venezuela possède une géologie des plus uniques au monde; les tepuis sont les montagnes de table massives des Highlands de la Guyane occidentale qui ont tendance à être isolées et soutiennent ainsi des espèces végétales et animales endémiques uniques; leurs falaises pures contribuent à créer certaines des cascades les plus spectaculaires au monde, y compris Angel Falls, la plus haute au monde (979 m; 3 212 pi) qui tombe d'Auyan Tepui"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "31 755 435 (2025 est.)",
+    "parsed": {
+     "value": 31755435,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "15,808,263",
+    "parsed": {
+     "value": 15808263
+    }
+   },
+   "female": {
+    "text": "15,947,172",
+    "parsed": {
+     "value": 15947172
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Vénézuéliens"
+   },
+   "adjective": {
+    "text": "Venezuela"
+   }
+  },
+  "ethnic_groups": {
+   "text": "espagnol, italien, portugais, arabe, allemand, africain, autochtone"
+  },
+  "languages": {
+   "languages": {
+    "text": "Espagnol (officiel) 98,2%, indigène 1,3%, portugais 0,1%, autre 0,4% (2023 est.)"
+   },
+   "major_language_sample_s": {
+    "text": "La Libreta Informativa del Mundo, la fuente indispensable de information básica. (espagnol)\n\nLe World Factbook, source indispensable d'information de base."
+   }
+  },
+  "religions": {
+   "text": "Catholique romain 48,1%, protestant 31,6% (évangélisme 31,4%, adventiste 0,2%), Témoin de Jéhovah 1,4%, Afro-Américain/Embanda 0,7%, autres 0,1%, croyant 3,5%, agnostique 0,1%, athée, 0,4%, aucun 13,6%, non spécifié 0,6% (2023 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "25% (hommes 3 987 361 femmes 3 811 307)",
+    "parsed": {
+     "value": 25,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "65,9% (hommes 10 264 353/femmes 10 330 376)",
+    "parsed": {
+     "value": 65.9,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "9,1 % (2024 est.) (hommes 1 303 737/femmes 1 553 172)",
+    "parsed": {
+     "value": 9.1,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "51,8 (2025 est.)",
+    "parsed": {
+     "value": 51.8,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "37,5 (2025 est.)",
+    "parsed": {
+     "value": 37.5,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "14.3 (2025 est.)",
+    "parsed": {
+     "value": 14.3,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "7 (2025 est.)",
+    "parsed": {
+     "value": 7,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "31,3 ans (2025 est.)",
+    "parsed": {
+     "value": 31.3,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "30,3 ans",
+    "parsed": {
+     "value": 30.3,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "31,7 ans",
+    "parsed": {
+     "value": 31.7,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,88% (2025 est.)",
+   "parsed": {
+    "value": 0.88,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "16,45 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 16.45,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "6.54 décès/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 6.54,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-1.15 migrants/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": -1.15,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la majeure partie de la population est concentrée dans les hautes terres du nord et de l'ouest le long d'un éperon est à l'extrémité nord des Andes, une région qui comprend la capitale de Caracas"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "88,4% de la population totale (2023)",
+    "parsed": {
+     "value": 88.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,16 % (2020-25 est.)",
+    "parsed": {
+     "value": 1.16,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "2,972 millions de CARACAS (capital), 2,368 millions de Maracaibo, 1,983 millions de Valence, 1,254 millions de Barquisimeto, 1,243 millions de Maracay, 964 000 Ciudad Guayana (2023)",
+   "parsed": {
+    "value": 2972000,
+    "unit": "CARACAS",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "0,99 hommes/femmes",
+    "parsed": {
+     "value": 0.99,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,84 homme(s)/femme",
+    "parsed": {
+     "value": 0.84,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0,99 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 0.99,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "227 décès/100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 227,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "13,6 décès/1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 13.6,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "15,4 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 15.4,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "12,2 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 12.2,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "74,5 ans (2024 est.)",
+    "parsed": {
+     "value": 74.5,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "71,5 ans",
+    "parsed": {
+     "value": 71.5,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "77,7 ans",
+    "parsed": {
+     "value": 77.7,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "2.16 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 2.16,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "1,05 (2025 est.)",
+   "parsed": {
+    "value": 1.05,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_total": {
+    "text": "total: 93,3% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 6,7 % de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "4% du PIB (2021)",
+    "parsed": {
+     "value": 4,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "6% du budget national (2022 est.)",
+    "parsed": {
+     "value": 6,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "1.66 médecins/1 000 habitants (2017)",
+   "parsed": {
+    "value": 1.66,
+    "unit": "physicians/1",
+    "year": 2017
+   }
+  },
+  "hospital_bed_density": {
+   "text": "1 lit/1 000 habitants (2020 est.)",
+   "parsed": {
+    "value": 1,
+    "unit": "beds/1",
+    "year": 2020
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_total": {
+    "text": "total: 98,4% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 1,6 % de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "25.6% (2016)",
+   "parsed": {
+    "value": 25.6,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "2,51 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 2.51,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "1.54 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 1.54,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0,01 litre d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0.01,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0.92 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.92,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0,03 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.03,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "0% du PIB (2023 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "10,3% budget national (2024 est.)",
+    "parsed": {
+     "value": 10.3,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "97,2% (est. 2017)",
+    "parsed": {
+     "value": 97.2,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "male": {
+    "text": "97,2% (est. 2017)",
+    "parsed": {
+     "value": 97.2,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "female": {
+    "text": "97,3 % (est. 2017)",
+    "parsed": {
+     "value": 97.3,
+     "unit": "%",
+     "year": 2017
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "pollution des eaux usées de Lago de Valencia; pollution pétrolière et urbaine de Lago de Maracaibo; déforestation; dégradation des sols; pollution urbaine et industrielle, en particulier le long de la côte caraïbe; menace pour l'écosystème des forêts tropicales résultant des opérations minières"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Antarctique-Protection de l'environnement, Traité sur l'Antarctique, Biodiversité, Changement climatique-Protocole de Kyoto, Changement climatique-Accord de Paris, Interdiction complète des essais nucléaires, désertification, espèces menacées, déchets dangereux, conservation de la vie marine, interdiction des essais nucléaires, protection de la couche d'ozone, pollution des navires, bois tropicaux 2006, zones humides"
+   },
+   "signed_but_not_ratified": {
+    "text": "aucun des accords sélectionnés"
+   }
+  },
+  "climate": {
+   "text": "tropical; chaud, humide; plus modéré dans les hautes terres"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "24,4 % (2023 est.)",
+    "parsed": {
+     "value": 24.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 2,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 20,6% (2023 est.)"
+   },
+   "forest": {
+    "text": "53,5% (2023 est.)",
+    "parsed": {
+     "value": 53.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "22,1% (2023 est.)",
+    "parsed": {
+     "value": 22.1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "88,4% de la population totale (2023)",
+    "parsed": {
+     "value": 88.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,16 % (2020-25 est.)",
+    "parsed": {
+     "value": 1.16,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "76,73 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 76730000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "179 000 tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 179000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "27,928 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 27928000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "48.623 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 48623000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "16,1 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 16.1,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "3595.7 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 3595.7,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "1 007,8 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 1007.8,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "328,3 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 328.3,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "7 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 7,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "9.779 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 9779000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "21,3% (2022 est.)",
+    "parsed": {
+     "value": 21.3,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "5,123 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 5123000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "793,3 millions de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 793300000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "16.71 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 16710000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "1,325 billion de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 1325000000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "République bolivarienne du Venezuela"
+   },
+   "conventional_short_form": {
+    "text": "Venezuela"
+   },
+   "local_long_form": {
+    "text": "República Bolivariana de Venezuela"
+   },
+   "local_short_form": {
+    "text": "Venezuela"
+   },
+   "former": {
+    "text": "État du Venezuela, République du Venezuela, États-Unis d ' Amérique"
+   },
+   "etymology": {
+    "text": "en 1499, les maisons d'échouement construites sur le lac Maracaibo rappelaient aux explorateurs Alonso de OJEDA et Amerigo VESPUCCI des bâtiments de Venise, Italie, et ils nommaient la région \"Venezuola\", qui signifie \"Petite Venise\""
+   }
+  },
+  "government_type": {
+   "text": "république fédérale présidentielle"
+  },
+  "capital": {
+   "name": {
+    "text": "Caracas"
+   },
+   "geographic_coordinates": {
+    "text": "10 29 N, 66 52 W"
+   },
+   "time_difference": {
+    "text": "UTC-4 (1 heure d'avance sur Washington, DC, pendant l'heure normale)"
+   },
+   "etymology": {
+    "text": "nom de la tribu Caracas qui s'est établie à l'origine dans la région; l'origine de leur nom est inconnue"
+   }
+  },
+  "administrative_divisions": {
+   "text": "23 États (estados, singulier - estado), 1 district de capitale* (capitale distrito) et 1 dépendance fédérale** (dépendance fédérale); Amazonas, Anzoátegui, Apure, Aragua, Barinas, Bolivar, Carabobo, Cojedes, Delta Amacuro, Dependencias Federales (dépendances fédérales)**, Distrito Capital (district de capitale)*, Falcon, Guárico, La Guairá, Lara, Merida, Miranda, Monagas, Nueva Esparta, Portuguesa, Sucre, Táchira, Trujillo, Yaracuy, Zulia",
+   "note": "note : la dépendance fédérale comprend 11 groupes insulaires sous contrôle fédéral, avec un total de 72 îles individuelles",
+   "parsed": {
+    "value": 23,
+    "unit": "states"
+   }
+  },
+  "legal_system": {
+   "text": "système de droit civil fondé sur le code civil espagnol"
+  },
+  "constitution": {
+   "history": {
+    "text": "nombreuses sont les précédentes; la dernière a été adoptée le 15 décembre 1999, avec effet au 30 décembre 1999"
+   },
+   "amendment_process": {
+    "text": "proposé par accord d'au moins 39% des membres de l'Assemblée nationale, par le président de la république en session avec le cabinet des ministres, ou par pétition d'au moins 15% des électeurs inscrits; l'adoption nécessite un vote à la majorité simple par l'Assemblée et l'approbation à la majorité simple par référendum"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "n'a pas présenté de déclaration de compétence de la CIJ; accepte la juridiction de la CICT"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "oui"
+   },
+   "citizenship_by_descent_only": {
+    "text": "oui"
+   },
+   "dual_citizenship_recognized": {
+    "text": "oui"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "10 ans; réduit à cinq ans pour les candidats d'Espagne, du Portugal, d'Italie ou d'un pays d'Amérique latine ou des Caraïbes",
+    "parsed": {
+     "value": 10,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président par intérim Delcy Eloína RODRÍGUEZ Gómez (depuis le 5 janvier 2026)"
+   },
+   "head_of_government": {
+    "text": "Président par intérim Delcy Eloína RODRÍGUEZ Gómez (depuis le 5 janvier 2026)"
+   },
+   "cabinet": {
+    "text": "Conseil des ministres désigné par le président"
+   },
+   "election_appointment_process": {
+    "text": "président directement élu par vote populaire à majorité simple pour un mandat de 6 ans (aucune limite de mandat)"
+   },
+   "most_recent_election_date": {
+    "text": "28 juillet 2024"
+   },
+   "election_results": {
+    "text": "2024 : résultats officiels contestés ; Nicolas MADURO Moros a été déclaré vainqueur par le Conseil national électoral contrôlé par le MADURO ; pour cent des voix - Nicolas MADURO Moros (PSUV) 52%, Edmundo GONZÁLEZ Urrutia (Indépendant) 43,2%, Luis Eduardo MARTÍNEZ (AD) 1,2%, autres 3,6%\n\n2018: Nicolas MADURO Moros réélu président; pourcentage des voix - Nicolas MADURO Moros (PSUV) 67,9%, Henri FALCON (AP) 20,9%, Javier BERTUCCI 10,8%",
+    "parsed": {
+     "value": 2024,
+     "unit": ": official results disputed"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "inconnu"
+   },
+   "note": "note 1: le président est à la fois chef d'État et chef du gouvernement\n\nNote 2: En janvier 2026, les États-Unis ont retiré Nicolas MADURO Moros de son poste de dirigeant; le Président intérimaire RODRÍGUEZ a prêté serment et devrait rester pendant une période de transition.\n\nnote 3: les États-Unis n'ont pas reconnu Nicolas MADURO Moros comme président du Venezuela; les États-Unis ont reconnu qu'Edmundo GONZÁLEZ a remporté le plus de voix lors de l'élection présidentielle du 28 juillet 2024 en raison de preuves écrasantes, y compris plus de 80% des feuilles de calcul reçues directement des bureaux de vote qui indiquent que GONZÁLEZ a obtenu le plus de voix par une marge insurmontable"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Assemblée nationale (Asamblea Nacional)"
+   },
+   "legislative_structure": {
+    "text": "unicaméral"
+   },
+   "number_of_seats": {
+    "text": "277 (tous élus au scrutin direct)",
+    "parsed": {
+     "value": 277
+    }
+   },
+   "electoral_system": {
+    "text": "système mixte"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "12/6/2020",
+    "parsed": {
+     "value": 12,
+     "unit": "/6/2020"
+    }
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "32.1%",
+    "parsed": {
+     "value": 32.1,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Mai 2025"
+   },
+   "note": "note : en 2020, le Conseil national électoral a augmenté le nombre de sièges à l'Assemblée nationale, qui est passé de 167 à 277 pour les élections de décembre 2020"
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Tribunal suprême de justice (composé de 32 juges organisés en chambres constitutionnelles, politiques, administratives, électorales, civiles, pénales et sociales)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "les juges proposés par la Commission de la postulation judiciaire (organe indépendant d'organisations s'occupant des questions juridiques et des organes du pouvoir citoyen) et nommés par l'Assemblée nationale; les juges sont nommés pour un mandat de 12 ans non renouvelable"
+   },
+   "subordinate_courts": {
+    "text": "Cours supérieures ou cours d'appel (Tribunales Supérieures); tribunaux de district (Tribunales de Distrito); tribunaux de première instance (Tribunales de Primera Instancia); tribunaux paroissiaux (Tribunales de Parroquia); juges de paix (Justicia de Paz) Réseau"
+   }
+  },
+  "political_parties": {
+   "text": "Une nouvelle ère (Un Nuevo Tiempo) ou UNT\nCambiemos Movimiento Ciudadano ou CMC\nDémocrates-chrétiens ou COPEI (également connu sous le nom de Parti social-chrétien)\nCitoyens en rencontre ou CE\nComptes clairs ou CC\nCoalition des partis fidèles à Nicolas MADURO - Grand Polonais patriotique ou GPP\nCoalition des partis d'opposition - Alliance démocratique (Alianza Democratica) (comprend AD, EL CAMBIO, COPEI, MCC et AP)\nVenez Venezuela (Vente Venezuela) ou VV\nParti communiste du Venezuela ou PCV\nConsenso en la Zona ou Conenzo\nConvergence\nAction démocratique ou AD\nLa Patrie pour tous (Patria para Todos) ou PPT\nAlliance des gens sans peur ou ABP\nFuerza Vecinal ou FV\nEspoir pour le changement (Esperanza por el Cambio) ou EL CAMBIO\nJustice d'abord (Primero Justicia) ou PJ\nLAPIZ\nMouvement vers le socialisme (Movimiento al Socialismo) ou MAS\nVolonté populaire (volontaire populaire) ou VP\nProgrès progressifs (Avanzada Progresista) ou AP\nLa cause radicale ou La Causa R\nParti socialiste uni du Venezuela ou PSUV\nVenezuela Premier (Primero Venezuela) ou PV\nMouvement progressif vénézuélien ou MPV\nVenezuela Projet ou projet PV"
+  },
+  "diplomatic_representation_in_the_us": {
+   "text": "aucune\n\nnote: l'ambassade, dirigée par l'opposition politique vénézuélienne, a annoncé le 5 janvier 2023 qu'elle avait mis fin à toutes les fonctions d'ambassade"
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur (vacant); Chargé d'affaires John McNAMARA (depuis le 1er février 2025); note - est le chef de mission de l'Unité des affaires du Venezuela, située à l'ambassade des États-Unis à Bogota"
+   },
+   "embassy": {
+    "text": "Unité des affaires du Venezuela, ambassade des États-Unis, Carrera 45 N. 24B-27, Bogota, Colombie"
+   },
+   "mailing_address": {
+    "text": "3140 Caracas Place, Washington DC 20521-3140",
+    "parsed": {
+     "value": 3140,
+     "unit": "Caracas Place"
+    }
+   },
+   "telephone": {
+    "text": "1-888-407-4747",
+    "parsed": {
+     "value": 1,
+     "unit": "-888-407-4747"
+    }
+   },
+   "email_address_and_website": {
+    "text": "ACSBogota@state.gov\n\nhttps://ve.usembassy.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ACS, Caricom (observateur), CD, CDB, CELAC, FAO, G-15, G-24, G-77, IADB, AIEA, IBRD, OACI, CCI (comités nationaux), CICt (signataire), ICRM, IDA, FIDA, IFC, IFRCS, IHO, OIT, FMI, OMI, IMSO, Interpol, CIO, OIM, UIP, ITSO, UIT, CSI (ONG), LAES, LAIA, LAS (observateur), MIGA, NAM, OEA, OPANAL, OIAC, OPEP, PCA, Petrocaribe, ONU, UNASUR, CNUCED, UNESCO, HCR, UNHRC, ONUDI, Union Latina, UNOOSA, OMT, UPU, WCO, WFTU (ONG), OMS, OMPI, OMM, OMC"
+  },
+  "independence": {
+   "text": "5 juillet 1811 (de l'Espagne)"
+  },
+  "national_holiday": {
+   "text": "Journée de l'indépendance, 5 juillet (1811)"
+  },
+  "flag": {
+   "text": "description: trois bandes horizontales égales de jaune (haut), bleu et rouge, avec les armoiries sur le côté gauche de la bande jaune et un arc de huit étoiles blanches à cinq pointes centrées sur la bande bleue\n\nsignification: jaune représente les richesses du pays, bleu pour le courage de son peuple, rouge pour le sang versé pour atteindre l'indépendance\n\nhistoire: le drapeau conserve les trois bandes horizontales égales et les trois couleurs principales du drapeau de la Grande Colombie, la république sud-américaine qui s'est rompue en 1830; en 2006, le président Hugo CHAVEZ a ajouté la huitième étoile -- les sept étoiles originales représentaient les provinces du pays qui se sont unies dans la guerre d'indépendance -- pour égaler le drapeau de Simon Bolivar à partir de 1827 et représenter la province historique de Guayana"
+  },
+  "national_symbol_s": {
+   "text": "troupe (oiseau)"
+  },
+  "national_color_s": {
+   "text": "jaune, bleu, rouge"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "Gloria al bravo pueblo (Gloire au peuple courageux)"
+   },
+   "lyrics_music": {
+    "text": "Vicente SALIAS/Juan Jose LANDAETA"
+   },
+   "history": {
+    "text": "adopté en 1881; paroles écrites en 1810; SALIAS et LANDAETA furent exécutés en 1814 pendant la lutte pour l'indépendance du Venezuela"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "3 (2 culturels, 1 naturel)",
+    "parsed": {
+     "value": 3
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Coro et son port (c); Parc national Canaima (n); Ciudad Universitaria de Caracas (c)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "Économie sud-américaine; hyperinflation continue depuis le milieu des années 2010; économie chaotique due à la corruption politique, aux coupes d'infrastructures et aux violations des droits de l'homme; en défaut de dette; exportateur de pétrole; consommateur d'énergie hydroélectrique; relations croissantes avec la Chine"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "110,943 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 110943000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "106,672 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 106672000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "real_gdp_purchasing_power_parity_2021": {
+    "text": "98,768 milliards de dollars (2021 est.)",
+    "parsed": {
+     "value": 98768000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "note : données en dollars 2015"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2018": {
+    "text": "-19,67 % (estimation de 2018)",
+    "parsed": {
+     "value": -19.67,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "real_gdp_growth_rate_2017": {
+    "text": "-15,76 % (est. 2017)",
+    "parsed": {
+     "value": -15.76,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2023": {
+    "text": "4 900 $ (2023 est.)",
+    "parsed": {
+     "value": 4900,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "4 600 $ (2022 est.)",
+    "parsed": {
+     "value": 4600,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "real_gdp_per_capita_2021": {
+    "text": "4 000 $ (2021 est.)",
+    "parsed": {
+     "value": 4000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "note : données en dollars 2015"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "139,395 milliards de dollars (2023 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 139395000000,
+    "unit": "USD",
+    "year": 2023
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
+    "text": "200,9% (2022 est.)",
+    "parsed": {
+     "value": 200.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "inflation_rate_consumer_prices_2021": {
+    "text": "1 588,5% (2021 est.)",
+    "parsed": {
+     "value": 1588.5,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "inflation_rate_consumer_prices_2020": {
+    "text": "2,355,1% (2020 est.)",
+    "parsed": {
+     "value": 2355.1,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "agricultural_products": {
+   "text": "lait, canne à sucre, maïs, riz, plantains, fruits à huile, bananes, poulet, ananas, pommes de terre (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "produits agricoles, bétail, matières premières, machines et équipements, matériel de transport, matériaux de construction, matériel médical, produits pharmaceutiques, produits chimiques, produits sidérurgiques, pétrole brut et produits pétroliers"
+  },
+  "labor_force": {
+   "text": "11.136 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 11136000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "5,5 % (2024 est.)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "5,5% (2023 est.)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "5,8 % (2022 est.)",
+    "parsed": {
+     "value": 5.8,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "10,6% (2024 est.)",
+    "parsed": {
+     "value": 10.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "9,3 % (2024 est.)",
+    "parsed": {
+     "value": 9.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "13,2% (2024 est.)",
+    "parsed": {
+     "value": 13.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "33,1% (est. 2015)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 33.1,
+    "unit": "%",
+    "year": 2015
+   }
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "52% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 52,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "2,8% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 2.8,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "budget": {
+   "revenues": {
+    "text": "30 millions de dollars (est. 2017)",
+    "parsed": {
+     "value": 30000000,
+     "unit": "USD",
+     "year": 2017
+    }
+   },
+   "expenditures": {
+    "text": "76 millions de dollars (est. 2017)",
+    "parsed": {
+     "value": 76000000,
+     "unit": "USD",
+     "year": 2017
+    }
+   }
+  },
+  "public_debt": {
+   "public_debt_2017": {
+    "text": "38,9 % du PIB (est. 2017)",
+    "parsed": {
+     "value": 38.9,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "note": "note: Les données couvrent la dette des administrations centrales ainsi que la dette de la société pétrolière publique PDVSA; les données comprennent la dette du Trésor détenue par des entités étrangères; les données comprennent certaines dettes émises par des entités infranationales, ainsi que la dette intragouvernementale; la dette intragouvernementale comprend les emprunts du Trésor provenant des excédents des fonds sociaux, comme pour la retraite, les soins médicaux et le chômage; certains instruments de dette des fonds sociaux sont vendus aux enchères publiques"
+  },
+  "current_account_balance": {
+   "current_account_balance_2016": {
+    "text": "-3,87 milliards de dollars (est. 2016)"
+   },
+   "current_account_balance_2015": {
+    "text": "-16,051 milliards de dollars (est. 2015)"
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2018": {
+    "text": "83,401 milliards de dollars (estimation de 2018)",
+    "parsed": {
+     "value": 83401000000,
+     "unit": "USD",
+     "year": 2018
+    }
+   },
+   "exports_2017": {
+    "text": "93,485 milliards de dollars (est. 2017)",
+    "parsed": {
+     "value": 93485000000,
+     "unit": "USD",
+     "year": 2017
+    }
+   },
+   "exports_2016": {
+    "text": "28.684 milliards de dollars (est. 2016)",
+    "parsed": {
+     "value": 28684000000,
+     "unit": "USD",
+     "year": 2016
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "États-Unis 50%, Chine 10%, Espagne 9%, Brésil 6%, Turquie 5% (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "pétrole brut, coke de pétrole, ferraille, alcools, engrais (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2018": {
+    "text": "18,432 milliards de dollars (est. 2018)",
+    "parsed": {
+     "value": 18432000000,
+     "unit": "USD",
+     "year": 2018
+    }
+   },
+   "imports_2017": {
+    "text": "18.376 milliards de dollars (est. 2017)",
+    "parsed": {
+     "value": 18376000000,
+     "unit": "USD",
+     "year": 2017
+    }
+   },
+   "imports_2016": {
+    "text": "25,81 milliards de dollars (est. 2016)",
+    "parsed": {
+     "value": 25810000000,
+     "unit": "USD",
+     "year": 2016
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Chine 35 %, États-Unis 24 %, Brésil 12 %, Colombie 7 %, Turquie 4 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "pétrole raffiné, farine de soja, maïs, produits en plastique, pièces de véhicules/accessoires (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2017": {
+    "text": "9,794 milliards de dollars (est. 2017)",
+    "parsed": {
+     "value": 9794000000,
+     "unit": "USD",
+     "year": 2017
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2016": {
+    "text": "10,15 milliards de dollars (est. 2016)",
+    "parsed": {
+     "value": 10150000000,
+     "unit": "USD",
+     "year": 2016
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2015": {
+    "text": "15,625 milliards de dollars (est. 2015)",
+    "parsed": {
+     "value": 15625000000,
+     "unit": "USD",
+     "year": 2015
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "bolivars (VEB) par dollar US -"
+   },
+   "exchange_rates_2017": {
+    "text": "9.975 (2017 est.)",
+    "parsed": {
+     "value": 9.975,
+     "year": 2017
+    }
+   },
+   "exchange_rates_2016": {
+    "text": "9.257 (2016 est.)",
+    "parsed": {
+     "value": 9.257,
+     "year": 2016
+    }
+   },
+   "exchange_rates_2015": {
+    "text": "6.284 (est. 2015)",
+    "parsed": {
+     "value": 6.284,
+     "year": 2015
+    }
+   },
+   "exchange_rates_2014": {
+    "text": "6.284 (estimation pour 2014)",
+    "parsed": {
+     "value": 6.284,
+     "year": 2014
+    }
+   },
+   "exchange_rates_2013": {
+    "text": "6.048 (estimation pour 2013)",
+    "parsed": {
+     "value": 6.048,
+     "year": 2013
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "33.493 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 33493000.000000004,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "56.493 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 56493000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "600 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 600000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "25,849 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 25849000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "21,6% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 21.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "78,3 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 78.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "149 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 149000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "80 000 tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 80000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "124 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 124000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "2000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 2000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "730.999 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 730999000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "801 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 801000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "203 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 203000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "303,806 milliards de barils (2021 est.)",
+    "parsed": {
+     "value": 303806000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "23,873 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 23873000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "23,873 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 23873000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "5,674 billions de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 5674000000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "54,474 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 54474000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "2,683 millions (2022 est.)",
+    "parsed": {
+     "value": 2683000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "10 (2022 est.)",
+    "parsed": {
+     "value": 10,
+     "year": 2022
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "20,2 millions (2024 est.)",
+    "parsed": {
+     "value": 20200000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "71 (2024 est.)",
+    "parsed": {
+     "value": 71,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "la combinaison des médias de radiodiffusion publics et privés soumis à un contrôle élevé; 13 réseaux de services publics, 61 réseaux de télévision privés, 1 chaîne d'information privée avec une couverture nationale limitée et une chaîne panaméricaine soutenue par Maduro; 3 réseaux de radio alignés Maduro contrôlent environ 65 stations d'information et 30 autres stations destinées à des publics spécifiques; Parmi les radiodiffuseurs communautaires parrainés par Maduro, on compte 235 stations de radio et 44 stations de télévision; le nombre de stations de radio privées diminue, mais il en reste beaucoup (2021)"
+  },
+  "internet_country_code": {
+   "text": ".ve"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "62% (est. 2017)",
+    "parsed": {
+     "value": 62,
+     "unit": "%",
+     "year": 2017
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "2,7 millions (2022 est.)",
+    "parsed": {
+     "value": 2700000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "10 (2022 est.)",
+    "parsed": {
+     "value": 10,
+     "year": 2022
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "YV"
+  },
+  "airports": {
+   "text": "509 (2025)",
+   "parsed": {
+    "value": 509,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "88 (2025)",
+   "parsed": {
+    "value": 88,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "447 km (2014)",
+    "parsed": {
+     "value": 447,
+     "unit": "km",
+     "year": 2014
+    }
+   },
+   "standard_gauge": {
+    "text": "447 km (2014) 1 435 m (41,4 km électrifié)",
+    "parsed": {
+     "value": 447,
+     "unit": "km",
+     "year": 2014
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "272 (2023)",
+    "parsed": {
+     "value": 272,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "vraquier 3, conteneurier 1, fret général 26, pétrolier 17, autre 225"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "31 (2024)",
+    "parsed": {
+     "value": 31,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "medium": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "small": {
+    "text": "11",
+    "parsed": {
+     "value": 11
+    }
+   },
+   "very_small": {
+    "text": "17",
+    "parsed": {
+     "value": 17
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "21",
+    "parsed": {
+     "value": 21
+    }
+   },
+   "key_ports": {
+    "text": "Amuay (Bahia de Amuay), Bahia de Pertigalete, Ciudad Bolivar, Guanta, La Guaira, La Salina, Las Piedras, Maracaibo, Puerto Cabello, Puerto de Hierro, Puerto la Cruz, Puerto Miranda, Puerto Ordaz, Punta Cardon"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Forces armées nationales bolivariennes (Fuerza Armada Nacional Bolivariana, FANB) : Armée bolivarienne (Ejercito Bolivariano, EB), Marine bolivarienne (Armada Bolivariana, AB; comprend des Marines, Garde côtière), Aviation militaire bolivarienne (Aviacion Militar Bolivariana, AMB), Milice bolivarienne (Milicia Bolivariana), Garde nationale bolivarienne (Guardia Nacional Bolivaria, GNB), Garde d'honneur présidentielle\n\nMinistère de l ' intérieur, de la justice et de la paix : Police nationale bolivarienne (Policía Nacional Bolivariana, PNB) (2025)",
+   "note": "note 1: La Milice bolivarienne et la Garde présidentielle d'honneur sont considérées comme des composantes spéciales/secondaires de la FANB; la Milice est composée de la Réserve militaire et de la Milice territoriale et est composée de civils armés qui reçoivent une formation périodique en échange d'une petite allocation\n\nNote 2: La Garde nationale a fait partie des FANB en 2007 et est chargée de maintenir l ' ordre public, de protéger l ' extérieur des principales installations et prisons du Gouvernement, de mener des opérations de lutte contre les stupéfiants, de surveiller les frontières et d ' assurer l ' application des lois dans les zones reculées; elle relève à la fois du Ministère de la défense et du Ministère de l ' intérieur, de la justice et de la paix.\n\nNote 3: Le PNB est une force fédérale créée par Hugo CHAVEZ en 2008 en tant que force de police préventive, distincte des forces d'État et locales; le PNB se concentre en grande partie sur la police de la municipalité de Caracas.\n\nNote 4: Il existe également des groupes armés progouvernementaux appelés colectivos opérant à Caracas et dans d ' autres villes"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "0,6% du PIB (2024 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "0,5% du PIB (2023 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "0,6% du PIB (2022 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "0,3 % du PIB (2021 est.)",
+    "parsed": {
+     "value": 0.3,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "1,6% du PIB (2020 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "l'information varie; environ 125 à 150 000 membres des forces armées actives; environ 200 000 membres de la Milice bolivarienne (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "l'inventaire FANB est un mélange d'armements généralement plus anciens et plus modernes provenant de divers fournisseurs étrangers, y compris la Chine, la France, l'Allemagne, l'Iran, l'Italie, la Russie/ancienne Union soviétique, l'Espagne, le Royaume-Uni et les États-Unis (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18-30 (25 pour les femmes) pour le service volontaire; l'obligation de service minimum est de 24 à 30 mois; 17-39 pour le service militaire; tous les citoyens de l'âge du service militaire (18-50) sont tenus de s'inscrire au service militaire et soumis à l'instruction militaire (2025)",
+   "parsed": {
+    "value": 18,
+    "unit": "-30",
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "les forces armées (FANB) sont chargées d'assurer l'indépendance, la souveraineté et l'intégrité territoriale du Venezuela; elles ont également un rôle national, notamment en aidant à maintenir la sécurité intérieure, en menant des missions de lutte contre les stupéfiants, en contribuant au développement socioéconomique national et en fournissant des secours et une assistance humanitaire en cas de catastrophe; l'armée a été déployée contre des groupes armés illégaux opérant dans la région frontalière colombienne et dans d'autres zones pour lutter contre les bandes criminelles organisées impliquées dans le trafic de stupéfiants et l'exploitation minière illégale; elle a des liens avec les forces armées chinoises, cubaines, iraniennes et russes;\n\nla FANB joue un rôle dans les secteurs économique et politique du pays; les officiers militaires occupent des postes clés dans les entreprises d'État, les ministères et les organismes de financement; la FANB gère des entreprises qui s'occupent de l'agriculture, des banques, des communications, de l'énergie, de l'assurance, des mines et des transports (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Agence bolivarienne pour les activités spatiales (Agencia Bolivariana para Actividades Espaciales, ABAE; créée en 2007) (2025)",
+   "note": "note: l'ABAE est placé sous la tutelle du Ministère de la science, de la technologie et de l'innovation; il était initialement connu sous le nom de Centre spatial vénézuélien (CEV; créé en 2005)"
+  },
+  "space_program_overview": {
+   "text": "a un petit programme national axé principalement sur l'acquisition de satellites et l'expansion des capacités scientifiques et technologiques du pays; exploite des satellites et maintient deux stations de contrôle au sol; participe à des organisations spatiales multinationales telles que l'Agence spatiale latino-américaine et caraïbe; les partenaires bilatéraux les plus proches sont la Chine et la Russie; a également des accords-cadres bilatéraux pour la coopération spatiale avec l'Argentine, la Bolivie, le Brésil et l'Uruguay (2025)"
+  },
+  "key_space_program_milestones": {
+   "text": "2005 - partenariat de coopération spatiale signé avec la Chine\n\n2008- Premier satellite de communication (Venesat-1 ou Bolivar) financé, construit et lancé par la Chine\n\n2012 - Premier satellite de télédétection (VRSS-1 ou Miranda) construit et lancé par la Chine\n\n2017 - Deuxième satellite RS (VRSS-2 ou Sucre) construit et lancé par la Chine\n\n2021 - accord signé pour la création de l'Agence spatiale latino-américaine et caraïbe (formellement créée en 2022)\n\n2023 - a rejoint le projet Chine-Russie pour construire une base permanente sur la Lune d'ici 2030\n\n2025 - annonce de l'intention de participer à la mission de retour d'échantillons de Mars (Tianwen-3) dirigée par la Chine",
+   "parsed": {
+    "value": 2005
+   }
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Armée de libération nationale (ELN); Forces armées révolutionnaires de Colombie-Armée populaire (FARC-EP); Segundo Marquetalia (SM); Tren de Aragua (TdA)",
+   "note": "note : des détails sur l'histoire, les buts, le leadership, l'organisation, les zones d'opérations, les tactiques, les cibles, les armes, la taille et les sources de soutien des groupes apparaissent dans le guide de référence sur le terrorisme"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "20 911 (2024 est.)",
+    "parsed": {
+     "value": 20911,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "2 338 (2024 est.)",
+    "parsed": {
+     "value": 2338,
+     "year": 2024
+    }
+   }
+  },
+  "trafficking_in_persons": {
+   "tier_rating": {
+    "text": "Niveau 3 — Le Venezuela ne respecte pas pleinement les normes minimales pour l'élimination de la traite et ne fait aucun effort pour le faire; par conséquent, le Venezuela est resté sur le niveau 3; pour plus de détails, consulter le site suivant: https://www.state.gov/reports/2025-trafic-in-personals-report/venezuela/"
+   }
+  },
+  "illicit_drugs": {
+   "usg_identification": {
+    "text": "grand pays producteur et/ou transit de drogues illicites\n\nprincipal producteur de précurseurs et de produits chimiques (2025)"
+   }
+  }
+ }
+}

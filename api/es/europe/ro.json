@@ -1,0 +1,2300 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Los principados de Wallachia y Moldavia -- durante siglos bajo el control del Imperio Otomano turco -- aseguraron su autonomía a través del Tratado de París en 1856. They were de facto linked in 1859 and formally joined in 1862 under the new name of Romania. El país se unió a las Potencias Aliadas en la Primera Guerra Mundial y posteriormente adquirió nuevos territorios, sobre todo Transilvania, que más del doble de su tamaño. En 1940, Rumania se alia con los poderes del eje y participó en la invasión alemana de la URSS de 1941. Tres años más tarde, atropellado por los soviéticos, Rumania firmó un armisticio. La ocupación soviética de la posguerra llevó a la formación de una \"República Popular\" comunista en 1947 y la abdicación del rey. La regla de décadas del dictador Nicolae CEAUSESCU, que tomó el poder en 1965, y su estado policial se convirtió en cada vez más opresivo y draconiano a través de los años 80. CEAUSESCU fue derrocado y ejecutado a finales de 1989. Los ex comunistas dominaron el gobierno hasta 1996 cuando fueron barridos del poder. Rumania se unió a la OTAN en 2004, la UE en 2007, y la zona Schengen para viajes aéreos y marítimos en 2024."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Europa sudoriental, fronteriza con el Mar Negro, entre Bulgaria y Ucrania"
+  },
+  "geographic_coordinates": {
+   "text": "46 00 N, 25 00 E"
+  },
+  "map_references": {
+   "text": "Europa"
+  },
+  "area": {
+   "total": {
+    "text": "238,391 km2",
+    "parsed": {
+     "value": 238391,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "229,891 km2",
+    "parsed": {
+     "value": 229891,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "8.500 kilómetros cuadrados",
+    "parsed": {
+     "value": 8500,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "dos veces el tamaño de Pensilvania; ligeramente más pequeño que Oregon"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "2,844 km",
+    "parsed": {
+     "value": 2844,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Bulgaria 605 km; Hungría 424 km; Moldova 683 km; Serbia 531 km; Ucrania 601 km"
+   }
+  },
+  "coastline": {
+   "text": "225 km",
+   "parsed": {
+    "value": 225,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "24 nm",
+    "parsed": {
+     "value": 24,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 m de profundidad o a la profundidad de la explotación",
+    "parsed": {
+     "value": 200,
+     "unit": "-m depth or to the depth of exploitation"
+    }
+   }
+  },
+  "climate": {
+   "text": "templado; inviernos fríos y nublados con nieve y niebla frecuentes; veranos soleados con frecuentes duchas y tormentas"
+  },
+  "terrain": {
+   "text": "la Cuenca Transilvaniana central está separada de la Meseta Moldaviana en el este por las Montañas Carpáticas Orientales y separada de la llanura Walachian en el sur por los Alpes Transilvanianos"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Moldoveanu 2.544 m"
+   },
+   "lowest_point": {
+    "text": "Mar Negro 0 m"
+   },
+   "mean_elevation": {
+    "text": "414 m",
+    "parsed": {
+     "value": 414,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "petróleo (reserva la disminución), madera, gas natural, carbón, mineral de hierro, sal, tierra cultivable, hidroeléctrica"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "55.3% (2023 est.)",
+    "parsed": {
+     "value": 55.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 36,5% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 1,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 17% (2023 est.)"
+   },
+   "forest": {
+    "text": "30.2% (2023 est)",
+    "parsed": {
+     "value": 30.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "14,5% (2023 est.)",
+    "parsed": {
+     "value": 14.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "5.280 km2 (2022)",
+   "parsed": {
+    "value": 5280,
+    "unit": "sq km",
+    "year": 2022
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Dunărea (Danube) boca del río (compartida con Alemania [s], Austria, Eslovaquia, Hungría, Croacia, Serbia, Bulgaria, Moldova y Ucrania) - 2,888 km\n\nnota: [s] después del nombre del país indica la fuente del río; [m] después del nombre del país indica la boca del río"
+  },
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
+    "text": "Danubio (795.656 km2)"
+   }
+  },
+  "population_distribution": {
+   "text": "la urbanización no es particularmente alta, y la distribución de la población es bastante incluso en la mayoría del país, con zonas urbanas que atraen a poblaciones más grandes y más densas"
+  },
+  "natural_hazards": {
+   "text": "terremotos, más graves en el sur y suroeste; la estructura geológica y el clima promueven deslizamientos de tierra"
+  },
+  "geography_note": {
+   "text": "controla la ruta terrestre más fácilmente transitable entre los Balcanes, Moldavia y Ucrania; las Montañas Carpáticas dominan el centro del país, y el río Danubio forma gran parte del límite sur con Serbia y Bulgaria"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "18.148.155 (2024 est.)",
+    "parsed": {
+     "value": 18148155,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "8,747,795",
+    "parsed": {
+     "value": 8747795
+    }
+   },
+   "female": {
+    "text": "9,400,360",
+    "parsed": {
+     "value": 9400360
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Rumano(s)"
+   },
+   "adjective": {
+    "text": "Rumania"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Rumano 89,3%, húngaro 6%, Romani 3,4%, ucraniano 0,3%, alemán 0,1%, otro 0,9% (2021 est.)",
+   "note": "nota: los datos representan a personas que declararon un grupo étnico en el censo nacional de 2021; el 13% no respondió; las poblaciones romaníes suelen subestimarse en las estadísticas oficiales y pueden representar el 5-11% de la población de Rumania"
+  },
+  "languages": {
+   "languages": {
+    "text": "Rumano (oficial) 91,6%, húngaro 6,3%, romaní 1,2%, otro 0,7% (2021 est.)"
+   },
+   "major_language_sample_s": {
+    "text": "Cartea informativa a lumii, sursa indispensabila pentru informatii de baza. (Rumaniano)\n\nEl World Factbook, la fuente indispensable de información básica."
+   },
+   "note": "nota: los datos representan a personas que declararon un idioma materno en el censo nacional de 2021; 13,1% no respondió"
+  },
+  "religions": {
+   "text": "Ortodoxo rumano 85,3%, Católico Romano 4,5%, Reformado 3%, Pentecostal 2,5%, otro 4,7% (2021 est.)",
+   "note": "nota: los datos representan a personas que declararon una religión en el censo nacional de 2021; el 13,9% no respondió"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "15.4% (hombre 1,441,359/mujer 1,362,304)",
+    "parsed": {
+     "value": 15.4,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "62% (hombre 5,618,366/hombre 5,632,718)",
+    "parsed": {
+     "value": 62,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "22.6% (2024 est.) (hombre 1,688.070/mujer 2,405,338)",
+    "parsed": {
+     "value": 22.6,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "61.3 (2024 est.)",
+    "parsed": {
+     "value": 61.3,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "24.9 (2024 est.)",
+    "parsed": {
+     "value": 24.9,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 36.4,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "2.7 (2024 est.)",
+    "parsed": {
+     "value": 2.7,
+     "year": 2024
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "45,8 años (2025 est.)",
+    "parsed": {
+     "value": 45.8,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "44 años",
+    "parsed": {
+     "value": 44,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "46,9 años",
+    "parsed": {
+     "value": 46.9,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "-0,86% (2025 est.)",
+   "parsed": {
+    "value": -0.86,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "8.45 nacimientos/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 8.45,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "14.28 muertes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 14.28,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-2.81 migrant(s)/1,000 population (2025 est.)",
+   "parsed": {
+    "value": -2.81,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la urbanización no es particularmente alta, y la distribución de la población es bastante incluso en la mayoría del país, con zonas urbanas que atraen a poblaciones más grandes y más densas"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "54.7% de la población total (2023)",
+    "parsed": {
+     "value": 54.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "-0,15% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": -0.15,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "1.776 millones de BUCHAREST (capital) (2023)",
+   "parsed": {
+    "value": 1776000,
+    "unit": "BUCHAREST",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1,06 macho(s)/mujer",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1,06 macho(s)/mujer",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1 hombre(s)/mujer",
+    "parsed": {
+     "value": 1,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.7 male(s)/female",
+    "parsed": {
+     "value": 0.7,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.93 male(s)/female (2024 est.)",
+    "parsed": {
+     "value": 0.93,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "27.1 años (2020 est.)",
+   "parsed": {
+    "value": 27.1,
+    "unit": "years",
+    "year": 2020
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "12 muertes/100.000 nacidos vivos (2023 est.)",
+   "parsed": {
+    "value": 12,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "5.3 muertes/1,000 nacidos vivos (2025 est.)",
+    "parsed": {
+     "value": 5.3,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "5.8 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 5.8,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "5.2 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 5.2,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "76,9 años (2024 est.)",
+    "parsed": {
+     "value": 76.9,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "73,4 años",
+    "parsed": {
+     "value": 73.4,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "80,5 años",
+    "parsed": {
+     "value": 80.5,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.63 niños nacidos/mujer (2025 est.)",
+   "parsed": {
+    "value": 1.63,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0,79 (2025 est.)",
+   "parsed": {
+    "value": 0.79,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbana: 100% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 100% de población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 0% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la población (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "6.5% del PIB (2021)",
+    "parsed": {
+     "value": 6.5,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "11.2% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 11.2,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "3.63 médicos/1,000 habitantes (2022)",
+   "parsed": {
+    "value": 3.63,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "hospital_bed_density": {
+   "text": "7.1 camas/1,000 habitantes (2020 est.)",
+   "parsed": {
+    "value": 7.1,
+    "unit": "beds/1",
+    "year": 2020
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbana: 97,5% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 77,9% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 88,5% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 2,5% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 22,1% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 11,5% de la población (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "22.5% (2016)",
+   "parsed": {
+    "value": 22.5,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "10.96 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 10.96,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "5.33 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 5.33,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "3.38 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 3.38,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "2.25 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 2.25,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "26.7% (2025 est.)",
+    "parsed": {
+     "value": 26.7,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "36.2% (2025 est.)",
+    "parsed": {
+     "value": 36.2,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "17.9% (2025 est.)",
+    "parsed": {
+     "value": 17.9,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "56% (2021 est.)",
+   "parsed": {
+    "value": 56,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "0.5% (2021)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "6.9% (2021)",
+    "parsed": {
+     "value": 6.9,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "3.3% del PIB (2022 est.)",
+    "parsed": {
+     "value": 3.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "8.8% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 8.8,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "99.2% (2021 est.)",
+    "parsed": {
+     "value": 99.2,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "male": {
+    "text": "99% (2021 est.)",
+    "parsed": {
+     "value": 99,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "female": {
+    "text": "99.3% (2021 est.)",
+    "parsed": {
+     "value": 99.3,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "14 años (2023 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "male": {
+    "text": "13 años (2023 est.)",
+    "parsed": {
+     "value": 13,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "female": {
+    "text": "14 años (2023 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "erosión, degradación y desertificación del suelo; contaminación del agua; contaminación del aire en el sur de los efluentes industriales; contaminación de los humedales del delta del Danubio"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Contaminación del aire, Metales pesados, Protocolo de contaminación atmosférica, contaminantes orgánicos persistentes, protección del medio ambiente antártico, Tratado antártico, biodiversidad, cambio climático, Protocolo de Kyoto, Acuerdo sobre el cambio climático, prohibición completa de los ensayos nucleares, desertificación, especies en peligro de extinción, contaminación atmosférica, prohibición de los desechos peligrosos"
+   },
+   "signed_but_not_ratified": {
+    "text": "ninguno de los acuerdos seleccionados"
+   }
+  },
+  "climate": {
+   "text": "templado; inviernos fríos y nublados con nieve y niebla frecuentes; veranos soleados con frecuentes duchas y tormentas"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "55.3% (2023 est.)",
+    "parsed": {
+     "value": 55.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 36,5% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 1,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 17% (2023 est.)"
+   },
+   "forest": {
+    "text": "30.2% (2023 est)",
+    "parsed": {
+     "value": 30.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "14,5% (2023 est.)",
+    "parsed": {
+     "value": 14.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "54.7% de la población total (2023)",
+    "parsed": {
+     "value": 54.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "-0,15% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": -0.15,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "61.416 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 61416000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "13.07 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 13070000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "30.902 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 30902000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "17.444 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 17444000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "14.6 microgramos por metro cúbico (2019 est.)",
+   "parsed": {
+    "value": 14.6,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "325.6 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 325.6,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "355.4 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 355.4,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "247.7 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 247.7,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "11.8 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 11.8,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "5.42 millones de toneladas (2024 est.)",
+    "parsed": {
+     "value": 5420000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "13% (2022 est.)",
+    "parsed": {
+     "value": 13,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "1.256 millones de metros cúbicos (2022)",
+    "parsed": {
+     "value": 1256000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "3.94 mil millones de metros cúbicos (2022)",
+    "parsed": {
+     "value": 3940000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "2.955 millones de metros cúbicos (2022)",
+    "parsed": {
+     "value": 2955000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "212.01 billones de metros cúbicos (2022 est.)",
+   "parsed": {
+    "value": 212010000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Buzău; Haţeg (2023)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "ninguno"
+   },
+   "conventional_short_form": {
+    "text": "Rumania"
+   },
+   "local_long_form": {
+    "text": "ninguno"
+   },
+   "local_short_form": {
+    "text": "Rumania"
+   },
+   "former": {
+    "text": "Reino de Rumania, República Popular Rumania, República Socialista de Rumania"
+   },
+   "etymology": {
+    "text": "el nombre deriva del Romani latino, que significa \"gente de Roma\", el área fue un puesto de avanzada del Imperio Romano en el siglo II d.C., y el nombre actual fue adoptado cuando Moldavia y Wallachia se fusionaron en 1861"
+   }
+  },
+  "government_type": {
+   "text": "república semipresidencial"
+  },
+  "capital": {
+   "name": {
+    "text": "Bucarest"
+   },
+   "geographic_coordinates": {
+    "text": "44 26 N, 26 06 E"
+   },
+   "time_difference": {
+    "text": "UTC+2 (7 horas antes de Washington, DC, durante el tiempo estándar)"
+   },
+   "daylight_saving_time": {
+    "text": "+1hr, comienza el domingo pasado en marzo; termina el domingo pasado en octubre"
+   },
+   "etymology": {
+    "text": "se dice que el nombre viene de un pastor llamado Bucur que es considerado para fundar la ciudad en 1457, pero un asentamiento probablemente ya existía en el sitio; el nombre puede provenir del nombre personal de un terrateniente temprano"
+   }
+  },
+  "administrative_divisions": {
+   "text": "41 condados (judete, singular - judet) y 1 municipio* (municipiu); Alba, Arad, Arges, Bacau, Bihor, Bistrita-Nasaud, Botosani, Braila, Brasov, Bucuresti (Bucarest)*, Buzau, Calarasi, Caras-Severin, Cluj, Constanta, Covasna, Dambovita",
+   "parsed": {
+    "value": 41,
+    "unit": "counties"
+   }
+  },
+  "legal_system": {
+   "text": "sistema de derecho civil"
+  },
+  "constitution": {
+   "history": {
+    "text": "aprobadas el 21 de noviembre de 1991 por referéndum y con efecto a partir del 8 de diciembre de 1991"
+   },
+   "amendment_process": {
+    "text": "iniciada por el presidente de Rumania a través de una propuesta del gobierno, por al menos un cuarto de diputados o senadores en el Parlamento, o por petición de votantes elegibles que representen al menos la mitad de los condados de Rumania; la aprobación requiere al menos dos tercios de voto mayoritario por ambas cámaras o - si se requiere mediación - por voto mayoritario de tres cuartos en una sesión conjunta, seguido de aprobación en un referéndum; artículos, incluyendo los sobre soberanía nacional, forma de derechos gubernamentales, pluralismo político modificados"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "acepta la jurisdicción obligatoria de la CIJ con las reservas; acepta la jurisdicción de la Corte Penal Internacional"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "no"
+   },
+   "citizenship_by_descent_only": {
+    "text": "al menos un padre debe ser ciudadano de Rumania"
+   },
+   "dual_citizenship_recognized": {
+    "text": "sí"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 años",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 años; universal",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Presidente Nicușor DAN (desde 26 de mayo de 2025)"
+   },
+   "head_of_government": {
+    "text": "Primer Ministro Ilie BOLOJAN (desde el 23 de junio de 2005)"
+   },
+   "cabinet": {
+    "text": "Consejo de Ministros nombrado por el Primer Ministro"
+   },
+   "election_appointment_process": {
+    "text": "presidente elegido directamente por el voto popular de mayoría absoluta en 2 rondas, si es necesario, por un mandato de 5 años (eligible para un segundo mandato); Primer Ministro nombrado por el presidente con el consentimiento del Parlamento"
+   },
+   "most_recent_election_date": {
+    "text": "18 de mayo de 2025"
+   },
+   "election_results": {
+    "text": "2025: Nicușor DAN eligió presidente en ejecución; porcentaje de voto - Nicușor DAN (sin filiación) 53.6%, George SIMION (AUR) 46.4%\n\n2019: Klaus IOHANNIS reelegido presidente en segunda vuelta; por ciento de voto - Klaus IOHANNIS (PNL) 66,1%, Viorica DANCILA (PSD) 33.9%",
+    "parsed": {
+     "value": 2025
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2030",
+    "parsed": {
+     "value": 2030
+    }
+   },
+   "note": "nota: la posición ministerial principal será rotada en 2027 de BOLOJAN a otro miembro del partido de coalición como parte de un acuerdo de participación en el poder"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Parlamento de Rumania (Parlamentul României)"
+   },
+   "legislative_structure": {
+    "text": "bicameral"
+   }
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "Chamber of Deputies (Camera Deputatilor)"
+   },
+   "number_of_seats": {
+    "text": "331 (todos elegidos directamente)",
+    "parsed": {
+     "value": 331
+    }
+   },
+   "electoral_system": {
+    "text": "representación proporcional"
+   },
+   "scope_of_elections": {
+    "text": "plena renovación"
+   },
+   "term_in_office": {
+    "text": "4 años",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "12/1/2024",
+    "parsed": {
+     "value": 12,
+     "unit": "/1/2024"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Social Democratic Party (PSD) (86); Alliance for the Union of Romanians (AUR) (63); National Liberal Party (PNL) (49); Save Romania Union (USR) (40); S.O.S. Romania (28); Party of Young People (POT) (24); Democratic Union of Hungarians in Romania (UDMR) (22)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "22.4%",
+    "parsed": {
+     "value": 22.4,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Noviembre 2028"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Senado (Senatul)"
+   },
+   "number_of_seats": {
+    "text": "136 (todos elegidos directamente)",
+    "parsed": {
+     "value": 136
+    }
+   },
+   "electoral_system": {
+    "text": "representación proporcional"
+   },
+   "scope_of_elections": {
+    "text": "plena renovación"
+   },
+   "term_in_office": {
+    "text": "4 años",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "12/1/2024",
+    "parsed": {
+     "value": 12,
+     "unit": "/1/2024"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Social Democratic Party (PSD) (36); Alliance for the Union of Romanians (AUR) (28); National Liberal Party (PNL) (22); Save Romania Union (USR) (19); S.O.S. Romania (12); Democratic Union of Hungarians in Romania (UDMR) (10); Party of Young People (POT) (7)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "20.9%",
+    "parsed": {
+     "value": 20.9,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Noviembre 2028"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "High Court of Cassation and Justice (consists of 111 judges organized into civil, penal, commercial, contentious administrative and fiscal business, and joint sections); Supreme Constitutional Court (consists of 9 members)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Magistrados del Tribunal Superior de Casación y Justicia nombrados por el Presidente a propuesta del Consejo Superior de la Magistratura, un órgano de 19 miembros de jueces, fiscales y especialistas en derecho; jueces nombrados para condiciones renovables de 6 años; Miembros del Tribunal Constitucional - 6 elegidos por el Parlamento y 3 nombrados por el Presidente; los miembros cumplen 9 años y no son renovables"
+   },
+   "subordinate_courts": {
+    "text": "Tribunales de Apelación; tribunales regionales; tribunales de primera instancia; tribunales militares y de arbitraje"
+   }
+  },
+  "political_parties": {
+   "text": "Alliance for the Fatherland or APP\nAlliance for the Unity of Romanians or AUR\nPartido Nacional Cristiano-Democrático o PNT-CD\nPartido húngaro civil\nUnión Democrática de Húngaros en Rumania o UDMR\nEcologist Party of Romania or PER\nFuerza de la derecha o FD\nPartido mayor de Rumania o PRM\nPartido Verde\nPartido Liberal Nacional o PNL\nPartido del Movimiento Popular o PMP\nPRO Rumania o PRO\nPartido de la Nación rumana o PNR\nSave Romania Union Party o USR\nPartido Socialdemócrata o PSD\nPartido Social Liberal Humanista o PUSL (antes Partido Humanista (Social-Liberal) o PPU-SL)\nS.O.S. Romania\nLa alternativa correcta o AD\nUnited Romania Party or PRU\nEstamos Renovando el Proyecto Europeo en Rumania o REPER"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador Dan-Andrei MURARU (desde el 15 de septiembre de 2021)"
+   },
+   "chancery": {
+    "text": "1607 23rd Street NW, Washington, DC 20008"
+   },
+   "telephone": {
+    "text": "[1] (202) 332-4829"
+   },
+   "fax": {
+    "text": "[1] (202) 232-4748"
+   },
+   "email_address_and_website": {
+    "text": "washington@mae.ro\n\nhttps://washington.mae.ro/en"
+   },
+   "consulate_s_general": {
+    "text": "Chicago, Los Angeles, Miami, Nueva York"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador (vacant); Encargado de Negocios Michael L. DICKERSON (desde el 20 de mayo de 2025)"
+   },
+   "embassy": {
+    "text": "4-6, Dr. Liviu Librescu Blvd., Distrito 1, Bucarest, 015118",
+    "parsed": {
+     "value": 4,
+     "unit": "-6"
+    }
+   },
+   "mailing_address": {
+    "text": "5260 Bucarest Place, Washington, DC 20521-5260",
+    "parsed": {
+     "value": 5260,
+     "unit": "Bucharest Place"
+    }
+   },
+   "telephone": {
+    "text": "[40] (21) 200-3300"
+   },
+   "fax": {
+    "text": "[40] (21) 200-3442"
+   },
+   "email_address_and_website": {
+    "text": "ACSBucharest@state.gov\n\nhttps://ro.usembassy.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "OMPI, OCCI, OCCI, OCCI, OCCI, OCCI, OCCI, OCCI, OCCI, OCCI, OCCI, OCCI, OCCI, OCCI, OCCI, OCPM, OCPM, OCPMA, OCPMA, OCPMA"
+  },
+  "independence": {
+   "text": "9 de mayo de 1877 (independencia proclamada por el Imperio Otomano; 13 de julio de 1878 (independencia reconocida por el Tratado de Berlín); 26 de marzo de 1881 (reclamación del Reino Unido)"
+  },
+  "national_holiday": {
+   "text": "Unification Day (unification of Romania and Transylvania), 1 December (1918)"
+  },
+  "flag": {
+   "text": "descripción: tres bandas verticales iguales de azul (lado izquierdo), amarillo y rojo\n\nsignificado: los colores provienen de los principados de Walachia (rojo y amarillo) y Moldavia (rojo y azul), que se unieron en 1862 para formar Rumania\n\nhistoria: modelado en la bandera francesa; el escudo nacional de armas que solía ser centrado en la banda amarilla ha sido eliminado",
+   "note": "nota: similar a la bandera del Chad, que tiene una banda azul más oscura; también se asemeja a las banderas de Andorra y Moldavia"
+  },
+  "national_symbol_s": {
+   "text": "águila dorada"
+  },
+  "national_color_s": {
+   "text": "azul, amarillo, rojo"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"¡Desteapta-te romane!\""
+   },
+   "lyrics_music": {
+    "text": "Andrei MURESIANU/Anton PANN"
+   },
+   "history": {
+    "text": "adoptado 1990; el himno fue escrito durante la Revolución de 1848"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "11 (9 culturales, 2 naturales)",
+    "parsed": {
+     "value": 11
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Danșn Delta (n); Churches of Moldavia (c); Monasterio de Horezu (c); Villages with Fortified Churches in Transylvania (c); Dacian Fortresses of the Orastie Mountains (c); Historic Center of Sighişoara (c); Wooden Churches of Maramureş (c); Ancientcu and Primeval Beech Forests of the Carpathians and Other Regions"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "economía de altos ingresos, miembros de la UE; retraso de la afiliación al euro sobre indicadores macroeconómicos; inflación persistente, pero consumo e inversiones financiadas por la UE impulsan la recuperación; escasez de mano de obra calificada; deuda pública elevada y déficit presupuestario; desafíos incluyen sostenibilidad fiscal e inestabilidad política"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "$774.376 mil millones (2024 est.)",
+    "parsed": {
+     "value": 774376000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "$768.126 mil millones (2023 est.)",
+    "parsed": {
+     "value": 768126000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "$750.091 mil millones (2022 est.)",
+    "parsed": {
+     "value": 750091000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "0,8% (2024 est.)",
+    "parsed": {
+     "value": 0.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "2,4% (2023 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "4% (2022 est.)",
+    "parsed": {
+     "value": 4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "$40.600 (2024 est.)",
+    "parsed": {
+     "value": 40600,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "$40,300 (2023 est.)",
+    "parsed": {
+     "value": 40300,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "39.400 dólares (2022 est.)",
+    "parsed": {
+     "value": 39400,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "382,768 millones de dólares (2024 est.)",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "parsed": {
+    "value": 382768000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "5,7% (2024 est.)",
+    "parsed": {
+     "value": 5.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "10.4% (2023 est.)",
+    "parsed": {
+     "value": 10.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "13.8% (2022 est.)",
+    "parsed": {
+     "value": 13.8,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: cambio anual % basado en los precios del consumidor"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "3,3% (2024 est.)",
+    "parsed": {
+     "value": 3.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "25% (2024 est.)",
+    "parsed": {
+     "value": 25,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "62,5% (2024 est.)",
+    "parsed": {
+     "value": 62.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "63,5% (2024 est.)",
+    "parsed": {
+     "value": 63.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "18.3% (2024 est.)",
+    "parsed": {
+     "value": 18.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "25.7% (2024 est.)",
+    "parsed": {
+     "value": 25.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "-1.4% (2024 est.)",
+    "parsed": {
+     "value": -1.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "35,6% (2024 est.)",
+    "parsed": {
+     "value": 35.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-41,7% (2024 est.)",
+    "parsed": {
+     "value": -41.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no totalizar el 100% debido a redondeo o lagunas en la recopilación de datos"
+  },
+  "agricultural_products": {
+   "text": "trigo, maíz, leche, semillas de girasol, cebada, rapeseed, papas, uvas, ciruelas, manzanas (2023)",
+   "note": "nota: 10 productos agrícolas de primera calidad basados en tonnage"
+  },
+  "industries": {
+   "text": "maquinaria y equipo eléctricos, montaje automático, textiles y calzado, maquinaria ligera, metalurgia, productos químicos, procesamiento de alimentos, refinación de petróleo, minería, madera, materiales de construcción"
+  },
+  "industrial_production_growth_rate": {
+   "text": "-0,9% (2024 est.)",
+   "note": "nota: cambio anual del valor industrial añadido basado en moneda local constante",
+   "parsed": {
+    "value": -0.9,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "8.263 millones (2024 est.)",
+   "note": "nota: número de personas mayores de 15 años que trabajan o buscan trabajo",
+   "parsed": {
+    "value": 8263000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "5,4% (2024 est.)",
+    "parsed": {
+     "value": 5.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "5,6% (2023 est.)",
+    "parsed": {
+     "value": 5.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "5,7% (2022 est.)",
+    "parsed": {
+     "value": 5.7,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: % de la fuerza laboral que busca empleo"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "21.3% (2024 est.)",
+    "parsed": {
+     "value": 21.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "21.1% (2024 est.)",
+    "parsed": {
+     "value": 21.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "21.8% (2024 est.)",
+    "parsed": {
+     "value": 21.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: % de la fuerza laboral de 15 a 24 años buscando empleo"
+  },
+  "population_below_poverty_line": {
+   "text": "21.1% (2022 est.)",
+   "note": "nota: porcentaje de la población con ingresos por debajo del umbral nacional de pobreza",
+   "parsed": {
+    "value": 21.1,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
+    "text": "32.3 (2022 est.)",
+    "parsed": {
+     "value": 32.3,
+     "year": 2022
+    }
+   },
+   "note": "nota: índice (0-100) de la distribución de los ingresos; valores superiores representan una mayor desigualdad"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "25.1% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 25.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "6.1% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 6.1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "1,9% (2022 est.)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "highest_10": {
+    "text": "22.6% (2022 est.)",
+    "parsed": {
+     "value": 22.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: porcentaje de ingresos acumulados al 10% más bajo y más alto de la población"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "2.5% del PIB (2024 est.)",
+    "parsed": {
+     "value": 2.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "2.8% del PIB (2023 est.)",
+    "parsed": {
+     "value": 2.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "3% del PIB (2022 est.)",
+    "parsed": {
+     "value": 3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: transferencias personales y compensación entre personas/personas/personas residentes y no residentes"
+  },
+  "budget": {
+   "revenues": {
+    "text": "93.691 millones de dólares (2022 est.)",
+    "parsed": {
+     "value": 93691000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "expenditures": {
+    "text": "$112.799 billion (2022 est.)",
+    "parsed": {
+     "value": 112799000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: los ingresos del gobierno central (excluidos los subsidios) y los gastos convertidos a dólares de los EE.UU. al tipo de cambio oficial promedio para el año indicado"
+  },
+  "public_debt": {
+   "public_debt_2022": {
+    "text": "50,9% del PIB (2022 est.)",
+    "parsed": {
+     "value": 50.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: la deuda del gobierno central como porcentaje del PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "16.2% (del PIB) (2022 est.)",
+   "note": "nota: ingresos fiscales del gobierno central como porcentaje del PIB",
+   "parsed": {
+    "value": 16.2,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "-31.988 millones (2024 est.)"
+   },
+   "current_account_balance_2023": {
+    "text": "-24.461 millones (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "-27.326 millones (2022 est.)"
+   },
+   "note": "nota: saldo de los pagos - comercio neto e ingresos primarios y secundarios en dólares corrientes"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "$136.253 mil millones (2024 est.)",
+    "parsed": {
+     "value": 136252999999.99998,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "$136.488 billion (2023 est.)",
+    "parsed": {
+     "value": 136488000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "129.286 millones de dólares (2022 est.)",
+    "parsed": {
+     "value": 129286000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - exportaciones de bienes y servicios en dólares corrientes"
+  },
+  "exports_partners": {
+   "text": "Alemania 19%, Italia 10%, Francia 6%, Reino Unido 5%, Hungría 4% (2023)",
+   "note": "nota: los cinco principales asociados exportadores basados en porcentajes de las exportaciones"
+  },
+  "exports_commodities": {
+   "text": "vehículos, partes/accesorios de vehículos, alambre aislado, prendas, trigo (2023)",
+   "note": "nota: los cinco principales productos básicos de exportación basados en el valor en dólares"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "159.575 millones de dólares (2024 est.)",
+    "parsed": {
+     "value": 159575000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "$153.427 mil millones (2023 est.)",
+    "parsed": {
+     "value": 153427000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "$149.209 billion (2022 est.)",
+    "parsed": {
+     "value": 149209000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - importaciones de bienes y servicios en dólares corrientes"
+  },
+  "imports_partners": {
+   "text": "Alemania 19%, Italia 8%, Hungría 6%, Polonia 6%, China",
+   "note": "nota: los cinco principales socios de importación basados en porcentajes de las importaciones"
+  },
+  "imports_commodities": {
+   "text": "partes/accesorios de vehículos, medicina envasada, automóviles, petróleo crudo, productos plásticos (2023)",
+   "note": "nota: los cinco principales productos básicos de importación basados en el valor en dólares"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "73.391 millones de dólares (2024 est.)",
+    "parsed": {
+     "value": 73391000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "$73 mil millones (2023 est.)",
+    "parsed": {
+     "value": 73000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "55,81 millones de dólares (2022 est.)",
+    "parsed": {
+     "value": 55810000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: tenencias de oro (precios de fin de año)/intercambio extranjero/derechos especiales de dibujo en dólares corrientes"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "lei (RON) por dólar de los Estados Unidos -"
+   },
+   "exchange_rates_2024": {
+    "text": "4.598 (2024 est.)",
+    "parsed": {
+     "value": 4.598,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "4.574 (2023 est.)",
+    "parsed": {
+     "value": 4.574,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "4.688 (2022 est.)",
+    "parsed": {
+     "value": 4.688,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "(2021 est.)",
+    "parsed": {
+     "value": 4.16,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "4.244 (2020 est.)",
+    "parsed": {
+     "value": 4.244,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100% (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "19.748 millones de kW (2023 est.)",
+    "parsed": {
+     "value": 19748000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "48.73 millardos de kWh (2023 est.)",
+    "parsed": {
+     "value": 48730000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "13.106 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 13106000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "10.088 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 10088000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "5.817 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 5817000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "32,2% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 32.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "nuclear": {
+    "text": "18% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 18,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "3.9% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 3.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "13% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 13,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "32,5% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 32.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "0,4% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.4,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
+    "text": "2 (2025)",
+    "parsed": {
+     "value": 2,
+     "year": 2025
+    }
+   },
+   "net_capacity_of_operational_nuclear_reactors": {
+    "text": "1.3GW (2025 est.)",
+    "parsed": {
+     "value": 1.3,
+     "unit": "GW",
+     "year": 2025
+    }
+   },
+   "percent_of_total_electricity_production": {
+    "text": "18.9% (2023 est.)",
+    "parsed": {
+     "value": 18.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "14.752 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 14752000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "15.533 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 15533000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "290.000 toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 290000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "736.000 toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 736000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "291 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 291000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "67.000 bbl/day (2023 est.)",
+    "parsed": {
+     "value": 67000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "220,000 bbl/day (2023 est.)",
+    "parsed": {
+     "value": 220000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "600 millones de barriles (2021 est.)",
+    "parsed": {
+     "value": 600000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "9.632 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 9632000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "9.395 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 9395000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "2.231 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 2231000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "2.793 mil millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 2793000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "105.48 billones de metros cúbicos (2021 est.)",
+    "parsed": {
+     "value": 105480000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "59.377 millones de Btu/person (2023 est.)",
+    "parsed": {
+     "value": 59377000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "1,96 millones (2023 est.)",
+    "parsed": {
+     "value": 1960000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "10 (2023 est.)",
+    "parsed": {
+     "value": 10,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "23,2 millones (2022 est.)",
+    "parsed": {
+     "value": 23200000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "118 (2022 est.)",
+    "parsed": {
+     "value": 118,
+     "year": 2022
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "a mix of public and private TV stations; 7 public (2 national, 5 regional) and 187 private TV stations using terrestrial broadcasting, plus 11 public and 86 private TV stations using satellite broadcasting; state-owned public radio broadcaster operates 4 national networks, as well as regional and local stations; 502 private radio stations using terrestrial broadcasting, and 26 using satellite broadcasting"
+  },
+  "internet_country_code": {
+   "text": ".ro"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "89% (2023 est)",
+    "parsed": {
+     "value": 89,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "6.63 millones (2023 est.)",
+    "parsed": {
+     "value": 6630000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "35 (2023 est.)",
+    "parsed": {
+     "value": 35,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "YR"
+  },
+  "airports": {
+   "text": "103 (2025)",
+   "parsed": {
+    "value": 103,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "24 (2025)",
+   "parsed": {
+    "value": 24,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "10.628 km (2020) 4.030 km electrificado",
+    "parsed": {
+     "value": 10628,
+     "unit": "km",
+     "year": 2020
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "127 (2023)",
+    "parsed": {
+     "value": 127,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "carga general 9, petrolero 7, otros 111"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "11 (2024)",
+    "parsed": {
+     "value": 11,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "small": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "very_small": {
+    "text": "8",
+    "parsed": {
+     "value": 8
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "4",
+    "parsed": {
+     "value": 4
+    }
+   },
+   "key_ports": {
+    "text": "Basarabi, Braila, Cernavoda, Constanta, Danube-Black Sea Canal, Galati, Mangalia, Medgidia, Midia, Sulina, Tulcea"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Fuerzas Armadas rumanas (Forțele Armate Române o Armata Română): Fuerzas terrestres rumanas, Fuerzas Navales rumanas, Fuerza Aérea rumana\n\nMinistry of Internal Affairs: Romanian Police, Romanian Gendarmerie, Romanian Border Police (2025)"
+  },
+  "military_expenditures": {
+   "military_expenditures_2025": {
+    "text": "2.3% del PIB (2025 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "military_expenditures_2024": {
+    "text": "2.2% del PIB (2024 est.)",
+    "parsed": {
+     "value": 2.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1.6% del PIB (2023 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1.8% del PIB (2022 est.)",
+    "parsed": {
+     "value": 1.8,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1.9% del PIB (2021 est.)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "aproximadamente 70.000 fuerzas armadas activas (2025)",
+   "note": "nota: en 2025, el Gobierno de Rumania anunció planes para aumentar el tamaño de las Fuerzas Armadas en 35.000 efectivos en 2030"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "el inventario militar incluye una cantidad considerable de sistemas de armas de la era soviética y de producción nacional, aunque en los últimos años Rumania ha lanzado un esfuerzo para adquirir equipos más modernos y estándar de la OTAN de países europeos y Estados Unidos, incluyendo aviones y vehículos blindados (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "normalmente de 18 a 35 años para el servicio voluntario para hombres y mujeres; el servicio obligatorio terminó en 2007 (2025)",
+   "note": "nota: en 2025, el Gobierno de Rumania aprobó un plan de servicio voluntario para los ciudadanos de 18 a 35 años de edad para solicitar un programa básico de capacitación militar de cuatro meses, abierto tanto a hombres como a mujeres que no hayan completado el servicio militar activo o no estén ya en reserva; posteriormente los participantes serán inscritos como reservistas"
+  },
+  "military_deployments": {
+   "text": "470 Bosnia Herzegovina (EUFOR); 200 Kosovo (KFOR/NATO); hasta 120 Polonia (OTAN); Rumania también cuenta con un pequeño número de efectivos militares desplegados en otras misiones internacionales bajo la UE, la OTAN y la ONU (2025)",
+   "parsed": {
+    "value": 470,
+    "unit": "Bosnia Herzegovina",
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "las Fuerzas Armadas rumanas son responsables de la defensa territorial, cumpliendo los compromisos del país con la seguridad europea, y contribuyendo a operaciones multinacionales de mantenimiento de la paz; los militares tienen una variedad de preocupaciones, incluyendo la agresión rusa contra Ucrania, las actividades de Rusia en el Mar Negro y en Moldova, ataques cibernéticos, amenazas híbridas y terrorismo; un enfoque clave para los militares es la modernización del equipo\n\nRumania se unió a la OTAN en 2004, y su membresía constituye un pilar fundamental de la política de defensa del país; acoge una sede de división multinacional de la OTAN (División Multinacional Sureste) y un grupo de batalla de la fuerza terrestre liderado por Francia como parte de la iniciativa de Presencia Avanzada de la OTAN en la parte sudoriental de la Alianza, que se produjo en respuesta a la invasión rusa de Ucrania de 2022"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Romanian Space Agency (Agentia Spatiala Romania, ROSA; established 1991) (2025)"
+  },
+  "space_program_overview": {
+   "text": "desarrolla y produce una gama de capacidades y tecnologías, incluyendo satélites, vehículos de lanzamiento por satélite, teleobservación, vuelo espacial humano, navegación y telecomunicaciones; el programa está integrado en la ESA; participa en la UE y programas espaciales internacionales; trabaja con una variedad de agencias espaciales extranjeras y entidades espaciales comerciales, incluyendo los de Azerbaiyán, China, Japón, Rusia y EE.UU.; también trabaja bilateralmente con los Estados miembros de la ESA (20)"
+  },
+  "key_space_program_milestones": {
+   "text": "1967-1968 - comenzó a participar en el programa de Intercosmos soviéticos y estableció la Comisión de Actividades Espaciales de Rumania para coordinar las actividades espaciales nacionales\n\n1981 - primer rumano en el espacio en la nave espacial soviética\n\n2010 - cohete comercial de desarrollo nacional lanzado a una altitud de 40.000 m (24,9 mi)\n\n2012 - primera microsatélite científico/experimental producido a nivel nacional (Goliat) lanzada (failada para operar)\n\n2022 - se unieron a los Acuerdos de Artemis dirigidos por los Estados Unidos para la exploración espacial\n\n2023 - microsatélite digital de radio-radio-repeater (ROM-2) lanzado en cohete comercial estadounidense",
+   "parsed": {
+    "value": 1967
+   }
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Estado Islámico del Iraq y Ash-Sham (ISIS)",
+   "note": "nota: en la guía de referencia sobre terrorismo aparecen detalles sobre la historia, objetivos, liderazgo, organización, áreas de operación, tácticas, objetivos, armas, tamaño y fuentes de apoyo del grupo(s)"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "184,991 (2024 est.)",
+    "parsed": {
+     "value": 184991,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "2024 est.)",
+    "parsed": {
+     "value": 297,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

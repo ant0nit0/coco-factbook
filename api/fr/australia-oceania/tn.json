@@ -1,0 +1,1874 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Les premiers humains sont arrivés à Tonga vers 1000 avant J. - C. La politique des îles était fortement centralisée sous les Tonga Tuyi, ou roi des Tonga, par l'an 950, et en 1200, les Tonga Tuyi avaient étendu son influence dans toute la Polynésie et en Mélanésie et Micronésie. L'Empire tongan a commencé à décliner dans les années 1300, avec des guerres civiles, une défaite militaire au Samoa et des conflits politiques internes. Au milieu des années 1500, certains des Tongans tuyens étaient des Samoans de souche, et l'administration quotidienne des Tonga a été transférée à un nouveau poste occupé par les Tongans de souche.\n\nLes navigateurs hollandais explorent les îles dans les années 1600, suivis par les Britanniques dans les années 1770, qui les nomment îles amies. Entre 1799 et 1852 Tonga a traversé une période de guerre et de désordre. Dans les années 1830, un chef de rang inférieur de Hayapa a commencé à consolider le contrôle sur les îles et a été couronné roi George Tupou Ier en 1845, établissant la seule monarchie polynésienne encore existante. Pendant le règne de TUPOU (1845–1893), les Tonga deviennent un pays unifié et indépendant doté d'une constitution moderne (1875), d'un code juridique et d'une structure administrative. Dans des traités distincts, l'Allemagne (1876), la Grande-Bretagne (1879) et les États-Unis (1888) ont reconnu l'indépendance des Tonga. Son fils et successeur, le roi George Tupou II, accepta de conclure un accord protectorat avec le Royaume-Uni en 1900, après que les chefs tongans aient tenté de le renverser. En tant que protectorat, Tonga n'a jamais complètement perdu sa gouvernance autochtone, mais elle est devenue plus isolée et la hiérarchie sociale est devenue plus stratifiée entre un groupe de nobles et une grande classe de gens du commun. Aujourd'hui, environ un tiers des sièges parlementaires sont réservés aux nobles.\n\nLes Tonga ont repris le plein contrôle des affaires intérieures et étrangères et sont devenues une nation pleinement indépendante au sein du Commonwealth en 1970. Au début des années 2000, un mouvement pro-démocratie a pris de l'ampleur, dirigé par «Akilisi POVIHA, et en 2006, des émeutes ont éclaté à Nukualofa pour protester contre l'absence de progrès en matière de réforme. Pour apaiser les activistes, en 2008, le roi George TUPOU V a annoncé qu'il renoncerait à la plupart de ses pouvoirs menant aux élections parlementaires en 2010 et désormais la plupart des décisions gouvernementales monarques, à l'exception de celles relatives au pouvoir judiciaire, devaient être prises en consultation avec le premier ministre. L'Assemblée législative de 2010 a été appelée le premier Parlement démocratiquement élu. Le roi George Tupou V est mort en 2012 et a été remplacé par son frère le prince héritier Tupouto'a Lavaka qui a dirigé George Tupou VI. En 2015, ‘Akalisi POHIVA est devenu Tonga Premier ministre non-noble."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Océanie, archipel dans l'océan Pacifique Sud, environ les deux tiers du chemin de Hawaï à la Nouvelle-Zélande"
+  },
+  "geographic_coordinates": {
+   "text": "20 00 S, 175 00 W"
+  },
+  "map_references": {
+   "text": "Océanie"
+  },
+  "area": {
+   "total": {
+    "text": "747 km2",
+    "parsed": {
+     "value": 747,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "717 km2",
+    "parsed": {
+     "value": 717,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "30 km2",
+    "parsed": {
+     "value": 30,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "quatre fois la taille de Washington, D.C."
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "0 km",
+    "parsed": {
+     "value": 0,
+     "unit": "km"
+    }
+   }
+  },
+  "coastline": {
+   "text": "419 km",
+   "parsed": {
+    "value": 419,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 m de profondeur ou jusqu'à la profondeur d'exploitation",
+    "parsed": {
+     "value": 200,
+     "unit": "-m depth or to the depth of exploitation"
+    }
+   }
+  },
+  "climate": {
+   "text": "tropical; modifié par des alizés; saison chaude (de décembre à mai), saison froide (de mai à décembre)"
+  },
+  "terrain": {
+   "text": "il y a surtout des îles plates avec un substrat rocheux calcaire formé par la formation de coraux surélevés; d'autres ont des roches volcaniques surplombant le calcaire"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Volcan Kao sur l'île Kao 1046 m"
+   },
+   "lowest_point": {
+    "text": "Océan Pacifique"
+   }
+  },
+  "natural_resources": {
+   "text": "terres arables, poissons"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "48,6% (2023 est.)",
+    "parsed": {
+     "value": 48.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 27,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 15,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 5,6% (2023 est.)"
+   },
+   "forest": {
+    "text": "12,1% (2023 est.)",
+    "parsed": {
+     "value": 12.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "39,3% (2023 est.)",
+    "parsed": {
+     "value": 39.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "0 km2 (2022)",
+   "parsed": {
+    "value": 0,
+    "unit": "sq km",
+    "year": 2022
+   }
+  },
+  "population_distribution": {
+   "text": "plus des deux tiers de la population vit sur l'île de Tongatapu; seulement 45 des 171 îles du pays sont occupées"
+  },
+  "natural_hazards": {
+   "text": "cyclones (d'octobre à avril); tremblements de terre et activité volcanique sur Fonuafo'ou\n\nVolcanisme : activité volcanique modérée; Fonualei (180 m) a eu une activité fréquente au cours des dernières années, et Niuafo'ou (260 m) a procédé à des évacuations forcées; d'autres volcans historiquement actifs comprennent Late et Tofua"
+  },
+  "geography_note": {
+   "text": "les îles occidentales (qui forment l'arche volcanique des Tonga) sont toutes d'origine volcanique; les îles orientales sont non volcaniques et sont composées de calcaire corallien et de sable"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "104 519 (2025 est.)",
+    "parsed": {
+     "value": 104519,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "52,421",
+    "parsed": {
+     "value": 52421
+    }
+   },
+   "female": {
+    "text": "52,098",
+    "parsed": {
+     "value": 52098
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Tongan(s)"
+   },
+   "adjective": {
+    "text": "Tongan"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Tongan 96,5 %, autres (européen, fidjien, samoan, indien, chinois, autres insulaires du Pacifique, autres asiatiques, autres) 3,5 % (2021 est.)"
+  },
+  "languages": {
+   "text": "Tongan seulement 85 %, Tongan et autre langue 13,9%, Tongan non utilisé à la maison 1,1% (2021 est.)",
+   "note": "note: les données représentent l'usage de la langue à domicile des personnes âgées de 5 ans et plus"
+  },
+  "religions": {
+   "text": "Protestant 63,9% (Free Wesleyan Church 34,2%, Free Church of Tonga 11,3%, Church of Tonga 6,8%, Seventh Day Adventist 2,5%, Assemblée de Dieu 2,5%, Tokaikolo/Maamafo'ou 1,5%, Constitutional Church of Tonga 1,2%, autres protestants 4%), Eglise de Jésus Christ 19,7%, Catholique romain 13,7%, autres 2,1%, aucune 0,6%, aucune réponse 0,1% (2021 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "29,3 % (hommes 15 627 femmes 15 142)",
+    "parsed": {
+     "value": 29.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "63,2 % (hommes 33 445 femmes 32 867)",
+    "parsed": {
+     "value": 63.2,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "7,4% (2024 est.) (hommes 3,534/femmes 4,274)",
+    "parsed": {
+     "value": 7.4,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "57.2 (2025 est.)",
+    "parsed": {
+     "value": 57.2,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "45.2 (2025 est.)",
+    "parsed": {
+     "value": 45.2,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "11.9 (2025 est.)",
+    "parsed": {
+     "value": 11.9,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "8.4 (2025 est.)",
+    "parsed": {
+     "value": 8.4,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "26,4 ans (2025 est.)",
+    "parsed": {
+     "value": 26.4,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "25,4 ans",
+    "parsed": {
+     "value": 25.4,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "26,4 ans",
+    "parsed": {
+     "value": 26.4,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "-0,37% (2025 est.)",
+   "parsed": {
+    "value": -0.37,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "19,43 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 19.43,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "4.98 décès/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 4.98,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-18.18 migrants/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": -18.18,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "plus des deux tiers de la population vit sur l'île de Tongatapu; seulement 45 des 171 îles du pays sont occupées"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "23,2% de la population totale (2023)",
+    "parsed": {
+     "value": 23.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0,99% (2020-25 est.)",
+    "parsed": {
+     "value": 0.99,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "23 000 NUKU'ALOFA (2018)",
+   "parsed": {
+    "value": 23000,
+    "unit": "NUKU'ALOFA",
+    "year": 2018
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.03 hommes/femmes",
+    "parsed": {
+     "value": 1.03,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.03 hommes/femmes",
+    "parsed": {
+     "value": 1.03,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.02 hommes/femmes",
+    "parsed": {
+     "value": 1.02,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,83 homme(s)/femme",
+    "parsed": {
+     "value": 0.83,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.01 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 1.01,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "24,9 ans (estimation 2012)",
+   "note": "note : les données représentent l'âge médian à la première naissance chez les femmes 25-49",
+   "parsed": {
+    "value": 24.9,
+    "unit": "years",
+    "year": 2012
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "67 décès/100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 67,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "11,5 décès/1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 11.5,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "12,8 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 12.8,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "10,8 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 10.8,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "78 ans (2024 est.)",
+    "parsed": {
+     "value": 78,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "76,4 ans",
+    "parsed": {
+     "value": 76.4,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "79,7 ans",
+    "parsed": {
+     "value": 79.7,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "2.59 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 2.59,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "1,28 (2025 est.)",
+   "parsed": {
+    "value": 1.28,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 99,6 % de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 98,6 % de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 98,8% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0,4% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 1,4% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 1,2 % de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "6,3% du PIB (2021)",
+    "parsed": {
+     "value": 6.3,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "8,7 % du budget national (2022 est.)",
+    "parsed": {
+     "value": 8.7,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "1,01 médecin pour 1 000 habitants (2021)",
+   "parsed": {
+    "value": 1.01,
+    "unit": "physicians/1",
+    "year": 2021
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbain: 99,6 % de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 99,7 % de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 99,6 % de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0,4% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0,3% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,4% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "48.2% (2016)",
+   "parsed": {
+    "value": 48.2,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "0,31 litre d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.31,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "0,03 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.03,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0,17 litre d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.17,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0,11 litre d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.11,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "30,5% (2025 est.)",
+    "parsed": {
+     "value": 30.5,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "46,1% (2025 est.)",
+    "parsed": {
+     "value": 46.1,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "15,8% (2025 est.)",
+    "parsed": {
+     "value": 15.8,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "0,8% (est. 2019)",
+   "parsed": {
+    "value": 0.8,
+    "unit": "%",
+    "year": 2019
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "50,7 % (2021 est.)",
+   "parsed": {
+    "value": 50.7,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "0.4% (2019)",
+    "parsed": {
+     "value": 0.4,
+     "unit": "%",
+     "year": 2019
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "10.1% (2019)",
+    "parsed": {
+     "value": 10.1,
+     "unit": "%",
+     "year": 2019
+    }
+   },
+   "men_married_by_age_18": {
+    "text": "2.8% (2019)",
+    "parsed": {
+     "value": 2.8,
+     "unit": "%",
+     "year": 2019
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "5,3% du PIB (2022 est.)",
+    "parsed": {
+     "value": 5.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "9,3 % du budget national (2024 est.)",
+    "parsed": {
+     "value": 9.3,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "91,1 % (est. 2019)",
+    "parsed": {
+     "value": 91.1,
+     "unit": "%",
+     "year": 2019
+    }
+   },
+   "male": {
+    "text": "83,8% (est. 2019)",
+    "parsed": {
+     "value": 83.8,
+     "unit": "%",
+     "year": 2019
+    }
+   },
+   "female": {
+    "text": "97,6 % (est. 2019)",
+    "parsed": {
+     "value": 97.6,
+     "unit": "%",
+     "year": 2019
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "18 ans (2020 est.)",
+    "parsed": {
+     "value": 18,
+     "unit": "years",
+     "year": 2020
+    }
+   },
+   "male": {
+    "text": "16 ans (2020 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "years",
+     "year": 2020
+    }
+   },
+   "female": {
+    "text": "19 ans (2020 est.)",
+    "parsed": {
+     "value": 19,
+     "unit": "years",
+     "year": 2020
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "la déforestation des terres en voie d'élimination pour l'agriculture et l'établissement; l'épuisement des sols; la pollution de l'eau due à la salinisation, aux eaux usées et aux produits chimiques toxiques provenant des activités agricoles; les récifs coralliens et les populations marines menacées"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Biodiversité, changement climatique, Protocole de Kyoto, Accord de Paris sur le changement climatique, désertification, espèces menacées d'extinction, déchets dangereux, droit de la mer, Convention de Londres sur le dumping marin, Protocole de Londres sur le dumping marin, conservation de la vie marine, interdiction des essais nucléaires, protection de la couche d'ozone, pollution des navires"
+   },
+   "signed_but_not_ratified": {
+    "text": "aucun des accords sélectionnés"
+   }
+  },
+  "climate": {
+   "text": "tropical; modifié par des alizés; saison chaude (de décembre à mai), saison froide (de mai à décembre)"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "48,6% (2023 est.)",
+    "parsed": {
+     "value": 48.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 27,8% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 15,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 5,6% (2023 est.)"
+   },
+   "forest": {
+    "text": "12,1% (2023 est.)",
+    "parsed": {
+     "value": 12.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "39,3% (2023 est.)",
+    "parsed": {
+     "value": 39.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "23,2% de la population totale (2023)",
+    "parsed": {
+     "value": 23.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0,99% (2020-25 est.)",
+    "parsed": {
+     "value": 0.99,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "174 000 tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 174000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "174 000 tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 174000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "7,4 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 7.4,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "17 200 tonnes (2024 est.)",
+    "parsed": {
+     "value": 17200,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "12,2% (2022 est.)",
+    "parsed": {
+     "value": 12.2,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "Royaume des Tonga"
+   },
+   "conventional_short_form": {
+    "text": "États-Unis"
+   },
+   "local_long_form": {
+    "text": "Pule'anga Fakatu'i 'o Tonga"
+   },
+   "local_short_form": {
+    "text": "États-Unis"
+   },
+   "former": {
+    "text": "Îles amies"
+   },
+   "etymology": {
+    "text": "le nom est d'origine locale et on dit qu'il signifie \"île\" ; l'ancien nom, les îles amies, venait du capitaine James COOK en 1773, basé sur l'accueil reçu des habitants"
+   }
+  },
+  "government_type": {
+   "text": "monarchie constitutionnelle"
+  },
+  "capital": {
+   "name": {
+    "text": "Nuku'alofa"
+   },
+   "geographic_coordinates": {
+    "text": "21 08 S, 175 12 W"
+   },
+   "time_difference": {
+    "text": "UTC+13 (18 heures d'avance sur Washington, DC, pendant l'heure normale)"
+   },
+   "daylight_saving_time": {
+    "text": "+1h, commence le premier dimanche de novembre; se termine le deuxième dimanche de janvier"
+   },
+   "etymology": {
+    "text": "nom est dit être composé des mots locaux nuku, qui signifie \"résidence ou demeure\", et alofa, qui signifie \"amour;\" cela peut également signifier \"le sud\", décrivant la position des Tonga par rapport à la plupart des autres îles polynésiennes"
+   }
+  },
+  "administrative_divisions": {
+   "text": "5 divisions insulaires: Eua, Ha'apai, Ongo Niua, Tongatapu, Vava'u",
+   "parsed": {
+    "value": 5,
+    "unit": "island divisions"
+   }
+  },
+  "legal_system": {
+   "text": "Common law anglais"
+  },
+  "constitution": {
+   "history": {
+    "text": "adopté le 4 novembre 1875, révisé en 1988, 2016"
+   },
+   "amendment_process": {
+    "text": "proposé par l'Assemblée législative; le passage exige l'approbation de l'Assemblée à chacune des trois lectures, l'approbation unanime du Conseil privé (organe consultatif de haut niveau auprès du monarque), du Cabinet et l'approbation du monarque"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "n'a pas soumis de déclaration de compétence de la CIJ; État non partie à la CICt"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "le père doit être un citoyen des Tonga; si un enfant est né hors mariage, la mère doit être un citoyen des Tonga"
+   },
+   "dual_citizenship_recognized": {
+    "text": "oui"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "21 ans; universel",
+   "parsed": {
+    "value": 21,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Roi Tupou VI (depuis le 18 mars 2012)"
+   },
+   "head_of_government": {
+    "text": "Premier ministre Fatafehi FAKAFANUA (depuis le 18 décembre 2025)"
+   },
+   "cabinet": {
+    "text": "Cabinet nommé par le Premier ministre et nommé par le monarque"
+   },
+   "election_appointment_process": {
+    "text": "la monarchie est héréditaire; premier ministre et vice-premier ministre indirectement élus par l'Assemblée législative et nommés par le monarque"
+   },
+   "most_recent_election_date": {
+    "text": "15 décembre 2025"
+   },
+   "election_results": {
+    "text": "2025: Fatafehi FAKAFANUA élu Premier ministre par l'Assemblée législative; Fatafehi FAKAFANUA (indépendant) 16 voix, Aisake Valu EKE (indépendant) 10 voix\n\n2024 : Aisake Valu EKE élu Premier ministre par l'Assemblée législative ; Aisake Valu EKE (Indépendant) 16 voix, Viliami LATU (Indépendant) 8",
+    "parsed": {
+     "value": 2025
+    }
+   },
+   "note": "note: un Conseil privé conseille le monarque"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Assemblée législative (Fale Alea)"
+   },
+   "legislative_structure": {
+    "text": "unicaméral"
+   },
+   "number_of_seats": {
+    "text": "30 (17 élus au scrutin direct; 9 élus au scrutin indirect)",
+    "parsed": {
+     "value": 30
+    }
+   },
+   "electoral_system": {
+    "text": "pluralité/majorité"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "4 ans",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "11/20/2025",
+    "parsed": {
+     "value": 11,
+     "unit": "/20/2025"
+    }
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "3.8%",
+    "parsed": {
+     "value": 3.8,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Novembre 2025"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour d'appel (composée du président de la cour et d'un certain nombre de juges déterminés par le monarque)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "nominations et mandats de juges par le Roi au Conseil privé et sous réserve du consentement de l'Assemblée législative"
+   },
+   "subordinate_courts": {
+    "text": "Cour suprême; tribunaux de première instance; tribunaux fonciers"
+   },
+   "note": "note: les appels au-delà de la cour d'appel sont portés devant le roi en Conseil privé, l'organe consultatif du monarque qui a des pouvoirs judiciaires et législatifs"
+  },
+  "political_parties": {
+   "text": "Parti démocratique des îles amies ou DPFI ou PTOA\nParti populaire des Tonga (Paati A et Kakai A Tonga) ou PAK ou TPPI"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "L'Ambassadeur Viliana Va-TONE (depuis le 20 avril 2021)"
+   },
+   "chancery": {
+    "text": "250 East 51st Street, New York, NY 10022",
+    "parsed": {
+     "value": 250,
+     "unit": "East 51st Street"
+    }
+   },
+   "telephone": {
+    "text": "[1] (917) 369-1025"
+   },
+   "fax": {
+    "text": "[1] (917) 369-1024"
+   },
+   "email_address_and_website": {
+    "text": "tongaconsnot@gmail.com"
+   },
+   "consulate_s_general": {
+    "text": "San Francisco"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "L'Ambassadeur Marie DAMOUR (depuis le 6 décembre 2022); note - L'Ambassadeur DAMOUR est basé à l'ambassade des États-Unis en République des Fidji et est accrédité aux Tonga ainsi qu'à Kiribati, Nauru et Tuvalu"
+   },
+   "embassy": {
+    "text": "bien que les États-Unis aient ouvert une ambassade à Tonga le 9 mai 2023, l'ambassadeur des États-Unis aux Fidji est accrédité aux Tonga alors que l'ambassade est en poste"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ACP, BAD, AOSIS, C, FAO, G-77, IBRD, OACI, ICRM, IDA, FIDA, IFC, IFRCS, IHO, FMI, OMI, IMSO, Interpol, CIO, UIP, UIT, CSI (ONG), OIAC, PIF, Sparteca, SPC, ONU, CNUCED, UNESCO, ONUDI, UPU, OMD, OMS, OMPI, OMM, OMC"
+  },
+  "independence": {
+   "text": "4 juin 1970 (du statut de protectorat britannique)"
+  },
+  "national_holiday": {
+   "text": "Anniversaire officiel du roi Tupou VI, 4 juillet (1959)",
+   "note": "note: l'anniversaire du monarque est le 12 juillet 1959, le 4 juillet (2015) est le jour où le roi a été couronné; Jour de la Constitution (Journée nationale), le 4 novembre (1875)"
+  },
+  "flag": {
+   "text": "description: rouge avec une croix rouge sur un rectangle blanc dans le coin supérieur gauche\n\nsignification: la croix représente le christianisme aux Tonga, rouge pour le sang et le sacrifice du Christ, et blanc pour la pureté"
+  },
+  "national_symbol_s": {
+   "text": "croix rouge sur champ blanc"
+  },
+  "national_color_s": {
+   "text": "rouge, blanc"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Ko e fasi 'o e tu'i 'o e 'Otu Tonga\" (Chant du roi des îles Tonga)"
+   },
+   "lyrics_music": {
+    "text": "Uelingatoni Ngu TUPOUALOHI/Karl Gustavus SCHMITT"
+   },
+   "history": {
+    "text": "en usage depuis 1874; plus communément appelé \"Fasi Fakafonua\" (Song national)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "l'économie des îles du Pacifique à revenu intermédiaire; l'énorme diaspora et la dépendance envers les envois de fonds; les secteurs clés du tourisme et de l'agriculture; les principaux exportateurs de poisson; les investissements en forte croissance dans les infrastructures chinoises; l'augmentation du centre de méthamphétamine"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "740,082 millions de dollars (2023 est.)",
+    "parsed": {
+     "value": 740082000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "724,972 millions de dollars (2022 est.)",
+    "parsed": {
+     "value": 724972000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "real_gdp_purchasing_power_parity_2021": {
+    "text": "742,114 millions de dollars (2021 est.)",
+    "parsed": {
+     "value": 742114000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
+    "text": "2,1 % (2023 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "-2,3 % (2022 est.)",
+    "parsed": {
+     "value": -2.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "real_gdp_growth_rate_2021": {
+    "text": "0,4% (2021 est.)",
+    "parsed": {
+     "value": 0.4,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2023": {
+    "text": "7 100 $ (2023 est.)",
+    "parsed": {
+     "value": 7100,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "6 900 $ (2022 est.)",
+    "parsed": {
+     "value": 6900,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "real_gdp_per_capita_2021": {
+    "text": "7 000 $ (2021 est.)",
+    "parsed": {
+     "value": 7000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "508,735 millions de dollars (2023 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 508735000,
+    "unit": "USD",
+    "year": 2023
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "3,2% (2024 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "6,4% (2023 est.)",
+    "parsed": {
+     "value": 6.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "11 % (2022 est.)",
+    "parsed": {
+     "value": 11,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "17,5% (2023 est.)",
+    "parsed": {
+     "value": 17.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "industry": {
+    "text": "13,5% (2023 est.)",
+    "parsed": {
+     "value": 13.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "services": {
+    "text": "50,2% (2023 est.)",
+    "parsed": {
+     "value": 50.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "107,6 % (2023 est.)",
+    "parsed": {
+     "value": 107.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "government_consumption": {
+    "text": "29,1% (2023 est.)",
+    "parsed": {
+     "value": 29.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "27,3% (2023 est.)",
+    "parsed": {
+     "value": 27.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_inventories": {
+    "text": "-0,3 % (2023 est.)",
+    "parsed": {
+     "value": -0.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "18,8% (2023 est.)",
+    "parsed": {
+     "value": 18.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-75,4% (2023 est.)",
+    "parsed": {
+     "value": -75.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "noix de coco, citrouilles/courges, manioc, patates douces, légumes, ignames, taro, légumes-racines, plantains, citrons/limes (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "tourisme, construction, pêche"
+  },
+  "industrial_production_growth_rate": {
+   "text": "-11,1% (2023 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": -11.1,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "labor_force": {
+   "text": "34 800 (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 34800,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "2,2% (2024 est.)",
+    "parsed": {
+     "value": 2.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "2,3% (2023 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "2,4 % (2022 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "6,3% (2024 est.)",
+    "parsed": {
+     "value": 6.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "3,9% (2024 est.)",
+    "parsed": {
+     "value": 3.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "10% (2024 est.)",
+    "parsed": {
+     "value": 10,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "20,6% (2021 est.)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 20.6,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
+    "text": "27.1 (2021 est.)",
+    "parsed": {
+     "value": 27.1,
+     "year": 2021
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "4% (2021 est.)",
+    "parsed": {
+     "value": 4,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "highest_10": {
+    "text": "22 % (2021 est.)",
+    "parsed": {
+     "value": 22,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2023": {
+    "text": "50% du PIB (2023 est.)",
+    "parsed": {
+     "value": 50,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "41,9 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 41.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "remittances_2021": {
+    "text": "42% du PIB (2021 est.)",
+    "parsed": {
+     "value": 42,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "276,025 millions de dollars (2023 est.)",
+    "parsed": {
+     "value": 276025000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "244,97 millions de dollars (2023 est.)",
+    "parsed": {
+     "value": 244970000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Recettes et dépenses de l ' administration centrale (hors subventions/unités extrabudgétaires/fonds de sécurité sociale) converties en dollars des États-Unis au taux de change officiel moyen de l ' année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2020": {
+    "text": "43,9% du PIB (2020 est.)",
+    "parsed": {
+     "value": 43.9,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "note": "note: Dette publique centrale en % du PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "23,8 % du PIB (2023 est.)",
+   "note": "note: Recettes fiscales de l'administration centrale en % du PIB",
+   "parsed": {
+    "value": 23.8,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "-21,165 millions de dollars (2024 est.)"
+   },
+   "current_account_balance_2023": {
+    "text": "-30,087 millions de dollars (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "-27 749 millions de dollars (2022 est.)"
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "119,511 millions de dollars (2024 est.)",
+    "parsed": {
+     "value": 119511000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "95,34 millions de dollars (2023 est.)",
+    "parsed": {
+     "value": 95345000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "59,926 millions de dollars (2022 est.)",
+    "parsed": {
+     "value": 59926000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "Guyana 17 %, États-Unis 17 %, NZ 15 %, Australie 15 %, Émirats arabes unis 12 % (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "pétrole raffiné, or, fruits et noix transformés, manioc, poisson (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "392,888 millions de dollars (2024 est.)",
+    "parsed": {
+     "value": 392888000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "383,475 millions de dollars (2023 est.)",
+    "parsed": {
+     "value": 383475000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "330 306 millions de dollars (2022 est.)",
+    "parsed": {
+     "value": 330306000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Fidji 27 %, NZ 24 %, Chine 21 %, Australie 8 %, États-Unis 5 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "pétrole raffiné, produits en plastique, volailles, voitures, viandes ovine et caprine (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "377,299 millions de dollars (2024 est.)",
+    "parsed": {
+     "value": 377299000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "396,53 millions de dollars (2023 est.)",
+    "parsed": {
+     "value": 396530000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "375,564 millions de dollars (2022 est.)",
+    "parsed": {
+     "value": 375564000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "159,276 millions de dollars (2023 est.)",
+    "parsed": {
+     "value": 159276000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Valeur actuelle de la dette extérieure en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "pa'anga (TOP) par dollar US -"
+   },
+   "exchange_rates_2024": {
+    "text": "2.373 (2024 est.)",
+    "parsed": {
+     "value": 2.373,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "2.364 (2023 est.)",
+    "parsed": {
+     "value": 2.364,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "2.328 (2022 est.)",
+    "parsed": {
+     "value": 2.328,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "2.265 (2021 est.)",
+    "parsed": {
+     "value": 2.265,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "2.3 (2020 est.)",
+    "parsed": {
+     "value": 2.3,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "34 000 kW (2023 est.)",
+    "parsed": {
+     "value": 34000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "67,01 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 67010000.00000001,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "5,99 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 5990000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "89 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 89,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "9,6 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 9.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "1,4% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "refined_petroleum_consumption": {
+    "text": "1 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 1000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "23.272 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 23272000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "11 000 (2021 est.)",
+    "parsed": {
+     "value": 11000,
+     "year": 2021
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "3 (2022 est.)",
+    "parsed": {
+     "value": 3,
+     "year": 2022
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "64 800 (2022 est.)",
+    "parsed": {
+     "value": 64800,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "62 (2022 est.)",
+    "parsed": {
+     "value": 62,
+     "year": 2022
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "1 station de télévision publique et 3 stations de télévision privées; services de télévision par satellite et par câble disponibles; 1 station de radio publique et 5 stations de radio privées; Radio Australie disponible par satellite (2019)",
+   "parsed": {
+    "value": 1,
+    "year": 2019
+   }
+  },
+  "internet_country_code": {
+   "text": ".à"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "59% (2023 est.)",
+    "parsed": {
+     "value": 59,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "9 000 (2022 est.)",
+    "parsed": {
+     "value": 9000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "8 (2022 est.)",
+    "parsed": {
+     "value": 8,
+     "year": 2022
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "A3"
+  },
+  "airports": {
+   "text": "6 (2025)",
+   "parsed": {
+    "value": 6,
+    "year": 2025
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "29 (2023)",
+    "parsed": {
+     "value": 29,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "bateau-conteneur 1, cargaison générale 13, pétrolier 1, autre 14"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "3 (2024)",
+    "parsed": {
+     "value": 3,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "small": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "very_small": {
+    "text": "3",
+    "parsed": {
+     "value": 3
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "key_ports": {
+    "text": "Neiafu, Nuku Alofa, Pangai"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Forces armées de Sa Majesté Tonga (HMAF; alias Tonga Defense Services): Tonga Royal Guard, Tonga Land Force (Royal Tongan Marines), Tonga Navy, Air Wing\n\nMinistère de la police et des services d ' incendie : force de police des Tonga (2025)"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "1,8 % du PIB (2024 est.)",
+    "parsed": {
+     "value": 1.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1,6% du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1,6% du PIB (2022 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1,5% du PIB (2021 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "2,1 % du PIB (2020 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 600 forces armées actives (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "l'inventaire militaire comprend des armes légères, ainsi que certains navires de patrouille navale acquis d'Australie (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "16-25 ans pour les hommes et les femmes pour demander un soldat stagiaire; pas de conscription (2025)",
+   "parsed": {
+    "value": 16,
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "les principales missions de l'armée sont la défense de la souveraineté des Tonga, la sécurité maritime et la protection du Roi; elle est également responsable de l'aide humanitaire et des secours en cas de catastrophe, des opérations de recherche et de sauvetage, de la surveillance de la pêche illégale et de la livraison de fournitures aux îles périphériques; l'armée a fourni un nombre limité de personnel aux opérations militaires multinationales en Afghanistan, en Irak et aux Îles Salomon; l'Australie, la Nouvelle-Zélande et les États-Unis sont des partenaires clés.\n\nTonga a conclu un accord de \"navire\" avec les États-Unis, qui permet aux forces de l'ordre maritimes locales d'embarquer sur des navires de la Garde côtière américaine (USCG) et de la Marine américaine (USN), y compris d'embarquer et de fouiller des navires soupçonnés de violer les lois ou règlements dans la zone économique exclusive (ZEE) désignée par les Tonga ou en haute mer.\n\nLes Tonga ont participé à la Première Guerre mondiale dans le cadre de la Force expéditionnaire néo-zélandaise, mais la Force de défense des Tonga (FDT) n'a été créée qu'en 1939 au début de la Seconde Guerre mondiale; en 1943, la Nouvelle-Zélande a aidé à former environ 2 000 troupes tonganes qui ont vu l'action dans les Îles Salomon; la FDT a été dissoute à la fin de la guerre, mais a été réactivée en 1946 sous le nom de Services de défense des Tonga; en 2013, le nom de la FDT a été changé en S.M. les Forces armées des Tonga (2025)"
+  }
+ },
+ "transnational_issues": {}
+}

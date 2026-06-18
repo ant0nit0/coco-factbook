@@ -1,0 +1,2390 @@
+{
+ "introduction": {
+  "background": {
+   "text": "México fue el sitio de varias civilizaciones amerindias avanzadas -- incluyendo el Olmec, Toltec, Teotihuacan, Zapotec, Maya y Aztec -- hasta que España conquistó y colonizó la zona a principios del siglo XVI. Administrado como Viceroyalty de Nueva España durante tres siglos, logró la independencia a principios del siglo XIX. Las elecciones celebradas en 2000 marcaron la primera vez desde la Revolución Mexicana en 1910 que un candidato de oposición - Vicente FOX del Partido Acción Nacional (PAN) - venció al partido en el gobierno, el Partido Revolucionario Institucional (PRI). Fue sucedido en 2006 por otro candidato del PAN Felipe CALDERON, pero Enrique PEÑA NIETO recuperó la presidencia del PRI en 2012. Andrés Manuel LÓPEZ OBRADOR, del Movimiento Nacional de Regeneración (MORENA), se convirtió en presidente en 2018.\n\nEl Acuerdo entre México y Canadá (USMCA, o T-MEC por su sigla española) entró en vigor en 2020 y sustituyó a su predecesor, el Acuerdo de Libre Comercio de América del Norte (TLCAN). México enmendó su constitución en 2019 para facilitar la implementación de los componentes laborales de USMCA.\n\nMéxico es actualmente el segundo socio comercial de bienes más grandes de Estados Unidos, después de Canadá. Las preocupaciones económicas y sociales actuales incluyen bajos salarios reales, alto subempleo, distribución desigual de los ingresos y pocas oportunidades de promoción, en particular para la población mayoritariamente indígena de los estados del sur empobrecidos. Desde 2007, las poderosas organizaciones criminales transnacionales de México han luchado por controlar los mercados criminales, dando como resultado decenas de miles de homicidios relacionados con las drogas y desapariciones forzadas."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "América del Norte, frontera con el Mar Caribe y el Golfo de América, entre Belice y los Estados Unidos y frontera con el Océano Pacífico Norte, entre Guatemala y los Estados Unidos"
+  },
+  "geographic_coordinates": {
+   "text": "23 00 N, 102 00 W"
+  },
+  "map_references": {
+   "text": "América del Norte"
+  },
+  "area": {
+   "total": {
+    "text": "1,964,375 km2",
+    "parsed": {
+     "value": 1964375,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "1,943,945 km2",
+    "parsed": {
+     "value": 1943945,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "20.430 km2",
+    "parsed": {
+     "value": 20430,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "ligeramente menos de tres veces el tamaño de Texas"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "4.389 km",
+    "parsed": {
+     "value": 4389,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Belice 276 km; Guatemala 958 km; US 3,155 km"
+   }
+  },
+  "coastline": {
+   "text": "9,330 km",
+   "parsed": {
+    "value": 9330,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "24 nm",
+    "parsed": {
+     "value": 24,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 nm o al borde del margen continental",
+    "parsed": {
+     "value": 200
+    }
+   }
+  },
+  "climate": {
+   "text": "varía de tropical a desierto"
+  },
+  "terrain": {
+   "text": "montañas altas y resistentes; llanuras costeras bajas; mesetas altas; desierto"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Volcan Pico de Orizaba 5,636 m"
+   },
+   "lowest_point": {
+    "text": "Laguna Salada -10 m"
+   },
+   "mean_elevation": {
+    "text": "1,111 m",
+    "parsed": {
+     "value": 1111,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "petróleo, plata, antimonio, cobre, oro, plomo, zinc, gas natural, madera"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "50,7% (2023 est.)",
+    "parsed": {
+     "value": 50.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 10,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 2,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 38,1% (2023 est.)"
+   },
+   "forest": {
+    "text": "34.2% (2023 est.)",
+    "parsed": {
+     "value": 34.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "15.1% (2023 est.)",
+    "parsed": {
+     "value": 15.1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "59.910 km2 (2022)",
+   "parsed": {
+    "value": 59910,
+    "unit": "sq km",
+    "year": 2022
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
+    "text": "Laguna de Chapala - 1.140 km2"
+   },
+   "salt_water_lake_s": {
+    "text": "Laguna de Terminos - 1,550 km2"
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Río Grande (compartido con EE.UU.) - 3.057 km; boca del río Colorado (compartido con EE.UU.) - 2.333 km\n\nnota: [s] después del nombre del país indica la fuente del río; [m] después del nombre del país indica la boca del río"
+  },
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
+    "text": "(Gulf of America) Rio Grande/Bravo (607.965 km2)"
+   },
+   "pacific_ocean_drainage": {
+    "text": "(Gulf of California) Colorado (703.148 km2)"
+   }
+  },
+  "major_aquifers": {
+   "text": "Atlantic and Gulf Coastal Plains Aquifer"
+  },
+  "population_distribution": {
+   "text": "la mayor parte de la población se encuentra en medio del país entre los estados de Jalisco y Veracruz; aproximadamente una cuarta parte de la población vive en y alrededor de la Ciudad de México"
+  },
+  "natural_hazards": {
+   "text": "tsunamis a lo largo de la costa del Pacífico; volcanes y terremotos destructivos en el centro y sur; huracanes en las costas del Pacífico, el Golfo de América y el Caribe\n\nvolcanismo: actividad volcánica en la parte central-sur del país; los volcanes en Baja California están mayormente inactivos; Colima (3.850 m) es el volcán más activo de México y es responsable de evacuaciones periódicas de los aldeanos cercanos; se ha considerado un volcán de la década por la Asociación Internacional de Volcanología y Química del Interior de la Tierra, digno de estudio debido a su historia explosiva y cerca de poblaciones humanas"
+  },
+  "geography_note": {
+   "text": "nota 1: ubicación estratégica en la frontera sur de Estados Unidos; México es uno de los países a lo largo del Anillo de Fuego, que es un cinturón que bordea el Océano Pacífico que contiene alrededor del 75% de los volcanes del mundo y hasta el 90% de los terremotos del mundo\n\nNota 2: el sistema de cuevas Sac Actun a 348 km (216 millas) es la cueva submarina más larga del mundo y la segunda cueva más larga del mundo, después de la Cueva de Mammoth en Estados Unidos (ver \"Geografía - nota\" bajo Estados Unidos)\n\nnota 3: la prominente península de Yucatán que divide el Golfo de América del Mar Caribe es compartida por México, Guatemala y Belice; en la costa norte de Yucatán cerca de la ciudad de Chicxulub se encuentran los restos de un asteroide masivo o un cráter de cometa de unos 150 km (93 mi) de diámetro y se extienden al Golfo de América; se cree que el impacto ha iniciado una perturbación climática mundial que causó una extinción masiva de la tierra del 75% de la tierra"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "130.739.927 (2024 est.)",
+    "parsed": {
+     "value": 130739927,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "63,899,138",
+    "parsed": {
+     "value": 63899138
+    }
+   },
+   "female": {
+    "text": "66,840,789",
+    "parsed": {
+     "value": 66840789
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Mexican(s)"
+   },
+   "adjective": {
+    "text": "Mexicano"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Mestizo (Indigeno-Español) 62%, predominantemente indígena 21%, indígena 7%, otro 10% (principalmente europeo) (2012 est.)",
+   "note": "nota: México no recopila datos censales sobre el origen étnico"
+  },
+  "languages": {
+   "languages": {
+    "text": "Español sólo 93,8%, español e indígena (incluyendo maya, nahuatl y otros) 5,4%, indígena sólo 0,6%, no especificado 0,2% (2020 est.)"
+   },
+   "major_language_sample_s": {
+    "text": "La Libreta Informativa del Mundo, la fuente indispensable de información básica. (Español)\n\nEl World Factbook, la fuente indispensable de información básica."
+   }
+  },
+  "religions": {
+   "text": "Católica 77.7%, ninguna religión 10.6%, otras Iglesias Evangélicas 7.5%, Testigo de Jehová 1.2%; menos del 1 por ciento: Pentecostal, Adventista del Séptimo Día, Históricos, no especificados, Santos del Último Día, otras religiones (2020 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "23.3% (hombre 15.647.805/mujer 14.754,004)",
+    "parsed": {
+     "value": 23.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "68,6% (hombre 43,651,105/mujer 45,983,174)",
+    "parsed": {
+     "value": 68.6,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "8,2% (2024 est.) (hombre 4,600,228/mujer 6,103,611)",
+    "parsed": {
+     "value": 8.2,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 45.9,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 33.9,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "11.9 (2024 est.)",
+    "parsed": {
+     "value": 11.9,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "2024 est.)",
+    "parsed": {
+     "value": 8.4,
+     "year": 2024
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "31 años (2025 est.)",
+    "parsed": {
+     "value": 31,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "28,8 años",
+    "parsed": {
+     "value": 28.8,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "32,7 años",
+    "parsed": {
+     "value": 32.7,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0.81% (2025 est.)",
+   "parsed": {
+    "value": 0.81,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "14.73 nacimientos/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 14.73,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "6.04 muertes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 6.04,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-0,59 migrantes/1,000 habitantes (2025 est)",
+   "parsed": {
+    "value": -0.59,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la mayor parte de la población se encuentra en medio del país entre los estados de Jalisco y Veracruz; aproximadamente una cuarta parte de la población vive en y alrededor de la Ciudad de México"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "81,6% de la población total (2023)",
+    "parsed": {
+     "value": 81.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "1.4% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "22.281 millones de MÉXICO CITY (capital), 5.420 millones Guadalajara, 5.117 millones Monterrey, 3.345 millones Puebla, 2.626 millones Toluca de Lerdo, 2.260 millones de Tijuana (2023)",
+   "parsed": {
+    "value": 22281000,
+    "unit": "MEXICO CITY",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1,05 macho(s)/mujer",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1,06 macho(s)/mujer",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "0,95 hombres/mujeres",
+    "parsed": {
+     "value": 0.95,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,75 hombres/mujer",
+    "parsed": {
+     "value": 0.75,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.96 male(s)/female (2024 est.)",
+    "parsed": {
+     "value": 0.96,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "21.3 años (2008 est.)",
+   "parsed": {
+    "value": 21.3,
+    "unit": "years",
+    "year": 2008
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "42 muertes/100.000 nacidos vivos (2023 est.)",
+   "parsed": {
+    "value": 42,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "12.3 muertes/1,000 nacidos vivos (2025 est.)",
+    "parsed": {
+     "value": 12.3,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "13.4 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 13.4,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "10,9 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 10.9,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "74,6 años (2024 est.)",
+    "parsed": {
+     "value": 74.6,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "71,6 años",
+    "parsed": {
+     "value": 71.6,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "77,7 años",
+    "parsed": {
+     "value": 77.7,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.85 niños nacidos/mujer (2025 est.)",
+   "parsed": {
+    "value": 1.85,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.9 (2025 est.)",
+   "parsed": {
+    "value": 0.9,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbana: 100% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 98,4% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 99,7% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 0% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 1,6% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,3% de la población (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "6.1% del PIB (2021)",
+    "parsed": {
+     "value": 6.1,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "10.4% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 10.4,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "2.59 médicos/1,000 habitantes (2022)",
+   "parsed": {
+    "value": 2.59,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "hospital_bed_density": {
+   "text": "1 camas/1,000 habitantes (2021 est.)",
+   "parsed": {
+    "value": 1,
+    "unit": "beds/1",
+    "year": 2021
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbana: 100% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 98,2% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 99,7% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 0% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 1,8% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,3% de la población (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "28.9% (2016)",
+   "parsed": {
+    "value": 28.9,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "4.25 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 4.25,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "3.72 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 3.72,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0.19 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.19,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0.19 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.19,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0.15 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.15,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "13.8% (2025 est.)",
+    "parsed": {
+     "value": 13.8,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "21.8% (2025 est.)",
+    "parsed": {
+     "value": 21.8,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "6,3% (2025 est.)",
+    "parsed": {
+     "value": 6.3,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "4,2% (2022 est.)",
+   "parsed": {
+    "value": 4.2,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "53% (2023 est.)",
+   "parsed": {
+    "value": 53,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "3.6% (2018)",
+    "parsed": {
+     "value": 3.6,
+     "unit": "%",
+     "year": 2018
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "20.7% (2018)",
+    "parsed": {
+     "value": 20.7,
+     "unit": "%",
+     "year": 2018
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "4.1% del PIB (2022 est.)",
+    "parsed": {
+     "value": 4.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "14.2% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 14.2,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "95% (2020 est.)",
+    "parsed": {
+     "value": 95,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "male": {
+    "text": "96% (2020 est.)",
+    "parsed": {
+     "value": 96,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "female": {
+    "text": "94% (2020 est.)",
+    "parsed": {
+     "value": 94,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "15 años (2022 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "14 años (2022 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "15 años (2022 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "years",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "escasez de instalaciones de eliminación de desechos peligrosos; recursos naturales de agua dulce escasos y contaminados en el norte, inaccesibles y de mala calidad en el centro y el sudeste extremo; contaminación de los ríos urbanos procedente de aguas residuales crudas y efluentes industriales; deforestación; erosión generalizada; desertificación; contaminación grave del aire y el agua en las zonas urbanas; subsentencia de tierras en el Valle de México causada por el agotamiento de las aguas subterráneas",
+   "note": "nota: el gobierno considera la falta de agua potable y deforestación como cuestiones de seguridad nacional"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Marine Dumping-London Convention, Marine Dumping-London Protocol, Marine Life Conservation, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Tropical Timber 2006, Wetlands, Whaling"
+   },
+   "signed_but_not_ratified": {
+    "text": "ninguno de los acuerdos seleccionados"
+   }
+  },
+  "climate": {
+   "text": "varía de tropical a desierto"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "50,7% (2023 est.)",
+    "parsed": {
+     "value": 50.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 10,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 2,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 38,1% (2023 est.)"
+   },
+   "forest": {
+    "text": "34.2% (2023 est.)",
+    "parsed": {
+     "value": 34.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "15.1% (2023 est.)",
+    "parsed": {
+     "value": 15.1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "81,6% de la población total (2023)",
+    "parsed": {
+     "value": 81.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "1.4% anual tasa de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "441.049 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 441049000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "32.087 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 32087000.000000004,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "228.279 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 228279000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "180.684 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 180684000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "17.8 microgramos por metro cúbico (2019 est.)",
+   "parsed": {
+    "value": 17.8,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "1.389 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 1389,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "2,372.1 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 2372.1,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "1,832.6 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 1832.6,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "49.8 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 49.8,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "53,1 millones de toneladas (2024 est.)",
+    "parsed": {
+     "value": 53100000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "9,6% (2022 est.)",
+    "parsed": {
+     "value": 9.6,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "13.33 millones de metros cúbicos (2022)",
+    "parsed": {
+     "value": 13330000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "7.953 mil millones de metros cúbicos (2022)",
+    "parsed": {
+     "value": 7953000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "68.523 millones de metros cúbicos (2022)",
+    "parsed": {
+     "value": 68522999999.99999,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "461.888 mil millones de metros cúbicos (2022 est.)",
+   "parsed": {
+    "value": 461888000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Comarca Minera, Hidalgo; Mixteca Alta, Oaxaca (2023)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "Estados Unidos Mexicanos"
+   },
+   "conventional_short_form": {
+    "text": "México"
+   },
+   "local_long_form": {
+    "text": "Estados Unidos"
+   },
+   "local_short_form": {
+    "text": "México"
+   },
+   "former": {
+    "text": "Mexican Republic, Mexican Empire"
+   },
+   "etymology": {
+    "text": "nombre puede derivarse de uno de los nombres de Nahuatl (Aztec) para la ciudad capital, Metztlixihtlico, que probablemente significaba \"el centro de la luna\", alternativamente, puede venir de Mexica, el nombre original del pueblo azteca"
+   }
+  },
+  "government_type": {
+   "text": "república presidencial federal"
+  },
+  "capital": {
+   "name": {
+    "text": "Ciudad de México (Ciudad de México)"
+   },
+   "geographic_coordinates": {
+    "text": "19 26 N, 99 08 W"
+   },
+   "time_difference": {
+    "text": "UTC-6 (1 hora detrás de Washington, DC, durante el tiempo estándar)"
+   },
+   "daylight_saving_time": {
+    "text": "El DST fue eliminado permanentemente en octubre de 2022"
+   },
+   "time_zone_note": {
+    "text": "México tiene cuatro zonas horarias"
+   },
+   "etymology": {
+    "text": "nombre puede derivarse de uno de los nombres de Nahuatl (Aztec) para la ciudad capital, Metztlixihtlico, que probablemente significaba \"el centro de la luna\", alternativamente, puede venir de Mexica, el nombre original del pueblo azteca"
+   }
+  },
+  "administrative_divisions": {
+   "text": "32 estados (estados, singular - estado); Aguascalientes, Baja California, Baja California Sur, Campeche, Chiapas, Chihuahua, Coahuila, Colima, Cuidad de México, Duraña, Guanacruato, Guerrero, Hidalgo, Jalisco, México, Michoacán, Morelos, Nayarit, Nuevo Leónora, Oaxaca, Puebla, Queretaro, Quintana Roo, San Luis Pouli",
+   "parsed": {
+    "value": 32,
+    "unit": "states"
+   }
+  },
+  "legal_system": {
+   "text": "sistema de derecho civil con influencia constitucional de los Estados Unidos; revisión judicial de los actos legislativos"
+  },
+  "constitution": {
+   "history": {
+    "text": "varios anteriores; últimos aprobados 5 de febrero de 1917"
+   },
+   "amendment_process": {
+    "text": "propuesta por el Congreso de la Unión; aprobación requiere aprobación por al menos dos tercios de los miembros presentes y aprobación por la mayoría de las legislaturas estatales"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "acepta la jurisdicción obligatoria de la CIJ con las reservas; acepta la jurisdicción de la Corte Penal Internacional"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "sí"
+   },
+   "citizenship_by_descent_only": {
+    "text": "sí"
+   },
+   "dual_citizenship_recognized": {
+    "text": "no especificado"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 años",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 años de edad; universal y obligatorio",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Presidenta Claudia SHEINBAUM Pardo (desde el 1 de octubre de 2024)"
+   },
+   "head_of_government": {
+    "text": "Presidenta Claudia SHEINBAUM Pardo (desde el 1 de octubre de 2024)"
+   },
+   "cabinet": {
+    "text": "Gabinete nombrado por el presidente"
+   },
+   "election_appointment_process": {
+    "text": "presidente elegido directamente por voto popular de simple mayoría por un solo mandato de 6 años"
+   },
+   "most_recent_election_date": {
+    "text": "2 junio 2024"
+   },
+   "election_results": {
+    "text": "2024: Claudia SHEINBAUM Pardo elegido presidente; por ciento de voto - Claudia SHEINBAUM Pardo (MORENA) 59,4%, Xóchitl GÁLVEZ Ruiz (PAN) 27,9%, Jorge Álvarez MÁYNEZ (MC) 10,4%, otros 2,3%\n\n2018: Andrés Manuel LÓPEZ OBRADOR elegido presidente; por ciento de voto - Andrés Manuel LÓPEZ OBRADOR (MORENA) 53,2%, Ricardo ANAYA Cortés (PAN) 22,3%, José Antonio MEADE Kuribreña (PRI) 16.4%, Jaime RODRÍGUEZ Calderón (independiente) 5,2%, otros 2,9%\n\n2012: Enrique PEÑA NIETO eligió presidente; por ciento de voto - Enrique PEÑA NIETO (PRI) 38,2%, Andrés Manuel LÓPEZ OBRADOR (PRD) 31,6%, Josefina Eugenia VÁZQUEZ Mota (PAN) 25,4%, otros 4,8%",
+    "parsed": {
+     "value": 2024
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2030",
+    "parsed": {
+     "value": 2030
+    }
+   },
+   "note": "nota: el presidente es jefe de estado y jefe de gobierno"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Congreso de la Unión"
+   },
+   "legislative_structure": {
+    "text": "bicameral"
+   },
+   "note": "nota: a partir de las elecciones de 2018, los senadores tendrán derecho a un segundo mandato y diputados de hasta 4 mandatos consecutivos"
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "Cámara de Diputados (Cámara de Diputados)"
+   },
+   "number_of_seats": {
+    "text": "500 (todos elegidos directamente)",
+    "parsed": {
+     "value": 500
+    }
+   },
+   "electoral_system": {
+    "text": "sistema mixto"
+   },
+   "scope_of_elections": {
+    "text": "plena renovación"
+   },
+   "term_in_office": {
+    "text": "3 años",
+    "parsed": {
+     "value": 3,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "6/2/2024",
+    "parsed": {
+     "value": 6,
+     "unit": "/2/2024"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Movimiento Nacional de Regeneración (236); Partido Ecologista Verde de México (PVEM) (77); Partido de Acción Nacional (PAN) (72); Partido Laborista (PT) (51); Partido Revolucionario Institucional (PRI) (35); Movimiento Ciudadano (MC) (27); Otros (2)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "50.2%",
+    "parsed": {
+     "value": 50.2,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Junio 2027"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Senado (Cámara de Senadores)"
+   },
+   "number_of_seats": {
+    "text": "128 (todos elegidos directamente)",
+    "parsed": {
+     "value": 128
+    }
+   },
+   "electoral_system": {
+    "text": "sistema mixto"
+   },
+   "scope_of_elections": {
+    "text": "plena renovación"
+   },
+   "term_in_office": {
+    "text": "6 años",
+    "parsed": {
+     "value": 6,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "6/2/2024",
+    "parsed": {
+     "value": 6,
+     "unit": "/2/2024"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Movimiento Nacional de Regeneración (MORENA) (60); Partido de Acción Nacional (PAN) (22); Partido Revolucionario Institucional (PRI) (16); Partido Ecologista Verde de México (PVEM) (14); Partido Laborista (PT) (9); Otros (7)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "50%",
+    "parsed": {
+     "value": 50,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Junio 2030"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Corte Suprema de Justicia o Suprema Corte de Justicia de la Nación (consistencia de la justicia principal y 11 jueces y organizados en grupos civiles, penales, administrativos y laborales) y el Tribunal Electoral del Poder Judicial Federal (organizado en el tribunal superior, con 7 jueces incluyendo al presidente del tribunal, y 5 tribunales regionales, cada uno con 3 jueces)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Los jueces del Tribunal Supremo nominados por el presidente de la república y aprobados por dos tercios de los miembros presentes en el Senado; los jueces cumplen 15 años; Los jueces del Tribunal Electoral superiores y regionales nombrados por el Tribunal Supremo y elegidos por dos tercios de los miembros presentes en el Senado; el presidente del tribunal superior elegido entre sus miembros para ocupar cargos por un mandato de cuatro años; otros jueces de los tribunales superiores y regionales cumplen mandatos escalofriantes y de nueve años"
+   },
+   "subordinate_courts": {
+    "text": "a nivel federal incluye tribunales de circuito, colegiados y unitarios; tribunales estatales y de distrito"
+   },
+   "note": "nota: en abril de 2021, el congreso mexicano aprobó una reforma judicial que cambió 7 artículos de la Constitución y precedió a una nueva Ley Orgánica del Poder Judicial de la Federación"
+  },
+  "political_parties": {
+   "text": "Movimiento Ciudadano (Movimiento Ciudadano) o MC\nPartido Revolucionario Institucional (Partido Revolucionario Institucional) o PRI\nPartido Laborista (Partido del Trabajo) o PT\nPartido Ecológico Verde Mexicano (Partido Verde Ecologista de México) o PVEM\nMovimiento de Regeneración Nacional (Movimiento Regeneración Nacional) o MORENA\nPartido de Acción Nacional o PAN\nPartido de la Revolución Democrática (Partido de la Revolución Democrática) o PRD"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador Esteban MOCTEZUMA Barragán (desde el 20 de abril de 2021)"
+   },
+   "chancery": {
+    "text": "1911 Pennsylvania Avenue NW, Washington, DC 20006",
+    "parsed": {
+     "value": 1911,
+     "unit": "Pennsylvania Avenue NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 728-1600"
+   },
+   "fax": {
+    "text": "[1] (202) 728-1698"
+   },
+   "email_address_and_website": {
+    "text": "mexembusa@sre.gob.mx\n\nhttps://embamex.sre.gob.mx/eua/index.php/en/"
+   },
+   "consulate_s_general": {
+    "text": "Atlanta (GA), Austin (TX), Boston (MA), Chicago (IL), Dallas (TX), Denver (GA), El Paso (TX), Houston (TX), Laredo (TX), Miami (FL), Nueva York (NY), Nogales (AZ), Phoenix (AZ), Raleigh (NC), Sacramento (CA), San Antonio (TX), San Diego (CA), San Francisco (CA), San José (CA), San Juan (Puto"
+   },
+   "consulate_s": {
+    "text": "Albuquerque (NM), Boise (ID), Brownsville (TX), Calexico (CA), Del Rio (TX), Detroit (MI), Douglas (AZ), Eagle Pass (TX), Fresno (CA), Indianapolis (IN), Kansas City (MO), Las Vegas (NV), Little Rock (AR), Los Angeles (UTFLllen (TX), Milwaukee (WI), New Orleans OOK), Oklahoma City"
+   },
+   "note": ""
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador Ronald D. JOHNSON (desde el 19 de mayo de 2025)"
+   },
+   "embassy": {
+    "text": "Paseo de la Reforma 305, Colonia Cuauhtémoc, 06500 México, CDMX"
+   },
+   "mailing_address": {
+    "text": "8700 Ciudad de México Lugar, Washington DC 20521-8700",
+    "parsed": {
+     "value": 8700,
+     "unit": "Mexico City Place"
+    }
+   },
+   "telephone": {
+    "text": "(011) [52]-55-5080-2000"
+   },
+   "fax": {
+    "text": "(011) 52-55-5080-2005"
+   },
+   "email_address_and_website": {
+    "text": "ACSMexicoCity@state.gov\n\nhttps://mx.usembassy.gov/"
+   },
+   "consulate_s_general": {
+    "text": "Ciudad Juárez, Guadalajara, Hermosillo, Matamoros, Mérida, Monterrey, Nogales, Nuevo Laredo, Tijuana"
+   }
+  },
+  "international_organization_participation": {
+   "text": "APEC, Australia Group, BCIE, BIS, CABEI, CAN (observador), Caricom (observador), CDB, CE (observador), CELAC, CSN (observador), EBRD, FAO, FATF, G-3, G-15, G-20, G-5, IADB, IAEA, IBRD, ICAO"
+  },
+  "independence": {
+   "text": "16 de septiembre de 1810 (independencia declarada de España); 27 de septiembre de 1821 (reconocida por España)"
+  },
+  "national_holiday": {
+   "text": "Independence Day, 16 September (1810)"
+  },
+  "flag": {
+   "text": "descripción: tres bandas verticales iguales de verde (lado izquierdo), blanco y rojo; el escudo de armas de México (un águila con una serpiente en su pico, encaramado en un cactus) está centrado en la banda blanca\n\nsignifica: verde significa esperanza, alegría y amor; blanco para la paz y la honestidad; rojo para la fuerza, valentía, fuerza y valor"
+  },
+  "national_symbol_s": {
+   "text": "águila dorada, dalia"
+  },
+  "national_color_s": {
+   "text": "verde, blanco, rojo"
+  },
+  "national_coat_of_arms": {
+   "text": "Adoptado en 1968, el escudo de armas de México también se utiliza como el sello de los Estados Unidos Mexicanos. El Águila Dorada Mexicana, símbolo nacional, está encaramado en un cactus de pera y come una serpiente. Bajo el águila, las hojas de roble y laurel se unen con una cinta en los colores nacionales. La imagen simboliza el triunfo del bien sobre el mal."
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Himno Nacional Mexicano\" (Antem Nacional de México)"
+   },
+   "lyrics_music": {
+    "text": "Francisco González BOCANEGRA/Jaime Nuno ROCA"
+   },
+   "history": {
+    "text": "aprobado en 1943"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "36 (28 culturales, 6 naturales, 2 mixtos)",
+    "parsed": {
+     "value": 36
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Histórica Ciudad de México (c); Monasterios del siglo XVI sobre las pendientes de Popocatepetl (c); Teotihuacan (c); Santuario de ballenas de El Vizcaino (n); Reserva de la Biosfera Monarca (n); Valle de Tehuacán-Cuicatlán (m); Puebla Histórica (c); El Tajin (c); Histórica Tlacotalpanc"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "economía de ingresos medianos altos; altamente integrada con Estados Unidos a través del comercio y la manufactura cercana a la tierra; la débil demanda doméstica, la consolidación fiscal y la incertidumbre comercial que contribuyen al crecimiento lento; el desempleo bajo; los desafíos de la desigualdad de ingresos, la corrupción y la violencia basada en los cárteles"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "$2.883 trillones (2024 est.)",
+    "parsed": {
+     "value": 2883000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "$2.842 trillones (2023 est.)",
+    "parsed": {
+     "value": 2842000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "$2.751 trillones (2022 est.)",
+    "parsed": {
+     "value": 2751000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "1,5% (2024 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "3,3% (2023 est.)",
+    "parsed": {
+     "value": 3.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "3,7% (2022 est.)",
+    "parsed": {
+     "value": 3.7,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "$22,000 (2024 est.)",
+    "parsed": {
+     "value": 22000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "21.900 dólares (2023 est.)",
+    "parsed": {
+     "value": 21900,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "21.400 dólares (2022 est.)",
+    "parsed": {
+     "value": 21400,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "$1.853 trillones (2024 est.)",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "parsed": {
+    "value": 1853000000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "4,7% (2024 est.)",
+    "parsed": {
+     "value": 4.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "5,5% (2023 est.)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "7,9% (2022 est.)",
+    "parsed": {
+     "value": 7.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: cambio anual % basado en los precios del consumidor"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "3.8% (2024 est.)",
+    "parsed": {
+     "value": 3.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "31,6% (2024 est.)",
+    "parsed": {
+     "value": 31.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "58,2% (2024 est.)",
+    "parsed": {
+     "value": 58.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "70.3% (2024 est.)",
+    "parsed": {
+     "value": 70.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "11,2% (2024 est.)",
+    "parsed": {
+     "value": 11.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "24,2% (2024 est.)",
+    "parsed": {
+     "value": 24.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "0% (2024 est)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "36.8% (2024 est.)",
+    "parsed": {
+     "value": 36.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-37,9% (2024 est.)",
+    "parsed": {
+     "value": -37.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no totalizar el 100% debido a redondeo o lagunas en la recopilación de datos"
+  },
+  "agricultural_products": {
+   "text": "caña de azúcar, maíz, leche, naranjas, sorgo, tomates, pollo, escalofríos, trigo, limones/limes (2023)",
+   "note": "nota: 10 productos agrícolas de primera calidad basados en tonnage"
+  },
+  "industries": {
+   "text": "alimentos y bebidas, tabaco, productos químicos, hierro y acero, petróleo, minería, textiles, ropa, vehículos automotores, duraderos de consumo, turismo"
+  },
+  "industrial_production_growth_rate": {
+   "text": "0,2% (2024 est.)",
+   "note": "nota: cambio anual del valor industrial añadido basado en moneda local constante",
+   "parsed": {
+    "value": 0.2,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "60.959 millones (2024 est.)",
+   "note": "nota: número de personas mayores de 15 años que trabajan o buscan trabajo",
+   "parsed": {
+    "value": 60959000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "2.8% (2024 est.)",
+    "parsed": {
+     "value": 2.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "2.8% (2023 est.)",
+    "parsed": {
+     "value": 2.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "3,3% (2022 est.)",
+    "parsed": {
+     "value": 3.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: % de la fuerza laboral que busca empleo"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "5,5% (2024 est.)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "5,2% (2024 est.)",
+    "parsed": {
+     "value": 5.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "6.1% (2024 est.)",
+    "parsed": {
+     "value": 6.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: % de la fuerza laboral de 15 a 24 años buscando empleo"
+  },
+  "population_below_poverty_line": {
+   "text": "36.3% (2022 est.)",
+   "note": "nota: porcentaje de la población con ingresos por debajo del umbral nacional de pobreza",
+   "parsed": {
+    "value": 36.3,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
+    "text": "43.5 (2022 est.)",
+    "parsed": {
+     "value": 43.5,
+     "year": 2022
+    }
+   },
+   "note": "nota: índice (0-100) de la distribución de los ingresos; valores superiores representan una mayor desigualdad"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "25.7% de los gastos de los hogares (2023 est.)",
+    "parsed": {
+     "value": 25.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "2.3% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,1% (2022 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "highest_10": {
+    "text": "34.4% (2022 est.)",
+    "parsed": {
+     "value": 34.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: porcentaje de ingresos acumulados al 10% más bajo y más alto de la población"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "3.7% del PIB (2024 est.)",
+    "parsed": {
+     "value": 3.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "3.7% del PIB (2023 est.)",
+    "parsed": {
+     "value": 3.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "4.2% del PIB (2022 est.)",
+    "parsed": {
+     "value": 4.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: transferencias personales y compensación entre personas/personas/personas residentes y no residentes"
+  },
+  "budget": {
+   "revenues": {
+    "text": "$342.571 billion (2023 est.)",
+    "parsed": {
+     "value": 342571000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "$417.843 billion (2023 est.)",
+    "parsed": {
+     "value": 417843000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: los ingresos del gobierno central (excluidos los subsidios) y los gastos convertidos a dólares de los EE.UU. al tipo de cambio oficial promedio para el año indicado"
+  },
+  "public_debt": {
+   "public_debt_2023": {
+    "text": "45.1% del PIB (2023 est.)",
+    "parsed": {
+     "value": 45.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "nota: la deuda del gobierno central como porcentaje del PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "14.2% (del PIB) (2023 est.)",
+   "note": "nota: ingresos fiscales del gobierno central como porcentaje del PIB",
+   "parsed": {
+    "value": 14.2,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "-$5.986 mil millones (2024 est.)"
+   },
+   "current_account_balance_2023": {
+    "text": "-5.611 millones (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "-17.701 millones (2022 est.)"
+   },
+   "note": "nota: saldo de los pagos - comercio neto e ingresos primarios y secundarios en dólares corrientes"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "$680.798 mil millones (2024 est.)",
+    "parsed": {
+     "value": 680798000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "$649.729 billones (2023 est.)",
+    "parsed": {
+     "value": 649729000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "$630.347 mil millones (2022 est.)",
+    "parsed": {
+     "value": 630347000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - exportaciones de bienes y servicios en dólares corrientes"
+  },
+  "exports_partners": {
+   "text": "USA 76%, Canadá 5%, China 2%, Alemania 2%, España 1% (2023)",
+   "note": "nota: los cinco principales asociados exportadores basados en porcentajes de las exportaciones"
+  },
+  "exports_commodities": {
+   "text": "vehículos, partes/accesorios de vehículos, petróleo crudo, camiones, computadoras (2023)",
+   "note": "nota: los cinco principales productos básicos de exportación basados en el valor en dólares"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "$697.067 mil millones (2024 est.)",
+    "parsed": {
+     "value": 697067000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "$674.695 millones (2023 est.)",
+    "parsed": {
+     "value": 674695000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "$672.914 mil millones (2022 est.)",
+    "parsed": {
+     "value": 672914000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - importaciones de bienes y servicios en dólares corrientes"
+  },
+  "imports_partners": {
+   "text": "USA 46%, China 20%, Alemania 4%, Japón 3%, S. Corea 3% (2023)",
+   "note": "nota: los cinco principales socios de importación basados en porcentajes de las importaciones"
+  },
+  "imports_commodities": {
+   "text": "partes/accesorios de vehículos, petróleo refinado, circuitos integrados, equipos de radiodifusión, automóviles (2023)",
+   "note": "nota: los cinco principales productos básicos de importación basados en el valor en dólares"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "$232.035 mil millones (2024 est.)",
+    "parsed": {
+     "value": 232035000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "$214.317 mil millones (2023 est.)",
+    "parsed": {
+     "value": 214317000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "$201.119 mil millones (2022 est.)",
+    "parsed": {
+     "value": 201119000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: tenencias de oro (precios de fin de año)/intercambio extranjero/derechos especiales de dibujo en dólares corrientes"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "$306.308 mil millones (2023 est.)",
+    "parsed": {
+     "value": 306308000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: valor actual de la deuda externa en dólares estadounidenses corrientes"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Pesos mexicanos (MXN) por dólar estadounidense -"
+   },
+   "exchange_rates_2024": {
+    "text": "18.305 (2024 est.)",
+    "parsed": {
+     "value": 18.305,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "17.759 (2023 est.)",
+    "parsed": {
+     "value": 17.759,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "(2022 est.)",
+    "parsed": {
+     "value": 20.127,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "20.272 (2021 est.)",
+    "parsed": {
+     "value": 20.272,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "21.486 (2020 est.)",
+    "parsed": {
+     "value": 21.486,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100% (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "electrification_urban_areas": {
+    "text": "99.8%",
+    "parsed": {
+     "value": 99.8,
+     "unit": "%"
+    }
+   },
+   "electrification_rural_areas": {
+    "text": "100%",
+    "parsed": {
+     "value": 100,
+     "unit": "%"
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "105.586 millones de kW (2023 est.)",
+    "parsed": {
+     "value": 105586000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "332.042 mil millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 332042000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "1.97 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 1970000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "4.863 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 4863000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "45.47 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 45470000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "79,6% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 79.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "nuclear": {
+    "text": "3.2% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "4.2% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 4.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "5,7% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 5.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "5,2% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 5.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "geothermal": {
+    "text": "1.1% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "1% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
+    "text": "2 (2025)",
+    "parsed": {
+     "value": 2,
+     "year": 2025
+    }
+   },
+   "net_capacity_of_operational_nuclear_reactors": {
+    "text": "1.55GW (2025 est.)",
+    "parsed": {
+     "value": 1.55,
+     "unit": "GW",
+     "year": 2025
+    }
+   },
+   "percent_of_total_electricity_production": {
+    "text": "4,9% (2023 est.)",
+    "parsed": {
+     "value": 4.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "6.296 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 6296000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "15.132 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 15132000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "4.000 toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 4000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "8.809 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 8809000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "1.16 mil millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 1160000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "2.101 millones de bbl/day (2023 est.)",
+    "parsed": {
+     "value": 2101000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "1.741 millones de bbl/day (2024 est.)",
+    "parsed": {
+     "value": 1741000,
+     "unit": "bbl/day",
+     "year": 2024
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "5.786 millones de barriles (2021 est.)",
+    "parsed": {
+     "value": 5786000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "33.118 mil millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 33118000000.000004,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "97.118 mil millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 97118000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "27.92 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 27920000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "64.289 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 64289000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "180.322 millones de metros cúbicos (2021 est.)",
+    "parsed": {
+     "value": 180322000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "57.539 millones de Btu/person (2023 est.)",
+    "parsed": {
+     "value": 57539000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "25.637 millones (2023 est.)",
+    "parsed": {
+     "value": 25637000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "20 (2023 est.)",
+    "parsed": {
+     "value": 20,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "140 millones (2023 est.)",
+    "parsed": {
+     "value": 140000000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "100 (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "year": 2022
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "la reforma de las telecomunicaciones en 2013 terminó con un cuasi-monopolio; ahora hay 885 estaciones de televisión y 1.841 estaciones de radio, la mayoría de propiedad privada; hay operadores extranjeros de satélites y cables disponibles; la transición completa a la digital en 2016 (2022)"
+  },
+  "internet_country_code": {
+   "text": ".mx"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "2023 est.)",
+    "parsed": {
+     "value": 81,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "26,6 millones (2023 est)",
+    "parsed": {
+     "value": 26600000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "21 (2023 est.)",
+    "parsed": {
+     "value": 21,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "XA"
+  },
+  "airports": {
+   "text": "1,580 (2025)",
+   "parsed": {
+    "value": 1580,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "488 (2025)",
+   "parsed": {
+    "value": 488,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "23.389 km (2017)",
+    "parsed": {
+     "value": 23389,
+     "unit": "km",
+     "year": 2017
+    }
+   },
+   "standard_gauge": {
+    "text": "23.389 km (2017) calibre 1.435 m (27 km electrificado)",
+    "parsed": {
+     "value": 23389,
+     "unit": "km",
+     "year": 2017
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "674 (2023)",
+    "parsed": {
+     "value": 674,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "transportista de vracs 4, carga general 11, petrolero 32, otros 627"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "35 (2024)",
+    "parsed": {
+     "value": 35,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "7",
+    "parsed": {
+     "value": 7
+    }
+   },
+   "small": {
+    "text": "10",
+    "parsed": {
+     "value": 10
+    }
+   },
+   "very_small": {
+    "text": "14",
+    "parsed": {
+     "value": 14
+    }
+   },
+   "size_unknown": {
+    "text": "4",
+    "parsed": {
+     "value": 4
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "21",
+    "parsed": {
+     "value": 21
+    }
+   },
+   "key_ports": {
+    "text": "Acapulco, Ensenada, Manzanillo, Mazatlán, Tampico, Tuxpan, Veracruz"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "las Fuerzas Armadas Mexicanas (Fuerzas de México) se dividen entre la Secretaría de Defensa Nacional y la Secretaría de la Armada:\n\nSecretaría de Defensa Nacional (Secretaria de Defensa Nacional, SEDENA): Ejército (Ejercito), Fuerza Aérea Mexicana (Fuerza Aerea Mexicana, FAM), Guardia Nacional (Guardia Nacional); Secretaría de la Marina (Secretaria de Marina, SEMAR): Armada Mexicana (Armada de México (ARM), incluye Fuerza Aérea Naval (FAN), Infantería Naval Mexicana (Cuerpo de Infanteria de Marina, Mexmar o CIM)\n\nSecretaría de Seguridad y Protección Civil/SEDENA: Guardia Nacional (2025)",
+   "note": "nota: la Guardia Nacional se formó en 2019 de personal de la antigua Policía Federal (desbandada en diciembre de 2019) y unidades de policía militar del Ejército y la Marina"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "0,9% del PIB (2024 est.)",
+    "parsed": {
+     "value": 0.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "0,7% del PIB (2023 est.)",
+    "parsed": {
+     "value": 0.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "0,7% del PIB (2022 est.)",
+    "parsed": {
+     "value": 0.7,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "0,7% del PIB (2021 est.)",
+    "parsed": {
+     "value": 0.7,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "0,6% del PIB (2020 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "la información varía; aproximadamente 260.000 efectivos de la Guardia Nacional (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "el inventario militar mexicano incluye una mezcla de armamentos producidos a nivel nacional e importados de una variedad de proveedores occidentales, en particular los EE.UU.; la industria de defensa de México produce vehículos blindados ligeros y algunos buques navales, así como armas pequeñas y otros equipos diversos (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18 años (16 con el consentimiento de los padres) para el servicio voluntario para hombres y mujeres; hombres de 18 años sujetos al servicio militar obligatorio de 12 meses de lotería (2025)",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age",
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "el ejército mexicano es responsable de defender la independencia, la integridad y la soberanía de México, así como de proporcionar seguridad interna, respuesta a desastres, asistencia humanitaria y desarrollo socioeconómico; los derechos de seguridad interna son un enfoque clave, en particular la lucha contra el narcotráfico y los grupos de crimen organizado, así como el control fronterizo y la aplicación de la inmigración; la constitución fue modificada en 2019 para otorgar al presidente la autoridad para utilizar las fuerzas armadas para proteger la seguridad interna y nacional, y los tribunales han defendido la legalidad del aeropuerto"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Agencia Espacial Mexicana (Agencia Espacial Mexicana o AEM; establecida 2010 y comenzó a funcionar en 2013) (2025)"
+  },
+  "space_program_overview": {
+   "text": "china tiene una política espacial nacional centrada en la expansión del sector espacial comercial de México, incluyendo la adquisición de satélites y especialistas en desarrollo, tecnologías e infraestructura; fabrica y opera comunicaciones y satélites científicos; realiza investigaciones sobre una gama de capacidades y tecnologías relacionadas con el espacio, incluyendo astronomía, astrofísica, ciencias de la Tierra y del tiempo, teleobservación, robótica, cargas por satélite, y telecomunicaciones; trabaja con una variedad de agencias espaciales comerciales"
+  },
+  "key_space_program_milestones": {
+   "text": "1962-1977 - programa de cohetes sonando\n\n1985 - primer mexicano en el espacio en el transbordador espacial estadounidense; primer satélite de comunicaciones (Morelos-1) construido por Estados Unidos y liberado del transbordador espacial estadounidense\n\n2015 - primer lanzamiento exitoso de la serie MEXSAT de satélites de comunicaciones por EE.UU.\n\n2021 - firmó Acuerdos de Artemis dirigidos por Estados Unidos para la exploración espacial y lunar\n\n2024 - contribuyó a cinco micro-robots autónomos (proyecto de Colmena) en la fallida misión comercial estadounidense Moon Lander",
+   "parsed": {
+    "value": 1962,
+    "unit": "-1977 - sounding rocket program"
+   }
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Gulf Cartel (CDG); Jalisco Cartel New Generation (CJNG); La Mara Salvatruche (MS-13); Northeast Cartel (CDN); The New Family Michoacana (LNFM); Sinaloa Cartel; United Cartels (CU)",
+   "note": "nota: en la guía de referencia sobre terrorismo aparecen detalles sobre la historia, objetivos, liderazgo, organización, áreas de operación, tácticas, objetivos, armas, tamaño y fuentes de apoyo del grupo(s)"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "2024 est.)",
+    "parsed": {
+     "value": 417546,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 390250,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "13 (2024 est.)",
+    "parsed": {
+     "value": 13,
+     "year": 2024
+    }
+   }
+  },
+  "illicit_drugs": {
+   "usg_identification": {
+    "text": "y/o país que produce drogas ilícitas\n\nprincipal productor de precursores químicos (2025)"
+   }
+  }
+ }
+}

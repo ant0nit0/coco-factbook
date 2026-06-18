@@ -1,0 +1,2193 @@
+{
+ "introduction": {
+  "background": {
+   "text": "El primer reino registrado (Choson) en la península de Corea data de aproximadamente 2300 a.C. A lo largo de los siglos posteriores, se establecieron en la península tres reinos principales: Kogoryo, Baekche y Silla. Para el siglo V d.C., Kogoryo surgió como el más poderoso, con control sobre gran parte de la península y parte de Manchuria (actual día noreste de China). Sin embargo, Silla se alia con los chinos para crear el primer estado coreano unificado en 688. Tras el colapso de Silla en el siglo IX, Corea fue unificada bajo las dinastías Koryo (Goryeo; 918-1392) y Chosen (Joseón; 1392-1910).\n\nCorea se convirtió en objeto de intensa rivalidad imperialista entre los imperios chinos (su benefactor tradicional), japoneses y rusos en la última mitad de los siglos XIX y principios del XX. Después de la Guerra Sino-Japón (1894-95) y la Guerra Russo-Japón (1904-1905), Corea fue ocupada por el Japón Imperial. En 1910, el Japón anexó oficialmente a toda la península. Corea recuperó su independencia después de la entrega de Japón a Estados Unidos y sus aliados en 1945. Un gobierno democrático apoyado por Estados Unidos (República de Corea, ROK) fue establecido en la mitad sur de la península de Corea, mientras que un gobierno de estilo comunista respaldado por la Unión Soviética fue instalado en el norte (Corea del Norte; aka República Popular Democrática de Corea, DPRK). Durante la Guerra de Corea (1950-53), tropas estadounidenses y fuerzas de la ONU lucharon junto con soldados del ROK para defender a Corea del Sur de una invasión norcoreana apoyada por la China comunista y la Unión Soviética. Después del armisticio de 1953, las dos Coreas fueron separadas por una zona desmilitarizada.\n\nSyngman RHEE dirigió el país como su primer presidente de 1948 a 1960. PARK Chung-hee asumió el liderazgo del país en un golpe de Estado de 1961. Durante su polémica regla (1961-79), Corea del Sur logró un rápido crecimiento económico, con un ingreso per cápita que aumentó a aproximadamente 17 veces el nivel de Corea del Norte para 1979. PARK fue asesinado en 1979, y años subsiguientes fueron marcados por disturbios políticos y el gobierno militar continuado a medida que el movimiento pro-democracia del país creció. Corea del Sur celebró su primera elección presidencial libre bajo una constitución democrática revisada en 1987, con el ex general del Ejército de Corea del Sur, ROH Tae-woo, ganando una carrera cercana. En 1993, KIM Young-sam se convirtió en el primer presidente civil de la nueva era democrática de Corea del Sur. El presidente KIM Dae-jung (1998-2003) ganó el Premio Nobel de la Paz en 2000 por sus contribuciones a la democracia surcoreana y su \"política del sol\" de compromiso con Corea del Norte. El presidente PARK Geun-hye, hija del ex presidente surcoreano PARK Chung-hee, asumió el cargo en 2013 como la primera mujer de Corea del Sur. En 2016, la Asamblea Nacional aprobó una moción de impeachment contra PARK por su presunta participación en un escándalo de corrupción e influencia, desencadenando una elección presidencial temprana en 2017 ganada por MOON Jae-in. En 2022, el fiscal y el recién llegado político YOON Suk Yeol ganó la presidencia por el margen más delgado de la historia surcoreana.\n\nLa discordia y las tensiones con Corea del Norte, provocaciones militares norcoreanas, lanzamientos de misiles y ensayos nucleares, han permeado las relaciones intercoreanas durante años. Las relaciones se mantuvieron tensas, a pesar de un período de respiro en 2018-2019 impulsado por la participación de Corea del Norte en los Juegos Olímpicos y Paralímpicos de Invierno 2018 en Corea del Sur y reuniones diplomáticas de alto nivel, incluyendo cumbres históricas de Corea del Norte. En 2024, Pyongyang anunció que estaba terminando toda cooperación económica con Corea del Sur, un movimiento que siguió a proclamaciones anteriores de que estaba raspando un pacto militar de 2018 para descalificar las tensiones a lo largo de su frontera militarizada, abandonando la búsqueda por décadas del país de una unificación pacífica con Corea del Sur, y designando al Sur como “enemigo principal de Corea del Norte”"
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Asia oriental, mitad meridional de la península de Corea que bordea el Mar de Japón y el Mar Amarillo"
+  },
+  "geographic_coordinates": {
+   "text": "37 00 N, 127 30 E"
+  },
+  "map_references": {
+   "text": "Asia"
+  },
+  "area": {
+   "total": {
+    "text": "99.720 km2",
+    "parsed": {
+     "value": 99720,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "96.920 km2",
+    "parsed": {
+     "value": 96920,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "2.800 km2",
+    "parsed": {
+     "value": 2800,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "ligeramente menor que Pensilvania; ligeramente mayor que Indiana"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "237 km",
+    "parsed": {
+     "value": 237,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Corea del Norte 237 km"
+   }
+  },
+  "coastline": {
+   "text": "2.413 km",
+   "parsed": {
+    "value": 2413,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm; entre 3 nm y 12 nm en el Estrecho de Corea",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "24 nm",
+    "parsed": {
+     "value": 24,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "no especificado"
+   }
+  },
+  "climate": {
+   "text": "templado, con lluvia más pesado en verano que invierno; inviernos fríos"
+  },
+  "terrain": {
+   "text": "principalmente colinas y montañas; amplias llanuras costeras en oeste y sur"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Halla-san 1,950 m"
+   },
+   "lowest_point": {
+    "text": "Mar de Japón 0 m"
+   },
+   "mean_elevation": {
+    "text": "282 m",
+    "parsed": {
+     "value": 282,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "carbón, tungsteno, grafito, molibdeno, plomo, potencial hidroeléctrico"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "16.1% (2023 est.)",
+    "parsed": {
+     "value": 16.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 14,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 2,1% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 0,6% (2023 est.)"
+   },
+   "forest": {
+    "text": "64,4% (2023 est.)",
+    "parsed": {
+     "value": 64.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "19.5% (2023 est.)",
+    "parsed": {
+     "value": 19.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "7,780 km2 (2012)",
+   "parsed": {
+    "value": 7780,
+    "unit": "sq km",
+    "year": 2012
+   }
+  },
+  "population_distribution": {
+   "text": "la población se concentra principalmente en las zonas bajas, donde la densidad es alta; la provincia de Gyeonggi en el noroeste, que rodea la capital de Seúl y contiene el puerto de Incheon, es la provincia más densamente poblada; la gangwon en el noreste es la menos poblada"
+  },
+  "natural_hazards": {
+   "text": "tifones ocasionales traen vientos e inundaciones altos; actividad sísmica de bajo nivel común en el suroeste\n\nvolcanismo: Halla (1.950 m) se considera históricamente activa; no ha erupto en muchos siglos"
+  },
+  "geography_note": {
+   "text": "ubicación estratégica en el Estrecho de Corea; cerca de 3.000 islas en su mayoría pequeñas y deshabitadas se encuentran frente a las costas occidental y meridional"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "51.486.343 (2025 est.)",
+    "parsed": {
+     "value": 51486343,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "25,636,127",
+    "parsed": {
+     "value": 25636127
+    }
+   },
+   "female": {
+    "text": "25,850,216",
+    "parsed": {
+     "value": 25850216
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Korean(s)"
+   },
+   "adjective": {
+    "text": "Corea"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Corea"
+  },
+  "languages": {
+   "languages": {
+    "text": "Coreano, inglés"
+   },
+   "major_language_sample_s": {
+    "text": "Г월 팩 팩, 필 Astronomía técnica\n\nEl World Factbook, la fuente indispensable de información básica."
+   }
+  },
+  "religions": {
+   "text": "Protestante 17%, Budista 16%, Católico 6%, ninguno 60% (2021 est.)",
+   "note": "nota: muchas personas también llevan a cabo al menos algunas tradiciones y prácticas confucianas"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "11.3% (hombre 3,024,508/mujer 2,873,523)",
+    "parsed": {
+     "value": 11.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "69.4% (hombre 18.653.915/mujer 17.465.817)",
+    "parsed": {
+     "value": 69.4,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "19.3% (2024 est.) (hombre 4.440,688/mujer 5,623,348)",
+    "parsed": {
+     "value": 19.3,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "44.9 (2025 est.)",
+    "parsed": {
+     "value": 44.9,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "14.7 (2025 est.)",
+    "parsed": {
+     "value": 14.7,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "(2025 est.)",
+    "parsed": {
+     "value": 30.2,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "3.3 (2025 est.)",
+    "parsed": {
+     "value": 3.3,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "47 años (2025 est.)",
+    "parsed": {
+     "value": 47,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "44 años",
+    "parsed": {
+     "value": 44,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "47.3 años",
+    "parsed": {
+     "value": 47.3,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "-0.09% (2025 est.)",
+   "parsed": {
+    "value": -0.09,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "4.29 nacimientos/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 4.29,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "6.94 muertes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 6.94,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "1.76 migrant(s)/1,000 population (2025 est.)",
+   "parsed": {
+    "value": 1.76,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la población se concentra principalmente en las zonas bajas, donde la densidad es alta; la provincia de Gyeonggi en el noroeste, que rodea la capital de Seúl y contiene el puerto de Incheon, es la provincia más densamente poblada; la gangwon en el noreste es la menos poblada"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "81,5% de la población total (2023)",
+    "parsed": {
+     "value": 81.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "tasa anual de cambio del 0,31% (2020-25 est.)",
+    "parsed": {
+     "value": 0.31,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "9.988 millones de SEOUL (capital), 3.472 millones de Busan, 2.849 millones de Incheon, 2.181 millones de Daegu (Taegu), 1.577 millones de Daejon (Taejon), 1.529 millones de Gwangju (Kwangju) (2023)",
+   "parsed": {
+    "value": 9988000,
+    "unit": "SEOUL",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1,05 macho(s)/mujer",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1,05 macho(s)/mujer",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.07 macho(s)/mujer",
+    "parsed": {
+     "value": 1.07,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.79 male(s)/female",
+    "parsed": {
+     "value": 0.79,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.01 macho(s)/mujer (2024 est.)",
+    "parsed": {
+     "value": 1.01,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "32.2 años (2019 est.)",
+   "parsed": {
+    "value": 32.2,
+    "unit": "years",
+    "year": 2019
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "4 muertes/100.000 nacidos vivos (2023 est.)",
+   "parsed": {
+    "value": 4,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "2.2 muertes/1,000 nacidos vivos (2025 est.)",
+    "parsed": {
+     "value": 2.2,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "3 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 3,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "2.6 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 2.6,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "83,4 años (2024 est.)",
+    "parsed": {
+     "value": 83.4,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "80,3 años",
+    "parsed": {
+     "value": 80.3,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "86,6 años",
+    "parsed": {
+     "value": 86.6,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "0,68 niños nacidos/mujer (2025 est.)",
+   "parsed": {
+    "value": 0.68,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.33 (2025 est.)",
+   "parsed": {
+    "value": 0.33,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_total": {
+    "text": "total: 100% de población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la población (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "9.7% del PIB (2022)",
+    "parsed": {
+     "value": 9.7,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "14.1% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 14.1,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "2.61 médicos/1,000 habitantes (2022)",
+   "parsed": {
+    "value": 2.61,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "hospital_bed_density": {
+   "text": "12.8 camas/1,000 habitantes (2021 est.)",
+   "parsed": {
+    "value": 12.8,
+    "unit": "beds/1",
+    "year": 2021
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_total": {
+    "text": "total: 99,8% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,2% de la población (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "4.7% (2016)",
+   "parsed": {
+    "value": 4.7,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "7.74 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 7.74,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "1.72 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 1.72,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0.15 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.15,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0.22 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.22,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "5.66 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 5.66,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "17.4% (2025 est.)",
+    "parsed": {
+     "value": 17.4,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "29,7% (2025 est.)",
+    "parsed": {
+     "value": 29.7,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "5,2% (2025 est.)",
+    "parsed": {
+     "value": 5.2,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "0,4% (2020 est.)",
+   "parsed": {
+    "value": 0.4,
+    "unit": "%",
+    "year": 2020
+   }
+  },
+  "education_expenditure": {
+   "text": "5.8% del PIB (2022 est.)",
+   "parsed": {
+    "value": 5.8,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "NA"
+   },
+   "male": {
+    "text": "NA"
+   },
+   "female": {
+    "text": "NA"
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "17 años (2022 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "17 años (2022 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "16 años (2022 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "years",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "contaminación atmosférica en grandes ciudades; lluvia ácida; contaminación del agua procedente de aguas residuales y efluentes industriales; pesca con redes de deriva; eliminación de desechos sólidos; contaminación atmosférica transfronteriza procedente de China"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Protección del Medio Ambiente Antártico, Recursos Vivos Antárticos-Marinos, Tratado Antártico, Diversidad Biológica, Cambio Climático, Protocolo de Kyoto, Acuerdo sobre Cambio Climático-París, Prohibición Completa de los Ensayos Nucleares, Desertificación, Especies Amenazadas, Modificación Ambiental, Residuos Peligrosos, Derecho del Mar, Convenio sobre el Entorno Marino, Protocolo sobre el Entorno Marino, Prohibición de las Ballenas Tropicales, Protección del Mar"
+   },
+   "signed_but_not_ratified": {
+    "text": "ninguno de los acuerdos seleccionados"
+   }
+  },
+  "climate": {
+   "text": "templado, con lluvia más pesado en verano que invierno; inviernos fríos"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "16.1% (2023 est.)",
+    "parsed": {
+     "value": 16.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 14,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 2,1% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 0,6% (2023 est.)"
+   },
+   "forest": {
+    "text": "64,4% (2023 est.)",
+    "parsed": {
+     "value": 64.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "19.5% (2023 est.)",
+    "parsed": {
+     "value": 19.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "81,5% de la población total (2023)",
+    "parsed": {
+     "value": 81.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "tasa anual de cambio del 0,31% (2020-25 est.)",
+    "parsed": {
+     "value": 0.31,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "644.231 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 644231000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "275.411 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 275411000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "248.599 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 248599000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "120.222 millones de toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 120222000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "25 microgramos por metro cúbico (2019 est.)",
+   "parsed": {
+    "value": 25,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "145.7 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 145.7,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "500 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 500,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "478.6 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 478.6,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "27 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 27,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "20.453 millones de toneladas (2024 est.)",
+    "parsed": {
+     "value": 20453000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "67,1% (2022 est.)",
+    "parsed": {
+     "value": 67.1,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "6.672 billones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 6672000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "4.45 mil millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 4450000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "15.96 mil millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 15960000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "69.700 millones de metros cúbicos (2022 est.)",
+   "parsed": {
+    "value": 69700000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "7 (2025)",
+    "parsed": {
+     "value": 7,
+     "year": 2025
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Cheongsong; Danyang; Gyeongbuk Donghaean; Hantang; Jeju Island; Jeonbuk West Coast; Mudeungsan (2025)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "República de Corea"
+   },
+   "conventional_short_form": {
+    "text": "Corea del Sur"
+   },
+   "local_long_form": {
+    "text": "Taehan-min'guk"
+   },
+   "local_short_form": {
+    "text": "Han'guk"
+   },
+   "abbreviation": {
+    "text": "ROK"
+   },
+   "etymology": {
+    "text": "derivado del nombre chino de Goryeo, que era la dinastía coreana que unía la península en el siglo X A.D.; el nombre surcoreano \"Han'guk\" deriva de la larga forma, \"Taehan-min'guk\", que es en sí misma una derivación de \"Daehan-je'guk\", que significa \"el Gran Imperio Han\""
+   }
+  },
+  "government_type": {
+   "text": "república presidencial"
+  },
+  "capital": {
+   "name": {
+    "text": "Seúl"
+   },
+   "geographic_coordinates": {
+    "text": "37 33 N, 126 59 E"
+   },
+   "time_difference": {
+    "text": "UTC+9 (14 horas antes de Washington, DC, durante el tiempo estándar)"
+   },
+   "etymology": {
+    "text": "el nombre se origina de la palabra coreana que significa \"ciudad capital\", fue la capital de la Corea unificada de 1392 a 1910"
+   },
+   "note": "nota: Sejong, situado unos 120 km al sur de Seúl, sirve como capital administrativo para segmentos del gobierno surcoreano"
+  },
+  "administrative_divisions": {
+   "text": "9 provincias (do, singular y plural), 6 ciudades metropolitanas (gwangyeoksi, singular y plural), 1 ciudad especial (teugbyeolsi), y 1 ciudad autónoma especial (teukbyeoljachisi)\n\nprovincias: Chungcheongbuk-do (North Chungcheong), Chungcheongnam-do (South Chungcheong), Gangwon-do, Gyeongsangbuk-do (North Gyeongsang), Gyeonggi-do, Gyeongsangnam-do (South Gyeongsang), Jeju-do (Jeju)\n\nciudades metropolitanas: Busan (Pusan), Daegu (Taegu), Daejeon (Taejon), Gwangju (Kwangju), Incheon (Inch'on), Ulsan\n\nciudad especial: Seúl\n\nespecial ciudad autogobierno: Sejong",
+   "parsed": {
+    "value": 9,
+    "unit": "provinces"
+   }
+  },
+  "legal_system": {
+   "text": "sistema mixto que combina el derecho civil europeo, el derecho angloamericano y el pensamiento clásico chino"
+  },
+  "constitution": {
+   "history": {
+    "text": "varias anteriores; más reciente aprobada por la Asamblea Nacional el 12 de octubre de 1987, aprobada en referéndum el 28 de octubre de 1987, con efecto a partir del 25 de febrero de 1988"
+   },
+   "amendment_process": {
+    "text": "propuesta por el presidente o por el apoyo mayoritario de la Asamblea Nacional; la aprobación requiere por lo menos dos tercios de voto mayoritario por parte de la Asamblea, aprobación en referéndum por más de la mitad de los votos por más de la mitad de los votantes elegibles, y promulgación por el presidente"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "no ha presentado una declaración de jurisdicción de la Corte Internacional de Justicia; acepta la jurisdicción de la Corte Penal Internacional"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "no"
+   },
+   "citizenship_by_descent_only": {
+    "text": "al menos un padre debe ser ciudadano de Corea del Sur"
+   },
+   "dual_citizenship_recognized": {
+    "text": "no"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 años",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 años; universal",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Presidente LEE Jae-myung (desde el 4 de junio de 2025)"
+   },
+   "head_of_government": {
+    "text": "Primer Ministro KIM Min-seok (desde el 3 de julio de 2025)"
+   },
+   "cabinet": {
+    "text": "Consejo de Estado nombrado por el presidente sobre la recomendación del Primer Ministro"
+   },
+   "election_appointment_process": {
+    "text": "presidente elegido directamente por voto popular de simple mayoría por un solo mandato de 5 años; primer ministro nombrado por el presidente con el consentimiento de la Asamblea Nacional"
+   },
+   "most_recent_election_date": {
+    "text": "3 de junio de 2025 (selección especial rápida a raíz de la acusación del ex Presidente YOON Suk-yeol)"
+   },
+   "election_results": {
+    "text": "2025: LEE Jae-myung elegido presidente; LEE Jae-myung (DPK) 49.4%, KIM Moon-soo (PPP) 41.2%, LEE Jun-seok (Nuevo Partido de la Reforma) 8.3%\n\nYOON Suk-yeol elegido presidente; YOON Suk-yeol (PPP) 48,6%, LEE Jae-myung (DPK) 47,8%; otros 3,6%",
+    "parsed": {
+     "value": 2025,
+     "unit": ": LEE Jae-myung elected president"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2030",
+    "parsed": {
+     "value": 2030
+    }
+   },
+   "note": "nota: el presidente es jefe de estado y jefe de gobierno; el primer ministro sirve como el principal asistente ejecutivo del presidente, similar al papel de un vicepresidente"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Asamblea Nacional (Kuk Hoe)"
+   },
+   "legislative_structure": {
+    "text": "unicameral"
+   },
+   "number_of_seats": {
+    "text": "300 (todos elegidos directamente)",
+    "parsed": {
+     "value": 300
+    }
+   },
+   "electoral_system": {
+    "text": "sistema mixto"
+   },
+   "scope_of_elections": {
+    "text": "plena renovación"
+   },
+   "term_in_office": {
+    "text": "4 años",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "4/10/2024",
+    "parsed": {
+     "value": 4,
+     "unit": "/10/2024"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Partido Demócrata de Corea (161); Partido del Poder Popular (90); Partido del Futuro Popular (18); Otro (31)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "20.3%",
+    "parsed": {
+     "value": 20.3,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Abril 2028"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Tribunal Supremo (consistencia de un jefe de justicia y 13 jueces); Tribunal Constitucional (consistencia de un jefe judicial y 8 jueces)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "La Corte Suprema de Justicia designada por el presidente con el consentimiento de la Asamblea Nacional; otros jueces nombrados por el presidente por recomendación del jefe de justicia y el consentimiento de la Asamblea Nacional; la posición del jefe de justicia es un mandato no renovable de 6 años; otros jueces cumplen seis años de duración; Tribunales Constitucionales nombrados - 3 por el presidente, 3 por la Asamblea Nacional, y 3 por el juez jefe de la Corte Suprema; el jefe de la corte sirve hasta la jubilación a los 70 años, mientras que otros jueces cumplen con las condiciones renovables de 6 años con la jubilación obligatoria a los 65 años"
+   },
+   "subordinate_courts": {
+    "text": "Tribunales Superiores; Tribunales de Distrito; Tribunales Sucursales (organizados bajo los tribunales de distrito); tribunales especializados para cuestiones relacionadas con la familia y la administración"
+   }
+  },
+  "political_parties": {
+   "text": "Partido Ingreso Básico\nPartido Democrático de Corea o DPK\nNuevo Partido Futuro\nNuevo Partido de la Reforma\nOpen Democratic Party or ODP\nPeople Power Party o PPP\nPartido Progresista o Partido Jinbo\nRebuilding Korea Party\nPartido Socialdemócrata\n\nNota: la coalición de la Alianza Democrática está compuesta por el DPK y los pequeños Ingresos Básicos, Jinbo, Partidos Democráticos Abiertos y Socialdemócratas, así como por dos independientes; para las elecciones de 2024, el Partido de Ingresos Básicos, el PPD y el Partido Socialdemócrata formaron la Alianza Nueva Progresiva"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador KANG Kyung-wha (desde el 16 de diciembre de 2025)"
+   },
+   "chancery": {
+    "text": "2450 Massachusetts Avenue NW, Washington, DC 20008",
+    "parsed": {
+     "value": 2450,
+     "unit": "Massachusetts Avenue NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 939-5600"
+   },
+   "fax": {
+    "text": "[1] (202) 797-0595"
+   },
+   "email_address_and_website": {
+    "text": "generalusa@mofa.go.kr\n\nhttps://overseas.mofa.go.kr/us-en/index.do"
+   },
+   "consulate_s_general": {
+    "text": "Anclaje (AK), Atlanta, Boston, Chicago, Dallas, Hagatna (Guam), Honolulu, Houston, Los Ángeles, Nueva York, San Francisco, Seattle, Philadelphia"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassador (vacant); Chargé d'Affaires James “Jim” HELLER (since 7 January 2026)"
+   },
+   "embassy": {
+    "text": "188 Sejong-daero, Jongno-gu, Seúl",
+    "parsed": {
+     "value": 188,
+     "unit": "Sejong-daero"
+    }
+   },
+   "mailing_address": {
+    "text": "9600 Seúl Place, Washington, DC 20521-9600",
+    "parsed": {
+     "value": 9600,
+     "unit": "Seoul Place"
+    }
+   },
+   "telephone": {
+    "text": "[82] (2) 397-4114"
+   },
+   "fax": {
+    "text": "[82] (2) 397-4101"
+   },
+   "email_address_and_website": {
+    "text": "seoulinfoACS@state.gov\n\nhttps://kr.usembassy.gov/"
+   },
+   "consulate_s": {
+    "text": "Busan"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ADB, AfDB (miembro no regional), APEC, Arctic Council (observador), ARF, ASEAN (compañero de diálogo), Australia, BIS, CABEI, CD, CICA, CP, EAS, EBRD, FAO, FATF, G-20, IADB, OIEA, IBRD, ICAO, ICC (comisiones nacionales), ICC, ICRM, IDA, IEA"
+  },
+  "independence": {
+   "text": "15 de agosto de 1945 (de Japón)"
+  },
+  "national_holiday": {
+   "text": "Día de Liberación, 15 de agosto (1945)"
+  },
+  "flag": {
+   "text": "descripción: blanco con un símbolo yin-yang rojo y azul en el centro; un trigrama negro (kwae) de la antigua I Ching (Libro de Cambios) está en cada esquina del campo blanco\n\nsignificado: la bandera se llama Taegukki; blanco es un color coreano tradicional y representa la paz y la pureza; azul representa las fuerzas cósmicas negativas del yin, y rojo para las fuerzas positivas opuestas del yang; cada trigrama representa uno de los elementos universales, que juntos expresan el principio de movimiento y armonía"
+  },
+  "national_symbol_s": {
+   "text": "taegeuk (símbolo yin-yang), Rose of Sharon (Hibiscus syriacus), Tigre Siberiano"
+  },
+  "national_color_s": {
+   "text": "rojo, blanco, azul, negro"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Aegukga\" (Canción Patriótica)"
+   },
+   "lyrics_music": {
+    "text": "YUN Ch'i-Ho o UN Ch'ang-Ho/AHN Eaktay"
+   },
+   "history": {
+    "text": "adoptado 1948, conocido por 1910; los himnos de Corea del Norte y Corea del Sur tienen el mismo nombre y una melodía similar, pero diferentes letras"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "17 (15 culturales, 2 naturales)",
+    "parsed": {
+     "value": 17
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Jeju Volcanic Island and Lava Tubes (n); Changdeokgung Palace Complex (c); Jongmyo Shrine (c); Seokguram Grotto y Bulguksa Temple (c); Hwaseong Fortress (c); Gochang, Hwasun y Ganghwa Dolmen Sites (c); Gyeongju Historic Areas (c); Namhansanseong (c)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "economía de Asia oriental orientada a la exportación y la tecnología de altos ingresos; manufactura dirigida por industrias semiconductoras y automotrices; crecimiento lento entre la disminución de la inversión en la construcción, los riesgos de exportación y la inestabilidad política reciente; el envejecimiento de la fuerza de trabajo; una mayor moderación en la política fiscal y el mantenimiento de iniciativas de apoyo a la industria"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "$2.607 trillones (2023 est.)",
+    "parsed": {
+     "value": 2607000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "$2.572 trillones (2022 est.)",
+    "parsed": {
+     "value": 2572000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "real_gdp_purchasing_power_parity_2021": {
+    "text": "$2.507 trillones (2021 est.)",
+    "parsed": {
+     "value": 2507000000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
+    "text": "1,4% (2023 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "2,6% (2022 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "real_gdp_growth_rate_2021": {
+    "text": "4,3% (2021 est.)",
+    "parsed": {
+     "value": 4.3,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2023": {
+    "text": "$50.400 (2023 est.)",
+    "parsed": {
+     "value": 50400,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "49.800 dólares (2022 est.)",
+    "parsed": {
+     "value": 49800,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "real_gdp_per_capita_2021": {
+    "text": "48.400 dólares (2021 est.)",
+    "parsed": {
+     "value": 48400,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "$1.713 trillones (2023 est.)",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "parsed": {
+    "value": 1713000000000,
+    "unit": "USD",
+    "year": 2023
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "2,3% (2024 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "3.6% (2023 est.)",
+    "parsed": {
+     "value": 3.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "5,1% (2022 est.)",
+    "parsed": {
+     "value": 5.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: cambio anual % basado en los precios del consumidor"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "1,6% (2023 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "industry": {
+    "text": "31.6% (2023 est.)",
+    "parsed": {
+     "value": 31.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "services": {
+    "text": "58,4% (2023 est.)",
+    "parsed": {
+     "value": 58.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "48,9% (2023 est.)",
+    "parsed": {
+     "value": 48.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "government_consumption": {
+    "text": "18.9% (2023 est.)",
+    "parsed": {
+     "value": 18.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "32,2% (2023 est.)",
+    "parsed": {
+     "value": 32.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_inventories": {
+    "text": "-0,1% (2023 est.)",
+    "parsed": {
+     "value": -0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "44% (2023 est.)",
+    "parsed": {
+     "value": 44,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-43,9% (2023 est.)",
+    "parsed": {
+     "value": -43.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "nota: las cifras pueden no totalizar el 100% debido a redondeo o lagunas en la recopilación de datos"
+  },
+  "agricultural_products": {
+   "text": "arroz, verduras, coles, leche, cebollas, cerdo, pollo, huevos, mandarinas/mandarinas, patatas (2023)",
+   "note": "nota: 10 productos agrícolas de primera calidad basados en tonnage"
+  },
+  "industries": {
+   "text": "electrónica, telecomunicaciones, producción de automóviles, productos químicos, construcción naval, acero"
+  },
+  "industrial_production_growth_rate": {
+   "text": "1,1% (2023 est.)",
+   "note": "nota: cambio anual del valor industrial añadido basado en moneda local constante",
+   "parsed": {
+    "value": 1.1,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "labor_force": {
+   "text": "29.713 millones (2024 est.)",
+   "note": "nota: número de personas mayores de 15 años que trabajan o buscan trabajo",
+   "parsed": {
+    "value": 29713000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "2,7% (2024 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "2,7% (2023 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "2,9% (2022 est.)",
+    "parsed": {
+     "value": 2.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: % de la fuerza laboral que busca empleo"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "5,9% (2024 est.)",
+    "parsed": {
+     "value": 5.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "6% (2024 est.)",
+    "parsed": {
+     "value": 6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "5,8% (2024 est.)",
+    "parsed": {
+     "value": 5.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: % de la fuerza laboral de 15 a 24 años buscando empleo"
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
+    "text": "32.9 (2021 est)",
+    "parsed": {
+     "value": 32.9,
+     "year": 2021
+    }
+   },
+   "note": "nota: índice (0-100) de la distribución de los ingresos; valores superiores representan una mayor desigualdad"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "12.3% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 12.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "1.5% de los gastos domésticos (2023 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,9% (2021 est.)",
+    "parsed": {
+     "value": 2.9,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "highest_10": {
+    "text": "24,6% (2021 est.)",
+    "parsed": {
+     "value": 24.6,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "nota: porcentaje de ingresos acumulados al 10% más bajo y más alto de la población"
+  },
+  "remittances": {
+   "remittances_2023": {
+    "text": "0,4% del PIB (2023 est.)",
+    "parsed": {
+     "value": 0.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0,5% del PIB (2022 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "remittances_2021": {
+    "text": "0,4% del PIB (2021 est.)",
+    "parsed": {
+     "value": 0.4,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "nota: transferencias personales y compensación entre personas/personas/personas residentes y no residentes"
+  },
+  "budget": {
+   "revenues": {
+    "text": "$513.21 billion (2023 est.)",
+    "parsed": {
+     "value": 513210000000.00006,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "$532.023 billion (2023 est.)",
+    "parsed": {
+     "value": 532023000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: los ingresos del gobierno central (excluidos los subsidios) y los gastos convertidos a dólares de los EE.UU. al tipo de cambio oficial promedio para el año indicado"
+  },
+  "public_debt": {
+   "public_debt_2023": {
+    "text": "52.3% del PIB (2023 est.)",
+    "parsed": {
+     "value": 52.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "nota: la deuda del gobierno central como porcentaje del PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "15.7% (del PIB) (2023 est.)",
+   "note": "nota: ingresos fiscales del gobierno central como porcentaje del PIB",
+   "parsed": {
+    "value": 15.7,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "$99.043 billion (2024 est.)",
+    "parsed": {
+     "value": 99043000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "current_account_balance_2023": {
+    "text": "32.822 millones (2023 est.)",
+    "parsed": {
+     "value": 32822000000.000004,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "current_account_balance_2022": {
+    "text": "$25.829 mil millones (2022 est.)",
+    "parsed": {
+     "value": 25829000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - comercio neto e ingresos primarios y secundarios en dólares corrientes"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "835.149 millones (2024 est.)",
+    "parsed": {
+     "value": 835149000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "769.243 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 769243000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "825.961 millones (2022 est.)",
+    "parsed": {
+     "value": 825961000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - exportaciones de bienes y servicios en dólares corrientes"
+  },
+  "exports_partners": {
+   "text": "China 25%, EE.UU. 18%, Hong Kong 4%, Japón 4%, Taiwán 4% (2023)",
+   "note": "nota: los cinco principales asociados exportadores basados en porcentajes de las exportaciones"
+  },
+  "exports_commodities": {
+   "text": "circuitos integrados, coches, refinado petróleo, plásticos, piezas de máquina (2023)",
+   "note": "nota: los cinco principales productos básicos de exportación basados en el valor en dólares"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "$758.724 mil millones (2024 est.)",
+    "parsed": {
+     "value": 758724000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "$758.41 billion (2023 est.)",
+    "parsed": {
+     "value": 758410000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "817.594 millones (2022 est.)",
+    "parsed": {
+     "value": 817594000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: saldo de los pagos - importaciones de bienes y servicios en dólares corrientes"
+  },
+  "imports_partners": {
+   "text": "China 31%, Estados Unidos 13%, Japón 9%, Alemania 5%, Australia 4% (2023)",
+   "note": "nota: los cinco principales socios de importación basados en porcentajes de las importaciones"
+  },
+  "imports_commodities": {
+   "text": "circuitos integrados, gas natural, petróleo crudo, maquinaria, coches (2023)",
+   "note": "nota: los cinco principales productos básicos de importación basados en el valor en dólares"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "$418.219 mil millones (2024 est.)",
+    "parsed": {
+     "value": 418219000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "$420.93 billion (2023 est.)",
+    "parsed": {
+     "value": 420930000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "$423.366 mil millones (2022 est.)",
+    "parsed": {
+     "value": 423366000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: tenencias de oro (precios de fin de año)/intercambio extranjero/derechos especiales de dibujo en dólares corrientes"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Ganado surcoreano (KRW) por dólar de los Estados Unidos -"
+   },
+   "exchange_rates_2024": {
+    "text": "1.363.375 (2024 est.)",
+    "parsed": {
+     "value": 1363.375,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "1.305.662 (2023 est.)",
+    "parsed": {
+     "value": 1305.662,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "1.291.447 (2022 est.)",
+    "parsed": {
+     "value": 1291.447,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "1.143.952 (2021 est.)",
+    "parsed": {
+     "value": 1143.952,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "1.180.266 (2020 est.)",
+    "parsed": {
+     "value": 1180.266,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100% (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "151.139 millones de kW (2023 est.)",
+    "parsed": {
+     "value": 151139000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "575.359 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 575359000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "19.688 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 19688000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "61,5% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 61.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "nuclear": {
+    "text": "30.3% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 30.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "5.3% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 5.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "0,6% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "0,4% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "tide_and_wave": {
+    "text": "0,1% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "1.8% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 1.8,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
+    "text": "26 (2025)",
+    "parsed": {
+     "value": 26,
+     "year": 2025
+    }
+   },
+   "number_of_nuclear_reactors_under_construction": {
+    "text": "2 (2025)",
+    "parsed": {
+     "value": 2,
+     "year": 2025
+    }
+   },
+   "net_capacity_of_operational_nuclear_reactors": {
+    "text": "25.57GW (2025 est.)",
+    "parsed": {
+     "value": 25.57,
+     "unit": "GW",
+     "year": 2025
+    }
+   },
+   "percent_of_total_electricity_production": {
+    "text": "30,7% (2023 est.)",
+    "parsed": {
+     "value": 30.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "number_of_nuclear_reactors_permanently_shut_down": {
+    "text": "2 (2025)",
+    "parsed": {
+     "value": 2,
+     "year": 2025
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "16.081 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 16081000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "136.817 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 136817000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "500 toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 500,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "122.845 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 122845000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "326 millones de toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 326000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "38.000 bbl/día (2023 est.)",
+    "parsed": {
+     "value": 38000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "2.542 millones de bbl/day (2024 est.)",
+    "parsed": {
+     "value": 2542000,
+     "unit": "bbl/day",
+     "year": 2024
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "55.127 millones de metros cúbicos (2021 est.)",
+    "parsed": {
+     "value": 55127000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   },
+   "consumption": {
+    "text": "57.314 millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 57314000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "93.639 millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 93639000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "imports": {
+    "text": "60.025 mil millones de metros cúbicos (2023 est.)",
+    "parsed": {
+     "value": 60025000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "7.079 mil millones de metros cúbicos (2021 est.)",
+    "parsed": {
+     "value": 7079000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "234.668 millones de Btu/person (2023 est.)",
+    "parsed": {
+     "value": 234668000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "22.155 millones (2023 est.)",
+    "parsed": {
+     "value": 22155000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "43 (2023 est.)",
+    "parsed": {
+     "value": 43,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "89,2 millones (2024 est.)",
+    "parsed": {
+     "value": 89200000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "173 (2024 est.)",
+    "parsed": {
+     "value": 173,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "múltiples redes nacionales de televisión, con 2 de las 3 redes más grandes operadas públicamente; la mayor red privada, Seoul Broadcasting Service (SBS), tiene vínculos con otras redes comerciales de televisión; servicios de suscripción de televisión por cable y por satélite disponibles; redes de radiodifusión gestionadas públicamente y muchas redes de radiodifusión privadas, cada una con múltiples afiliados y estaciones locales independientes"
+  },
+  "internet_country_code": {
+   "text": ".kr"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "97% (2023 est.)",
+    "parsed": {
+     "value": 97,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "24,1 millones (2023 est.)",
+    "parsed": {
+     "value": 24100000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "47 (2023 est.)",
+    "parsed": {
+     "value": 47,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "HL"
+  },
+  "airports": {
+   "text": "92 (2025)",
+   "parsed": {
+    "value": 92,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "1,280 (2025)",
+   "parsed": {
+    "value": 1280,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "3.979 km (2016)",
+    "parsed": {
+     "value": 3979,
+     "unit": "km",
+     "year": 2016
+    }
+   },
+   "standard_gauge": {
+    "text": "3.979 km (2016) calibre 1.435 m (2.727 km electrificado)",
+    "parsed": {
+     "value": 3979,
+     "unit": "km",
+     "year": 2016
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "2,149 (2023)",
+    "parsed": {
+     "value": 2149,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "transporte aéreo 93, buque contenedores 115, carga general 362, petrolero 219, otros 1.360"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "15 (2024)",
+    "parsed": {
+     "value": 15,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "medium": {
+    "text": "5",
+    "parsed": {
+     "value": 5
+    }
+   },
+   "small": {
+    "text": "4",
+    "parsed": {
+     "value": 4
+    }
+   },
+   "very_small": {
+    "text": "4",
+    "parsed": {
+     "value": 4
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "10",
+    "parsed": {
+     "value": 10
+    }
+   },
+   "key_ports": {
+    "text": "Busan, Gwangyang Hang, Inchon, Masan, Mokpo, Pyeongtaek Hang, Ulsan"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Fuerzas Armadas de la República de Corea: Ejército de la República de Corea (ROKA), Armada de la República de Corea (ROKN, incluye Cuerpos Marinos, ROKMC), Fuerza Aérea de la República de Corea (ROKAF)\n\nMinistry of Maritime Affairs and Fisheries: Korea Coast Guard; Ministry of Interior and Safety: Korean National Police Agency (2025)"
+  },
+  "military_expenditures": {
+   "military_expenditures_2025": {
+    "text": "2.3% del PIB (2025 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "military_expenditures_2024": {
+    "text": "2,4% del PIB (2024 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "2.4% del PIB (2023 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "2.4% del PIB (2022 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "2.4% del PIB (2021 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "aproximadamente 500.000 efectivos de las Fuerzas Armadas (365.000 efectivos del Ejército; 70.000 de la Armada, incluidos unos 30.000 infantes de marina; 65.000 de la Fuerza Aérea) (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "el ejército surcoreano está equipado con una mezcla de sistemas de armas de producción nacional e importados principalmente modernos; Estados Unidos es el principal proveedor de armas extranjeras; La industria de defensa de Corea del Sur produce una serie de equipos militares tanto para uso doméstico como para exportación, incluyendo aviones, vehículos blindados de combate, artillería, misiles y buques navales; también produce equipos conjuntamente con otros países (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18 a 29 años de edad para el servicio militar voluntario para hombres y mujeres; servicio militar obligatorio para todos los hombres elegibles de 18 a 35 años (normalmente atendidos de 20 a 28 años); obligación de servicio obligatorio es de 18 a 21 meses sobre la base de la rama de servicio y hasta 36 meses para el servicio alternativo (2025)",
+   "note": "nota: las mujeres, en servicio desde 1950, pueden servir en todas las ramas y a partir de 2024 más de 15.000 servidas en las fuerzas armadas",
+   "parsed": {
+    "value": 18,
+    "year": 2025
+   }
+  },
+  "military_deployments": {
+   "text": "250 Líbano (UNIFIL); 275 Sudán del Sur (UNMISS); aproximadamente 150 Emiratos Árabes Unidos (2025)",
+   "parsed": {
+    "value": 250,
+    "unit": "Lebanon",
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "el ejército surcoreano es responsable de la defensa externa y se centra principalmente en la amenaza de Corea del Norte; participa en ejercicios bilaterales y multinacionales e implementa en el extranjero para misiones internacionales, incluyendo operaciones de mantenimiento de la paz y otras operaciones de seguridad\n\nEl principal socio de defensa de Corea del Sur es Estados Unidos, y el Tratado de Defensa Mutua de Corea del Sur de 1953 es una piedra angular de la seguridad nacional del país; el Tratado se comprometió a prestar asistencia en caso de ataque y dio permiso a Estados Unidos para colocar tierras, aires y fuerzas marítimas en y sobre el territorio de Corea del Sur según lo determinado por acuerdo mutuo; Corea del Sur acoge aproximadamente 28.000 tropas militares estadounidenses y realiza regularmente ejercicios bilaterales con el ejército de Corea del Sur\n\nen 2016, Corea del Sur concertó un acuerdo con la UE para participar en misiones y operaciones de la política común de seguridad y defensa de la UE, como operaciones de lucha contra la piratería de la UE frente a las costas de África Oriental; Corea del Sur ha tenido una relación con la OTAN desde 2005, y en 2022 estableció una misión a la sede de la OTAN para fomentar la cooperación; ha participado en misiones y ejercicios dirigidos por la OTAN, incluso en Afganistán y el Golfo de Adén (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Korea AeroSpace Administration (KASA; established 2024); Korea Aerospace Research Institute (KARI; established 1989 and previously acted as South Korea's space agency) (2025)"
+  },
+  "space_launch_site_s": {
+   "text": "Naro Space Center (provincia de Jeolla del Sur) (2025)"
+  },
+  "space_program_overview": {
+   "text": "españa tiene un ambicioso programa espacial centrado en el desarrollo de satélites, vehículos de lanzamiento por satélite (VS), y sondas interplanetarias; tiene una estrategia espacial nacional; fabrica y opera satélites, incluidos los que tienen comunicaciones, teleobservación (RS), capacidades científicas y multipropósitos; fabrica y lanza vehículos espaciales interplanetarios, incluyendo sondas orbitales y aterrizadores; participa en programas internacionales y trabaja con un array de países extranjeros"
+  },
+  "key_space_program_milestones": {
+   "text": "1992 - primer satélite nacional de demostración tecnológica (KITSAT-1) lanzado sobre cohetes europeos\n\n1993-1998 - lanzó el primer cohete de sonido de una sola etapa (KSR-1) y el primer cohete de dos etapas (KSR-2)\n\n1999 - primer satélite multiusos construido en el país (KOMPSAT-1, aka Arirang-1) lanzado por Estados Unidos\n\n2008 - primer astronauta surcoreano en el espacio en la Estación Espacial Internacional\n\n2013 - primer lanzamiento de satélites exitosos del vehículo de lanzamiento espacial coreano de dos etapas I (KSLV-I; aka Naro)\n\n2021 - lanzamiento de soltera de KSLV-II de tres etapas (también Nuri); firmaron los Acuerdos de Artemis liderados por Estados Unidos para la exploración espacial y lunar\n\n2022 - primer intento exitoso de poner los satélites en órbita sobre el KSLV-II/Nuri; el orbitador lunar hecho en el país (Danuri) llegó a la órbita de la Luna; comenzó el desarrollo de la red de navegación por satélite del Sistema de Posiciones de Corea (KPS)\n\n2024 - el tercer lanzamiento exitoso de Nuri SLV colocó ocho satélites pequeños en órbita, incluyendo un satélite de teleobservación (NexSat-2) con tecnología de imágenes por radar",
+   "parsed": {
+    "value": 1992
+   }
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "2024 est.)",
+    "parsed": {
+     "value": 40084,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "248 (2024 est.)",
+    "parsed": {
+     "value": 248,
+     "year": 2024
+    }
+   }
+  },
+  "illicit_drugs": {
+   "usg_identification": {
+    "text": "principal productor de precursores químicos (2025)"
+   }
+  }
+ }
+}

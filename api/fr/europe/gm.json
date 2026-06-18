@@ -1,0 +1,2259 @@
+{
+ "introduction": {
+  "background": {
+   "text": "En tant que plus grande économie européenne et deuxième nation la plus peuplée (après la Russie), l'Allemagne est un membre clé des organisations économiques, politiques et de défense du continent. Les luttes du pouvoir européen ont plongé l'Allemagne dans deux guerres mondiales dévastatrices dans la première moitié du XXe siècle et ont quitté le pays occupé par les puissances alliées victorieuses des États-Unis, du Royaume-Uni, de la France et de l'Union soviétique en 1945. Avec l'avènement de la guerre froide, deux États allemands ont été formés en 1949 : la République fédérale d'Allemagne occidentale (RFA) et la République démocratique d'Allemagne orientale (RDA). La RFA démocratique s'est intégrée dans les principales organisations économiques et de sécurité occidentales, dont la CE (maintenant l'UE) et l'OTAN, alors que la RDA communiste était en première ligne du Pacte de Varsovie dirigé par les Soviétiques. Le déclin de l'Union soviétique et la fin de la guerre froide ont permis la réunification allemande en 1990. Depuis lors, l'Allemagne a dépensé des fonds considérables pour rendre la productivité et les salaires de l'Est conformes aux normes occidentales. En janvier 1999, l'Allemagne et 10 autres pays de l'UE ont introduit une monnaie de change européenne commune, l'euro."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Europe centrale, bordant la mer Baltique et la mer du Nord, entre les Pays-Bas et la Pologne, au sud du Danemark"
+  },
+  "geographic_coordinates": {
+   "text": "51 00 N, 9 00 E"
+  },
+  "map_references": {
+   "text": "Europe"
+  },
+  "area": {
+   "total": {
+    "text": "357 022 km2",
+    "parsed": {
+     "value": 357022,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "348672 km2",
+    "parsed": {
+     "value": 348672,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "8 350 km2",
+    "parsed": {
+     "value": 8350,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "trois fois la taille de la Pennsylvanie; un peu plus petit que le Montana"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "3 694 km",
+    "parsed": {
+     "value": 3694,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Autriche 801 km; Belgique 133 km; Tchéquie 704 km; Danemark 140 km; France 418 km; Luxembourg 128 km; Pays-Bas 575 km; Pologne 447 km; Suisse 348 km"
+   }
+  },
+  "coastline": {
+   "text": "2 389 km",
+   "parsed": {
+    "value": 2389,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 m de profondeur ou jusqu'à la profondeur d'exploitation",
+    "parsed": {
+     "value": 200,
+     "unit": "-m depth or to the depth of exploitation"
+    }
+   }
+  },
+  "climate": {
+   "text": "tempérés et marins; hivers et étés frais, nuageux et humides; vents de montagne chauds (foehn)"
+  },
+  "terrain": {
+   "text": "basses terres au nord, hautes terres au centre, Alpes bavaroises au sud"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Zugspitze 2,963 m"
+   },
+   "lowest_point": {
+    "text": "Neuendorf bei Wilster -3,5 m"
+   },
+   "mean_elevation": {
+    "text": "263 m",
+    "parsed": {
+     "value": 263,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "charbon, lignite, gaz naturel, minerai de fer, cuivre, nickel, uranium, potasse, sel, matériaux de construction, bois, terres arables"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "47,5 % (2023 est.)",
+    "parsed": {
+     "value": 47.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 33,4% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0,6% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent : 13,5% (2023 est.)"
+   },
+   "forest": {
+    "text": "32,8% (2023 est.)",
+    "parsed": {
+     "value": 32.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "15% (2023 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "5 065 km2 (2020)",
+   "parsed": {
+    "value": 5065,
+    "unit": "sq km",
+    "year": 2020
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
+    "text": "Lac de Constance (partagé avec la Suisse et l'Autriche) - 540 km2"
+   },
+   "salt_water_lake_s": {
+    "text": "Stettiner Haff/Zalew Szczecinski (partagé avec la Pologne) - 900 km2"
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Source de la rivière Donau (Danube) (partagée avec l ' Autriche, la Slovaquie, la Hongrie, la Croatie, la Serbie, la Bulgarie, l ' Ukraine, la Moldova et la Roumanie [m]) - 2 888 km; embouchure de la rivière Elbe (partite avec la Tchéquie [s]) - 1 252 km; Rhein (Rhin) (partite avec la Suisse [s], la France et les Pays-Bas [m]) - 1 233 km\n\nnote: [s] après le nom du pays indique la source du fleuve; [m] après le nom du pays indique l'embouchure du fleuve"
+  },
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
+    "text": "Rhin-Maas (198735 km2), (mer Noire) Danube (795656 km2)"
+   }
+  },
+  "population_distribution": {
+   "text": "deuxième pays le plus peuplé d'Europe; une répartition assez uniforme dans la plupart des pays, les zones urbaines attirant des populations plus importantes et plus denses, en particulier dans la partie occidentale de l'État industriel de la Rhénanie du Nord-Westphalie"
+  },
+  "natural_hazards": {
+   "text": "inondations"
+  },
+  "geography_note": {
+   "text": "emplacement stratégique sur la plaine d ' Europe du Nord et le long de l ' entrée de la mer Baltique; la plupart des principaux fleuves d ' Allemagne - Rhin, Weser, Oder, Elbe - coulent vers le nord; le Danube, qui provient de la Forêt-Noire, coule vers l ' est"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "84 012 284 (2025 est.)",
+    "parsed": {
+     "value": 84012284,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "41,517,301",
+    "parsed": {
+     "value": 41517301
+    }
+   },
+   "female": {
+    "text": "42,494,983",
+    "parsed": {
+     "value": 42494983
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Allemand(s)"
+   },
+   "adjective": {
+    "text": "Allemand"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Allemand 85,4 %, turc 1,8 %, ukrainien 1,4 %, syrien 1,1 %, roumain 1 %, polonais 1 %, autre/apatride/non spécifié 8,3 % (2022 est.)",
+   "note": "note: les données représentent la population par nationalité"
+  },
+  "languages": {
+   "languages": {
+    "text": "L'allemand (officiel); note - le danois, le frison, le sorabe et le romani sont des langues officielles minoritaires; le bas allemand, le danois, le frison septentrional, le frison sater, le bas sorabe, le haut sorabe et le romani sont reconnus comme langues régionales"
+   },
+   "major_language_sample_s": {
+    "text": "Das World Factbook, die unverzichtbare Quelle für grundlegende Informationen. (allemand)\n\nLe World Factbook, source indispensable d'information de base."
+   }
+  },
+  "religions": {
+   "text": "Catholique romain 24,8%, protestant 22,6%, musulman 3,7%, autres 5,1%, aucun 43,8% (2022 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "13,8 % (hommes 5 925 800/femmes 5 688 603)",
+    "parsed": {
+     "value": 13.8,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "62,5 % (hommes 26 705 657/femmes 25 875 865)",
+    "parsed": {
+     "value": 62.5,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "23,7 % (2024 est.) (hommes 8 941 245/femmes 10 981 930)",
+    "parsed": {
+     "value": 23.7,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "61,3 (2025 est.)",
+    "parsed": {
+     "value": 61.3,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "22.4 (2025 est.)",
+    "parsed": {
+     "value": 22.4,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "38,9 (2025 est.)",
+    "parsed": {
+     "value": 38.9,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "2.6 (2025 est.)",
+    "parsed": {
+     "value": 2.6,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "46,9 ans (2025 est.)",
+    "parsed": {
+     "value": 46.9,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "45,5 ans",
+    "parsed": {
+     "value": 45.5,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "48,3 ans",
+    "parsed": {
+     "value": 48.3,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "-0,13% (2025 est.)",
+   "parsed": {
+    "value": -0.13,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "8,87 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 8.87,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "11.96 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 11.96,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "1,79 migrant(s)/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 1.79,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "deuxième pays le plus peuplé d'Europe; une répartition assez uniforme dans la plupart des pays, les zones urbaines attirant des populations plus importantes et plus denses, en particulier dans la partie occidentale de l'État industriel de la Rhénanie du Nord-Westphalie"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "77,8% de la population totale (2023)",
+    "parsed": {
+     "value": 77.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0,13% (2020-25 est.)",
+    "parsed": {
+     "value": 0.13,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "3,574 millions BERLIN (capital), 1,788 millions Hambourg, 1,576 millions Munich, 1,144 millions Cologne, 796 000 Francfort (2023)",
+   "parsed": {
+    "value": 3574000,
+    "unit": "BERLIN",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.04 hommes/femmes",
+    "parsed": {
+     "value": 1.04,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.03 hommes/femmes",
+    "parsed": {
+     "value": 1.03,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,81 homme(s)/femme",
+    "parsed": {
+     "value": 0.81,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.98 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 0.98,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "29,9 ans (2020 est.)",
+   "parsed": {
+    "value": 29.9,
+    "unit": "years",
+    "year": 2020
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "4 décès pour 100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 4,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "3 décès pour 1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 3,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "3,5 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 3.5,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "2,7 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 2.7,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "81,9 ans (2024 est.)",
+    "parsed": {
+     "value": 81.9,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "79,6 ans",
+    "parsed": {
+     "value": 79.6,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "84,4 ans",
+    "parsed": {
+     "value": 84.4,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.59 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 1.59,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0,77 (2025 est.)",
+   "parsed": {
+    "value": 0.77,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 100% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "12,7% du PIB (2022)",
+    "parsed": {
+     "value": 12.7,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "20,5 % du budget national (2022 est.)",
+    "parsed": {
+     "value": 20.5,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "4,53 médecins pour 1 000 habitants (2022)",
+   "parsed": {
+    "value": 4.53,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "hospital_bed_density": {
+   "text": "7,8 lits/1 000 habitants (2020 est.)",
+   "parsed": {
+    "value": 7.8,
+    "unit": "beds/1",
+    "year": 2020
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbain: 100% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "22.3% (2016)",
+   "parsed": {
+    "value": 22.3,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "10.56 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 10.56,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "5.57 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 5.57,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "3.02 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 3.02,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "1.97 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 1.97,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "17,2% (2025 est.)",
+    "parsed": {
+     "value": 17.2,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "19,4 % (2025 est.)",
+    "parsed": {
+     "value": 19.4,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "15% (2025 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "0,6 % (est. 2016)",
+   "parsed": {
+    "value": 0.6,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "54,4% (2023 est.)",
+   "parsed": {
+    "value": 54.4,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "5,2 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 5.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "10,7 % du budget national (2022 est.)",
+    "parsed": {
+     "value": 10.7,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "17 ans (2023 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "male": {
+    "text": "17 ans (2023 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "female": {
+    "text": "17 ans (2023 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "pollution de l'air et pluies acides provenant des industries et des services de chauffage au charbon; pollution de l'eau par les eaux usées brutes et les effluents industriels; élimination des déchets dangereux"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Pollution atmosphérique, Pollution atmosphérique - Métaux lourds, Protocole sur la pollution atmosphérique - Multi-effets, Pollution atmosphérique - Oxydes d'azote, Pollution atmosphérique - Pollution atmosphérique - Polluants organiques persistants, Pollution atmosphérique - sulfure 85, Pollution atmosphérique - sulfure 94, Pollution atmosphérique - Composés organiques volatils, Protection de l'environnement de l'Antarctique - Ressources biologiques marines de l'Antarctique, Phoques de l'Antarctique, Traité sur l'Antarctique, Biodiversité, Changement climatique - Protocole de Kyoto, Changement climatique - Accord de Paris, Interdiction complète des essais nucléaires, désertification, espèces menacées, Modification de l'environnement, Déchets dangereux, Droit de la mer, Dumping marin - Convention de Londres, Dumping marin - Protocole de Londres, Interdiction des essais nucléaires, Protection de la couche d'ozone, Pollution des navires, Bois tropicaux 2006, Zones humides, Whaleing"
+   },
+   "signed_but_not_ratified": {
+    "text": "aucun des accords sélectionnés"
+   }
+  },
+  "climate": {
+   "text": "tempérés et marins; hivers et étés frais, nuageux et humides; vents de montagne chauds (foehn)"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "47,5 % (2023 est.)",
+    "parsed": {
+     "value": 47.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 33,4% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0,6% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent : 13,5% (2023 est.)"
+   },
+   "forest": {
+    "text": "32,8% (2023 est.)",
+    "parsed": {
+     "value": 32.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "15% (2023 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "77,8% de la population totale (2023)",
+    "parsed": {
+     "value": 77.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0,13% (2020-25 est.)",
+    "parsed": {
+     "value": 0.13,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "600,192 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 600192000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "163,407 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 163407000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "277,688 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 277688000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "159,097 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 159097000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "10,6 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 10.6,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "476.2 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 476.2,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "1 197.8 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 1197.8,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "459 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 459,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "110 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 110,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "50.628 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 50628000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "49,8 % (2022 est.)",
+    "parsed": {
+     "value": 49.8,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "10,713 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 10713000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "14.005 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 14005000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "1,075 milliard de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 1075000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "154 milliards de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 154000000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "8",
+    "parsed": {
+     "value": 8
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Bergstraße-Odenwald; Harz, Braunschweiger Land; Swabian Alb; TERRA.vita; Vulkaneifel; Thuringia Inselsberg - Drei Gleichen; Muskauer Faltenbogen / Łuk Muшakowa (y compris la Pologne); Ries (2023)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "République fédérale d'Allemagne"
+   },
+   "conventional_short_form": {
+    "text": "Allemagne"
+   },
+   "local_long_form": {
+    "text": "Allemagne"
+   },
+   "local_short_form": {
+    "text": "Allemagne"
+   },
+   "former": {
+    "text": "Reich allemand"
+   },
+   "etymology": {
+    "text": "l'origine du nom n'est pas claire; il peut provenir de mots celtes signifiant \"voisins\", ou il peut dériver de mots germaniques signifiant \"homme de lance\" ou \"homme de tête;\" l'appellation native \"Deutsch\" vient du vieux haut allemand \"diutisc\" signifiant \"national\""
+   }
+  },
+  "government_type": {
+   "text": "république fédérale parlementaire"
+  },
+  "capital": {
+   "name": {
+    "text": "Allemagne"
+   },
+   "geographic_coordinates": {
+    "text": "52 31 N, 13 24 E"
+   },
+   "time_difference": {
+    "text": "UTC+1 (6 heures d'avance sur Washington, DC, pendant l'heure normale)"
+   },
+   "daylight_saving_time": {
+    "text": "+1h, commence dimanche dernier en mars; se termine dimanche dernier en octobre"
+   },
+   "etymology": {
+    "text": "l'origine du nom n'est pas claire, mais peut être liée au mot vieux slave (polabienne) berl ou birl, signifiant « swamp » et se référant au site d'établissement original par la rivière Spree"
+   }
+  },
+  "administrative_divisions": {
+   "text": "16 États (Laender, singulier - Land); Baden-Wuerttemberg, Bayern (Bavière), Berlin, Brandebourg, Brême, Hambourg, Hessen (Hesse), Mecklembourg-Vorpommern (Mecklembourg-Poméranie occidentale), Niedersachsen (Saxe basse), Nordrhein-Westfalen (Rhénanie du Nord-Westphalie), Rheinland-Pfalz (Rhénanie-Palatinat), Sarre, Sachsen-Anhalt (Saxe-Anhalt), Schleswig-Holstein, Thueringen (Thuringe)",
+   "note": "note: Bayern, Sachsen et Thueringen se réfèrent à eux-mêmes comme des états libres (Freistaaten, singulier - Freistaat), tandis que Brême se dit une ville hanséatique libre (Freie Hansestadt) et Hambourg se considère comme une ville hanséatique libre (Freie und Hansestadt)",
+   "parsed": {
+    "value": 16,
+    "unit": "states"
+   }
+  },
+  "legal_system": {
+   "text": "système de droit civil"
+  },
+  "constitution": {
+   "history": {
+    "text": "précédente 1919 (Constitution de Weimar); dernière version rédigée du 10 au 23 août 1948, approuvée le 12 mai 1949, promulguée le 23 mai 1949, entrée en vigueur le 24 mai 1949"
+   },
+   "amendment_process": {
+    "text": "proposition du Parlement; l'adoption et l'adoption de la loi exigent un vote à la majorité des deux tiers tant par le Bundesrat (chambre supérieure) que par le Bundestag (chambre basse) du Parlement; les articles, y compris ceux relatifs aux droits et libertés fondamentaux, ne peuvent être modifiés"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "accepte la juridiction obligatoire de la CIJ avec réserves; accepte la juridiction de la CICT"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent doit être un citoyen allemand ou un étranger résident qui a vécu en Allemagne au moins 8 ans"
+   },
+   "dual_citizenship_recognized": {
+    "text": "oui, mais nécessite une autorisation préalable du gouvernement"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "8 ans",
+    "parsed": {
+     "value": 8,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel; 16 ans pour certaines élections nationales et municipales",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président Frank-Walter STEINMEIER (depuis le 19 mars 2017)"
+   },
+   "head_of_government": {
+    "text": "Chancelier Friedrich MERZ (depuis le 6 mai 2025)"
+   },
+   "cabinet": {
+    "text": "Cabinet ou Bundesminister (ministres fédéraux) recommandé par le chancelier, nommé par le président"
+   },
+   "election_appointment_process": {
+    "text": "président élu indirectement par une convention fédérale composée de tous les membres du Parlement fédéral (Bundestag) et d'un nombre équivalent de délégués élus indirectement par les parlements d'État; président remplit un mandat de cinq ans (éligible pour un deuxième mandat); à la suite des dernières élections au Parlement fédéral, le parti ou la coalition avec le plus de représentants élit habituellement le chancelier, qui est nommé par le président pour un mandat renouvelable de quatre ans"
+   },
+   "most_recent_election_date": {
+    "text": "président: 13 février 2022\n\nchancelier: 6 mai 2025"
+   },
+   "election_results": {
+    "text": "2025: Friedrich MERZ (CDU) élu chancelier au second tour; vote du Parlement fédéral - 325 à 289\n\n2022: Frank-Walter STEINMEIER réélu président; compte de vote de la Convention fédérale - Frank-Walter STEINMEIER (SPD) 1 045, Max OTTE (CDU) 140, Gerhard TRABERT (La gauche) 96, Stefanie GEBAUER (votants libres) 58, abstentions 86",
+    "parsed": {
+     "value": 2025,
+     "unit": ": Friedrich MERZ"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "président: février 2027"
+   }
+  },
+  "legislative_branch": {
+   "legislative_structure": {
+    "text": "bicaméral"
+   },
+   "note": "note : en raison de la reconnaissance par l'Allemagne des concepts de « sursaut » (lorsque la part d'un parti dans les votes nationaux lui donnerait droit à moins de sièges que le nombre de sièges de chaque circonscription remportés lors d'une élection dans le cadre du système proportionnel des membres mixtes de l'Allemagne) et de « nivellement » (lorsque des sièges supplémentaires sont élus pour compléter les membres directement élus par chaque circonscription afin de s'assurer que la part de chaque parti dans le total des sièges est à peu près proportionnelle à la part globale des votes du parti au niveau national), le 20e Bundestag est le plus important à ce jour"
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "Bundestag allemand (Deutscher Bundestag)"
+   },
+   "number_of_seats": {
+    "text": "630 (tous élus au suffrage direct)",
+    "parsed": {
+     "value": 630
+    }
+   },
+   "electoral_system": {
+    "text": "système mixte"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "4 ans",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "2/23/2025",
+    "parsed": {
+     "value": 2,
+     "unit": "/23/2025"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Union démocratique chrétienne (CDU) (164); Alternative pour l'Allemagne (AfD) (152), Parti social-démocrate (SPD) (120); Parti vert (85); Parti de gauche (Die Linke) (64); Union sociale chrétienne de Bavière (CSU) (44); Autres (1)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "32.4%",
+    "parsed": {
+     "value": 32.4,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Février 2029"
+   },
+   "note": "note 1: Le nombre total de sièges peut varier selon le mandat électoral; il comprend actuellement 4 sièges pour les membres indépendants; environ la moitié des membres élus directement dans les circonscriptions à sièges multiples par scrutin proportionnel et environ la moitié des membres élus directement dans les circonscriptions à sièges uniques par vote à la majorité simple; les mandats des membres varient selon les États qu'ils représentent\n\nNote 2: Le 20ème Bundestag est le plus important à ce jour, en raison de la reconnaissance par l'Allemagne du « sursaut » (lorsque la part d'un parti dans les votes nationaux lui donnerait droit à moins de sièges que le nombre de sièges de circonscription remportés lors d'une élection) et du « classement » (lorsque des sièges supplémentaires sont élus pour compléter les membres directement élus afin de s'assurer que la part de chaque parti dans le total des sièges est à peu près proportionnelle à sa part globale des voix au niveau national)"
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Conseil fédéral (Bundesrat)"
+   },
+   "number_of_seats": {
+    "text": "69 (tous nommés)",
+    "parsed": {
+     "value": 69
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "SPD 23; CDU 17; Parti Vert 15; Parti de gauche 4; CSU 3; FW 3; FDP 2; autres 2"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "34.8%",
+    "parsed": {
+     "value": 34.8,
+     "unit": "%"
+    }
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour fédérale de justice (la Cour se compose de 127 juges, y compris le président de la Cour, les vice-présidents, les présidents des juges, les autres juges; organisée en 25 Sénats divisés en 12 chambres civiles, 5 chambres pénales et 8 chambres spéciales); Cour constitutionnelle fédérale ou Bundesverfassungsgericht (composés de 2 Sénats subdivisés chacun en 3 chambres, chacune avec un président et 8 membres)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Juges de la Cour fédérale choisis par le Comité des juges électoraux, composé des secrétaires de la justice de chacun des 16 États fédérés et de 16 membres nommés par le Parlement fédéral; juges nommés par le président; juges nommés jusqu'à la retraite obligatoire à 65 ans; juges de la Cour constitutionnelle fédérale élus par la Chambre des représentants et par le Sénat; juges nommés pour des mandats de 12 ans à la retraite obligatoire à 68 ans"
+   },
+   "subordinate_courts": {
+    "text": "Cour administrative fédérale; Cour fédérale des finances; Cour fédérale du travail; Cour fédérale des affaires sociales; chacun des 16 États fédérés ou Land a sa propre cour constitutionnelle et une hiérarchie de tribunaux ordinaires (civiles, criminels, familiaux) et spécialisés (administratifs, financiers, travail, sociaux); deux tribunaux commerciaux anglophones ont ouvert en 2020 dans l ' État du Bade-Wuerttemberg - le tribunal de commerce de Stuttgart et le tribunal de commerce de Mannheim"
+   }
+  },
+  "political_parties": {
+   "text": "Alliance 90/Verts\nAlternative pour l'Allemagne ou l'AfD\nUnion démocratique chrétienne ou CDU\nUnion sociale chrétienne ou CSU\nParti démocratique libre ou FDP\nÉlecteurs libres ou FW\nLa gauche ou Die Linke\nParti social-démocrate ou SPD"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Jens HANEFELD (depuis le 5 septembre 2025)"
+   },
+   "chancery": {
+    "text": "4645, chemin Réservoir NW, Washington, DC 20007",
+    "parsed": {
+     "value": 4645,
+     "unit": "Reservoir Road NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 298-4000"
+   },
+   "fax": {
+    "text": "[1] (202) 298-4261"
+   },
+   "email_address_and_website": {
+    "text": "informations à l'adresse suivante : info@washington.diplo.de\n\nhttps://www.germany.info/us-en"
+   },
+   "consulate_s_general": {
+    "text": "Atlanta, Boston, Chicago, Houston, Los Angeles, Miami, New York, San Francisco"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur (vacant); Chargé d'affaires Alan MELTZER (depuis juillet 2024)"
+   },
+   "embassy": {
+    "text": "Pariser Platz 2, 10117 Berlin\nClayallee 170, 14191 Berlin (services administratifs)"
+   },
+   "mailing_address": {
+    "text": "5090 Berlin Place, Washington DC 20521-5090",
+    "parsed": {
+     "value": 5090,
+     "unit": "Berlin Place"
+    }
+   },
+   "telephone": {
+    "text": "[49] (30) 8305-0"
+   },
+   "fax": {
+    "text": "[49] (30) 8305-1215"
+   },
+   "email_address_and_website": {
+    "text": "BerlinPCO@state.gov\n\nhttps://de.usembassy.gov/"
+   },
+   "consulate_s_general": {
+    "text": "Dusseldorf, Francfort-sur-le-Main, Hambourg, Leipzig, Munich"
+   }
+  },
+  "international_organization_participation": {
+   "text": "BAD (membre non régional), BAD (membre non régional), Conseil de l'Arctique (observateur), Groupe de l'Australie, BRI, CEMN (observateur), CBS, CD, CDB, CE, CERN, EAPC, BERD, BCE, BEI, ITI (pays d'application), UEM, ESA, UE, FAO, GAFI, G-5, G-7, G-8, G-10, G-20, IADB, AIEA, IBRD, OACI, CPI (comités nationaux), ICCt, ICRM, IDA, FIDA, IFC, IFRCS, IGAD (partenaires), IHO, OIT, FMI, OMI, IMSO, Interpol, CIO, OIM, UIP, ISO, ITSO, UIT, CSI (ONG), MIGA, MINURSO, OTAN, NEA, NSG, OEA (observateur), OCDE, OIAC, OSCE, Alliance du Pacifique (observateur), Club de Paris, PCA, Convention de Schengen, SELEC (observateur), SICA (observateur), ONU, MINUAD, UNESCO, OMPI, OMM, OMM, OMM, OMM"
+  },
+  "independence": {
+   "text": "18 janvier 1871 (création de l'Empire allemand); divisé en quatre zones d'occupation (Royaume-Uni, États-Unis, URSS et France) en 1945, après la Seconde Guerre mondiale; la République fédérale d'Allemagne (RFA ou Allemagne de l'Ouest) proclamée le 23 mai 1949 et comprenant l'ancienne zone britannique, américaine et française; la République démocratique allemande (RDA ou Allemagne de l'Est) proclamée le 7 octobre 1949 et comprenant l'ancienne zone soviétique; l'Allemagne de l'Ouest et l'Allemagne de l'Est unifiée le 3 octobre 1990, les quatre puissances ayant officiellement renoncé aux droits le 15 mars 1991; dates antérieures notables: 10 août 843 (la Francie de l'Est établie à partir de la division de l'Empire carolingien); 2 février 962 (peuplement de l'OTTO I, reconnu comme premier empereur romain)"
+  },
+  "national_holiday": {
+   "text": "Journée allemande de l ' unité, 3 octobre (1990)"
+  },
+  "flag": {
+   "text": "description: trois bandes horizontales égales en noir (haut), rouge et or\n\nhistoire : les couleurs remontent à la bannière médiévale du Saint Empereur romain -- un aigle noir avec des griffes rouges et un bec sur un champ d'or"
+  },
+  "national_symbol_s": {
+   "text": "aigle"
+  },
+  "national_color_s": {
+   "text": "noir, rouge, jaune"
+  },
+  "national_coat_of_arms": {
+   "text": "Allemagne Les armoiries sont les plus anciennes du monde, dits remonter à 1200, et utilise les couleurs nationales du pays; il présente le plus ancien symbole national européen, un aigle connu sous le nom de Bundesadler (Aigle fédéral); les armoiries ont varié au fil du temps pour des raisons militaires ou politiques, mais l'aigle a toujours fait partie de la conception; la République fédérale d'Allemagne a adopté cette version en 1950"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "(Chant des Allemands)"
+   },
+   "lyrics_music": {
+    "text": "Août Heinrich HOFFMANN VON FALLERSLEBEN/Franz Joseph HAYDN"
+   },
+   "history": {
+    "text": "l'hymne, également connu sous le nom de «Deutschlandlied» (Chant d'Allemagne), fut adopté à l'origine pour son lien avec la révolution libérale de mars 1848; les nazis s'approprièrent plus tard le premier verset -- plus précisément l'expression «Deutschland, Deutschland ueber alles» (Allemagne, Allemagne surtout) -- pour promouvoir le nationalisme, et l'hymne fut interdit après 1945; en 1952, l'Allemagne de l'Ouest adopta le troisième vers comme hymne national; en 1990, il devint l'hymne national de l'Allemagne réunie"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "56 (54 culturels, 2 naturels)",
+    "parsed": {
+     "value": 56
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Musées de Berlin (c); Palais et Parcs de Potsdam et de Berlin (c); Cathédrale de Speyer (c); Cathédrale d'Aix-la-Chapelle (c); Bauhaus et ses Sites de Weimar, Dessau et Bernau (c); Grottes et art de l'âge glaciaire dans le Jura swabien (c); Monuments romains, Cathédrale de Saint-Pierre et Église Notre-Dame de Trèves (c); Ville hanséatique de Lübeck (c); Vieille ville de Regensburg avec Stadtamhof (c); Résidence de Würzburg avec le jardin de la Cour et la place de la résidence (c); Église de Pilgrimage de Wies (c); Château d'Augusburg et de Falkenlust à Brühl (c); Cathédrale de St Mary et Église de Saint-Michel à Hildesheim (c); Château de l'église de Wittenberg (c); Complexe de Maulbronn (c); Complexe du monastère de Berlin (c); Maison d'habitation, Château et Vieille ville de Quedlinburg (c); Cathédrale de Cologne (c); Château de l'église de"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "une économie de base de l'UE et de la zone euro axée sur les exportations; des industries clés de l'automobile, de la chimie, de l'ingénierie, de la finance et de l'énergie verte; une croissance freinée par la crise énergétique et la baisse des exportations; un marché du travail serré avec une population en âge de travailler en baisse; un rééquilibrage budgétaire avec l'élimination progressive des aides aux prix de l'énergie"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "5,247 billions de dollars (2024 est.)",
+    "parsed": {
+     "value": 5247000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "5,26 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 5260000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "5 274 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 5274000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "-0,2 % (2024 est.)",
+    "parsed": {
+     "value": -0.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "-0,3 % (2023 est.)",
+    "parsed": {
+     "value": -0.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "1,4% (2022 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "62 800 $ (2024 est.)",
+    "parsed": {
+     "value": 62800,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "62 700 $ (2023 est.)",
+    "parsed": {
+     "value": 62700,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "62 900 $ (2022 est.)",
+    "parsed": {
+     "value": 62900,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "4,66 billions de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 4660000000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "2,3% (2024 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "5,9 % (2023 est.)",
+    "parsed": {
+     "value": 5.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "6,9% (2022 est.)",
+    "parsed": {
+     "value": 6.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "0,8 % (2024 est.)",
+    "parsed": {
+     "value": 0.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "25,8% (2024 est.)",
+    "parsed": {
+     "value": 25.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "63,9% (2024 est.)",
+    "parsed": {
+     "value": 63.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "49,9 % (2023 est.)",
+    "parsed": {
+     "value": 49.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "government_consumption": {
+    "text": "21,2% (2023 est.)",
+    "parsed": {
+     "value": 21.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "21,5% (2023 est.)",
+    "parsed": {
+     "value": 21.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_inventories": {
+    "text": "0,2 % (2023 est.)",
+    "parsed": {
+     "value": 0.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "43,4% (2023 est.)",
+    "parsed": {
+     "value": 43.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-39,4% (2023 est.)",
+    "parsed": {
+     "value": -39.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "lait, betteraves à sucre, blé, pommes de terre, orge, maïs, colza, porc, seigle, triticale (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "fer, acier, charbon, ciment, produits chimiques, machines, véhicules, machines-outils, électronique, automobiles, aliments et boissons, construction navale, textiles"
+  },
+  "industrial_production_growth_rate": {
+   "text": "-3% (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": -3,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "43.772 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 43772000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "3,5 % (2024 est.)",
+    "parsed": {
+     "value": 3.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "3,1% (2023 est.)",
+    "parsed": {
+     "value": 3.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "3,2% (2022 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "6,7 % (2024 est.)",
+    "parsed": {
+     "value": 6.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "7,4% (2024 est.)",
+    "parsed": {
+     "value": 7.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "5,9 % (2024 est.)",
+    "parsed": {
+     "value": 5.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "14,8 % (2021 est.)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 14.8,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2020": {
+    "text": "32.4 (2020 est.)",
+    "parsed": {
+     "value": 32.4,
+     "year": 2020
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "11,6 % des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 11.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "3,1% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 3.1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,9% (2020 est.)",
+    "parsed": {
+     "value": 2.9,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "highest_10": {
+    "text": "25% (2020 est.)",
+    "parsed": {
+     "value": 25,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "0,5 % du PIB (2024 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "0,5% du PIB (2023 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0,5% du PIB (2022 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "1,279 billion de dollars (2023 est.)",
+    "parsed": {
+     "value": 1279000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "1 369 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 1369000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Recettes de l'administration centrale (à l'exclusion des subventions) et dépenses converties en dollars américains au taux de change officiel moyen pour l'année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2017": {
+    "text": "63,9% du PIB (est. 2017)",
+    "parsed": {
+     "value": 63.9,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "note": "note: la dette brute des administrations publiques est définie dans le traité de Maastricht comme une dette brute consolidée des administrations publiques à la valeur nominale, en cours à la fin de l'année dans les catégories suivantes de passifs des administrations publiques (au sens du SEC 95): monnaie et dépôts (AF.2), titres autres qu'actions à l'exclusion des produits financiers dérivés (AF.3, à l'exclusion de AF.34) et prêts (AF.4); le secteur des administrations publiques comprend les sous-secteurs des administrations centrales, des administrations publiques, des administrations locales et des fonds de sécurité sociale; les séries sont présentées en pourcentage du PIB et en millions d'euros; le PIB utilisé comme dénominateur est le produit intérieur brut aux prix courants du marché; les données exprimées en monnaie nationale sont converties en euros en utilisant les taux de change de fin d'année fournis par la Banque centrale européenne"
+  },
+  "taxes_and_other_revenues": {
+   "text": "11% (du PIB) (2022 est.)",
+   "note": "note: Recettes fiscales de l'administration centrale en % du PIB",
+   "parsed": {
+    "value": 11,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "267,056 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 267055999999.99997,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "current_account_balance_2023": {
+    "text": "251,479 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 251479000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "current_account_balance_2022": {
+    "text": "161,759 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 161759000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "1 949 billions de dollars (2024 est.)",
+    "parsed": {
+     "value": 1949000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "1 958 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 1958000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "1 917 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 1917000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "États-Unis 10%, France 8%, Pays-Bas 7%, Chine 7%, Italie 6% (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "automobiles, pièces de véhicules/accessoires, médicaments emballés, produits en plastique, vaccins (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "1 774 billions de dollars (2024 est.)",
+    "parsed": {
+     "value": 1774000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "1 781 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 1781000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "1,808 billion de dollars (2022 est.)",
+    "parsed": {
+     "value": 1808000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Chine 12 %, Pays-Bas 7 %, États-Unis 7 %, Pologne 6 %, France 5 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "automobiles, pièces de véhicules/accessoires, vêtements, gaz naturel, vaccins (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "377,936 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 377936000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "322,7 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 322700000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "293,914 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 293914000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "(EUR) par dollar des États-Unis -"
+   },
+   "exchange_rates_2024": {
+    "text": "0.924 (2024 est.)",
+    "parsed": {
+     "value": 0.924,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "0.925 (2023 est.)",
+    "parsed": {
+     "value": 0.925,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "0.95 (2022 est.)",
+    "parsed": {
+     "value": 0.95,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "0.845 (2021 est.)",
+    "parsed": {
+     "value": 0.845,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "0.876 (2020 est.)",
+    "parsed": {
+     "value": 0.876,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "275,658 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 275658000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "519.691 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 519691000000.00006,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "60,316 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 60316000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "69,353 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 69353000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "25,774 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 25774000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "49% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 49,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "nuclear": {
+    "text": "1,3 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 1.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "11,1 % de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 11.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "25,9% de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 25.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "3,2% de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "9,4% de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 9.4,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "percent_of_total_electricity_production": {
+    "text": "1,4% (2023 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "number_of_nuclear_reactors_permanently_shut_down": {
+    "text": "33 (2025)",
+    "parsed": {
+     "value": 33,
+     "year": 2025
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "109.741 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 109741000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "140.994 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 140994000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "1,68 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 1680000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "32.933 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 32933000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "35,4 milliards de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 35400000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "131 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 131000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "2,062 millions de bbl/jour (2024 est.)",
+    "parsed": {
+     "value": 2061999.9999999998,
+     "unit": "bbl/day",
+     "year": 2024
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "115,2 millions de barils (2021 est.)",
+    "parsed": {
+     "value": 115200000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "4,337 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 4337000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "82.371 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 82371000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "74,989 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 74989000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "23.39 milliards de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 23390000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "120,457 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 120457000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "38,4 millions (2024 est.)",
+    "parsed": {
+     "value": 38400000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "45 (2024 est.)",
+    "parsed": {
+     "value": 45,
+     "year": 2024
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "109 millions (2024 est.)",
+    "parsed": {
+     "value": 109000000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "129 (2024 est.)",
+    "parsed": {
+     "value": 129,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "une combinaison de stations de télévision et de radio publiques et privées; 70 radiodiffuseurs publics nationaux et régionaux concurrencent près de 400 stations de télévision nationales et régionales privées; plus de 90 % des ménages ont la télévision par câble ou par satellite; des centaines de stations de radio, y compris des réseaux nationaux et régionaux et un grand nombre de stations locales"
+  },
+  "internet_country_code": {
+   "text": ".de"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "94% (2024 est.)",
+    "parsed": {
+     "value": 94,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "38,4 millions (2023 est.)",
+    "parsed": {
+     "value": 38400000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "45 (2023 est.)",
+    "parsed": {
+     "value": 45,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "D"
+  },
+  "airports": {
+   "text": "840 (2025)",
+   "parsed": {
+    "value": 840,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "449 (2025)",
+   "parsed": {
+    "value": 449,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "39 379 km (2020) 20 942 km électrifié",
+    "parsed": {
+     "value": 39379,
+     "unit": "km",
+     "year": 2020
+    }
+   },
+   "note": "15 km de jauge de 0,900 mm, 24 km de jauge de 0,750 mm (2015)"
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "595 (2023)",
+    "parsed": {
+     "value": 595,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "vraquier 1, conteneur 69, fret général 82, pétrolier 32, autre 411"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "35 (2024)",
+    "parsed": {
+     "value": 35,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "5",
+    "parsed": {
+     "value": 5
+    }
+   },
+   "medium": {
+    "text": "4",
+    "parsed": {
+     "value": 4
+    }
+   },
+   "small": {
+    "text": "11",
+    "parsed": {
+     "value": 11
+    }
+   },
+   "very_small": {
+    "text": "15",
+    "parsed": {
+     "value": 15
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "12",
+    "parsed": {
+     "value": 12
+    }
+   },
+   "key_ports": {
+    "text": "Frein, Brême, Bremerhaven, Cuxhaven, Emden, Hambourg, Kiel, Lubeck, Rostock"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Forces armées fédérales (Bundeswehr): Armée allemande (Deutsche Heer), Marine allemande (Deutsche Marine, y compris le bras de l'air naval), Force aérienne allemande (Deutsche Luftwaffe, y compris la défense aérienne), Cyber et espace d'information (Cyber und Informationsraum) (2025)",
+   "note": "note: La responsabilité de la sécurité intérieure et frontalière est partagée par les forces de police des 16 États, le Bureau fédéral de la police criminelle et la police fédérale; les forces de police des États relèvent de leurs ministères respectifs de l ' intérieur tandis que les forces de police fédérales relèvent du Ministère fédéral de l ' intérieur"
+  },
+  "military_expenditures": {
+   "military_expenditures_2025": {
+    "text": "2,4 % du PIB (2025 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "military_expenditures_2024": {
+    "text": "2% du PIB (2024 est.)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1,6% du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1,5 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1,4% du PIB (2021 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 185 000 militaires en service actif (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "l'inventaire des forces armées fédérales se compose de systèmes d'armes produits au pays ou conjointement avec d'autres pays européens et d'importations occidentales, en particulier en provenance des États-Unis; L'industrie allemande de la défense est capable de fabriquer tout le spectre des systèmes d'armes militaires aériennes, terrestres et navales; elle participe également à des projets de production de défense conjoints avec des partenaires européens et les États-Unis (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "17-23 ans pour le service militaire volontaire pour les hommes et les femmes (doivent avoir terminé l'enseignement obligatoire à plein temps et avoir la citoyenneté allemande); obligation de service 7-23 mois ou 12 ans (2025)",
+   "note": "note 1: La conscription a pris fin en 2011; en 2020, le gouvernement allemand a lancé une nouvelle initiative de conscrits volontaires axée sur les tâches de sécurité intérieure, les volontaires en poste pendant 7 mois plus 5 mois en tant que réservistes sur une période de 6 ans\n\nNote 2: En décembre 2025, l'Allemagne a adopté une loi réformant le service militaire; à partir de 2026, la nouvelle réglementation oblige les hommes allemands résidant en Allemagne qui ont atteint l'âge de 18 ans à remplir un questionnaire, y compris des questions sur leur volonté de servir; la participation restera volontaire pour les femmes\n\nNote 3: Depuis 2001, les femmes sont admissibles au service volontaire dans toutes les branches et tous les postes militaires; en 2025, elles représentaient plus de 13 % des militaires allemands en service actif",
+   "parsed": {
+    "value": 17,
+    "year": 2025
+   }
+  },
+  "military_deployments": {
+   "text": "jusqu'à 500 Iraq (OTAN); 300 Kosovo (OTAN/KFOR), Liban 170 (FINUL); jusqu'à 1 700 Lituanie (OTAN) (2025)",
+   "note": "note : l'armée allemande a également des contingents aériens et navals déployés pour appuyer les missions de l'OTAN"
+  },
+  "military_note": {
+   "text": "la Bundeswehr a pour mission principale la défense de l'Allemagne et de ses partenaires de l'OTAN; elle a un large éventail de tâches en temps de paix, y compris la gestion de crise, la cybersécurité, la dissuasion, la sécurité intérieure, l'aide humanitaire et les secours en cas de catastrophe, ainsi que les opérations internationales de maintien de la paix et de stabilité; en tant que membre clé de l'OTAN et de l'UE, la Bundeswehr opère généralement dans un environnement de coalition, et ses capacités sont largement basées sur les objectifs et les besoins de planification de l'OTAN et de l'UE; elle a participé à diverses missions de l'OTAN et de l'UE en Europe, en Afrique et en Asie, ainsi qu'à des opérations maritimes mondiales; la Bundeswehr a des liens de défense bilatéraux étroits avec plusieurs pays de l'UE, dont la Tchéquie, la France, les Pays-Bas et la Roumanie, ainsi qu'avec le Royaume-Uni et les États-Unis; elle contribue également aux missions de maintien de la paix de l'ONU;\n\nLa Bundeswehr a été créée en 1955; au plus fort de la guerre froide dans les années 80, elle comptait près de 600 000 personnes, plus de 7 000 chars et 1 000 avions de combat; en outre, plus de 400 000 soldats d'autres pays de l'OTAN, dont environ 200 000 militaires américains, étaient stationnés en Allemagne de l'Ouest; dans les années qui ont suivi l'effondrement de l'Union soviétique et la fin de la guerre froide, la Bundeswehr a diminué de plus de 60 % (plus de 90 % dans les chars et environ 80 % dans les avions), tandis que le financement est tombé de près de 3 % du PIB et de plus de 4 % des dépenses publiques au milieu des années 80 à 1,2 % et 1,6 % respectivement; dans les années 2010, la Bundeswehr s'était détériorée pour s'acquitter de ses engagements en matière de sécurité régionale; l'annexion russe de la Crimée en 2014 et l'assaut à grande échelle contre l'Ukraine en 2022 ont permis de mettre de nouveau l'accent sur le rôle de chef de file de l'Allemagne dans la défense européenne et l'OTAN et les efforts visant à renforcer le financement de la Bundeswehr pour améliorer la préparation"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Centre aérospatial allemand (Deutsches Zentrum für Luft- und Raumfahrt, DLR; créé en 1997) (2025)",
+   "note": "note: L'organisme prédécesseur de la DLR, l'Institut allemand d'essais et de recherche pour les vols aériens et spatiaux, a été créé en 1969; la République fédérale d'Allemagne a été autorisée à effectuer des recherches sur les vols spatiaux après avoir acquis la souveraineté en 1955"
+  },
+  "space_launch_site_s": {
+   "text": "une plate-forme commerciale de lancement offshore qui fonctionnera de la mer du Nord est en cours de développement avec des fonds tant gouvernementaux que privés (2025)"
+  },
+  "space_program_overview": {
+   "text": "possède l'un des plus grands programmes spatiaux d'Europe et est un contributeur de premier plan à l'ESA; construit et exploite des satellites, des lanceurs de satellites/d'espace (SLV), des sondes et des orbiteurs sans pilote; étudie et développe une gamme de capacités et de technologies, y compris des avions spatiaux réutilisables, des charges utiles de satellites, des fusées, des technologies d'atterrissage assistées par propulsion et de l'aéronautique; participe aux programmes de l'UE et de l'ESA, y compris la mission de recherche Cassini-Huygens à Saturne, Mars et Vénus, et le système mondial de navigation par satellite Galileo; participe au programme de formation des astronautes de l'ESA et aux opérations de vol spatial humain; accueille le Centre européen des astronautes; participe à des programmes internationaux tels que la Station spatiale internationale (ISS) et le télescope spatial James Webb; accueille des centres de contrôle de mission pour l'ISS, l'ESA et l'Organisation européenne pour l'exploitation de satellites météorologiques (EUMETSAT); a des liens avec des programmes spatiaux étrangers, notamment ceux de la Chine, du Japon, de la Russie et des"
+  },
+  "key_space_program_milestones": {
+   "text": "1969 - Premier satellite scientifique allemand (Azur) lancé par les États-Unis\n\n1973 - a participé avec d'autres Etats européens, en particulier la France et le Royaume-Uni, au développement du lanceur satellite Ariane\n\n1978 - premier allemand dans l'espace sur la station spatiale soviétique Salyut\n\n1980-1990 - a participé au programme de navette spatiale des États-Unis, y compris en fournissant des astronautes\n\n1999 - lancement d'un télescope à rayons X (ABRAXIS) spatial sur fusée russe\n\n2005 - a commencé le développement d'un avion spatial réutilisable, d'un bateau/d'un transporteur\n\n2019 - lancement du premier télescope à rayons X spatial (eROSITA) capable d'imagerier tout le ciel (projet conjoint avec la Russie)\n\n2023 - Accords Artémis signés par les États-Unis pour l'exploration de l'espace et de la Lune; adopté une nouvelle stratégie spatiale nationale",
+   "parsed": {
+    "value": 1969,
+    "unit": "- first German scientific satellite"
+   }
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Corps des gardes révolutionnaires islamiques/Force des Qods; État islamique d'Iraq et Ash-Sham (ISIS); al-Qa'ida",
+   "note": "note : des détails sur l'histoire, les buts, le leadership, l'organisation, les zones d'opérations, les tactiques, les cibles, les armes, la taille et les sources de soutien des groupes apparaissent dans le guide de référence sur le terrorisme"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "3 098 169 (2024 est.)",
+    "parsed": {
+     "value": 3098169,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "100 (2023 est.)",
+    "parsed": {
+     "value": 100,
+     "year": 2023
+    }
+   },
+   "stateless_persons": {
+    "text": "28 813 (2024 est.)",
+    "parsed": {
+     "value": 28813,
+     "year": 2024
+    }
+   }
+  },
+  "illicit_drugs": {
+   "usg_identification": {
+    "text": "principal producteur de précurseurs et de produits chimiques (2025)"
+   }
+  }
+ }
+}

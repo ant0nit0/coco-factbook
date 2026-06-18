@@ -1,0 +1,2173 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Les Kazakhs ethniques proviennent d'un mélange de tribus nomades turques qui ont migré vers la région au XVe siècle. L'Empire russe a conquis la steppe kazakhe aux XVIIIe et XIXe siècles, et le Kazakhstan est devenu une République soviétique en 1925. La collectivisation agricole forcée a conduit à la répression et à la famine, entraînant plus d'un million de morts au début des années 1930. Au cours des années 50 et 60, le programme agricole « Terres vierges » a généré un afflux de colons - pour la plupart des Russes de souche, mais aussi d'autres nationalités - et à l'époque de l'indépendance du Kazakhstan en 1991, les Kazakhs de souche étaient une minorité. Cependant, les minorités ethniques non musulmanes ont quitté le Kazakhstan en grand nombre du milieu des années 1990 au milieu des années 2000, et un programme national a rapatrié environ un million de Kazakhs ethniques (de l'Ouzbékistan, du Tadjikistan, de la Mongolie et de la région du Xinjiang en Chine) au Kazakhstan. À la suite de ce changement, la part de la population kazakhe dépasse désormais les deux tiers.\n\nL'économie du Kazakhstan est la plus importante d'Asie centrale, principalement en raison des vastes ressources naturelles du pays. Les questions actuelles comprennent la diversification de l'économie, l'attraction des investissements étrangers directs, le renforcement de la compétitivité économique du Kazakhstan et le renforcement des relations économiques avec les États voisins et les puissances étrangères."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Asie centrale, nord-ouest de la Chine; petite partie à l'ouest de la rivière Oural (Oral) dans la plupart des pays d'Europe orientale"
+  },
+  "geographic_coordinates": {
+   "text": "48 00 N, 68 00 E"
+  },
+  "map_references": {
+   "text": "Asie"
+  },
+  "area": {
+   "total": {
+    "text": "2 724 900 km2",
+    "parsed": {
+     "value": 2724900,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "2 699 700 km2",
+    "parsed": {
+     "value": 2699700,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "25 200 km2",
+    "parsed": {
+     "value": 25200,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "un peu moins de quatre fois la taille du Texas"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "13 364 km",
+    "parsed": {
+     "value": 13364,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Chine 1 765 km; Kirghizistan 1 212 km; Russie 7 644 km; Turkménistan 413 km; Ouzbékistan 2 330 km"
+   }
+  },
+  "coastline": {
+   "text": "0 km (fermé)",
+   "note": "note: Le Kazakhstan borde la mer d'Aral, maintenant divisée en deux plans d'eau (1 070 km) et la mer Caspienne (1 894 km)",
+   "parsed": {
+    "value": 0,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "text": "aucune (fermée)"
+  },
+  "climate": {
+   "text": "hivers continentaux, froids et étés chauds, arides et semi-arides"
+  },
+  "terrain": {
+   "text": "vaste steppe plat s'étendant de la Volga à l'ouest aux montagnes de l'Altaï à l'est et des plaines de la Sibérie occidentale au nord aux oasis et déserts de l'Asie centrale au sud"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Pik Khan-Tengri 7 010 m\nNote - le sommet le plus sept mille mètres au nord du monde"
+   },
+   "lowest_point": {
+    "text": "Qauyndy Oyysy -132 m"
+   },
+   "mean_elevation": {
+    "text": "387 m",
+    "parsed": {
+     "value": 387,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "principaux gisements de pétrole, gaz naturel, charbon, minerai de fer, manganèse, minerai de chrome, nickel, cobalt, cuivre, molybdène, plomb, zinc, bauxite, or, uranium"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "79,4 % (2023 est.)",
+    "parsed": {
+     "value": 79.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 11% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 68,3% (2023 est.)"
+   },
+   "forest": {
+    "text": "1,3% (2023 est.)",
+    "parsed": {
+     "value": 1.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "19,3 % (2023 est.)",
+    "parsed": {
+     "value": 19.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "17 794 km2 (2022)",
+   "parsed": {
+    "value": 17794,
+    "unit": "sq km",
+    "year": 2022
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
+    "text": "Ozero Balkhash - 22 000 km2; Ozero Zaysan - 1 800 km2"
+   },
+   "salt_water_lake_s": {
+    "text": "Mer Caspienne (partagée avec l'Iran, l'Azerbaïdjan, le Turkménistan et la Russie) - 374 000 km2; Mer d'Aral (Nord) - 3 300 km2; Ozero Alakol - 2 650 km2; Ozero Teniz 1 590 km2; Ozero Seletytenzi - 780 km2; Ozero Sasykkol - 740 km2"
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Embouchure de la rivière Syr Darya (partagée avec le Kirghizistan [s], l'Ouzbékistan et le Tadjikistan) - 3 078 km\n\nnote: [s] après le nom du pays indique la source du fleuve; [m] après le nom du pays indique l'embouchure du fleuve"
+  },
+  "major_watersheds_area_sq_km": {
+   "internal_endorheic_basin_drainage": {
+    "text": "Bassin de Tarim (1 152 448 km2), Amu Darya (534 739 km2), Syr Darya (782 617 km2), Lac Balkash (510 015 km2)"
+   }
+  },
+  "population_distribution": {
+   "text": "la plus grande partie du pays présente une faible densité de population, en particulier à l'intérieur du pays; des groupes de population apparaissent dans les agglomérations urbaines de l'extrême nord et du sud du pays"
+  },
+  "natural_hazards": {
+   "text": "tremblements de terre dans le sud; glissements de terrain autour d'Almaty"
+  },
+  "geography_note": {
+   "text": "le plus grand pays enclavé du monde et l'un des deux seuls pays enclavés du monde qui s'étend sur deux continents (l'autre est l'Azerbaïdjan); la Russie loue environ 6 000 km2 (2 317 mi2) de territoire enclosant le cosmodrome de Baïkonour"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "20 432 662 (2025 est.)",
+    "parsed": {
+     "value": 20432662,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "9,902,303",
+    "parsed": {
+     "value": 9902303
+    }
+   },
+   "female": {
+    "text": "10,530,359",
+    "parsed": {
+     "value": 10530359
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Kazakhstanis"
+   },
+   "adjective": {
+    "text": "Kazakhstani"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Kazakh 71 %, russe 14,9 %, ouzbek 3,3 %, ukrainien 1,9 %, ouïghours 1,5 %, allemand 1,1 %, tatar 1,1 %, autre 4,9 %, non spécifié 0,3 % (2023 est.)"
+  },
+  "languages": {
+   "languages": {
+    "text": "Kazakh (officiel, Qazaq) 80,1 %, russe 83,7 %, anglais 35,1 % (2021 est.)"
+   },
+   "major_language_sample_s": {
+    "text": "Il y a des gens qui ont besoin d'aide. (Kazakh)\n\nIl s'agit d'une description de l'état civil. (russe)\n\nLe World Factbook, source indispensable d'information de base."
+   },
+   "note": "note: les pourcentages sont basés sur la population qui comprend la langue parlée"
+  },
+  "religions": {
+   "text": "Musulmans 69,3 %, chrétiens 17,2 % (orthodoxe 17 %, autres 0,2 %), bouddhisme 0,1 %, autres 0,1 %, non-croyants 2,3 %, non spécifiés 11 % (2021 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "27,6% (hommes 2 883 200/femmes 2 712 772)",
+    "parsed": {
+     "value": 27.6,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "62,8% (hommes 6 233 881/femmes 6 486 019)",
+    "parsed": {
+     "value": 62.8,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "9,6% (2024 est.) (hommes 700 091/femmes 1 244043)",
+    "parsed": {
+     "value": 9.6,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "59,4 (2025 est.)",
+    "parsed": {
+     "value": 59.4,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "43,6 (2025 est.)",
+    "parsed": {
+     "value": 43.6,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "15.8 (2025 est.)",
+    "parsed": {
+     "value": 15.8,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "6.3 (2025 est.)",
+    "parsed": {
+     "value": 6.3,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "32,1 ans (2025 est.)",
+    "parsed": {
+     "value": 32.1,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "30 ans",
+    "parsed": {
+     "value": 30,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "33,8 ans",
+    "parsed": {
+     "value": 33.8,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,83% (2025 est.)",
+   "parsed": {
+    "value": 0.83,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "16,83 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 16.83,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "8.1 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 8.1,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-0,4 migrant(s)/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": -0.4,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la plus grande partie du pays présente une faible densité de population, en particulier à l'intérieur du pays; des groupes de population apparaissent dans les agglomérations urbaines de l'extrême nord et du sud du pays"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "58,2 % de la population totale (2023)",
+    "parsed": {
+     "value": 58.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,19% (2020-25 est.)",
+    "parsed": {
+     "value": 1.19,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "1,987 million d'Almaty, 1,291 million de NUR-SULTAN (capital), 1,155 million de Shimkent (2023)",
+   "parsed": {
+    "value": 1987000,
+    "unit": "Almaty",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.07 hommes/femmes",
+    "parsed": {
+     "value": 1.07,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.06 hommes/femmes",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "0.96 hommes/femmes",
+    "parsed": {
+     "value": 0.96,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,56 homme(s)/femme",
+    "parsed": {
+     "value": 0.56,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.94 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 0.94,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "28,9 ans (est. 2019)",
+   "parsed": {
+    "value": 28.9,
+    "unit": "years",
+    "year": 2019
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "10 décès pour 100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 10,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "7,9 décès/1000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 7.9,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "8,9 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 8.9,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "7 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 7,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "73,3 ans (2024 est.)",
+    "parsed": {
+     "value": 73.3,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "69 ans",
+    "parsed": {
+     "value": 69,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "77,9 ans",
+    "parsed": {
+     "value": 77.9,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "2.57 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 2.57,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "1.24 (2025 est.)",
+   "parsed": {
+    "value": 1.24,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 98% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbaine: 2% de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "3,9% du PIB (2021)",
+    "parsed": {
+     "value": 3.9,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "10,6% du budget national (2022 est.)",
+    "parsed": {
+     "value": 10.6,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "3,75 médecins pour 1 000 habitants (2023)",
+   "parsed": {
+    "value": 3.75,
+    "unit": "physicians/1",
+    "year": 2023
+   }
+  },
+  "hospital_bed_density": {
+   "text": "6,7 lits/1 000 habitants (2020 est.)",
+   "parsed": {
+    "value": 6.7,
+    "unit": "beds/1",
+    "year": 2020
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbain: 99,9 % de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 99,9 % de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 99,9 % de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0,1% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0,1% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,1% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "21% (2016)",
+   "parsed": {
+    "value": 21,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "3.73 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 3.73,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "2,52 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 2.52,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0.16 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0.16,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "1.05 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 1.05,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "20,1% (2025 est.)",
+    "parsed": {
+     "value": 20.1,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "35,7% (2025 est.)",
+    "parsed": {
+     "value": 35.7,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "6,3% (2025 est.)",
+    "parsed": {
+     "value": 6.3,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "63,8% (2021 est.)",
+   "parsed": {
+    "value": 63.8,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "0.2% (2015)",
+    "parsed": {
+     "value": 0.2,
+     "unit": "%",
+     "year": 2015
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "7% (2015)",
+    "parsed": {
+     "value": 7,
+     "unit": "%",
+     "year": 2015
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "4,8 % du PIB (2023 est.)",
+    "parsed": {
+     "value": 4.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "22% budget national (2024 est.)",
+    "parsed": {
+     "value": 22,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "14 ans (2024 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "14 ans (2024 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "14 ans (2024 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2024
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "sites chimiques radioactifs ou toxiques provenant d'anciennes industries de défense; pollution industrielle grave dans certaines villes; pollution de l'air et des sols (y compris les tempêtes de poussières) par les pesticides chimiques et les sels naturels laissés après deux rivières ont été détournés; pollution des sols par la surutilisation de produits chimiques agricoles; salinisation par les infrastructures et les pratiques d'irrigation; pollution de l'eau; désertification"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Traité sur l'Antarctique, Biodiversité, Changement climatique - Protocole de Kyoto, Changement climatique - Accord de Paris, Interdiction complète des essais nucléaires, désertification, espèces menacées d'extinction, modification de l'environnement, déchets dangereux, protection de la couche d'ozone, pollution des navires, zones humides"
+   },
+   "signed_but_not_ratified": {
+    "text": "aucun des accords sélectionnés"
+   }
+  },
+  "climate": {
+   "text": "hivers continentaux, froids et étés chauds, arides et semi-arides"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "79,4 % (2023 est.)",
+    "parsed": {
+     "value": 79.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 11% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 68,3% (2023 est.)"
+   },
+   "forest": {
+    "text": "1,3% (2023 est.)",
+    "parsed": {
+     "value": 1.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "19,3 % (2023 est.)",
+    "parsed": {
+     "value": 19.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "58,2 % de la population totale (2023)",
+    "parsed": {
+     "value": 58.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,19% (2020-25 est.)",
+    "parsed": {
+     "value": 1.19,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "269,83 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 269830000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "175,848 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 175848000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "50.387 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 50387000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "43.596 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 43596000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "38,4 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 38.4,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "1 903,1 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 1903.1,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "781,2 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 781.2,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "184.1 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 184.1,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "17,7 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 17.7,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "4.66 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 4660000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "3,8% (2022 est.)",
+    "parsed": {
+     "value": 3.8,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "4,877 milliards de mètres cubes (2022)",
+    "parsed": {
+     "value": 4877000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "5,995 milliards de mètres cubes (2022)",
+    "parsed": {
+     "value": 5995000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "14,264 milliards de mètres cubes (2022)",
+    "parsed": {
+     "value": 14264000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "108,41 milliards de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 108410000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "République du Kazakhstan"
+   },
+   "conventional_short_form": {
+    "text": "Kazakhstan"
+   },
+   "local_long_form": {
+    "text": "Qazaqstan Respublikasy"
+   },
+   "local_short_form": {
+    "text": "Qazaqstan"
+   },
+   "former": {
+    "text": "République socialiste soviétique de Kazakh"
+   },
+   "etymology": {
+    "text": "le nom peut dériver du mot turc kazak, qui signifie \"nomad;\" le suffixe persan -stan signifie \"lieu de\" ou \"pays\""
+   }
+  },
+  "government_type": {
+   "text": "république présidentielle"
+  },
+  "capital": {
+   "name": {
+    "text": "Astana"
+   },
+   "geographic_coordinates": {
+    "text": "51 10 N, 71 25 E"
+   },
+   "time_difference": {
+    "text": "UTC+5 (10 heures avant Washington, DC, pendant l'heure normale)"
+   },
+   "time_zone_note": {
+    "text": "Le 1er mars 2024, le Kazakhstan est passé de deux fuseaux horaires à un"
+   },
+   "etymology": {
+    "text": "le nom signifie \"capitale\" en kazakh"
+   },
+   "note": "note: fondée en 1830 comme Akmoly, la capitale est devenue Akmolinsk en 1832, Tselinograd en 1961, Akmola (Aqmola) en 1992, Astana en 1998, et Nur-Sultan en 2019; le dernier nom de retour à Astana en 2022 a eu lieu seulement trois ans et demi après que la ville a été rebaptisée pour honorer un ancien président, qui est ensuite tombé hors de faveur"
+  },
+  "administrative_divisions": {
+   "text": "17 provinces (oblystar, singulier - oblys) et 4 villes* (qalalar, singulier - qala); Abay (Semey), Almaty (Qonaev), Almaty*, Aqmola (Kokshetau), Aqtobe, Astana*, Atyrau, Batys Qazaqstan [Kazakhstan occidental] (Oral), Bayqongyr*, Mangghystau (Aqtau), Pavlodar, Qaraghandy, Qostana, Qyzylorda, Shyghys Qazaqstan [Kazakh oriental] (Oskemen), Shymkent*, Soltustik Qazaqstan [Kazakh Nord] (Petropavl), Turkistan, Ulytau (Zhezqazghan), Zhambyl (Taraz), Zhetisu (Taldyqorghan)",
+   "note": "note 1: les divisions administratives ont les mêmes noms que leurs centres administratifs; les exceptions indiquent le nom du centre administratif entre parenthèses\n\nNote 2: En 1995, les gouvernements kazakh et russe ont convenu que la Russie louerait pendant 20 ans une superficie de 6 000 km2 (2 317 m2) autour des installations de lancement de l'espace de Baïkonour et de la ville de Bayqongyr (Baikonur, anciennement Leningsk); en 2004, le bail a été prolongé jusqu'en 2050",
+   "parsed": {
+    "value": 17,
+    "unit": "provinces"
+   }
+  },
+  "legal_system": {
+   "text": "système de droit civil influencé par le droit romano-allemand et par la théorie et la pratique de la Fédération de Russie"
+  },
+  "constitution": {
+   "history": {
+    "text": "précédent 1937, 1978 (pré-indépendance), 1993; dernière approbation par référendum le 30 août 1995, à compter du 5 septembre 1995"
+   },
+   "amendment_process": {
+    "text": "présenté par un référendum initié par le président de la république, sur recommandation du Parlement, ou par le gouvernement; le président a la possibilité de soumettre des projets d'amendement au Parlement ou directement à un référendum; l'adoption d'amendements par le Parlement exige le vote à la majorité des quatre cinquièmes des deux chambres et la signature du président; l'adoption par référendum exige le vote à la majorité absolue de plus de la moitié des électeurs dans au moins deux tiers des régions, des grandes villes et de la capitale, suivie de la signature du président"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "n'a pas soumis de déclaration de compétence de la CIJ; État non partie à la CICt"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent doit être citoyen kazakh"
+   },
+   "dual_citizenship_recognized": {
+    "text": "aucun"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président Kasym-Zhomart TOKAYEV (depuis le 20 mars 2019)"
+   },
+   "head_of_government": {
+    "text": "Premier ministre Olzhas BEKTENOV (depuis le 6 février 2024)"
+   },
+   "cabinet": {
+    "text": "le président nomme des ministres sur la base des recommandations du premier ministre; le président a le droit de veto sur toutes les nominations et nomme indépendamment les ministres de la défense, des affaires intérieures et des affaires étrangères"
+   },
+   "election_appointment_process": {
+    "text": "président directement élu par vote populaire à majorité simple pour un mandat unique de 7 ans (avant septembre 2022, le président du Kazakhstan pourrait siéger jusqu'à deux mandats de 5 ans; la législation l'a réduit à un mandat de 7 ans); premier ministre et vice-premiers ministres nommés par le président, approuvé par les Mazhilis"
+   },
+   "most_recent_election_date": {
+    "text": "20 novembre 2022"
+   },
+   "election_results": {
+    "text": "2024: Olzhas BEKTENOV élu Premier ministre; 69-0 au Parlement\n\n2022: Kasym-Zhomart TOKAYEV réélu président; pour cent des voix - Kassym-Jomart TOKAYEV (Amanat) 81,3%, Zhiguli DAYRABAEV (Auyl) 3,4%, Qarakat ou Karakat ÄBDEN (KÄQ) 2,6 %, Meyram KAZHYKEN (Amanat) 2,5 %, Nurlan AUYESBAYEV (NSDP) 2,2 %, Saltanat TURSYNBEKOVA (QA-DJ) 2,1 %, autres 5,8 %\n\n2019: Kasym-Zhomart TOKAYEV élu président; pour cent des voix - Kasym-Zhomart TOKAYEV (Amanat) 71%, Amirzhan KOSANOV (Ult Tagdyry) 16,2%, Daniya YESPAYEVA (Ak Zhol) 5,1%, autres 7,7%",
+    "parsed": {
+     "value": 2024
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2029",
+    "parsed": {
+     "value": 2029
+    }
+   }
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Parlement (Parlement)"
+   },
+   "legislative_structure": {
+    "text": "bicaméral"
+   }
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "Chambre des représentants (Majilis)"
+   },
+   "number_of_seats": {
+    "text": "98 (tous élus au suffrage direct)",
+    "parsed": {
+     "value": 98
+    }
+   },
+   "electoral_system": {
+    "text": "système mixte"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "3/19/2023",
+    "parsed": {
+     "value": 3,
+     "unit": "/19/2023"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Parti Amanat (62); Parti Auyl (8); Parti démocratique Ak Zhol du Kazakhstan (6); Respublica (6); Parti populaire du Kazakhstan (5); Indépendants (7); Autres (4)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "18.4%",
+    "parsed": {
+     "value": 18.4,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Mars 2028"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Sénat"
+   },
+   "number_of_seats": {
+    "text": "50 (40 élus indirectement; 10 nommés)",
+    "parsed": {
+     "value": 50
+    }
+   },
+   "scope_of_elections": {
+    "text": "renouvellement partiel"
+   },
+   "term_in_office": {
+    "text": "6 ans",
+    "parsed": {
+     "value": 6,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "1/14/2023",
+    "parsed": {
+     "value": 1,
+     "unit": "/14/2023"
+    }
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "20%",
+    "parsed": {
+     "value": 20,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Janvier 2026"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour suprême de la République (composée de 44 membres); Conseil constitutionnel (composé du président et de 6 membres)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Les juges de la Cour suprême proposés par le Président de la République sur recommandation du Conseil suprême de la magistrature et confirmés par le Sénat; les juges siègent normalement jusqu'à l'âge de 65 ans mais peuvent être prolongés jusqu'à l'âge de 70 ans; le Conseil constitutionnel - le Président de la République, le Président du Sénat et le Président du Mazhilis nomment chacun 2 membres pour un mandat de 6 ans; le Président du Conseil constitutionnel nommé par le Président pour un mandat de 6 ans"
+   },
+   "subordinate_courts": {
+    "text": "tribunaux régionaux et locaux"
+   }
+  },
+  "political_parties": {
+   "text": "Ak Zhol Parti démocratique ou Ak Zhol\nAmanat autrefois Nur Otan\nAuyl Parti patriotique démocratique populaire ou Auyl\nParti vert du Kazakhstan ou du Baytaq\nParti social-démocrate national ou NSDP\nParti populaire du Kazakhstan ou PPK\nRespublica"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Magzhan Ilyassov (depuis le 16 décembre 2025)"
+   },
+   "chancery": {
+    "text": "1401 16th Street NW, Washington, DC 20036"
+   },
+   "telephone": {
+    "text": "[1] (202) 232-5488"
+   },
+   "fax": {
+    "text": "[1] (202) 232-5845"
+   },
+   "email_address_and_website": {
+    "text": "washington@mfa.kz\n\nhttps://www.gov.kz/memleket/entities/mfa-washington?lang=fr"
+   },
+   "consulate_s_general": {
+    "text": "New York, San Francisco"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadrice-désignée Julie STUFFT; Chargée d'Affaires Deborah ROBINSON (depuis janvier 2025)"
+   },
+   "embassy": {
+    "text": "Rakhymzhan Koshkarbayev Avenue, No 3, Astana 010010"
+   },
+   "mailing_address": {
+    "text": "2230 Astana Place, Washington DC 20521-2230",
+    "parsed": {
+     "value": 2230,
+     "unit": "Astana Place"
+    }
+   },
+   "telephone": {
+    "text": "[7] (7172) 70-21-00"
+   },
+   "fax": {
+    "text": "[7] (7172) 54-09-14"
+   },
+   "email_address_and_website": {
+    "text": "États-UnisKZ@state.gov\n\nhttps://kz.usembassy.gov/"
+   },
+   "consulate_s_general": {
+    "text": "Almaty"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ADB, CICA, CEI, CSTO, EAEU, EAPC, BERD, ECO, ITI (pays conforme), FAO, GCTU, AIEA, IBRD, OACI, CCI (ONG), ICRM, IDA, BID, FIDA, IFC, IFRCS, OIT, FMI, OMI, Interpol, CIO, OIM, UIP, ISO, ITSO, UIT, MIGA, MINURSO, NAM (observateur), NSG, OEA (observateur), OCI, OIAC, OSCE, PFP, SCO, ONU, CNUCED, UNESCO, UNHRC, ONUDI, UNOOSA, Conseil de sécurité des Nations Unies (temporaire), OMT, UPU, WCO, WFTU (ONG), OMS, OMPI, OMM, OMC, ZC"
+  },
+  "independence": {
+   "text": "16 décembre 1991 (de l ' Union soviétique)"
+  },
+  "national_holiday": {
+   "text": "Journée de l ' indépendance, 16 décembre (1991)"
+  },
+  "flag": {
+   "text": "description: un soleil doré avec 32 rayons au-dessus d'un aigle steppe doré envolé, tous deux centrés sur un fond bleu ciel; le côté gauche affiche un motif national appelé koshkar-muiz (les cornes du bélier) en or\n\nsignification: la couleur bleue a une signification religieuse pour les peuples turkmènes et symbolise l'unité culturelle et ethnique, ainsi que le ciel et l'eau; le soleil représente la richesse et la plénitude, avec des rayons en forme de grain; l'aigle est apparu sur les drapeaux tribaux kazakhs depuis des siècles et représente la liberté, le pouvoir et la fuite vers l'avenir"
+  },
+  "national_symbol_s": {
+   "text": "aigle doré"
+  },
+  "national_color_s": {
+   "text": "bleu, jaune"
+  },
+  "national_coat_of_arms": {
+   "text": "le design gagnant d'un concours tenu en 1992 ; le design utilise les couleurs nationales de jaune et de bleu, avec le bleu debout pour l'espoir d'unité, de paix, et d'amitié avec tous les gens et l'or pour un avenir clair pour la population du pays ; un shinyrak (la partie supérieure de la yourte en forme de dôme) représente le bien-être familial, la paix et le calme, avec la forme circulaire debout pour la vie et l'éternité ; les chevaux ailés, ou tulpars, protègent le shinyrak et symbolisent la bravoure, la prospérité et l'inspiration"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Ménin Qazaqstanim\" (Mon Kazakhstan)"
+   },
+   "lyrics_music": {
+    "text": "Zhumeken NAZHIMEDENOV et Nursultan NAZARBAYEV/Shamshi KALDAYAKOV"
+   },
+   "history": {
+    "text": "adopté en 2006; le président Nursultan NAZARBAYEV a joué un rôle dans la révision des paroles"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "6 (3 culturels, 3 naturels)",
+    "parsed": {
+     "value": 6
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Mausolée de Khoja Ahmed Yasawi (c); Petroglyphes à Tanbaly (c); Saryarka - Steppe et lacs du nord du Kazakhstan (n); Routes de la soie: corridor Chang'an-Tianshan (c); Tien-Shan (n); Déserts d'hiver froid de Turan (n)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "l'économie de l'Asie centrale à revenu intermédiaire élevé; une croissance vigoureuse due à l'augmentation de la production pétrolière, à l'expansion de l'industrie manufacturière et des services, à l'augmentation de la demande intérieure et aux investissements dans l'infrastructure; toutefois, une croissance rapide qui contribue à un taux d'inflation élevé; une baisse du chômage et des taux de pauvreté"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "739,385 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 739385000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "705,52 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 705520000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "671,285 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 671285000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "4,8 % (2024 est.)",
+    "parsed": {
+     "value": 4.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "5,1 % (2023 est.)",
+    "parsed": {
+     "value": 5.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "3,2% (2022 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "35 900 $ (2024 est.)",
+    "parsed": {
+     "value": 35900,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "34 700 $ (2023 est.)",
+    "parsed": {
+     "value": 34700,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "33 500 $ (2022 est.)",
+    "parsed": {
+     "value": 33500,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "288,40 milliards de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 288406000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "8,8 % (2024 est.)",
+    "parsed": {
+     "value": 8.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "14,7 % (2023 est.)",
+    "parsed": {
+     "value": 14.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "15% (2022 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "3,9% (2024 est.)",
+    "parsed": {
+     "value": 3.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "31,4 % (2024 est.)",
+    "parsed": {
+     "value": 31.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "58,2% (2024 est.)",
+    "parsed": {
+     "value": 58.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "51,4 % (2023 est.)",
+    "parsed": {
+     "value": 51.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "government_consumption": {
+    "text": "11,1% (2023 est.)",
+    "parsed": {
+     "value": 11.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "26,5 % (2023 est.)",
+    "parsed": {
+     "value": 26.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_inventories": {
+    "text": "3,3% (2023 est.)",
+    "parsed": {
+     "value": 3.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "34,5% (2023 est.)",
+    "parsed": {
+     "value": 34.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-27,5% (2023 est.)",
+    "parsed": {
+     "value": -27.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "blé, lait, orge, pommes de terre, pastèques, cantaloups/melons, graines de tournesol, maïs, oignons, tomates (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "pétrole, charbon, minerai de fer, manganèse, chromite, plomb, zinc, cuivre, titane, bauxite, or, argent, phosphates, soufre, uranium, fer et acier; tracteurs et autres machines agricoles, moteurs électriques, matériaux de construction"
+  },
+  "industrial_production_growth_rate": {
+   "text": "6,6 % (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": 6.6,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "10,285 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 10285000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "4,8 % (2024 est.)",
+    "parsed": {
+     "value": 4.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "4,9 % (2023 est.)",
+    "parsed": {
+     "value": 4.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "4,9 % (2022 est.)",
+    "parsed": {
+     "value": 4.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "3,8% (2024 est.)",
+    "parsed": {
+     "value": 3.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "3% (2024 est.)",
+    "parsed": {
+     "value": 3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "4,8 % (2024 est.)",
+    "parsed": {
+     "value": 4.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "5,2% (2023 est.)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 5.2,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
+    "text": "29.2 (2021 est.)",
+    "parsed": {
+     "value": 29.2,
+     "year": 2021
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "50,4% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 50.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "2,2% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 2.2,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "4,3 % (2021 est.)",
+    "parsed": {
+     "value": 4.3,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "highest_10": {
+    "text": "24,8 % (2021 est.)",
+    "parsed": {
+     "value": 24.8,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "0,1 % du PIB (2024 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "0,1% du PIB (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0,2 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 0.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "44,25 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 44250000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "47,247 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 47247000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Recettes de l'administration centrale (à l'exclusion des subventions) et dépenses converties en dollars américains au taux de change officiel moyen pour l'année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2023": {
+    "text": "20,9% du PIB (2023 est.)",
+    "parsed": {
+     "value": 20.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: Dette publique centrale en % du PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "11,9 % du PIB (2023 est.)",
+   "note": "note: Recettes fiscales de l'administration centrale en % du PIB",
+   "parsed": {
+    "value": 11.9,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "- 3,702 milliards de dollars (2024 est.)"
+   },
+   "current_account_balance_2023": {
+    "text": "-9,448 milliards de dollars (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "6,436 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 6436000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "91,908 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 91908000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "90,926 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 90926000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "93,822 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 93822000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "Chine 16 %, Royaume-Uni 15 %, Russie 10 %, Turquie 6 %, Italie 5 % (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "pétrole brut, or, produits chimiques radioactifs, cuivre raffiné, minerai de cuivre (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "74,246 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 74246000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "72,723 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 72723000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "60,439 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 60439000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Chine 28%, Russie 24%, Gambie, Les 4%, Turquie 4%, USA 4% (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "vêtements, voitures, matériel de radiodiffusion, carrosseries de véhicules, médicaments emballés (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "45,808 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 45808000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "35,965 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 35965000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "35,076 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 35076000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "25,765 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 25765000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Valeur actuelle de la dette extérieure en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "par dollar des États-Unis -"
+   },
+   "exchange_rates_2024": {
+    "text": "468.962 (2024 est.)",
+    "parsed": {
+     "value": 468.962,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "456.165 (2023 est.)",
+    "parsed": {
+     "value": 456.165,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "460.165 (2022 est.)",
+    "parsed": {
+     "value": 460.165,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "425.908 (2021 est.)",
+    "parsed": {
+     "value": 425.908,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "412.953 (2020 est.)",
+    "parsed": {
+     "value": 412.953,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "27,624 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 27624000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "106.201 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 106201000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "2,243 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 2243000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "3,694 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 3694000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "9,439 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 9439000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "87,7 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 87.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "1,9% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 1.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "2,1 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "8,2% de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 8.2,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "number_of_nuclear_reactors_permanently_shut_down": {
+    "text": "1 (2025)",
+    "parsed": {
+     "value": 1,
+     "year": 2025
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "120.279 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 120279000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "86.349 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 86349000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "34.043 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 34043000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "114 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 114000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "25.605 milliards de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 25605000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "1,955 million de bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 1955000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "386 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 386000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "30 milliards de barils (2021 est.)",
+    "parsed": {
+     "value": 30000000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "28.769 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 28769000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "22.223 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 22223000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "7,071 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 7071000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "408,952 millions de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 408952000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "2.407 billions de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 2407000000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "172,936 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 172936000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "2,574 millions (2023 est.)",
+    "parsed": {
+     "value": 2574000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "13 (2023 est.)",
+    "parsed": {
+     "value": 13,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "26,2 millions (2024 est.)",
+    "parsed": {
+     "value": 26200000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "127 (2024 est.)",
+    "parsed": {
+     "value": 127,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "l'État possède presque toutes les installations de transmission de radio et de télévision et exploite les réseaux nationaux de télévision et de radio; il y a 96 chaînes de télévision et 4 stations de radio d'État; certains anciens médias publics ont été privatisés; les ménages disposant d'antennes satellite ont accès aux médias étrangers; un petit nombre de stations de radio commerciales; tous les médias doivent s'inscrire auprès du gouvernement (2018)"
+  },
+  "internet_country_code": {
+   "text": ".kz"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "93% (2023 est.)",
+    "parsed": {
+     "value": 93,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "3,59 millions (2023 est.)",
+    "parsed": {
+     "value": 3590000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "18 (2023 est.)",
+    "parsed": {
+     "value": 18,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "SUPER"
+  },
+  "airports": {
+   "text": "132 (2025)",
+   "parsed": {
+    "value": 132,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "32 (2025)",
+   "parsed": {
+    "value": 32,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "16 636 km (2021)",
+    "parsed": {
+     "value": 16636,
+     "unit": "km",
+     "year": 2021
+    }
+   },
+   "broad_gauge": {
+    "text": "16,636 km (2021) 1 520 m (4 237 km électrifié)",
+    "parsed": {
+     "value": 16636,
+     "unit": "km",
+     "year": 2021
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "122 (2023)",
+    "parsed": {
+     "value": 122,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "fret général 3, pétrolier 7, autre 112"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Forces armées de la République du Kazakhstan : Forces terrestres (Armée du Kazakhstan), Forces navales, Forces de défense aérienne et aérienne\n\nMinistère de l ' intérieur : Police nationale, Garde nationale\n\nComité pour la sécurité nationale (KNB): Service de gardes frontière (2025)",
+   "note": "note : La Garde nationale est une force de type gendarmerie administrée par le Ministère de l ' intérieur, mais elle sert également le Ministère de la défense; elle est responsable de la lutte contre la criminalité, du maintien de l ' ordre public et de la sécurité publique; d ' autres tâches comprennent les opérations antiterroristes, la garde des prisons, le contrôle des émeutes et la défense territoriale en temps de guerre"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "0,9% du PIB (2024 est.)",
+    "parsed": {
+     "value": 0.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1% du PIB (2023 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "0,9 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 0.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1% du PIB (2021 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "1,1% du PIB (2020 est.)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "les informations disponibles varient considérablement; on estime à 50 000 le nombre de forces armées actives; on estime à 30 000 le nombre de gardes nationaux (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "l'inventaire de l'armée kazakhe se compose principalement de matériel russe et soviétique; ces dernières années, il a cherché à diversifier les fournisseurs tels que la Chine, la France, Israël, la Corée du Sud et Türkiye; le Kazakhstan a une industrie de la défense capable d'assembler ou de produire des articles tels que des navires, des véhicules de combat, des hélicoptères et des systèmes radar (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "hommes 18-27 sont soumis à la conscription pour 12-24 mois; les conscrits peuvent être affectés aux forces armées, à la Garde nationale, au Service des frontières, au Service de la sécurité de l'État ou au Ministère des situations d'urgence; les femmes peuvent se porter volontaires (2025)"
+  },
+  "military_note": {
+   "text": "les principales responsabilités militaires sont la défense territoriale, tandis que la Police nationale, la Garde nationale, le Comité de la sécurité nationale et le Service des frontières sont responsables au premier chef de la sécurité intérieure, bien que les militaires puissent fournir une assistance si nécessaire; les militaires participent également aux opérations humanitaires et de maintien de la paix, ainsi qu'aux exercices régionaux; ces dernières années, le Kazakhstan a mis davantage l'accent sur les partenariats militaires régionaux et la modernisation et la diversification du matériel afin de réduire la dépendance à l'égard de la Russie, son partenaire de sécurité traditionnel; d'autres efforts visant à renforcer le secteur de la sécurité dans le pays ont consisté à renforcer les capacités de la Garde nationale et à améliorer le professionnalisme militaire.\n\nLe Kazakhstan est membre de l'Organisation du Traité de sécurité collective (OTSC) depuis 1994 et oblige les troupes à la force de réaction rapide de l'OTSC; il entretient également des relations avec l'OTAN depuis 1992 axées sur les réformes démocratiques, institutionnelles et de défense (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Comité de l ' aérospatiale du Ministère kazakh du développement numérique, de l ' innovation et de l ' industrie aérospatiale (l ' Agence spatiale nationale de la République du Kazakhstan ou KazCosmos, créée en 2007) (2025)"
+  },
+  "space_launch_site_s": {
+   "text": "Cosmodrome/Centre spatial de Baïkonur (2025)",
+   "note": "note 1: Le cosmodrome de Baïkonour est loué et administré par la Russie jusqu'en 2050; le cosmodrome a été construit à l'origine par l'Union soviétique au milieu des années 1950 et est le site du premier lancement par satellite réussi du monde (Sputnik) en 1957; il est également la plus grande installation de lancement dans le monde\n\nNote 2: En 2018, le Kazakhstan et la Russie ont convenu que le Kazakhstan construirait, entretenirait et exploiterait une nouvelle installation de lancement spatial (Baiterek) au Centre spatial de Baïkonour (estimée être pleinement opérationnelle en 2027-2028)"
+  },
+  "space_program_overview": {
+   "text": "le programme spatial est né de l'ancienne Union soviétique; il est axé sur l'acquisition et l'exploitation de satellites; il est construit (avec l'aide de l'étranger) et exploite les communications, la télédétection (RS) et les satellites scientifiques; il est doté d'infrastructures spatiales, telles que des installations de lancement et d'essai, des stations au sol et de la fabrication de fusées; il a un programme d'astronautes (cosmonautes); il entretient des relations avec diverses agences et industries spatiales étrangères, notamment celles de Chine, de France, d'Allemagne, d'Inde, d'Israël, d'Italie, du Japon, de Russie, d'Arabie saoudite, de Suède, de Thaïlande, de Turquie, d'Ukraine, des Émirats arabes unis et du Royaume-Uni; il participe à des programmes internationaux tels que la Station spatiale internationale; il a des entreprises publiques et privées qui aident le pays dans le cadre de son programme spatial et travaille en étroite collaboration avec des entités commerciales étrangères (2025)"
+  },
+  "key_space_program_milestones": {
+   "text": "1991 - le premier Kazakh dans l'espace lors de la dernière mission soviétique Soyouz\n\n2006 - premier satellite de communication (KazSat-1) construit conjointement avec l'Italie et lancé par la Russie\n\n2014 - premier satellite de télédétection (KazEOSat-1) construit par la France et lancé sur fusée européenne\n\n2024 - joint projet de base lunaire dirigé par la Chine",
+   "parsed": {
+    "value": 1991
+   }
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "66 152 (2024 est.)",
+    "parsed": {
+     "value": 66152,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "0 (2024 est.)",
+    "parsed": {
+     "value": 0,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "7 865 (2024 est.)",
+    "parsed": {
+     "value": 7865,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

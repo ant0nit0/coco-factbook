@@ -1,0 +1,919 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Sainte-Hélène est un territoire britannique d'outre-mer situé au large des côtes de l'Afrique dans l'océan Atlantique Sud.\n\nSainte-Hélène : L'île est inhabitée lorsque les Portugais la découvrent pour la première fois en 1502, et les troupes britanniques en garnison à Sainte-Hélène au XVIIe siècle. Elle devint célèbre comme lieu d'exil de Napoléon BONAPARTE de 1815 jusqu'à sa mort en 1821, mais son importance comme port d'escale déclina après l'ouverture du canal de Suez en 1869. Pendant la guerre anglo-boer en Afrique du Sud, plusieurs milliers de prisonniers boers ont été enfermés sur l'île entre 1900 et 1903.\n\nSainte-Hélène est l'un des endroits les plus éloignés du monde. Le Gouvernement britannique s'est engagé à construire un aéroport à Sainte-Hélène en 2005. Après plus d'une décennie de retards et de construction, un service aérien commercial vers l'Afrique du Sud via la Namibie a été inauguré en 2017. Le service hebdomadaire à Sainte-Hélène depuis Johannesburg via Windhoek en Namibie prend un peu plus de six heures (y compris l'arrêt de ravitaillement à Windhoek) et remplace le navire de courrier qui avait effectué un voyage de cinq jours à l'île toutes les trois semaines.\n\nL'île de l'Ascension : Cette île stérile et inhabitée a été découverte et nommée par les Portugais en 1503. En 1815, les Britanniques ont procédé à la garnison de l'île pour empêcher le sauvetage de NAPOLEON de Sainte-Hélène. Il a servi de poste de ravitaillement pour le Royal Navy's West Africa Squadron en patrouille anti-esclavage. L'île est restée sous le contrôle de l'Amirauté jusqu'en 1922, date à laquelle elle est devenue une dépendance de Sainte-Hélène. Pendant la Seconde Guerre mondiale, le Royaume-Uni a permis aux États-Unis de construire un aérodrome sur l'Ascension pour soutenir les vols transatlantiques vers l'Afrique et les opérations anti-sous-marines dans l'Atlantique Sud. Dans les années 1960, l'île est devenue une importante station de localisation spatiale pour les États-Unis. En 1982, l'Ascension était une zone d'arrêt essentielle pour les forces britanniques pendant la guerre des Malouines. Il demeure un point de ravitaillement critique dans le pont aérien du Royaume-Uni à l'Atlantique Sud.\n\nL ' île abrite l ' une des quatre antennes au sol qui aident à l ' exploitation du système de navigation du Système mondial de positionnement (GPS), les autres étant situées sur Diego Garcia (Territoire britannique de l ' océan Indien), Kwajalein (Îles Marshall) et Cap Canaveral (Floride). La NASA et l'US Air Force exploitent également un télescope autonome de classe MCAT sur l'Ascension dans le cadre du système de surveillance de l'espace profond pour le suivi des débris orbitaux, qui peut constituer un danger pour les engins spatiaux et les astronautes.\n\nTristan da Cunha: Le groupe insulaire se compose de Tristan da Cunha, Nightingale, Inaccessible et Gough Islands. Tristan da Cunha, nommé d'après son découvreur portugais (1506), fut garnison par les Britanniques en 1816 pour empêcher toute tentative de sauvetage de NAPOLEON de Sainte-Hélène. Les îles Gough et inaccessibles ont été désignées sites du patrimoine mondial. L'Afrique du Sud loue un site pour une station météorologique sur l'île Gough."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "îles de l'Atlantique Sud, à mi-chemin entre l'Amérique du Sud et l'Afrique; l'île de l'Ascension est située à 1 300 km au nord-ouest de Sainte-Hélène; Tristan da Cunha est située à 4 300 km au sud-ouest de Sainte-Hélène"
+  },
+  "geographic_coordinates": {
+   "text": "Sainte-Hélène : 15 57 S, 5 42 W Île de l'Ascension : 7 57 S, 14 22 W\n\nGroupe insulaire Tristan da Cunha : 37 15 S, 12 30 W"
+  },
+  "map_references": {
+   "text": "Afrique"
+  },
+  "area": {
+   "total": {
+    "text": "394 km2",
+    "parsed": {
+     "value": 394,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "122 km2 Île Sainte-Hélène",
+    "parsed": {
+     "value": 122,
+     "unit": "sq km Saint Helena Island"
+    }
+   },
+   "water": {
+    "text": "0 km2",
+    "parsed": {
+     "value": 0,
+     "unit": "sq km"
+    }
+   },
+   "note": "88 km2 Île de l'Ascension, 184 km2 Groupe d'îles Tristan da Cunha (comprend Tristan (98 km2), Inaccessible, Nightingale et Gough)"
+  },
+  "area_comparative": {
+   "text": "un peu plus du double de la taille de Washington, D.C."
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "0 km",
+    "parsed": {
+     "value": 0,
+     "unit": "km"
+    }
+   }
+  },
+  "coastline": {
+   "text": "Sainte-Hélène : 60 km\nÎle de l'Ascension: NA\nTristan da Cunha (île seulement): 34 km"
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_fishing_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "Sainte-Hélène : marine tropicale; doux, tempéré par des alizés\n\nîle de l'Ascension: marine tropicale; doux, semi-aride\n\nTristan da Cunha : marine tempérée; douce, tempérée par les alizés (tend à être plus froide que Sainte-Hélène)"
+  },
+  "terrain": {
+   "text": "les îles de ce groupe sont d'origine volcanique associées à la crête atlantique du milieu de l'océan\n\nSainte-Hélène : accidentée, volcanique; petits plateaux et plaines dispersés\n\nAscension: surface couverte par des coulées de lave et des cônes de cidre de 44 volcans dormants; le terrain monte à l'est\n\nTristan da Cunha : de profondes falaises bordent la côte de l'île presque circulaire ; les flancs du pic volcanique central sont profondément disséqués ; une étroite plaine côtière se trouve entre le pic et les falaises côtières"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Peak de la Reine Mary sur Tristan da Cunha 2 060 m; Montagne verte sur l'île de l'Ascension 859 m; Peak de Diana sur l'île de Sainte-Hélène 818 m"
+   },
+   "lowest_point": {
+    "text": "Océan Atlantique 0 m"
+   }
+  },
+  "natural_resources": {
+   "text": "poisson, homard"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "30,8 % (2022 est.)",
+    "parsed": {
+     "value": 30.8,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 10,3% (2022 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0% (2022 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 20,5% (2022 est.)"
+   },
+   "forest": {
+    "text": "5,1 % (2022 est.)",
+    "parsed": {
+     "value": 5.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "other": {
+    "text": "64,1 % (2022 est.)",
+    "parsed": {
+     "value": 64.1,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "0 km2 (2022)",
+   "parsed": {
+    "value": 0,
+    "unit": "sq km",
+    "year": 2022
+   }
+  },
+  "population_distribution": {
+   "text": "Sainte-Hélène : la population est concentrée dans et autour de la capitale de Jamestown dans le nord-ouest, avec une autre grappe importante dans la région de Longwood\n\nAscension : la majeure partie de la population vit dans et autour de Georgetown\n\nTristan da Cunha: la plupart des près de 300 habitants vivent dans la ville côtière nord d'Edimbourg des Sept Mers"
+  },
+  "natural_hazards": {
+   "text": "volcanisme actif\n\nVolcanisme : les volcans de Tristan da Cunha (2 060 m) et de Nightingale Island (365 m) sont actifs"
+  },
+  "geography_note": {
+   "text": "Sainte-Hélène abrite au moins 40 espèces de plantes inconnues ailleurs dans le monde; L'Ascension est un lieu de reproduction des tortues de mer et des sternes de suie; le pic de la Reine Mary sur Tristan da Cunha est la plus haute montagne insulaire de l'Atlantique Sud et un repère important sur les voies maritimes autour de l'Afrique australe"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "7,943 (2024 est.)",
+    "parsed": {
+     "value": 7943,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "3,978",
+    "parsed": {
+     "value": 3978
+    }
+   },
+   "female": {
+    "text": "3,965",
+    "parsed": {
+     "value": 3965
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Saint Hélène(s)"
+   },
+   "adjective": {
+    "text": "Sainte Hélène"
+   },
+   "note": "note: désigné localement comme \"Saints\""
+  },
+  "ethnic_groups": {
+   "text": "Sainte-Hélène 82,1 %, Royaume-Uni 7,6 %, Afrique du Sud 3,6 %, Ascension 2,8 %, autres 3,9 % (2021 est.)",
+   "note": "note : Les données représentent la population de Sainte-Hélène par pays de naissance"
+  },
+  "languages": {
+   "text": "Changements climatiques"
+  },
+  "religions": {
+   "text": "Anglican 63,2 %, non spécifié 11,4 %, aucune religion 9 %, Témoin de Jéhovah 3,8 %, baptiste 2,3 %, Armée du salut 2 %, catholique 2 %, adventiste du septième jour 1,9 %, néo-apostolique 1,6 %, autre chrétien 1,4 %, autre 1,1 % (2021 est.)",
+   "note": "note : Les données ne concernent que Sainte-Hélène"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "14,3 % (hommes 579/femmes 556)",
+    "parsed": {
+     "value": 14.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "66,5 % (hommes 2 626 femmes 2 655)",
+    "parsed": {
+     "value": 66.5,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "19,2% (2024 est.) (hommes 773/femmes 754)",
+    "parsed": {
+     "value": 19.2,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "50.4 (2024 est.)",
+    "parsed": {
+     "value": 50.4,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "21.5 (2024 est.)",
+    "parsed": {
+     "value": 21.5,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "28.9 (2024 est.)",
+    "parsed": {
+     "value": 28.9,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "3.5 (2024 est.)",
+    "parsed": {
+     "value": 3.5,
+     "year": 2024
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "45,5 ans (2025 est.)",
+    "parsed": {
+     "value": 45.5,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "44,8 ans",
+    "parsed": {
+     "value": 44.8,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "45,4 ans",
+    "parsed": {
+     "value": 45.4,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,08% (2025 est.)",
+   "parsed": {
+    "value": 0.08,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "9.31 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 9.31,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "8,55 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 8.55,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "0 migrant(s)/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 0,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "Sainte-Hélène : la population est concentrée dans et autour de la capitale de Jamestown dans le nord-ouest, avec une autre grappe importante dans la région de Longwood\n\nAscension : la majeure partie de la population vit dans et autour de Georgetown\n\nTristan da Cunha: la plupart des près de 300 habitants vivent dans la ville côtière nord d'Edimbourg des Sept Mers"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "40,7 % de la population totale (2023)",
+    "parsed": {
+     "value": 40.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0,98% (2020-25 est.)",
+    "parsed": {
+     "value": 0.98,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "1 000 JAMESTOWN (capital) (2018)",
+   "parsed": {
+    "value": 1000,
+    "unit": "JAMESTOWN",
+    "year": 2018
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.06 hommes/femmes",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.04 hommes/femmes",
+    "parsed": {
+     "value": 1.04,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "0,99 hommes/femmes",
+    "parsed": {
+     "value": 0.99,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "1.03 hommes/femmes",
+    "parsed": {
+     "value": 1.03,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1 homme/femme (2024 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "17,5 décès/1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 17.5,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "21,7 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 21.7,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "14,2 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 14.2,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "80,9 ans (2024 est.)",
+    "parsed": {
+     "value": 80.9,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "78,1 ans",
+    "parsed": {
+     "value": 78.1,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "83,9 ans",
+    "parsed": {
+     "value": 83.9,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.61 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 1.61,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.79 (2025 est.)",
+   "parsed": {
+    "value": 0.79,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_total": {
+    "text": "total : 99,1 % de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,9% de la population (2022 est.)"
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "le développement menace la faune à Sainte-Hélène"
+  },
+  "climate": {
+   "text": "Sainte-Hélène : marine tropicale; doux, tempéré par des alizés\n\nîle de l'Ascension: marine tropicale; doux, semi-aride\n\nTristan da Cunha : marine tempérée; douce, tempérée par les alizés (tend à être plus froide que Sainte-Hélène)"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "30,8 % (2022 est.)",
+    "parsed": {
+     "value": 30.8,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 10,3% (2022 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0% (2022 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 20,5% (2022 est.)"
+   },
+   "forest": {
+    "text": "5,1 % (2022 est.)",
+    "parsed": {
+     "value": 5.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "other": {
+    "text": "64,1 % (2022 est.)",
+    "parsed": {
+     "value": 64.1,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "40,7 % de la population totale (2023)",
+    "parsed": {
+     "value": 40.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0,98% (2020-25 est.)",
+    "parsed": {
+     "value": 0.98,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "12 000 tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 12000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "12 000 tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 12000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "Sainte-Hélène, Ascension et Tristan da Cunha"
+   },
+   "conventional_short_form": {
+    "text": "aucune"
+   },
+   "etymology": {
+    "text": "le jour de la fête de Sainte-Hélène en 1502, le navigateur espagnol Joao da NOVA (saillant pour le Portugal) a aperçu et nommé l'île qui porte maintenant le nom du saint; da NOVA a nommé à l'origine l'Ascension \"Ile de la Conception\" en l'honneur de la Vierge Marie, mais le navigateur portugais Afonso de ALBUQUERQUE a plus tard trouvé l'île le jour de la fête de l'Ascension en 1508 et l'a rebaptisée; l'explorateur portugais Tristao da CUNHA a vu la troisième île en 1506 et l'a nommée d'après lui (le nom a été ultérieurement anglicisé)"
+   }
+  },
+  "government_type": {
+   "text": "démocratie parlementaire"
+  },
+  "dependency_status": {
+   "text": "territoire d'outre-mer du Royaume-Uni"
+  },
+  "capital": {
+   "name": {
+    "text": "Le Président"
+   },
+   "geographic_coordinates": {
+    "text": "15 56 S, 5 43 W"
+   },
+   "time_difference": {
+    "text": "UTC 0 (5 heures avant Washington, DC, pendant l'heure normale)"
+   },
+   "etymology": {
+    "text": "fondé en 1659 et nommé d'après James, duc de York, qui deviendra le roi JAMES II d'Angleterre"
+   }
+  },
+  "administrative_divisions": {
+   "text": "3 zones administratives; Ascension, Sainte-Hélène, Tristan da Cunha",
+   "parsed": {
+    "value": 3,
+    "unit": "administrative areas"
+   }
+  },
+  "legal_system": {
+   "text": "Common law et statuts locaux anglais"
+  },
+  "constitution": {
+   "history": {
+    "text": "plusieurs précédents; dernier entré en vigueur le 1er septembre 2009 (ordonnance constitutionnelle de Sainte-Hélène, Ascension et Tristan da Cunha 2009)"
+   }
+  },
+  "citizenship": {
+   "text": "voir Royaume-Uni"
+  },
+  "suffrage": {
+   "text": "18 ans",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Roi CHARLES III (depuis le 8 septembre 2022)"
+   },
+   "head_of_government": {
+    "text": "Le gouverneur Nigel PHILLIPS (depuis le 13 août 2022)"
+   },
+   "cabinet": {
+    "text": "Le Conseil exécutif est composé du gouverneur, de trois membres d'office et de cinq membres élus du Conseil législatif"
+   },
+   "election_appointment_process": {
+    "text": "aucune; la monarchie est héréditaire; gouverneur nommé par le monarque"
+   },
+   "note": "note: l'ordre constitutionnel prévoit un administrateur pour l'Ascension et Tristan da Cunha, nommé par le gouverneur"
+  },
+  "legislative_branch": {
+   "note": "note: le décret constitutionnel prévoit des conseils insulaires distincts pour l'Ascension et Tristan da Cunha"
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour d'appel (constituée du président de la cour et de deux juges); Cour suprême (constituée du juge en chef et des juges)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Juges de la Cour d'appel et de la Cour suprême nommés par le gouverneur sur instructions d'un secrétaire d'État agissant au nom du monarque britannique; juges des deux tribunaux jusqu'à la retraite à l'âge de 70 ans, mais les mandats peuvent être prorogés"
+   },
+   "subordinate_courts": {
+    "text": "Tribunal de première instance; tribunal pour mineurs"
+   },
+   "note": "note : les appels au-delà de la cour d'appel sont entendus par le comité judiciaire du Conseil privé (à Londres)"
+  },
+  "political_parties": {
+   "text": "aucune"
+  },
+  "diplomatic_representation_in_the_us": {
+   "text": "aucun (territoire d'outre-mer du Royaume-Uni)"
+  },
+  "diplomatic_representation_from_the_us": {
+   "embassy": {
+    "text": "aucun (territoire d'outre-mer du Royaume-Uni)"
+   }
+  },
+  "international_organization_participation": {
+   "text": "UPU"
+  },
+  "independence": {
+   "text": "aucun (territoire d'outre-mer du Royaume-Uni)"
+  },
+  "national_holiday": {
+   "text": "Anniversaire officiel du roi Charles III, célébré en avril ou juin selon la désignation du gouverneur (1948)"
+  },
+  "flag": {
+   "text": "description: bleu avec le drapeau britannique dans le quadrant supérieur gauche et le bouclier saint Hélène centré sur la moitié droite du drapeau; le tiers supérieur du bouclier représente un pluvier blanc sur un champ jaune; sous l'oiseau est une côte rocheuse et un voilier à trois mâts avec des voiles enroulées et battant un drapeau anglais\n\nhistoire: le drapeau est utilisé depuis 1984, date à laquelle il a été commandé pour marquer le 150e anniversaire de la naissance de Sainte-Hélène",
+   "note": "note : le drapeau français vole à Longwood House (ancienne résidence de Napoléon) et la tombe de Napoléon (maintenant vide) sur l'île, parce que le gouvernement français possède les propriétés depuis 1858"
+  },
+  "national_symbol_s": {
+   "text": "Pluvier Sainte-Hélène (oiseau filaire)"
+  },
+  "national_coat_of_arms": {
+   "text": "les armoiries de Sainte-Hélène ont été officiellement accordées le 30 janvier 1984; l'oiseau national, le pluvier de Sainte-Hélène (Charadrius sanctaehelenae), est au sommet du bouclier; la partie inférieure du bouclier montre un voilier à trois mâts avec l'île montagneuse à gauche; sous le bouclier est un rouleau avec la devise «Loyal et inébranlable»"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Dieu sauve le Roi\""
+   },
+   "lyrics_music": {
+    "text": "inconnu"
+   },
+   "history": {
+    "text": "hymne officiel, en tant que territoire britannique d'outre-mer"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "haut revenu moyen, économie territoriale de l'océan Atlantique britannique; utilisateur de monnaie autochtone (mais attaché à la livre sterling) sur 2 des 3 îles; soutien financier important du Royaume-Uni; structure unique de la terre et de la commune agricole; activité économique liée à l'armée; zone de pêche sportive"
+  },
+  "agricultural_products": {
+   "text": "café, maïs, pommes de terre, légumes; poisson, homard; bétail; bois"
+  },
+  "industries": {
+   "text": "construction, artisanat (ameublement, dentelle, boiserie fantaisie), pêche, timbres-poste à collectionner"
+  },
+  "exports_partners": {
+   "text": "Singapour 33 %, États-Unis 16 %, Japon 10 %, Turquie 10 %, Sénégal 8 % (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "poisson, crustacés, gaz naturel, camions, véhicules de construction (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports_partners": {
+   "text": "Royaume-Uni 34 %, Grèce 26 %, Espagne 16 %, Afrique du Sud 15 %, Namibie 2 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "pétrole raffiné, produits de boulangerie, produits en plastique, pièces de véhicules/accessoires, pompes à air (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Livre Sainte-Hélène (SHP) par dollar des États-Unis -"
+   },
+   "exchange_rates_2023": {
+    "text": "0,805 (2023 est.)",
+    "parsed": {
+     "value": 0.805,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "0,811 (2022 est.)",
+    "parsed": {
+     "value": 0.811,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "0,727 (2021 est.)",
+    "parsed": {
+     "value": 0.727,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "0.78 (2020 est.)",
+    "parsed": {
+     "value": 0.78,
+     "year": 2020
+    }
+   },
+   "exchange_rates_2019": {
+    "text": "0,783 (estimation 2019)",
+    "parsed": {
+     "value": 0.783,
+     "year": 2019
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100% (2021)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "5 000 kW (2023 est.)",
+    "parsed": {
+     "value": 5000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "6,962 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 6962000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "1,5 million de kWh (2023 est.)",
+    "parsed": {
+     "value": 1500000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "100% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "imports": {
+    "text": "70 tonnes (2022 est.)",
+    "parsed": {
+     "value": 70,
+     "unit": "metric tons",
+     "year": 2022
+    }
+   }
+  },
+  "petroleum": {
+   "refined_petroleum_consumption": {
+    "text": "85 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 85,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "4 000 (2021 est.)",
+    "parsed": {
+     "value": 4000,
+     "year": 2021
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "74 (2021 est.)",
+    "parsed": {
+     "value": 74,
+     "year": 2021
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "4 000 (2021 est.)",
+    "parsed": {
+     "value": 4000,
+     "year": 2021
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "74 (2021 est.)",
+    "parsed": {
+     "value": 74,
+     "year": 2021
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "Sainte-Hélène : pas de station de télévision locale; 2 stations de radio locales, dont l'une est relayée à l'île de l'Ascension; stations de télévision par satellite rediffusées terrestrement\n\nAscension Island: pas de station de télévision locale; 1 station de radio locale et reçoit des relais d'émissions de la station de radio de Sainte-Hélène; émissions du British Forces Broadcasting Service (BFBS) disponibles, ainsi que la télévision militaire américaine\n\nTristan da Cunha: 1 station de radio locale et reçoit des émissions de télévision et de radio BFBS"
+  },
+  "internet_country_code": {
+   "text": ".sh",
+   "note": "note: île de l'Ascension attribuée .ac"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "37,6 % (2021 est.)",
+    "parsed": {
+     "value": 37.6,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "1000 (2018 est.)",
+    "parsed": {
+     "value": 1000,
+     "year": 2018
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "17 (2020 est.)",
+    "parsed": {
+     "value": 17,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "VQ- H"
+  },
+  "airports": {
+   "text": "2 (2025)",
+   "parsed": {
+    "value": 2,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "2 (2025)",
+   "parsed": {
+    "value": 2,
+    "year": 2025
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "4 (2024)",
+    "parsed": {
+     "value": 4,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "medium": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "small": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "very_small": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "key_ports": {
+    "text": "Edinburgh of the Seven Seas, Georgetown, Jamestown, North Point"
+   }
+  },
+  "transportation_note": {
+   "text": "le nouvel aéroport de Sainte-Hélène ouvert pour des opérations limitées en 2016, et le premier vol commercial a eu lieu en 2017; l'aéroport militaire de l'île de l'Ascension est fermé au trafic civil; il n'y a pas de liaison aérienne avec Tristan da Cunha et des liaisons maritimes très limitées"
+  }
+ },
+ "military_and_security": {
+  "military_note": {
+   "text": "la défense est de la responsabilité du Royaume-Uni"
+  }
+ },
+ "transnational_issues": {}
+}

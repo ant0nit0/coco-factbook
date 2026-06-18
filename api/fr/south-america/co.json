@@ -1,0 +1,2292 @@
+{
+ "introduction": {
+  "background": {
+   "text": "La Colombie était l'un des trois pays qui ont émergé après la dissolution de la Grande Colombie en 1830 - les autres sont l'Équateur et le Venezuela. Un conflit de plusieurs décennies entre les forces gouvernementales, les paramilitaires et les groupes insurgés antigouvernementaux fortement financés par le commerce de la drogue - principalement les Forces armées révolutionnaires de Colombie (FARC) - s'est intensifié au cours des années 1990. À la suite de la démobilisation paramilitaire dans les années 2000, de nouveaux groupes criminels ont vu le jour, dont d'anciens paramilitaires. Après quatre ans de négociations de paix formelles, le gouvernement colombien a signé un accord final avec les FARC en 2016 qui demandait à ses membres de démobiliser, de désarmer et de réintégrer la société et la politique. L'accord engage également le gouvernement colombien à créer trois nouvelles institutions pour former un « système global de vérité, de justice, de réparation et de non-répétition », comprenant une commission de vérité, une unité spéciale chargée de coordonner la recherche des personnes disparues pendant le conflit et une « juridiction spéciale pour la paix » chargée d'administrer la justice pour les crimes liés au conflit. Malgré des décennies de conflits internes et de problèmes de sécurité liés au commerce de la drogue, la Colombie maintient des institutions démocratiques relativement solides et indépendantes, caractérisées par des élections pacifiques et transparentes et la protection des libertés civiles."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Amérique du Sud septentrionale, bordant la mer des Caraïbes, entre le Panama et le Venezuela, et bordant l ' océan Pacifique Nord, entre l ' Équateur et le Panama"
+  },
+  "geographic_coordinates": {
+   "text": "4 00 N, 72 00 W"
+  },
+  "map_references": {
+   "text": "Amérique du Sud"
+  },
+  "area": {
+   "total": {
+    "text": "1 138 910 km2",
+    "parsed": {
+     "value": 1138910,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "1 038 700 km2",
+    "parsed": {
+     "value": 1038700,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "100 210 km2",
+    "parsed": {
+     "value": 100210,
+     "unit": "sq km"
+    }
+   },
+   "note": "note: comprend Isla de Malpelo, Roncador Cay et Serrana Bank"
+  },
+  "area_comparative": {
+   "text": "un peu moins du double de la taille du Texas"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "6 672 km",
+    "parsed": {
+     "value": 6672,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Brésil 1 790 km; Équateur 708 km; Panama 339 km; Pérou 1 494 km; Venezuela 2 341 km"
+   }
+  },
+  "coastline": {
+   "text": "3 208 km (mer des Caraïbes 1 760 km, océan Pacifique Nord 1 448 km)",
+   "parsed": {
+    "value": 3208,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 m de profondeur ou jusqu'à la profondeur d'exploitation",
+    "parsed": {
+     "value": 200,
+     "unit": "-m depth or to the depth of exploitation"
+    }
+   }
+  },
+  "climate": {
+   "text": "tropical le long de la côte et des plaines orientales; plus frais dans les hautes terres"
+  },
+  "terrain": {
+   "text": "plaine côtière plate, haute montagne centrale, haute montagne des Andes, plaine de plaine orientale (Llanos)"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Pico Cristobal Colon 5,730 m"
+   },
+   "lowest_point": {
+    "text": "Océan Pacifique"
+   },
+   "mean_elevation": {
+    "text": "593 m",
+    "parsed": {
+     "value": 593,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "pétrole, gaz naturel, charbon, minerai de fer, nickel, or, cuivre, émeraudes, hydroélectricité"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "36,5 % (2023 est.)",
+    "parsed": {
+     "value": 36.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 2,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 2,2% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 32% (2023 est.)"
+   },
+   "forest": {
+    "text": "53,8 % (2023 est.)",
+    "parsed": {
+     "value": 53.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "9,7 % (2023 est.)",
+    "parsed": {
+     "value": 9.7,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "6 506 km2 (2013)",
+   "parsed": {
+    "value": 6506,
+    "unit": "sq km",
+    "year": 2013
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Source du fleuve Rio Negro (partagé avec le Venezuela et le Brésil [m]) - 2 250 km; Orinoco (partagé avec le Venezuela [s]) - 2 101 km\n\nnote: [s] après le nom du pays indique la source du fleuve; [m] après le nom du pays indique l'embouchure du fleuve"
+  },
+  "major_watersheds_area_sq_km": {
+   "atlantic_ocean_drainage": {
+    "text": "Amazonie (6 145 186 km2), Orinoco (953 675 km2)"
+   }
+  },
+  "major_aquifers": {
+   "text": "Bassin amazonien"
+  },
+  "population_distribution": {
+   "text": "la majorité des habitants vivent dans le nord et l'ouest, où l'on trouve des possibilités agricoles et des ressources naturelles; les vastes prairies des lanos au sud et à l'est, qui représentent environ 60 % du pays, sont peu peuplées"
+  },
+  "natural_hazards": {
+   "text": "hautes terres sujettes à des éruptions volcaniques; tremblements de terre occasionnels; sécheresses périodiques\n\nVolcanisme: Galeras (4 276 m) est l'un des volcans les plus actifs de la Colombie; il a été considéré comme un volcan de la décennie par l'Association Internationale de Volcanologie et de Chimie de l'Intérieur de la Terre, digne d'être étudié en raison de son histoire explosive et de sa proximité avec les populations humaines; Nevado del Ruiz (5 321 m), 129 km (80 mi) à l'ouest de Bogota, a éclaté en 1985, produisant des lahars (flux de boue) qui ont tué 23 000 personnes; le volcan a éclaté en 1991; après 500 ans de dormance, Nevado del Huila s'est réveillé en 2007 et a connu de fréquentes éruptions depuis; d'autres volcans historiquement actifs comprennent Cumbal, Dona Juana, Nevado del Tolima et Purace"
+  },
+  "geography_note": {
+   "text": "seul pays d'Amérique du Sud avec des côtes sur l'océan Pacifique Nord et la mer des Caraïbes"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "49 842 298 (2025 est.)",
+    "parsed": {
+     "value": 49842298,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "24,320,959",
+    "parsed": {
+     "value": 24320959
+    }
+   },
+   "female": {
+    "text": "25,521,339",
+    "parsed": {
+     "value": 25521339
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Colombien(s)"
+   },
+   "adjective": {
+    "text": "Colombien"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Mestizo et White 87,6 %, Afro-Colombien (comprend Mulatto, Raizal et Palenquero) 6,8 %, Autochtones 4,3 %, non spécifiés 1,4 % (2018 est.)"
+  },
+  "languages": {
+   "languages": {
+    "text": "Espagnol (officiel) 98,9 %, indigène 1 %, portugaise 0,1 %; 65 langues autochtones existent (2023 est.)"
+   },
+   "major_language_sample_s": {
+    "text": "La Libreta Informativa del Mundo, la fuente indispensable de information básica. (espagnol)\n\nLe World Factbook, source indispensable d'information de base."
+   }
+  },
+  "religions": {
+   "text": "Catholique romain 63,6 %, protestant 17,2 % (évangélique 16,7%, adventiste 0,3 %, autre protestant 0,2 %), Témoin de Jéhovah 0,6 %, Église de Jésus Christ 0,1 %, autre 0,3 %, croyant, 0,2 %. agnostique 1 %, athée 1 %, aucune 14,2 %, non spécifié 1,8 % (2023 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "22,3% (hommes 5 643 995 femmes 5 394147)",
+    "parsed": {
+     "value": 22.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "66,5 % (hommes 16 127 377/femmes 16 859 161)",
+    "parsed": {
+     "value": 66.5,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "11,2% (2024 est.) (hommes 2 434 999/femmes 3 128 678)",
+    "parsed": {
+     "value": 11.2,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "50,7 (2025 est.)",
+    "parsed": {
+     "value": 50.7,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "33.2 (2025 est.)",
+    "parsed": {
+     "value": 33.2,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "17.5 (2025 est.)",
+    "parsed": {
+     "value": 17.5,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "5.7 (2025 est.)",
+    "parsed": {
+     "value": 5.7,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "33,1 ans (2025 est.)",
+    "parsed": {
+     "value": 33.1,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "31,5 ans",
+    "parsed": {
+     "value": 31.5,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "34 ans",
+    "parsed": {
+     "value": 34,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,54% (2025 est.)",
+   "parsed": {
+    "value": 0.54,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "14,73 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 14.73,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "6.96 décès/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 6.96,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-2,38 migrants/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": -2.38,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la majorité des habitants vivent dans le nord et l'ouest, où l'on trouve des possibilités agricoles et des ressources naturelles; les vastes prairies des lanos au sud et à l'est, qui représentent environ 60 % du pays, sont peu peuplées"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "82,4 % de la population totale (2023)",
+    "parsed": {
+     "value": 82.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,01 % (2020-25 est.)",
+    "parsed": {
+     "value": 1.01,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "11,508 millions BOGOTA (capital), 4,102 millions Medellin, 2,864 millions Cali, 2,349 millions Barranquilla, 1,381 millions Bucaramanga, 1,088 millions Cartagena (2023)",
+   "parsed": {
+    "value": 11508000,
+    "unit": "BOGOTA",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "0.96 hommes/femmes",
+    "parsed": {
+     "value": 0.96,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.78 hommes/femmes",
+    "parsed": {
+     "value": 0.78,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.95 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 0.95,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "21,7 ans (2015 est.)",
+   "note": "note : les données représentent l'âge médian à la première naissance chez les femmes 25-49",
+   "parsed": {
+    "value": 21.7,
+    "unit": "years",
+    "year": 2015
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "59 décès/100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 59,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "11,6 décès/1000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 11.6,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "13,1 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 13.1,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "10,2 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 10.2,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "74,9 ans (2024 est.)",
+    "parsed": {
+     "value": 74.9,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "71,3 ans",
+    "parsed": {
+     "value": 71.3,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "78,7 ans",
+    "parsed": {
+     "value": 78.7,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.94 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 1.94,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.94 (2025 est.)",
+   "parsed": {
+    "value": 0.94,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 99,9 % de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 86,7 % de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 97,5% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0,1% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural : 13,3 % de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 2,5 % de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "9% du PIB (2021)",
+    "parsed": {
+     "value": 9,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "15,7 % du budget national (2022 est.)",
+    "parsed": {
+     "value": 15.7,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "2.54 médecins pour 1 000 habitants (2023)",
+   "parsed": {
+    "value": 2.54,
+    "unit": "physicians/1",
+    "year": 2023
+   }
+  },
+  "hospital_bed_density": {
+   "text": "1,7 lit/1 000 habitants (2020 est.)",
+   "parsed": {
+    "value": 1.7,
+    "unit": "beds/1",
+    "year": 2020
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbain: 98,9 % de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 88,2% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 97% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 1,1% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 11,8% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 3% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "22.3% (2016)",
+   "parsed": {
+    "value": 22.3,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "4.09 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 4.09,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "3.09 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 3.09,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0,06 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.06,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0.92 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.92,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0,02 litre d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.02,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "7,6% (2025 est.)",
+    "parsed": {
+     "value": 7.6,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "11,2% (2025 est.)",
+    "parsed": {
+     "value": 11.2,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "4,1 % (2025 est.)",
+    "parsed": {
+     "value": 4.1,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "3,7 % (est. 2016)",
+   "parsed": {
+    "value": 3.7,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "50,9 % (estimation de 2018)",
+   "parsed": {
+    "value": 50.9,
+    "unit": "%",
+    "year": 2018
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "4.9% (2015)",
+    "parsed": {
+     "value": 4.9,
+     "unit": "%",
+     "year": 2015
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "23.4% (2015)",
+    "parsed": {
+     "value": 23.4,
+     "unit": "%",
+     "year": 2015
+    }
+   },
+   "men_married_by_age_18": {
+    "text": "6.7% (2015)",
+    "parsed": {
+     "value": 6.7,
+     "unit": "%",
+     "year": 2015
+    }
+   }
+  },
+  "education_expenditure": {
+   "text": "5,3% du PIB (2020 est.)",
+   "parsed": {
+    "value": 5.3,
+    "unit": "%",
+    "year": 2020
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "95,3% (2024 est.)",
+    "parsed": {
+     "value": 95.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "95% (2024 est.)",
+    "parsed": {
+     "value": 95,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "95,7% (2024 est.)",
+    "parsed": {
+     "value": 95.7,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "14 ans (2022 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "14 ans (2022 est.)",
+    "parsed": {
+     "value": 14,
+     "unit": "years",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "15 ans (2022 est.)",
+    "parsed": {
+     "value": 15,
+     "unit": "years",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "déforestation due à l ' exploitation du bois en Amazonie et dans la région de Chocó; érosion des sols; pollution des sols et de l ' eau due à la surutilisation des pesticides; pollution de l ' air, en particulier à Bogota, due aux émissions des véhicules"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Antarctique-Protection de l'environnement, Traité sur l'Antarctique, Biodiversité, Changement climatique-Protocole de Kyoto, Changement climatique-Accord de Paris, Interdiction complète des essais nucléaires, désertification, espèces menacées, déchets dangereux, conservation de la vie marine, interdiction des essais nucléaires, protection de la couche d'ozone, pollution des navires, bois tropicaux, 2006"
+   },
+   "signed_but_not_ratified": {
+    "text": "Droit de la mer"
+   }
+  },
+  "climate": {
+   "text": "tropical le long de la côte et des plaines orientales; plus frais dans les hautes terres"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "36,5 % (2023 est.)",
+    "parsed": {
+     "value": 36.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 2,3% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 2,2% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 32% (2023 est.)"
+   },
+   "forest": {
+    "text": "53,8 % (2023 est.)",
+    "parsed": {
+     "value": 53.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "9,7 % (2023 est.)",
+    "parsed": {
+     "value": 9.7,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "82,4 % de la population totale (2023)",
+    "parsed": {
+     "value": 82.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,01 % (2020-25 est.)",
+    "parsed": {
+     "value": 1.01,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "85,878 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 85878000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "15.463 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 15463000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "49,727 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 49727000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "20.688 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 20688000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "13,1 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 13.1,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "814.5 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 814.5,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "1 791,5 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 1791.5,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "600.8 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 600.8,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "18.9 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 18.9,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "12.15 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 12150000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "28,5 % (2022 est.)",
+    "parsed": {
+     "value": 28.5,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "3,405 milliards de mètres cubes (2022)",
+    "parsed": {
+     "value": 3405000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "1,033 milliard de mètres cubes (2022)",
+    "parsed": {
+     "value": 1032999999.9999999,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "20,46 milliards de mètres cubes (2022)",
+    "parsed": {
+     "value": 20460000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "2.36 billions de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 2360000000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "République de Colombie"
+   },
+   "conventional_short_form": {
+    "text": "Colombie"
+   },
+   "local_long_form": {
+    "text": "República de Colombie"
+   },
+   "local_short_form": {
+    "text": "Colombie"
+   },
+   "etymology": {
+    "text": "nommé d'après l'explorateur Christopher COLUMBUS"
+   }
+  },
+  "government_type": {
+   "text": "république présidentielle"
+  },
+  "capital": {
+   "name": {
+    "text": "Bogotá"
+   },
+   "geographic_coordinates": {
+    "text": "4 36 N, 74 05 W"
+   },
+   "time_difference": {
+    "text": "UTC-5 (même heure que Washington, DC, pendant l'heure normale)"
+   },
+   "etymology": {
+    "text": "nommé à l'origine Santa Fe de Bacatá en 1538, d'après la colonie voisine du peuple de Chibcha de Bacatá; le nom a ensuite été corrompu à Bogotá"
+   }
+  },
+  "administrative_divisions": {
+   "text": "32 départements (departamentos, singuliers - départementamento) et 1 district de la capitale* (capitale Distrito); Amazonas, Antioquia, Arauca, Atlántico, Bogota*, Bolivar, Boyacá, Caldas, Caquetá, Casanare, Cauca, Cesar, Choco, Cordoba, Cundinamarca, Guaviare, Huila, La Guajira, Magdalena, Meta, Nariño, Norte de Santander, Putumayo, Quindío, Risaralda, Archipiélago de San Andres, Providencia y Santa Catalina (colloque San Andres y Providencia), Santander, Sucre, Tolima, Valle del Cauca, Vaupes, Vichada",
+   "parsed": {
+    "value": 32,
+    "unit": "departments"
+   }
+  },
+  "legal_system": {
+   "text": "système de droit civil influencé par les codes civils espagnol et français"
+  },
+  "constitution": {
+   "history": {
+    "text": "plusieurs précédents; dernière promulgation le 4 juillet 1991"
+   },
+   "amendment_process": {
+    "text": "proposition du gouvernement, du Congrès, d'une assemblée constituante ou d'une pétition publique; l'adoption nécessite un vote à la majorité par le Congrès à chacune des deux sessions consécutives; l'adoption d'amendements aux articles constitutionnels sur les droits, les garanties et les devoirs des citoyens exige également l'approbation d'un référendum par plus de la moitié des électeurs et la participation de plus d'un quart des citoyens inscrits au vote"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "n'a pas présenté de déclaration de compétence de la CIJ; accepte la juridiction de la CICT"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent doit être citoyen ou résident permanent de la Colombie"
+   },
+   "dual_citizenship_recognized": {
+    "text": "oui"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président Gustavo Francisco PETRO Urrego (depuis le 7 août 2022)"
+   },
+   "head_of_government": {
+    "text": "Président Gustavo Francisco PETRO Urrego (depuis le 7 août 2022)"
+   },
+   "cabinet": {
+    "text": "Cabinet désigné par le président"
+   },
+   "election_appointment_process": {
+    "text": "président directement élu à la majorité absolue en 2 tours, si nécessaire, pour un mandat unique de 4 ans"
+   },
+   "most_recent_election_date": {
+    "text": "29 mai 2022, avec un ruissellement tenu le 19 juin 2022"
+   },
+   "election_results": {
+    "text": "2022: Gustavo Francisco PETRO Urrego élu président au deuxième tour; pour cent des voix au premier tour - Gustavo Francisco PETRO Urrego (PHxC) 40,3%, Rodolfo HERNÁNDEZ Suárez (LIGA) 28,2%, Federico GUTÉRREZ Zuluaga (équipe pour la Colombie / CREEMOS) 23,9%, autres 7,6%; pour cent des voix au deuxième tour - Gustavo Francisco PETRO Urrego 50,4%, Rodolfo HERNÁNDEZ Suarez 47,3%, blanc 2,3%\n\n2018: Iván DUQUE Márquez élu président au second tour; pour cent des voix - Iván DUQUE Márquez (CD) 54%, Gustavo Francisco PETRO Urrego (Humane Colombia) 41,8%, autre/blanc/invalide 4,2%",
+    "parsed": {
+     "value": 2022
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "31 mai 2026"
+   },
+   "note": "note 1: le président est à la fois chef d'état et chef du gouvernement\n\nnote 2: les réformes de 2015 ont éliminé la réélection présidentielle"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Congrès (Congreso)"
+   },
+   "legislative_structure": {
+    "text": "bicaméral"
+   }
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "Chambre des représentants (Cámara de Representantes)"
+   },
+   "number_of_seats": {
+    "text": "187 (tous élus au suffrage direct)",
+    "parsed": {
+     "value": 187
+    }
+   },
+   "electoral_system": {
+    "text": "représentation proportionnelle"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "4 ans",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "3/13/2022",
+    "parsed": {
+     "value": 3,
+     "unit": "/13/2022"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Parti libéral (PL) (32); Pacte historique (27); Parti conservateur (CP) (25); Centre démocratique (CD) (16); Changement radical (CR) (16); Parti de l'Union pour le peuple (Partido de la U) (15); Alliance verte - coalition Hope Centre (11); Autre (14)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "29.4%",
+    "parsed": {
+     "value": 29.4,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Mars 2026"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Sénat (Senado de la República)"
+   },
+   "number_of_seats": {
+    "text": "108 (tous élus au suffrage direct)",
+    "parsed": {
+     "value": 108
+    }
+   },
+   "electoral_system": {
+    "text": "représentation proportionnelle"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "4 ans",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "3/13/2022",
+    "parsed": {
+     "value": 3,
+     "unit": "/13/2022"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Pacte historique (20); Parti conservateur (CP) (15); Parti libéral (PL) (14); Alliance verte - coalition du Centre de l'espoir (13); Centre démocratique (CD) (13); Changement radical (CR) (11); Parti de l'Union pour le peuple (Partido de la U) (10); Autre (4)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "31.4%",
+    "parsed": {
+     "value": 31.4,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Mars 2026"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour suprême de justice ou Corte Suprema de Justicia (constituée des chambres civile-agrarienne et du travail avec chacune 7 juges et de la chambre pénale avec 9 juges); Cour constitutionnelle (constituée de 9 magistrats); Conseil d ' État (constituée de 27 juges); Conseil supérieur de la magistrature (constituée de 13 magistrats)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Juges de la Cour suprême nommés par les membres de la Cour suprême parmi les candidats présentés par le Conseil supérieur de la magistrature; juges élus pour un mandat de huit ans; Juges de la Cour constitutionnelle - nommés par le Président, par la Cour suprême et élus par le Sénat; juges élus pour un mandat de huit ans; Conseil des membres d ' État nommés par le Conseil d ' État en séance plénière à partir des listes proposées par le Conseil supérieur de la magistrature"
+   },
+   "subordinate_courts": {
+    "text": "Tribunaux supérieurs (tribunaux d ' appel pour chacun des districts judiciaires); tribunaux régionaux; tribunaux municipaux civils; tribunaux militaires supérieurs; tribunaux administratifs de première instance"
+   }
+  },
+  "political_parties": {
+   "text": "Pôle démocratique alternatif ou PDA\nOption citoyenne (Opcion Ciudadana) ou OC (anciennement le Parti national d'intégration ou PIN)\nLes Communes (anciennement Force révolutionnaire alternative populaire ou FARC)\nParti conservateur ou PC\nParti du Centre démocratique ou CD\nColombie libre et équitable (Colombie Juste Libres)\nAlliance verte\nPacte historique pour la Colombie ou PHxC (coalition composée de plusieurs partis politiques et mouvements sociaux de gauche)\nColombie humaine\nMouvement indépendant de rénovation absolue ou MIRA\nLigue des règles anticorruption ou LIGA\nParti libéral ou PL\nForce révolutionnaire alternative populaire ou FARC\nChangement radical ou CR\nÉquipe pour la Colombie - également connue sous le nom de Coalition d'expérience ou Coalition des régions (coalition composée de partis de centre-droit et de droite)\nParti de l'Union pour le peuple ou parti U\nNous croyons Colombie ou CREEMOS",
+   "note": "note: La Colombie compte de nombreux petits partis et mouvements politiques"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Daniel GARCÍA-PEÑA JARAMILLO (depuis le 18 septembre 2024)"
+   },
+   "chancery": {
+    "text": "1724 Massachusetts Avenue NW, Washington, DC 20036",
+    "parsed": {
+     "value": 1724,
+     "unit": "Massachusetts Avenue NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 387-8338"
+   },
+   "fax": {
+    "text": "[1] (202) 232-8643"
+   },
+   "email_address_and_website": {
+    "text": "eestadosunidos@cancilleria.gov.co\n\nhttps://www.colombiaemb.org/"
+   },
+   "consulate_s_general": {
+    "text": "Atlanta, Boston, Chicago, Houston, Los Angeles, Miami, New York, Newark (NJ), Orlando, San Francisco, San Juan (Puerto Rico)"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur (vacant); Chargé d'affaires John McNAMARA (depuis le 1er février 2025)"
+   },
+   "embassy": {
+    "text": "Carrera 45, no 24B-27, Bogota"
+   },
+   "mailing_address": {
+    "text": "3030 Bogota Place, Washington DC 20521-3030",
+    "parsed": {
+     "value": 3030,
+     "unit": "Bogota Place"
+    }
+   },
+   "telephone": {
+    "text": "[57] (601) 275-2000"
+   },
+   "fax": {
+    "text": "[57] (601) 275-4600"
+   },
+   "email_address_and_website": {
+    "text": "ACSBogota@state.gov\n\nhttps://co.usembassy.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ACS, BCI, BIS, CABEI, CAN, Caricom (observateur), CD, CDB, CELAC, IITI (pays candidat), FAO, G-3, G-24, G-77, IADB, AIEA, IBRD, OACI, CCI (comités nationaux), CICt, ICRM, IDA, FIDA, IFC, IFRCS, IHO, OIT, FMI, OMI, IMSO, Interpol, CIO, OIM, UIP, ISO, ITSO, UIT, CSI (ONG), LAES, LAIA, Mercosur (association), MIGA, NAM, OEA, OPANAL, OIAC, Alliance du Pacifique, PCA, PROSUR, ONU, UNASUR, CNUCED, UNESCO, HCR, ONUDI, Union latino-américaine, UNOOSA, OMT, UPU, WCO, WFTU (ONG), OMS, OMPI, OMM, OMC"
+  },
+  "independence": {
+   "text": "20 juillet 1810 (de l'Espagne)"
+  },
+  "national_holiday": {
+   "text": "Journée de l'indépendance, 20 juillet (1810)"
+  },
+  "flag": {
+   "text": "description: trois bandes horizontales de jaune (haut, double largeur), bleu et rouge\n\nsignification: différentes interprétations des couleurs existent; on a jaune pour l'or dans la terre de la Colombie, bleu pour la mer, et rouge pour le sang versé dans l'atteinte de la liberté; un autre les décrit comme représentant la souveraineté et la justice (jaune), la loyauté et la vigilance (bleu), et la valeur et la générosité (rouge); un autre a les couleurs pour la liberté, l'égalité, et la fraternité",
+   "note": "note: semblable au drapeau de l'Équateur, qui est plus large et a les armoiries équatoriennes au centre"
+  },
+  "national_symbol_s": {
+   "text": "Condor andin"
+  },
+  "national_color_s": {
+   "text": "jaune, bleu, rouge"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Himno Nacional de la Republica de Colombia\" (hymne national de la République de Colombie)"
+   },
+   "lyrics_music": {
+    "text": "Rafael NUNEZ/Oreste SINDICI"
+   },
+   "history": {
+    "text": "adopté 1920; l'hymne provient d'un poème inspiré écrit par le président Rafael NUNEZ; l'hymne commence toujours par le chœur"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "9 (6 culturels, 2 naturels, 1 mixte)",
+    "parsed": {
+     "value": 9
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Parc national Chiribiquete (m); Café paysage culturel de Colombie (c); Centre historique de Santa Cruz de Mompox (c); Parc national Los Katíos (n); Malpelo Fauna et Flora Sanctuary (n); Parc archéologique national de Tierradentro (c); Parc archéologique de San Agustín (c); Colonial Cartagena (c); Qhapaq Ñan/Andean Road System (c)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "avant la COVID-19, l'une des économies de croissance les plus cohérentes; la réduction de la pauvreté; un vaste plan de relance a atténué les retombées économiques, mais a retardé les investissements essentiels dans les infrastructures; une gestion réussie de l'inflation; un régime de change souple; l'économie nationale souffre d'un manque d'intégration commerciale et d'infrastructures"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "978,592 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 978592000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "961,82 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 961820000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "955,016 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 955016000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "1,7% (2024 est.)",
+    "parsed": {
+     "value": 1.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "0,7% (2023 est.)",
+    "parsed": {
+     "value": 0.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "7,3 % (2022 est.)",
+    "parsed": {
+     "value": 7.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "18 500 $ (2024 est.)",
+    "parsed": {
+     "value": 18500,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "18 400 dollars (2023 est.)",
+    "parsed": {
+     "value": 18400,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "18 500 $ (2022 est.)",
+    "parsed": {
+     "value": 18500,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "418,542 milliards de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 418542000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "6,6 % (2024 est.)",
+    "parsed": {
+     "value": 6.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "11,7% (2023 est.)",
+    "parsed": {
+     "value": 11.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "10,2% (2022 est.)",
+    "parsed": {
+     "value": 10.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "9,3 % (2024 est.)",
+    "parsed": {
+     "value": 9.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "23,1% (2024 est.)",
+    "parsed": {
+     "value": 23.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "58,2% (2024 est.)",
+    "parsed": {
+     "value": 58.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "73,1 % (2024 est.)",
+    "parsed": {
+     "value": 73.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "14,7 % (2024 est.)",
+    "parsed": {
+     "value": 14.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "16,5% (2024 est.)",
+    "parsed": {
+     "value": 16.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "0,6% (2024 est.)",
+    "parsed": {
+     "value": 0.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "16 % (2024 est.)",
+    "parsed": {
+     "value": 16,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-20,9% (2024 est.)",
+    "parsed": {
+     "value": -20.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "canne à sucre, huile de palme, lait, riz, plantains, pommes de terre, bananes, maïs, poulet, avocats (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "textiles, transformation des aliments, huile, vêtements et chaussures, boissons, produits chimiques, ciment; or, charbon, émeraudes"
+  },
+  "industrial_production_growth_rate": {
+   "text": "-1,3 % (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": -1.3,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "26,822 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 26822000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "9,7 % (2024 est.)",
+    "parsed": {
+     "value": 9.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "9,6 % (2023 est.)",
+    "parsed": {
+     "value": 9.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "10,6% (2022 est.)",
+    "parsed": {
+     "value": 10.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "19,8% (2024 est.)",
+    "parsed": {
+     "value": 19.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "16,5% (2024 est.)",
+    "parsed": {
+     "value": 16.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "24,3% (2024 est.)",
+    "parsed": {
+     "value": 24.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "33% (2023 est.)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 33,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2023": {
+    "text": "53,9 (2023 est.)",
+    "parsed": {
+     "value": 53.9,
+     "year": 2023
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "20,6% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 20.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "3,6% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 3.6,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "1,1% (2023 est.)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "highest_10": {
+    "text": "42,7% (2023 est.)",
+    "parsed": {
+     "value": 42.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "2,8% du PIB (2024 est.)",
+    "parsed": {
+     "value": 2.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "2,8% du PIB (2023 est.)",
+    "parsed": {
+     "value": 2.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "2,7% du PIB (2022 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "116,49 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 116490000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "123,966 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 123966000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Recettes de l'administration centrale (à l'exclusion des subventions) et dépenses converties en dollars américains au taux de change officiel moyen pour l'année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2023": {
+    "text": "71,3 % du PIB (2023 est.)",
+    "parsed": {
+     "value": 71.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: Dette publique centrale en % du PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "17,6% (du PIB) (2023 est.)",
+   "note": "note: Recettes fiscales de l'administration centrale en % du PIB",
+   "parsed": {
+    "value": 17.6,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "- 7,412 milliards de dollars (2024 est.)"
+   },
+   "current_account_balance_2023": {
+    "text": "-8,285 milliards de dollars (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "-20.879 milliards de dollars (2022 est.)"
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "68,866 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 68866000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "68,674 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 68674000000.00001,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "73,514 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 73514000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "États-Unis 27 %, Panama 9 %, Inde 5 %, Chine 5 %, Pays-Bas 4 % (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "pétrole brut, charbon, or, café, pétrole raffiné (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "78,633 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 78633000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "76,449 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 76449000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "89,608 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 89608000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "États-Unis 26 %, Chine 22 %, Brésil 6 %, Mexique 5 %, Allemagne 4 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "pétrole raffiné, voitures, matériel de radiodiffusion, aéronefs, médicaments emballés (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "61,898 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 61898000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "59,041 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 59041000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "56 704 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 56704000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "108,027 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 108027000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Valeur actuelle de la dette extérieure en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Pesos colombiens (COP) par dollar US -"
+   },
+   "exchange_rates_2024": {
+    "text": "4 074,434 (2024 est.)",
+    "parsed": {
+     "value": 4074.434,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "4 325.955 (2023 est.)",
+    "parsed": {
+     "value": 4325.955,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "4 256.194 (2022 est.)",
+    "parsed": {
+     "value": 4256.194,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "3744.244 (2021 est.)",
+    "parsed": {
+     "value": 3744.244,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "3693.276 (2020 est.)",
+    "parsed": {
+     "value": 3693.276,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "21 053 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 21053000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "82,309 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 82309000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "1,293 milliard de kWh (2023 est.)",
+    "parsed": {
+     "value": 1293000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "407,788 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 407788000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "7,232 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 7232000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "34 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 34,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "1,3 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 1.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "0,1 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "62,1% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 62.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "2,5 % de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 2.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "52.376 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 52376000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "9.72 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 9720000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "46.425 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 46425000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "1 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 1000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "4,554 milliards de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 4554000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "800 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 800000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "374 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 374000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "2,036 milliards de barils (2021 est.)",
+    "parsed": {
+     "value": 2036000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "10.927 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 10927000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "11,885 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 11885000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "958,724 millions de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 958724000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "87.782 milliards de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 87782000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "29.305 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 29305000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "6,32 millions (2024 est.)",
+    "parsed": {
+     "value": 6320000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "12 (2024 est.)",
+    "parsed": {
+     "value": 12,
+     "year": 2024
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "92,1 millions (2024 est.)",
+    "parsed": {
+     "value": 92100000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "174 (2024 est.)",
+    "parsed": {
+     "value": 174,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "la combinaison des médias de radiodiffusion publics et privés; plus de 500 stations de radio et de nombreuses stations de télévision nationales, régionales et locales (2019)"
+  },
+  "internet_country_code": {
+   "text": ".co"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "77% (2023 est.)",
+    "parsed": {
+     "value": 77,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "8,91 millions (2023 est.)",
+    "parsed": {
+     "value": 8910000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "17 (2023 est.)",
+    "parsed": {
+     "value": 17,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "- OUI"
+  },
+  "airports": {
+   "text": "661 (2025)",
+   "parsed": {
+    "value": 661,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "57 (2025)",
+   "parsed": {
+    "value": 57,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "2 141 km (2019)",
+    "parsed": {
+     "value": 2141,
+     "unit": "km",
+     "year": 2019
+    }
+   },
+   "standard_gauge": {
+    "text": "150 km (2019) jauge de 1,435 m",
+    "parsed": {
+     "value": 150,
+     "unit": "km",
+     "year": 2019
+    }
+   },
+   "narrow_gauge": {
+    "text": "1 991 km (2019)",
+    "parsed": {
+     "value": 1991,
+     "unit": "km",
+     "year": 2019
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "153 (2023)",
+    "parsed": {
+     "value": 153,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "fret général 28, pétrolier 13, autre 112"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "14 (2024)",
+    "parsed": {
+     "value": 14,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "small": {
+    "text": "8",
+    "parsed": {
+     "value": 8
+    }
+   },
+   "very_small": {
+    "text": "3",
+    "parsed": {
+     "value": 3
+    }
+   },
+   "size_unknown": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "10",
+    "parsed": {
+     "value": 10
+    }
+   },
+   "key_ports": {
+    "text": "Barranquilla, Buenaventura, Cartagena, Covenas, El Bosque, Mamonal, Pozos Colorados, Puerto Bolivar, Puerto Prodeco, Santa Marta"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Forces militaires colombiennes (Fuerzas Militares de Colombia) : Armée nationale (Ejercito Nacional), Force aérospatiale colombienne (Fuerza Aeroespacial Colombiana, FAC), Marine colombienne (Armada de Colombia; comprend des gardes-côtes); Police nationale colombienne (Police Nacional de Colombia, PNC) (2025)",
+   "note": "note : La PNC est une force civile relevant du Ministère de la défense"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "3,4% du PIB (2024 est.)",
+    "parsed": {
+     "value": 3.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "3% du PIB (2023 est.)",
+    "parsed": {
+     "value": 3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "3% du PIB (2022 est.)",
+    "parsed": {
+     "value": 3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "3,2% du PIB (2021 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "3,4% du PIB (2020 est.)",
+    "parsed": {
+     "value": 3.4,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 260 000 membres des forces militaires en activité; environ 150 000 membres de la Police nationale (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "l'inventaire de l'armée comprend une combinaison d'armements produits et importés au pays par divers fournisseurs, dont le Brésil, le Canada, l'Allemagne, Israël, la Corée du Sud et les États-Unis; l'industrie de la défense colombienne est active dans la production de plates-formes aériennes, terrestres et navales (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18-24 ans pour le service obligatoire (hommes) et volontaire (hommes et femmes) militaire (et de police); l'obligation de service de conscrit est de 18 mois ou 12 mois pour les personnes ayant un diplôme d'études collégiales; les soldats conscrits comprennent les soldats réguliers (concrits sans diplôme d'études secondaires), les diplômés d'écoles secondaires (bachilleres) et les soldats ruraux (campesinos) qui servent dans leur région d'origine (2025)",
+   "note": "note: les femmes représentaient un peu plus de 3% des militaires actifs en 2024",
+   "parsed": {
+    "value": 18,
+    "unit": "-24 years of age for compulsory",
+    "year": 2025
+   }
+  },
+  "military_deployments": {
+   "text": "275 Égypte (MFO) (2025)",
+   "parsed": {
+    "value": 275,
+    "unit": "Egypt",
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "l'armée colombienne est responsable de la défense et du maintien de l'indépendance, de la souveraineté nationale et de l'intégrité territoriale du pays, mais elle a aussi un rôle considérable en matière de sécurité intérieure, qui consiste notamment à protéger la population civile, ainsi que les biens privés et publics, et à assurer un environnement sûr; l'armée se concentre principalement sur la conduite d'opérations de lutte contre l'insurrection et les stupéfiants contre les groupes armés illégaux nationaux, y compris les trafiquants de drogues, plusieurs factions de l'ancien groupe terroriste des Forces armées révolutionnaires de Colombie (FARC) et le groupe insurrectionnel/terroriste Armée de libération nationale (ELN).\n\nLa sécurité des frontières est également une priorité, en particulier au Venezuela, où l'instabilité économique et politique a amené les réfugiés et attiré le trafic de stupéfiants et d'autres infractions transfrontalières; les dissidents de l'ELN et des FARC opèrent ouvertement dans la région frontalière; les insurgés de l'ELN et des FARC ont également utilisé l'Équateur voisin pour se reposer, se réapprovisionner et se loger.\n\nLa Colombie entretient des liens de sécurité étroits avec les États-Unis, notamment une formation conjointe, une assistance militaire et la désignation, en 2022, d'un grand allié non-OTAN, qui procure à des partenaires étrangers certains avantages dans les domaines de la défense, du commerce et de la coopération en matière de sécurité; elle entretient également des liens de sécurité étroits avec des voisins régionaux comme l'Argentine, le Brésil, le Chili et le Pérou; les forces militaires et de sécurité colombiennes ont des programmes de formation avec leurs homologues de divers pays, principalement ceux du Mexique, de l'Amérique centrale et des Caraïbes (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Commission colombienne de l ' espace (Comision Colombiana Del Espacio, CCE; créée en 2006) (2025)",
+   "note": "note 1: L'armée colombienne a un Commandement des opérations aériennes et spatiales\n\nNote 2: L'Agence spatiale colombienne (Agencia Espacial Del Colombia, AEC) est une agence privée à but non lucratif créée en 2017"
+  },
+  "space_program_overview": {
+   "text": "a un petit programme axé sur l'acquisition de satellites, en particulier de satellites de télédétection (RS); exploite des satellites et produit des nanosatellites; recherche d'autres technologies spatiales, notamment l'astronasie, la navigation par satellite et les télécommunications; travaille avec diverses agences spatiales étrangères ou industries spatiales commerciales, notamment celles du Danemark, de l'Inde, de la Russie, de la Suède, des États-Unis et de certains membres de l'Agence spatiale latino-américaine et caraïbe (2025)"
+  },
+  "key_space_program_milestones": {
+   "text": "2007 - lancement par la Russie du premier nanosatellite (Libertad I) de technologie de démonstration et de télédétection (RS)\n\n2014 - deuxième nanosatellite expérimental RS (UAPSAT) lancé par les États-Unis\n\n2018 - Premier satellite RS (FACSAT-1) pour usage militaire acheté au Danemark et lancé par l'Inde\n\n2022 - Accords Artémis signés par les États-Unis pour l'exploration spatiale\n\n2023 - deuxième satellite RS (FACSAT-2 ou Chibiriquete) lancé par les États-Unis",
+   "parsed": {
+    "value": 2007
+   }
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Armée de libération nationale (ELN); Forces armées révolutionnaires de Colombie - Armée populaire (FARC-EP); Segunda Marquetalia (SM); Tren de Aragua (TdA)",
+   "note": "note : des détails sur l'histoire, les buts, le leadership, l'organisation, les zones d'opérations, les tactiques, les cibles, les armes, la taille et les sources de soutien des groupes apparaissent dans le guide de référence sur le terrorisme"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "30 611 (2024 est.)",
+    "parsed": {
+     "value": 30611,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "7 264 767 (2024 est.)",
+    "parsed": {
+     "value": 7264767,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "5 (2024 est.)",
+    "parsed": {
+     "value": 5,
+     "year": 2024
+    }
+   }
+  },
+  "illicit_drugs": {
+   "usg_identification": {
+    "text": "grand pays producteur et/ou transit de drogues illicites\n\nprincipal producteur de précurseurs et de produits chimiques (2025)"
+   }
+  }
+ }
+}

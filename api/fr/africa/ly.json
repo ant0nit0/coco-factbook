@@ -1,0 +1,1786 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Les berbères ont habité l'Afrique centrale du Nord depuis les temps anciens, mais les Phéniciens, les Grecs, les Carthaginois, les Perses, les Égyptiens, les Romains et les Vandales ont tous établi et gouverné la région. Au VIIe siècle, l'islam s'est répandu dans la région. Au milieu du XVIe siècle, la domination ottomane a commencé; les Italiens ont supplanté les Turcs ottomans dans la région autour de Tripoli en 1911 et l'ont tenu jusqu'en 1943, quand ils ont été vaincus pendant la Seconde Guerre mondiale. La Libye est alors placée sous l'administration de l'ONU et est devenue indépendante en 1951. Le colonel Muammar al-QADHAFI a pris la direction d'un coup d'État militaire en 1969 et a commencé à adopter un système politique combinant le socialisme et l'islam. Dans les années 70, QADHAFI a utilisé les recettes pétrolières pour promouvoir son idéologie en dehors de la Libye, soutenant des activités subversives et terroristes qui comprenaient la chute de deux avions de ligne -- l ' un au-dessus de l ' Écosse et l ' autre en Afrique du Nord -- et un bombardement discothèque à Berlin. Les sanctions de l'ONU en 1992 ont isolé QADHAFI politiquement et économiquement; les sanctions ont été levées en 2003 lorsque la Libye a accepté la responsabilité des bombardements et a accepté l'indemnisation des requérants. QADHAFI a également accepté de mettre fin au programme libyen de mise au point d'armes de destruction massive, et il a fait des progrès importants dans la normalisation des relations avec les nations occidentales.\n\nUn arrêt qui a commencé dans plusieurs pays du Moyen-Orient et d'Afrique du Nord en 2010 a éclaté dans les villes libyennes en 2011. La répression brutale de QADHAFI contre les manifestants a déclenché une guerre civile de huit mois qui a vu l'émergence d'un Conseil national de transition (CNT), l'autorisation de l'ONU d'intervenir dans les domaines aérien et naval par la communauté internationale et le renversement du régime de QADHAFI. En 2012, le CNT a confié le pouvoir à un parlement élu, le Congrès national général (GNC), qui a été remplacé deux ans plus tard par la Chambre des représentants (HoR). En 2015, l'ONU a négocié l'Accord politique libyen (APL) entre un large éventail de partis politiques et de groupes sociaux, créant un organe exécutif intérimaire. Cependant, les hardliners ont continué à s'opposer à la mise en œuvre de l'APL et à l'entraver, laissant la Libye aux gouvernements rival de l'est et de l'ouest. En 2018, la communauté internationale a soutenu un plan recalibré visant à sortir de l'impasse politique avec une conférence nationale en 2019. Ces plans ont toutefois déraillé lorsque l'Armée nationale libyenne (LNA) autodécrite à l'est a lancé une offensive pour s'emparer de Tripoli. L'offensive de la LNA s'est effondrée en 2020, et un cessez-le-feu parrainé par l'ONU a contribué à formaliser la pause dans les combats entre camps rivaux.\n\nEn 2021, le Forum politique libyen facilité par l ' ONU a choisi un nouveau Premier Ministre pour un gouvernement intérimaire - le Gouvernement d ' unité nationale (GNU) - et un nouveau Conseil présidentiel chargé de préparer les élections et d ' unir les institutions de l ' État. Le HoR a approuvé le GNU et son cabinet la même année, fournissant à la Libye son premier gouvernement unifié depuis 2014, mais le parlement a alors reporté l'élection présidentielle prévue à une date indéterminée à l'avenir. En 2022, l'HoR a voté pour remplacer Abdul Hamid DUBAYBAH, Premier ministre par un autre gouvernement dirigé par Fathi BASHAGHA. Les allégations GNU d'un vote illégitime de HoR ont permis à DUBAYBAH de rester en fonction et de repousser les tentatives de BASHAGHA de siéger à son gouvernement à Tripoli. En 2023, le HOR a voté pour remplacer BASHAGHA par Osma HAMAD. Le Représentant spécial de l'ONU pour la sécurité en Libye, Abdoulaye BATHILY, dirige les efforts internationaux visant à persuader les principaux acteurs politiques libyens de résoudre les problèmes fondamentaux qui entravent les élections."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Afrique du Nord, bordant la mer Méditerranée, entre l'Égypte, la Tunisie et l'Algérie"
+  },
+  "geographic_coordinates": {
+   "text": "25 00 N, 17 00 E"
+  },
+  "map_references": {
+   "text": "Afrique"
+  },
+  "area": {
+   "total": {
+    "text": "1 759 540 km2",
+    "parsed": {
+     "value": 1759540,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "1 759 540 km2",
+    "parsed": {
+     "value": 1759540,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "0 km2",
+    "parsed": {
+     "value": 0,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "environ 2,5 fois la taille du Texas; légèrement plus grande que l'Alaska"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "4 339 km",
+    "parsed": {
+     "value": 4339,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Algérie 989 km; Tchad 1 050 km; Égypte 1 115 km; Niger 342 km; Soudan 382 km; Tunisie 461 km"
+   }
+  },
+  "coastline": {
+   "text": "1 770 km",
+   "parsed": {
+    "value": 1770,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_fishing_zone": {
+    "text": "62 nm",
+    "parsed": {
+     "value": 62,
+     "unit": "nm"
+    }
+   },
+   "note": "note: Ligne de fermeture du golfe de Sidra - 32 degrés, 30 minutes au nord"
+  },
+  "climate": {
+   "text": "Méditerranée le long de la côte ; intérieur désertique sec et extrême"
+  },
+  "terrain": {
+   "text": "principalement stériles, plaines plates à ondulantes, plateaux, dépressions"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Bikku Bitti 2,267 m"
+   },
+   "lowest_point": {
+    "text": "Sabkhat Ghuzayyil -47 m"
+   },
+   "mean_elevation": {
+    "text": "423 m",
+    "parsed": {
+     "value": 423,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "pétrole, gaz naturel, gypse"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "8,7 % (2023 est.)",
+    "parsed": {
+     "value": 8.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 1% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0,2 % (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 7,6% (2023 est.)"
+   },
+   "forest": {
+    "text": "0,1% (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "91,2% (2023 est.)",
+    "parsed": {
+     "value": 91.2,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "4 700 km2 (2012)",
+   "parsed": {
+    "value": 4700,
+    "unit": "sq km",
+    "year": 2012
+   }
+  },
+  "major_watersheds_area_sq_km": {
+   "internal_endorheic_basin_drainage": {
+    "text": "Lac Tchad (2 497 738 km2)"
+   }
+  },
+  "major_aquifers": {
+   "text": "Système d ' aquifère nubien, système d ' aquifère du Sahara occidental, bassin de Murzuk-Djado"
+  },
+  "population_distribution": {
+   "text": "plus de 90% de la population vit le long de la côte méditerranéenne à Tripoli et entre Tripoli à l'ouest et Al Bayda à l'est; l'intérieur reste largement sous-peuplé en raison du Sahara et de son manque d'eau de surface, comme le montre cette carte de répartition de la population"
+  },
+  "natural_hazards": {
+   "text": "ghibli chaud, sec et chargé de poussière est un vent du sud qui dure de un à quatre jours au printemps et à l'automne; tempêtes de poussière, tempêtes de sable"
+  },
+  "geography_note": {
+   "text": "note 1: plus de 90% du pays est désert ou semi-désert\n\nNote 2: le volcan Waw an Namus se trouve dans le centre sud de la Libye au milieu du Sahara; la caldera est une oasis -- le nom signifie « oasis des moustiques » -- contenant plusieurs petits lacs qui accueillent de nombreuses espèces d'insectes et d'oiseaux"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "7 361 263 (2024 est.)",
+    "parsed": {
+     "value": 7361263,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "3,747,364",
+    "parsed": {
+     "value": 3747364
+    }
+   },
+   "female": {
+    "text": "3,613,899",
+    "parsed": {
+     "value": 3613899
+    }
+   },
+   "note": "note: les immigrés représentent un peu plus de 12% de la population totale, selon les données de l'ONU (2019)"
+  },
+  "nationality": {
+   "noun": {
+    "text": "Libye(s)"
+   },
+   "adjective": {
+    "text": "Libye"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Amazigh et arabe 97%, autres 3% (y compris égyptien, grec, indien, italien, maltais, pakistanais, tunisien et turc)"
+  },
+  "languages": {
+   "languages": {
+    "text": "Arabe (officiel), italien, anglais (tous largement compris dans les grandes villes); Tamazight (Nafusi, Ghadamis, Suknah, Awjilah, Tamasheq)"
+   },
+   "major_language_sample_s": {
+    "text": "(en arabe)\n\nLe World Factbook, source indispensable d'information de base."
+   }
+  },
+  "religions": {
+   "text": "Musulman (officiel; presque tous les sunnites) 96,6 %, chrétien 2,7 %, bouddhiste <1 %, hindou <1 %, juif <1 %, religion populaire <1 %, autre <1 %, non affilié <1 % (2020 est.)",
+   "note": "note: Les musulmans non sunnites comprennent les musulmans indigènes Ibadhi (<1% de la population) et les musulmans étrangers"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "32,3% (hommes 1 211 087/femmes 1 165 648)",
+    "parsed": {
+     "value": 32.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "63,2 % (hommes 2 385 152 femmes 2 263 780)",
+    "parsed": {
+     "value": 63.2,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "4,6 % (2024 est.) (hommes 151 125/femmes 184 471)",
+    "parsed": {
+     "value": 4.6,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "58.3 (2024 est.)",
+    "parsed": {
+     "value": 58.3,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "51.1 (2024 est.)",
+    "parsed": {
+     "value": 51.1,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "7.2 (2024 est.)",
+    "parsed": {
+     "value": 7.2,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "13.9 (2024 est.)",
+    "parsed": {
+     "value": 13.9,
+     "year": 2024
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "26,4 ans (2025 est.)",
+    "parsed": {
+     "value": 26.4,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "26,3 ans",
+    "parsed": {
+     "value": 26.3,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "26,2 ans",
+    "parsed": {
+     "value": 26.2,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "1,35 % (2025 est.)",
+   "parsed": {
+    "value": 1.35,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "19,83 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 19.83,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "3,48 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 3.48,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-2,89 migrants/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": -2.89,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "plus de 90% de la population vit le long de la côte méditerranéenne à Tripoli et entre Tripoli à l'ouest et Al Bayda à l'est; l'intérieur reste largement sous-peuplé en raison du Sahara et de son manque d'eau de surface, comme le montre cette carte de répartition de la population"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "81,6 % de la population totale (2023)",
+    "parsed": {
+     "value": 81.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,45% (2020-25 est.)",
+    "parsed": {
+     "value": 1.45,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "1,183 million TRIPOLI (capital), 984 000 Misratah, 859 000 Benghazi (2023)",
+   "parsed": {
+    "value": 1183000,
+    "unit": "TRIPOLI",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.04 hommes/femmes",
+    "parsed": {
+     "value": 1.04,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0,82 homme(s)/femme",
+    "parsed": {
+     "value": 0.82,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.04 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 1.04,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "59 décès/100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 59,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "10,4 décès pour 1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 10.4,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "12,1 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 12.1,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "9,3 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 9.3,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "77,7 ans (2024 est.)",
+    "parsed": {
+     "value": 77.7,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "75,5 ans",
+    "parsed": {
+     "value": 75.5,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "80 ans",
+    "parsed": {
+     "value": 80,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "2.96 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 2.96,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "1.44 (2025 est.)",
+   "parsed": {
+    "value": 1.44,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_total": {
+    "text": "total: 99,9 % de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,1% de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "text": "5,1 % du budget national (2022 est.)",
+   "parsed": {
+    "value": 5.1,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "physician_density": {
+   "text": "2.04 médecins/1 000 habitants (2017)",
+   "parsed": {
+    "value": 2.04,
+    "unit": "physicians/1",
+    "year": 2017
+   }
+  },
+  "hospital_bed_density": {
+   "text": "3.2 lits/1 000 habitants (2021 est.)",
+   "parsed": {
+    "value": 3.2,
+    "unit": "beds/1",
+    "year": 2021
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_total": {
+    "text": "total: 99,3 % de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,7 % de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "32.5% (2016)",
+   "parsed": {
+    "value": 32.5,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "0,01 litre d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0.01,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "0 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0,01 litre d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0.01,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "4,3 % (2022 est.)",
+   "parsed": {
+    "value": 4.3,
+    "unit": "%",
+    "year": 2022
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "désertification; ressources naturelles limitées en eau douce; pollution de l'eau; menaces pour l'écosystème côtier résultant des eaux usées, des sous-produits pétroliers et des déchets industriels"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Biodiversité, Changement climatique, Protocole de Kyoto sur les changements climatiques, interdiction complète des essais nucléaires, désertification, espèces menacées d ' extinction, déchets dangereux, Convention de Londres sur l ' immersion en mer, interdiction des essais nucléaires, protection de la couche d ' ozone, pollution des navires, zones humides"
+   },
+   "signed_but_not_ratified": {
+    "text": "Accord de Paris sur le changement climatique, droit de la mer"
+   }
+  },
+  "climate": {
+   "text": "Méditerranée le long de la côte ; intérieur désertique sec et extrême"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "8,7 % (2023 est.)",
+    "parsed": {
+     "value": 8.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 1% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0,2 % (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 7,6% (2023 est.)"
+   },
+   "forest": {
+    "text": "0,1% (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "91,2% (2023 est.)",
+    "parsed": {
+     "value": 91.2,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "81,6 % de la population totale (2023)",
+    "parsed": {
+     "value": 81.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,45% (2020-25 est.)",
+    "parsed": {
+     "value": 1.45,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "46.479 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 46479000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "700 tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 700,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "29,542 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 29542000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "16,936 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 16936000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "29,8 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 29.8,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "1 357,4 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 1357.4,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "63,4 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 63.4,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "77,3 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 77.3,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "3,6 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 3.6,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "2.148 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 2148000,
+     "unit": "tons",
+     "year": 2024
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "700 millions de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 700000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "280 millions de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 280000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "4,85 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 4850000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "700 millions de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 700000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "État de Libye"
+   },
+   "conventional_short_form": {
+    "text": "Libye"
+   },
+   "local_long_form": {
+    "text": "Dawlat Libiya"
+   },
+   "local_short_form": {
+    "text": "Libiya"
+   },
+   "etymology": {
+    "text": "le nom dérive probablement de la Libu, une tribu d'Afrique du Nord mentionnée pour la première fois dans des textes du 13ème siècle avant J.-C.; les Grecs et les Romains antiques ont utilisé le nom pour toute la côte d'Afrique du Nord à l'ouest de l'Egypte"
+   }
+  },
+  "government_type": {
+   "text": "en transition"
+  },
+  "capital": {
+   "name": {
+    "text": "Tripoli (Tarabulus)"
+   },
+   "geographic_coordinates": {
+    "text": "32 53 N, 13 10 E"
+   },
+   "time_difference": {
+    "text": "UTC+2 (7 heures d'avance sur Washington, DC, pendant l'heure normale)"
+   },
+   "etymology": {
+    "text": "le nom dérive des mots grecs tri et polis, ce qui signifie « trois villes ; » la ville moderne a été fondée au 14ème siècle pour remplacer les trois villes antiques de Pallantium, Tegea, et Mantineia"
+   }
+  },
+  "administrative_divisions": {
+   "text": "22 gouvernorats (muhafaza, singulier - muhafazat); Al Butnan, Al Jabal al Akhdar, Al Jabal al Gharbi, Al Jafara, Al Jufra, Al Kufra, Al Marj, Al Marqab, Al Wahat, An Nuqat al Khams, Az Zawiyah, Banghazi (Benghazi), Darna, Ghat, Misratah, Murzouk, Nalut, Sabha, Surt, Tarabulus (Tripoli), Wadi al Hayat, Wadi ash Shati",
+   "parsed": {
+    "value": 22,
+    "unit": "governorates"
+   }
+  },
+  "legal_system": {
+   "text": "Le système d'après-révolution de la Libye est en mouvement et conduit par des entités étatiques et non étatiques"
+  },
+  "constitution": {
+   "history": {
+    "text": "précédent 1951, 1977, 2011 (intérimaire)"
+   },
+   "note": "note: un projet de constitution a été approuvé en 2017, mais il n'est pas encore ratifié"
+  },
+  "international_law_organization_participation": {
+   "text": "n'a pas soumis de déclaration de compétence de la CIJ; État non partie à la CICt"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent ou grand-parent doit être citoyen libyen"
+   },
+   "dual_citizenship_recognized": {
+    "text": "aucun"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "varie de 3 à 5 ans"
+   }
+  },
+  "suffrage": {
+   "text": "18 ans, universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président du Conseil présidentiel, Mohammed al-MANFI (depuis le 5 février 2021)"
+   },
+   "head_of_government": {
+    "text": "Le Premier ministre intérimaire de GNU Abd-al-Hamid DUBAYBAH (depuis le 5 février 2021)"
+   },
+   "election_appointment_process": {
+    "text": "première élection présidentielle directe n'a pas eu lieu comme prévu"
+   },
+   "most_recent_election_date": {
+    "text": "prévu pour le 24 décembre 2021 mais non tenu"
+   },
+   "expected_date_of_next_election": {
+    "text": "aucune nouvelle date n'a été fixée pour les élections"
+   }
+  },
+  "legislative_branch": {
+   "legislative_structure": {
+    "text": "unicaméral"
+   },
+   "chamber_name": {
+    "text": "Chambre des représentants (Majlis Al-Nuwaab)"
+   },
+   "number_of_seats": {
+    "text": "200 (tous élus au scrutin direct)",
+    "parsed": {
+     "value": 200
+    }
+   },
+   "electoral_system": {
+    "text": "autres systèmes"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "most_recent_election_date": {
+    "text": "6/25/2014",
+    "parsed": {
+     "value": 6,
+     "unit": "/25/2014"
+    }
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "16.5%",
+    "parsed": {
+     "value": 16.5,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Décembre 2026"
+   },
+   "note": "note: 32 sièges sont réservés aux femmes"
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Le système judiciaire libyen se compose d'une cour suprême, de cours supérieures centrales (à Tripoli, Benghazi et Sabha) et d'une série de cours inférieures"
+   }
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur (vacant); Chargé d'affaires Fadil S M OMAR (depuis le 17 juillet 2023)"
+   },
+   "chancery": {
+    "text": "1460, rue Dahlia, NW, Washington, DC 20012",
+    "parsed": {
+     "value": 1460,
+     "unit": "Dahlia Street NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 944-9601"
+   },
+   "fax": {
+    "text": "[1] (202) 944-9606"
+   },
+   "email_address_and_website": {
+    "text": "informations sur le site info@embassyoflibyadc.com\n\nhttps://www.embassyoflibyadc.org/"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur (vacant); Chargé d'affaires Jeremy BERNDT (depuis le 14 octobre 2023)"
+   },
+   "embassy": {
+    "text": "Opérations de l'ambassade américaine à Tripoli suspendues en 2014"
+   },
+   "mailing_address": {
+    "text": "8850 Tripoli Place, Washington, DC 20521-8850",
+    "parsed": {
+     "value": 8850,
+     "unit": "Tripoli Place"
+    }
+   },
+   "telephone": {
+    "text": "[216] 71-107-000"
+   },
+   "email_address_and_website": {
+    "text": "Webmaster Libya@state.gov\n\nhttps://ly.usembassy.gov/"
+   },
+   "note": "note : l'ambassade des États-Unis à Tripoli a fermé en juillet 2014 en raison des troubles civils libyens; le personnel et les opérations de l'ambassade sont actuellement situés à l'ambassade des États-Unis à Tunis, en Tunisie"
+  },
+  "international_organization_participation": {
+   "text": "ABEDA, BAD, AFESD, AMF, AMU, UA, BDEAC, CAEU, COMESA, FAO, G-77, AIEA, IBRD, OACI, CCI (ONG), ICRM, IDA, BID, FIDA, IFC, IFRCS, OIT, FMI, OMI, IMSO, Interpol, CIO, OIM, UIP, ISO, ITSO, UIT, LAS, LCBC, MIGA, NAM, OAPEC, OCI, OIAC, OPEP, PCA, ONU, CNUCED, UNESCO, UNHRC, ONUDI, UNOOSA, MANUL, OMT, UPU, WCO, WFTU (ONG), OMS, OMPI, OMM, OMC (observateur)"
+  },
+  "independence": {
+   "text": "24 décembre 1951 (depuis la tutelle de l'ONU)"
+  },
+  "national_holiday": {
+   "text": "Journée de libération, 23 octobre (2011)"
+  },
+  "flag": {
+   "text": "description: trois bandes horizontales de rouge (haut), de noir (double largeur) et de vert, avec un croissant blanc et une étoile centrée sur la bande noire\n\nsignification: les couleurs représentent les trois principales régions du pays: le rouge représente Fezzan, le noir pour Cyrénaïque et le vert pour Tripolitanie; le croissant et l'étoile représentent l'Islam\n\nhistoire: le Conseil national de transition a réintroduit ce drapeau de l'ancien Royaume de Libye (1951-1969) en 2011 pour remplacer la bannière entièrement verte du régime QADHAFI"
+  },
+  "national_symbol_s": {
+   "text": "étoile et croissant, faucon"
+  },
+  "national_color_s": {
+   "text": "rouge, noir, vert"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Libye, Libye, Libye\""
+   },
+   "lyrics_music": {
+    "text": "Al Bashir AL AREBI/Mohamad Abdel WAHAB"
+   },
+   "history": {
+    "text": "adopté 1951, mais remplacé en 1969 quand QADHAFI est arrivé au pouvoir; réopté 2011 avec une certaine modification des paroles; également connu sous le nom \"Ya Beladi\" (O My Country)"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "5 (toutes culturelles)",
+    "parsed": {
+     "value": 5
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Site archéologique de Cyrène; Site archéologique de Leptis Magna, Site archéologique de Sabratha; Sites d'art rupestre de Tadrart Acacus; Vieille ville de Ghadamès"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "l'économie nord-africaine à revenu intermédiaire élevé, à base de combustibles fossiles; la contraction économique de 31 % due au blocus pétrolier COVID-19 et 2020; la réduction des dépenses publiques; la dévaluation de la monnaie par la banque centrale; les salaires publics représentent plus de 60 % des dépenses"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "90,609 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 90609000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "91,161 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 91161000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "82,756 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 82756000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "-0,6 % (2024 est.)",
+    "parsed": {
+     "value": -0.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "10,2% (2023 est.)",
+    "parsed": {
+     "value": 10.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "-8,3 % (2022 est.)",
+    "parsed": {
+     "value": -8.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "12 300 $ (2024 est.)",
+    "parsed": {
+     "value": 12300,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "12 500 $ (2023 est.)",
+    "parsed": {
+     "value": 12500,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "11 500 $ (2022 est.)",
+    "parsed": {
+     "value": 11500,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "46,636 milliards de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 46636000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "2,1% (2024 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "2,4 % (2023 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "4,5 % (2022 est.)",
+    "parsed": {
+     "value": 4.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "1,7% (2024 est.)",
+    "parsed": {
+     "value": 1.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "68,3% (2024 est.)",
+    "parsed": {
+     "value": 68.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "34,3% (2024 est.)",
+    "parsed": {
+     "value": 34.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "32,7% (2024 est.)",
+    "parsed": {
+     "value": 32.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "36,7% (2024 est.)",
+    "parsed": {
+     "value": 36.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "14,8 % (2024 est.)",
+    "parsed": {
+     "value": 14.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "0% (2024 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "74,8 % (2024 est.)",
+    "parsed": {
+     "value": 74.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-59,1% (2024 est.)",
+    "parsed": {
+     "value": -59.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "pommes de terre, oignons, pastèques, tomates, dattes, olives, lait, poulet, blé, légumes (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "pétrole, pétrochimie, aluminium, fer et acier, transformation des aliments, textiles, artisanat, ciment"
+  },
+  "industrial_production_growth_rate": {
+   "text": "-5,8% (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": -5.8,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "2,585 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 2585000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "18,7% (2024 est.)",
+    "parsed": {
+     "value": 18.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "18,8% (2023 est.)",
+    "parsed": {
+     "value": 18.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "19,3 % (2022 est.)",
+    "parsed": {
+     "value": 19.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "49,5 % (2024 est.)",
+    "parsed": {
+     "value": 49.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "41,5 % (2024 est.)",
+    "parsed": {
+     "value": 41.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "68,8% (2024 est.)",
+    "parsed": {
+     "value": 68.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "remittances": {
+   "remittances_2023": {
+    "text": "0% du PIB (2023 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0% du PIB (2022 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "remittances_2021": {
+    "text": "0% du PIB (2021 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "28,005 milliards de dollars (est. 2019)",
+    "parsed": {
+     "value": 28005000000,
+     "unit": "USD",
+     "year": 2019
+    }
+   },
+   "expenditures": {
+    "text": "37,475 milliards de dollars (est. 2019)",
+    "parsed": {
+     "value": 37475000000,
+     "unit": "USD",
+     "year": 2019
+    }
+   }
+  },
+  "public_debt": {
+   "public_debt_2016": {
+    "text": "7,5 % du PIB (est. 2016)",
+    "parsed": {
+     "value": 7.5,
+     "unit": "%",
+     "year": 2016
+    }
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2023": {
+    "text": "1,865 milliard de dollars (2023 est.)",
+    "parsed": {
+     "value": 1865000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "current_account_balance_2022": {
+    "text": "9,607 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 9607000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "current_account_balance_2021": {
+    "text": "5,675 milliards de dollars (2021 est.)",
+    "parsed": {
+     "value": 5675000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2023": {
+    "text": "37,753 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 37753000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "39,831 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 39831000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "exports_2021": {
+    "text": "32,38 milliards de dollars (2021 est.)",
+    "parsed": {
+     "value": 32380000000.000004,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "Italie 23 %, Allemagne 15 %, Espagne 9 %, France 7 %, Chine 6 % (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "pétrole brut, gaz naturel, pétrole raffiné, or, ferraille (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2023": {
+    "text": "33,284 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 33284000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "27,872 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 27872000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "imports_2021": {
+    "text": "25,406 milliards de dollars (2021 est.)",
+    "parsed": {
+     "value": 25406000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Chine 17 %, Turquie 15 %, Italie 8 %, Émirats arabes unis 8 %, Égypte 8 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "pétrole raffiné, matériel de radiodiffusion, tabac, vêtements, voitures (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "92,894 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 92894000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "92,427 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 92427000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "86,683 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 86683000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Dinars libyens (LYD) par dollar des États-Unis -"
+   },
+   "exchange_rates_2024": {
+    "text": "4.832 (2024 est.)",
+    "parsed": {
+     "value": 4.832,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "4.813 (2023 est.)",
+    "parsed": {
+     "value": 4.813,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "4.813 (2022 est.)",
+    "parsed": {
+     "value": 4.813,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "4,514 (2021 est.)",
+    "parsed": {
+     "value": 4.514,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "1.389 (2020 est.)",
+    "parsed": {
+     "value": 1.389,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "70% (2022 est.)",
+    "parsed": {
+     "value": 70,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "electrification_urban_areas": {
+    "text": "100%",
+    "parsed": {
+     "value": 100,
+     "unit": "%"
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "10,519 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 10519000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "28,826 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 28826000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "800 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 800000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "7,081 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 7081000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "100% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "imports": {
+    "text": "4000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 4000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "1,245 million de bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 1245000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "207 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 207000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "48.363 milliards de barils (2021 est.)",
+    "parsed": {
+     "value": 48363000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "11,16 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 11160000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "8.633 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 8633000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "2,527 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 2527000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "1,505 billion de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 1505000000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "100.844 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 100844000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "1,218 million (2022 est.)",
+    "parsed": {
+     "value": 1218000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "17 (2022 est.)",
+    "parsed": {
+     "value": 17,
+     "year": 2022
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "13,9 millions (2022 est.)",
+    "parsed": {
+     "value": 13900000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "205 (2022 est.)",
+    "parsed": {
+     "value": 205,
+     "year": 2022
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "stations de télévision publiques et privées; certaines provinces exploitent des stations de télévision locales; des stations de télévision par satellite panarabes sont disponibles; radio publique (2019)"
+  },
+  "internet_country_code": {
+   "text": ".ly"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "89% (2023 est.)",
+    "parsed": {
+     "value": 89,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "326 000 (2022 est.)",
+    "parsed": {
+     "value": 326000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "5 (2022 est.)",
+    "parsed": {
+     "value": 5,
+     "year": 2022
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "5A",
+   "parsed": {
+    "value": 5,
+    "unit": "A"
+   }
+  },
+  "airports": {
+   "text": "75 (2025)",
+   "parsed": {
+    "value": 75,
+    "year": 2025
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "96 (2023)",
+    "parsed": {
+     "value": 96,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "fret général 2, pétrolier 13, autre 81"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "14 (2024)",
+    "parsed": {
+     "value": 14,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "small": {
+    "text": "3",
+    "parsed": {
+     "value": 3
+    }
+   },
+   "very_small": {
+    "text": "9",
+    "parsed": {
+     "value": 9
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "10",
+    "parsed": {
+     "value": 10
+    }
+   },
+   "key_ports": {
+    "text": "Al Burayqah, Az Zawiya, Banghazi, Mersa Tobruq, Mina Tarabulus (Tripoli)"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "les forces armées libyennes du Gouvernement d'unité nationale (GNU) basé à Tripoli ont diverses forces de garde terrestres, aériennes et navales/côtières, qui comprennent une combinaison d'unités nominalement intégrées et semi-régulières, de groupes armés tribaux et de milices, de volontaires civils et d'entrepreneurs militaires étrangers; les forces armées de GNU sont nominalement sous le contrôle du Ministère de la défense; les forces de sécurité intérieure de GNU ont également diverses forces de sécurité intérieure sous le Ministère de la défense et le Ministère de l'intérieur (2025)",
+   "note": "l'Armée nationale libyenne (LNA; Aka Libyan Arab Forces, LAAF) sous Khalifa HAFTER comprend également diverses forces de garde terrestres, aériennes et navales/coast composées de militaires semi-régulières, de milices, d'autres groupes armés et de sous-traitants militaires étrangers; certaines unités armées sous la LNA opèrent sous leurs propres structures de commandement et mènent leurs propres opérations"
+  },
+  "military_expenditures": {
+   "text": "non disponible"
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "estimations non disponibles"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "tant les forces alignées avec le GNU que la LNA sont en grande partie équipées d'armes d'origine russe ou soviétique ; ces dernières années, Türkiye a été le principal fournisseur d'armes à la GNU, tandis que la LNA a reçu des quantités de Russie et des Émirats arabes unis (2025)",
+   "note": "note : La Libye est sous embargo sur les armes imposé par les Nations Unies"
+  },
+  "military_service_age_and_obligation": {
+   "text": "non disponible"
+  },
+  "military_note": {
+   "text": "les forces occidentales alignées avec les forces GNU et la LNA de l'est sont séparées par une ligne de contrôle fortifiée juste à l'ouest de la ville côtière de Syrte; la Turquie a apporté son soutien aux forces GNU, y compris les formateurs militaires, les munitions, les armes et les drones aériens; la Russie, les Émirats arabes unis et l'Égypte ont été les principaux partisans de la LNA (2025)"
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Groupes Ansar al-Sharia; État islamique d'Irak et Ash-Sham - Libye (ISIS-L); Bataillon al-Mulathamun (al-Mourabitoun); al-Qa'ida au Maghreb islamique (AQIM)",
+   "note": "note : des détails sur l'histoire, les buts, le leadership, l'organisation, les zones d'opérations, les tactiques, les cibles, les armes, la taille et les sources de soutien des groupes apparaissent dans le guide de référence sur le terrorisme"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "277 010 (2024 est.)",
+    "parsed": {
+     "value": 277010,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "139 305 (2024 est.)",
+    "parsed": {
+     "value": 139305,
+     "year": 2024
+    }
+   }
+  },
+  "trafficking_in_persons": {
+   "tier_rating": {
+    "text": "Cas spécial; pour plus de détails, consulter le site Web suivant: https://www.state.gov/reports/2025-trafic-in-personals-report/libya/"
+   }
+  }
+ }
+}

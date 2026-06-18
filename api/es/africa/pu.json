@@ -1,0 +1,1883 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Por gran parte de su historia, Guinea-Bissau estaba bajo el control del Imperio Mali y del Reino Kaabu. En el siglo XVI, Portugal comenzó a establecer puestos comerciales a lo largo de la costa de Guinea-Bissau. Inicialmente, los portugueses estaban restringidos a la costa y a las islas. Sin embargo, los negocios de esclavos y oro fueron lucrativos para los líderes africanos locales, y los portugueses fueron lentamente capaces de expandir su poder e influencia en el interior. A partir del siglo XVIII, el Imperio Mali y el Reino de Kaabu se desintegraron lentamente en pequeñas entidades locales. Para el siglo XIX, Portugal había incorporado plenamente a Guinea-Bissau en su imperio.\n\nDesde su independencia en 1974, Guinea-Bissau ha experimentado considerables trastornos políticos y militares. En 1980, un golpe militar estableció al General Joao Bernardo 'Nino' VIEIRA como presidente. El régimen de VIEIRA suprimió la oposición política y purgó rivales políticos. Varios intentos de golpe a lo largo de la década de 1980 y principios de los noventa no le desencadenaron, pero un motín militar y una guerra civil en 1999 llevó al despojo de VIEIRA. En 2000, un gobierno de transición entregó el poder al líder de la oposición Kumba YALA. En 2003, un golpe militar sin sangre derrocó a YALA e instaló al empresario Henrique ROSA como presidente interino. En 2005, VIEIRA fue reelegido y se comprometió a proseguir el desarrollo económico y la reconciliación nacional; fue asesinado en 2009. Malam Bacai SANHA fue elegido presidente, pero falleció en 2012 de una enfermedad a largo plazo. Un golpe militar bloqueó la segunda ronda de las elecciones para reemplazarlo, pero después de la mediación de la Comunidad Económica de los Estados del África Occidental, un gobierno civil de transición asumió el poder. En 2014, José Mario VAZ fue elegido presidente en una elección libre y justa, y en 2019 se convirtió en el primer presidente en la historia de Guinea-Bissau para completar un mandato completo. Umaro Sissoco EMBALO fue elegido presidente en 2019, pero no asumió el cargo hasta 2020 debido a un desafío prolongado a los resultados electorales."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "África occidental, fronteriza con el Océano Atlántico Norte, entre Guinea y el Senegal"
+  },
+  "geographic_coordinates": {
+   "text": "12 00 N, 15 00 W"
+  },
+  "map_references": {
+   "text": "África"
+  },
+  "area": {
+   "total": {
+    "text": "36.125 km2",
+    "parsed": {
+     "value": 36125,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "28,120 km2",
+    "parsed": {
+     "value": 28120,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "8,005 km2",
+    "parsed": {
+     "value": 8005,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "ligeramente menos de tres veces el tamaño de Connecticut"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "762 km",
+    "parsed": {
+     "value": 762,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Guinea 421 km; Senegal 341 km"
+   }
+  },
+  "coastline": {
+   "text": "350 km",
+   "parsed": {
+    "value": 350,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "tropical; generalmente caliente y húmedo; estación lluviosa tipo monzónal (junio a noviembre) con vientos suroestes; estación seca (diciembre a mayo) con vientos dañinos noreste"
+  },
+  "terrain": {
+   "text": "en su mayoría baja llanura costera con una costa estuarina profundamente sembrada que se eleva a la sabana en el este; numerosas islas costeras, incluyendo el Arquipelago Dos Bijagos, compuesto por 18 islas principales y muchos pequeños islotes"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Dongol Ronde 277 m"
+   },
+   "lowest_point": {
+    "text": "Océano Atlántico 0 m"
+   },
+   "mean_elevation": {
+    "text": "70 m",
+    "parsed": {
+     "value": 70,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "pescado, madera, fosfatos, bauxita, arcilla, granito, piedra caliza, depósitos sin explotar del petróleo"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "29,9% (2023 est.)",
+    "parsed": {
+     "value": 29.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 14,1% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 8,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 6,9% (2023 est.)"
+   },
+   "forest": {
+    "text": "75% (2023 est.)",
+    "parsed": {
+     "value": 75,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "0% (2023 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "250 km2 (2012)",
+   "parsed": {
+    "value": 250,
+    "unit": "sq km",
+    "year": 2012
+   }
+  },
+  "major_aquifers": {
+   "text": "Cuenca del Senegalo Mauricio"
+  },
+  "population_distribution": {
+   "text": "aproximadamente una quinta parte de la población vive en la ciudad capital de Bissau a lo largo de la costa atlántica; el resto se distribuye entre las ocho regiones principalmente rurales, como se muestra en este mapa de distribución de la población"
+  },
+  "natural_hazards": {
+   "text": "caliente, seco, polvorienta la estufa de harmattan puede reducir la visibilidad durante la estación seca; incendios de cepillo"
+  },
+  "geography_note": {
+   "text": "este pequeño país es pantanoso a lo largo de su costa occidental y es bajo tierra"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "2.132.325 (2024 est.)",
+    "parsed": {
+     "value": 2132325,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "1,042,910",
+    "parsed": {
+     "value": 1042910
+    }
+   },
+   "female": {
+    "text": "1,089,415",
+    "parsed": {
+     "value": 1089415
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Bissau-Guinean(s)"
+   },
+   "adjective": {
+    "text": "Bissau-Guinean"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Balanta 30%, Fulani 30%, Manjaco 14%, Mandinga 13%, Papel 7%, grupos étnicos menores no especificados 6% (2015 est.)"
+  },
+  "languages": {
+   "text": "Criollo portugués, portugués (oficial; utilizado en gran medida como segundo o tercer idioma), Pular (un idioma Fula), Mandingo"
+  },
+  "religions": {
+   "text": "Musulmán 46,1%, religiones populares 30,6%, Christian 18.9%, otro o no afiliado 4,4% (2020 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "42,3% (hombre 453,513/mujer 448,514)",
+    "parsed": {
+     "value": 42.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "54.6% (hombre 561,868/mujer 602,280)",
+    "parsed": {
+     "value": 54.6,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "3.1% (2024 est.) (hombre 27.529/mujer 38,621)",
+    "parsed": {
+     "value": 3.1,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 83.2,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "77.5 (2024 est.)",
+    "parsed": {
+     "value": 77.5,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "5.7 (2024 est.)",
+    "parsed": {
+     "value": 5.7,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "17.6 (2024 est.)",
+    "parsed": {
+     "value": 17.6,
+     "year": 2024
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "18,5 años (2025 est.)",
+    "parsed": {
+     "value": 18.5,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "17,8 años",
+    "parsed": {
+     "value": 17.8,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "18,9 años",
+    "parsed": {
+     "value": 18.9,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "2.55% (2025 est.)",
+   "parsed": {
+    "value": 2.55,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "35.82 nacimientos/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 35.82,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "6.99 muertes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 6.99,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-3.36 migrant(s)/1,000 population (2025 est.)",
+   "parsed": {
+    "value": -3.36,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "aproximadamente una quinta parte de la población vive en la ciudad capital de Bissau a lo largo de la costa atlántica; el resto se distribuye entre las ocho regiones principalmente rurales, como se muestra en este mapa de distribución de la población"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "45,5% de la población total (2023)",
+    "parsed": {
+     "value": 45.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "3.22% de tasa anual de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 3.22,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "664.000 BISSAU (capital) (2023)",
+   "parsed": {
+    "value": 664000,
+    "unit": "BISSAU",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1,03 hombres/mujer",
+    "parsed": {
+     "value": 1.03,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.01 macho(s)/mujer",
+    "parsed": {
+     "value": 1.01,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "0,93 hombres/mujeres",
+    "parsed": {
+     "value": 0.93,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.71 male(s)/female",
+    "parsed": {
+     "value": 0.71,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.96 male(s)/female (2024 est.)",
+    "parsed": {
+     "value": 0.96,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "505 muertes/100.000 nacidos vivos (2023 est.)",
+   "parsed": {
+    "value": 505,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "45.1 muertes/1,000 nacidos vivos (2025 est.)",
+    "parsed": {
+     "value": 45.1,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "52 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 52,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "40,6 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 40.6,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "64,5 años (2024 est.)",
+    "parsed": {
+     "value": 64.5,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "62,2 años",
+    "parsed": {
+     "value": 62.2,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "66,8 años",
+    "parsed": {
+     "value": 66.8,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "4.59 niños nacidos/mujer (2025 est.)",
+   "parsed": {
+    "value": 4.59,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "2.26 (2025 est.)",
+   "parsed": {
+    "value": 2.26,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbana: 73,1% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 52.5% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 61,8% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 26,9% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 47.5% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 38,2% de la población (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "8.2% del PIB (2021)",
+    "parsed": {
+     "value": 8.2,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "5.2% del presupuesto nacional (2022 est.)",
+    "parsed": {
+     "value": 5.2,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "0,25 médicos/1,000 habitantes (2022)",
+   "parsed": {
+    "value": 0.25,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbana: 72,2% de la población (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 23,8% de la población (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 45,6% de la población (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbana: 27,8% de la población (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 76,2% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 54,4% de la población (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "9.5% (2016)",
+   "parsed": {
+    "value": 9.5,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "3.21 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 3.21,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "0.41 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.41,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "0.98 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.98,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "0,54 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 0.54,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "1.28 litros de alcohol puro (2019 est.)",
+    "parsed": {
+     "value": 1.28,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "6,7% (2025 est.)",
+    "parsed": {
+     "value": 6.7,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "13,2% (2025 est.)",
+    "parsed": {
+     "value": 13.2,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "0,5% (2025 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "children_under_the_age_of_5_years_underweight": {
+   "text": "18.8% (2019 est.)",
+   "parsed": {
+    "value": 18.8,
+    "unit": "%",
+    "year": 2019
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "59% (2019 est.)",
+   "parsed": {
+    "value": 59,
+    "unit": "%",
+    "year": 2019
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "8.1% (2019)",
+    "parsed": {
+     "value": 8.1,
+     "unit": "%",
+     "year": 2019
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "25.7% (2019)",
+    "parsed": {
+     "value": 25.7,
+     "unit": "%",
+     "year": 2019
+    }
+   },
+   "men_married_by_age_18": {
+    "text": "2.2% (2019)",
+    "parsed": {
+     "value": 2.2,
+     "unit": "%",
+     "year": 2019
+    }
+   }
+  },
+  "education_expenditure": {
+   "text": "2.7% del PIB (2020 est.)",
+   "parsed": {
+    "value": 2.7,
+    "unit": "%",
+    "year": 2020
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "63,9% (2022 est.)",
+    "parsed": {
+     "value": 63.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "male": {
+    "text": "77,3% (2022 est.)",
+    "parsed": {
+     "value": 77.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "female": {
+    "text": "52.2% (2022 est.)",
+    "parsed": {
+     "value": 52.2,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "deforestación (sobrecosección de árboles con fines maderables y agrícolas); erosión del suelo; sobregrazamiento; sobrepesca"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Biodiversity, Climate Change, Climate Change-Kyoto Protocol, Climate Change-Paris Agreement, Comprehensive Nuclear Test Ban, Desertification, Endangered Species, Hazardous Wastes, Law of the Sea, Nuclear Test Ban, Ozone Layer Protection, Ship Pollution, Wetlands, Whaling"
+   },
+   "signed_but_not_ratified": {
+    "text": "ninguno de los acuerdos seleccionados"
+   }
+  },
+  "climate": {
+   "text": "tropical; generalmente caliente y húmedo; estación lluviosa tipo monzónal (junio a noviembre) con vientos suroestes; estación seca (diciembre a mayo) con vientos dañinos noreste"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "29,9% (2023 est.)",
+    "parsed": {
+     "value": 29.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 14,1% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 8,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 6,9% (2023 est.)"
+   },
+   "forest": {
+    "text": "75% (2023 est.)",
+    "parsed": {
+     "value": 75,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "0% (2023 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "45,5% de la población total (2023)",
+    "parsed": {
+     "value": 45.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "3.22% de tasa anual de cambio (2020-25 est.)",
+    "parsed": {
+     "value": 3.22,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "366.000 toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 366000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "1 toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "366.000 toneladas métricas de CO2 (2023 est.)",
+    "parsed": {
+     "value": 366000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "42.6 microgramos por metro cúbico (2019 est.)",
+   "parsed": {
+    "value": 42.6,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "289,500 toneladas (2024 est.)",
+    "parsed": {
+     "value": 289500,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "10.1% (2022 est.)",
+    "parsed": {
+     "value": 10.1,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "34,1 millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 34100000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "11.9 millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 11900000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "144 millones de metros cúbicos (2022 est.)",
+    "parsed": {
+     "value": 144000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "31.4 billones de metros cúbicos (2022 est.)",
+   "parsed": {
+    "value": 31400000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "República de Guinea-Bissau"
+   },
+   "conventional_short_form": {
+    "text": "Guinea-Bissau"
+   },
+   "local_long_form": {
+    "text": "Republica da Guine-Bissau"
+   },
+   "local_short_form": {
+    "text": "Guine-Bissau"
+   },
+   "former": {
+    "text": "Portugal"
+   },
+   "etymology": {
+    "text": "el país es nombrado en parte después de la región de Guinea del África Occidental que se encuentra a lo largo del Golfo de Guinea; el nombre en sí se deriva de la palabra Tuareg aginaw, que significa \"pueblo negro\", Bissau, el nombre de la ciudad capital, distingue al país de la vecina Guinea y se deriva del pueblo biyu local"
+   }
+  },
+  "government_type": {
+   "text": "república semipresidencial"
+  },
+  "capital": {
+   "name": {
+    "text": "Bissau"
+   },
+   "geographic_coordinates": {
+    "text": "11 51 N, 15 35 W"
+   },
+   "time_difference": {
+    "text": "UTC 0 (5 horas antes de Washington, DC, durante el tiempo estándar)"
+   },
+   "etymology": {
+    "text": "el nombre se deriva del pueblo biyu local y se utiliza para distinguir el país de la vecina Guinea"
+   }
+  },
+  "administrative_divisions": {
+   "text": "9 regiones (regios, singular - regiao); Bafata, Biombo, Bissau, Bolama/Bijagos, Cacheu, Gabu, Oio, Quinara, Tombali",
+   "parsed": {
+    "value": 9,
+    "unit": "regions"
+   }
+  },
+  "legal_system": {
+   "text": "sistema mixto de derecho civil, que incorpora el derecho portugués a la independencia; influenciado por la Comunidad Económica de los Estados de África Occidental (CEDEAO), la Unión Económica y Monetaria del África Occidental (UEMOA), el derecho público francofónico africano y el derecho consuetudinario"
+  },
+  "constitution": {
+   "history": {
+    "text": "promulgada el 16 de mayo de 1984"
+   },
+   "amendment_process": {
+    "text": "propuesta por la Asamblea Popular Nacional si apoyada por al menos un tercio de sus miembros, por el Consejo de Estado (órgano asesor presidencial), o por el gobierno; la aprobación requiere aprobación por al menos dos tercios de voto mayoritario de la Asamblea; los artículos constitucionales sobre la forma republicana y secular del gobierno y la soberanía nacional no pueden ser modificados"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "acepta la jurisdicción obligatoria de la Corte Internacional de Justicia; Estado no miembro de la Corte Penal Internacional"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "sí"
+   },
+   "citizenship_by_descent_only": {
+    "text": "sí"
+   },
+   "dual_citizenship_recognized": {
+    "text": "no"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 años",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 años; universal",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Presidente interino General Horta Nta Na MAN (desde el 27 de noviembre de 2025)"
+   },
+   "head_of_government": {
+    "text": "Primer Ministro interino Ilídio Vieira TE (desde el 28 de noviembre de 2025)"
+   },
+   "cabinet": {
+    "text": "Gabinete designado por el Primer Ministro, nombrado por el Presidente"
+   },
+   "election_appointment_process": {
+    "text": "presidente elegido directamente por el voto popular de la mayoría absoluta en 2 rondas, si es necesario, por hasta 2 mandatos consecutivos de 5 años; primer ministro nombrado por el presidente tras consulta con los líderes del partido en la Asamblea Popular Nacional"
+   },
+   "most_recent_election_date": {
+    "text": "23 de noviembre de 2025"
+   },
+   "election_results": {
+    "text": "2025: Umaro Sissoco EMBALO (Madem G15) y Fernando DIAS da Costa (PRS) reivindicaron la victoria en la primera vuelta; un golpe impidió la liberación de los resultados electorales después de que las boletas fueran destruidas\n\n2019: Umaro Sissoco EMBALO eligió presidente en segunda vuelta; por ciento de voto en primera vuelta - Domingos Simoes PEREIRA (PAIGC) 40.1%, Umaro Sissoco EMBALO (Madem G15) 27,7%, Nuno Gomez NABIAM (APU-PDGB) 13,2%, José Mario VAZ (independiente) 12,4%, otro 6,6%; por ciento de voto en segundo round",
+    "parsed": {
+     "value": 2025,
+     "unit": ": Umaro Sissoco EMBALO",
+     "year": 2019
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2025",
+    "parsed": {
+     "value": 2025
+    }
+   },
+   "note": "nota: las elecciones se celebraron el 23 de noviembre de 2025; un golpe militar el 26 de noviembre suspendió el proceso electoral, detuvo al presidente sentado, juró en un presidente de transición y nombró un gabinete por un año"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Asamblea Nacional Popular (Assembleia Nacional Popular)"
+   },
+   "legislative_structure": {
+    "text": "unicameral"
+   },
+   "number_of_seats": {
+    "text": "102 (todos elegidos directamente)",
+    "parsed": {
+     "value": 102
+    }
+   },
+   "electoral_system": {
+    "text": "representación proporcional"
+   },
+   "scope_of_elections": {
+    "text": "plena renovación"
+   },
+   "term_in_office": {
+    "text": "4 años",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "11/23/2025",
+    "parsed": {
+     "value": 11,
+     "unit": "/23/2025"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Alianza Inclusiva Plataforma/Coalición Terra (54); Movimiento por la Alternación Democrática (MADEM G.15) (29); Partido por la Renovación Social (PRS) (12); Partido de los Trabajadores Bissau-Guinean (6); Otros (1)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "9.8%",
+    "parsed": {
+     "value": 9.8,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Noviembre 2029"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Tribunal Supremo o Tribunal Supremo de Justica (consistencia de 9 magistrados y organización en las Salas de Controversias Civil, Penal y Social y Administrativa)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "jueces nombrados por el Consejo Superior de la Magistratura, un importante órgano gubernamental responsable de los nombramientos de jueces, despidos y disciplina judicial; jueces nombrados por el presidente para la vida"
+   },
+   "subordinate_courts": {
+    "text": "Tribunal de Apelaciones; tribunales regionales (primera instancia); tribunales militares"
+   },
+   "note": "nota: el Tribunal Supremo tiene tanto apelación como jurisdicción constitucional"
+  },
+  "political_parties": {
+   "text": "African Party for the Independence of Guinea and Cabo Verde or PAIGC\nPartido de Convergencia Democrática o PCD\nMovimiento para Grupo de Alternación Democrática de 15 o MADEM-G15\nAsamblea Popular Nacional – Partido Democrático de Guinea Bissau o APU-PDGB\nNuevo Partido Democracia o PND\nPartido para la Renovación Social o PRS\nPartido Republicano para la Independencia y el Desarrollo o PRID\nUnion for Change or UM"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador Maria Da Conceição NOBRE CABRAL (desde el 18 de septiembre de 2024)"
+   },
+   "chancery": {
+    "text": "918 16th Street, NW (Mezzanine Suite)\nWashington DC 20006"
+   },
+   "telephone": {
+    "text": "[1] (202) 872-4222"
+   },
+   "fax": {
+    "text": "[1] (202) 872-4226"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Embajador Michael RAYNOR (desde el 20 de abril de 2022)"
+   },
+   "mailing_address": {
+    "text": "2080 Bissau Place, Washington DC 20521-2080",
+    "parsed": {
+     "value": 2080,
+     "unit": "Bissau Place"
+    }
+   },
+   "email_address_and_website": {
+    "text": "dakarACS@state.gov\n\nhttps://gw.usmission.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "UNCP, AfDB, AOSIS, AU, CPLP, ECOWAS, FAO, FZ, G-77, IBRD, ICAO, ICRM, IDA, IDB, IFAD, IFC, IFRCS, ILO, IMF, IMO, Interpol, IOC, IOM, IPU, ONUDI, ITU, ITUC (NGOs), MIGA, MINUSMA, NAM"
+  },
+  "independence": {
+   "text": "24 de septiembre de 1973 (declarado); 10 de septiembre de 1974 (de Portugal)"
+  },
+  "national_holiday": {
+   "text": "Independence Day, 24 September (1973)"
+  },
+  "flag": {
+   "text": "descripción: dos bandas horizontales iguales de amarillo (top) y verde, con una banda roja vertical en el lado izquierdo; una estrella negra de cinco puntos se centra en la banda roja\n\nsignifica: amarillo significa el sol, verde por la esperanza, rojo por la sangre derramada durante la lucha por la independencia; la estrella negra representa la unidad africana\n\nhistoria: utiliza los colores del movimiento panafricano; la bandera ghanesa fuertemente influenciado el diseño"
+  },
+  "national_symbol_s": {
+   "text": "estrella negra"
+  },
+  "national_color_s": {
+   "text": "rojo, amarillo, verde, negro"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Esta e a Nossa Patria Bem Amada\" (Este es Nuestro País Amado)"
+   },
+   "lyrics_music": {
+    "text": "Amilcar Lopes CABRAL/XIAO He"
+   },
+   "history": {
+    "text": "adoptó 1974; una delegación de Portugal visitó China en 1963 y escuchó música de XIAO He; Amilcar Lopes CABRAL, el líder del movimiento independentista de Guinea-Bissau, pidió al compositor que creara una pieza que inspiraría a su pueblo a luchar por la independencia"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "1 (natural)",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Ecosistemas costeros y marinos del archipiélago de Bijagós – Omatí Minhô (n)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "economía de África occidental extremadamente pobre; fuerza de trabajo étnicamente diversa; aumento de los gastos gubernamentales; ligera inflación debido a las perturbaciones del suministro de alimentos; importante exportador de anacardos; inestabilidades de la banca sistémica y corrupción; vulnerable a las perturbaciones del precio del petróleo"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "$5.912 mil millones (2024 est.)",
+    "parsed": {
+     "value": 5912000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "$5.64 mil millones (2023 est.)",
+    "parsed": {
+     "value": 5640000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "$5.399 mil millones (2022 est.)",
+    "parsed": {
+     "value": 5399000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "4.8% (2024 est.)",
+    "parsed": {
+     "value": 4.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "4.5% (2023 est.)",
+    "parsed": {
+     "value": 4.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "5,6% (2022 est.)",
+    "parsed": {
+     "value": 5.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "2.700 dólares (2024 est.)",
+    "parsed": {
+     "value": 2700,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "2.600 dólares (2023 est.)",
+    "parsed": {
+     "value": 2600,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "2.600 dólares (2022 est.)",
+    "parsed": {
+     "value": 2600,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "nota: datos en 2021 dólares"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "$2.12 billion (2024 est.)",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "parsed": {
+    "value": 2120000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "3.8% (2024 est.)",
+    "parsed": {
+     "value": 3.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "7.1% (2023 est.)",
+    "parsed": {
+     "value": 7.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "9.4% (2022 est.)",
+    "parsed": {
+     "value": 9.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: cambio anual % basado en los precios del consumidor"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "36.8% (2024 est.)",
+    "parsed": {
+     "value": 36.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "16.6% (2024 est.)",
+    "parsed": {
+     "value": 16.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "42.1% (2024 est.)",
+    "parsed": {
+     "value": 42.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "77% (2024 est.)",
+    "parsed": {
+     "value": 77,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "17.8% (2024 est.)",
+    "parsed": {
+     "value": 17.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "22.8% (2024 est.)",
+    "parsed": {
+     "value": 22.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "-1.9% (2024 est.)",
+    "parsed": {
+     "value": -1.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "12.5% (2024 est.)",
+    "parsed": {
+     "value": 12.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-28,2% (2024 est.)",
+    "parsed": {
+     "value": -28.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: las cifras pueden no totalizar el 100% debido a redondeo o lagunas en la recopilación de datos"
+  },
+  "agricultural_products": {
+   "text": "arroz, nueces, anacardos, verduras de raíz, fruta de palma aceitera, plátanos, mandioca, cocos, verduras, batatas (2023)",
+   "note": "nota: 10 productos agrícolas de primera calidad basados en tonnage"
+  },
+  "industries": {
+   "text": "productos agrícolas procesamiento, cerveza, refrescos"
+  },
+  "industrial_production_growth_rate": {
+   "text": "8% (2024 est.)",
+   "note": "nota: cambio anual del valor industrial añadido basado en moneda local constante",
+   "parsed": {
+    "value": 8,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "2024 est.)",
+   "note": "nota: número de personas mayores de 15 años que trabajan o buscan trabajo",
+   "parsed": {
+    "value": 845300,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "2,7% (2024 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "2,7% (2023 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "2,7% (2022 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "nota: % de la fuerza laboral que busca empleo"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "2.8% (2024 est.)",
+    "parsed": {
+     "value": 2.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "3,4% (2024 est.)",
+    "parsed": {
+     "value": 3.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "2% (2024 est.)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "nota: % de la fuerza laboral de 15 a 24 años buscando empleo"
+  },
+  "population_below_poverty_line": {
+   "text": "50,5% (2021 est.)",
+   "note": "nota: porcentaje de la población con ingresos por debajo del umbral nacional de pobreza",
+   "parsed": {
+    "value": 50.5,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2021": {
+    "text": "(2021 est.)",
+    "parsed": {
+     "value": 33.4,
+     "year": 2021
+    }
+   },
+   "note": "nota: índice (0-100) de la distribución de los ingresos; valores superiores representan una mayor desigualdad"
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "3.4% (2021 est.)",
+    "parsed": {
+     "value": 3.4,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "highest_10": {
+    "text": "26.1% (2021 est.)",
+    "parsed": {
+     "value": 26.1,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "nota: porcentaje de ingresos acumulados al 10% más bajo y más alto de la población"
+  },
+  "remittances": {
+   "remittances_2023": {
+    "text": "9.8% del PIB (2023 est.)",
+    "parsed": {
+     "value": 9.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "10.3% del PIB (2022 est.)",
+    "parsed": {
+     "value": 10.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "remittances_2021": {
+    "text": "11% del PIB (2021 est.)",
+    "parsed": {
+     "value": 11,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "nota: transferencias personales y compensación entre personas/personas/personas residentes y no residentes"
+  },
+  "budget": {
+   "revenues": {
+    "text": "269.794 millones de dólares (2023 est.)",
+    "parsed": {
+     "value": 269794000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "$450.953 millones (2023 est.)",
+    "parsed": {
+     "value": 450953000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: ingresos y gastos del Gobierno central (excluidos los subsidios/unidades extrapresupuestarias/fondos de seguridad social) convertidos a dólares de los EE.UU. por tipo de cambio oficial promedio para el año indicado"
+  },
+  "public_debt": {
+   "public_debt_2016": {
+    "text": "57,9% del PIB (2016 est.)",
+    "parsed": {
+     "value": 57.9,
+     "unit": "%",
+     "year": 2016
+    }
+   }
+  },
+  "taxes_and_other_revenues": {
+   "text": "8.8% (del PIB) (2023 est.)",
+   "note": "nota: ingresos fiscales del gobierno central como porcentaje del PIB",
+   "parsed": {
+    "value": 8.8,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2023": {
+    "text": "- 160.169 millones de dólares (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "- 146,64 millones (2022 est.)"
+   },
+   "current_account_balance_2021": {
+    "text": "-14.128 millones (2021 est.)"
+   },
+   "note": "nota: saldo de los pagos - comercio neto e ingresos primarios y secundarios en dólares corrientes"
+  },
+  "exports": {
+   "exports_2023": {
+    "text": "$284,5 millones (2023 est.)",
+    "parsed": {
+     "value": 284500000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "$280.065 millones (2022 est.)",
+    "parsed": {
+     "value": 280065000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "exports_2021": {
+    "text": "$334.904 millones (2021 est.)",
+    "parsed": {
+     "value": 334904000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "nota: saldo de los pagos - exportaciones de bienes y servicios en dólares corrientes"
+  },
+  "exports_partners": {
+   "text": "India 66%, Chile 9%, Costa de Marfil 5%, Ghana 4%, Países Bajos 3% (2023)",
+   "note": "nota: los cinco principales asociados exportadores basados en porcentajes de las exportaciones"
+  },
+  "exports_commodities": {
+   "text": "coco, nueces de cerezo, pescado, aceite de pescado, crustáceos procesados, extracto de malta (2023)",
+   "note": "nota: los cinco principales productos básicos de exportación basados en el valor en dólares"
+  },
+  "imports": {
+   "imports_2023": {
+    "text": "$592.095 millones (2023 est.)",
+    "parsed": {
+     "value": 592095000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "577.899 millones de dólares (2022 est.)",
+    "parsed": {
+     "value": 577899000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "imports_2021": {
+    "text": "$518.162 millones (2021 est.)",
+    "parsed": {
+     "value": 518162000.00000006,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "note": "nota: saldo de los pagos - importaciones de bienes y servicios en dólares corrientes"
+  },
+  "imports_partners": {
+   "text": "Senegal 28%, Portugal 24%, China 11%, Gambia, El 10%, Pakistán 4% (2023)",
+   "note": "nota: los cinco principales socios de importación basados en porcentajes de las importaciones"
+  },
+  "imports_commodities": {
+   "text": "refinado petróleo, barras de hierro, arroz, plásticos, agua con sabor (2023)",
+   "note": "nota: los cinco principales productos básicos de importación basados en el valor en dólares"
+  },
+  "debt_external": {
+   "debt_external_2023": {
+    "text": "$896.812 millones (2023 est.)",
+    "parsed": {
+     "value": 896812000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "nota: valor actual de la deuda externa en dólares estadounidenses corrientes"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Communaute Financiere Africaine francos (XOF) por dólar estadounidense -"
+   },
+   "exchange_rates_2024": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 606.345,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "2023 est.)",
+    "parsed": {
+     "value": 606.57,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "623.76 (2022 est)",
+    "parsed": {
+     "value": 623.76,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "554.531 (2021 est)",
+    "parsed": {
+     "value": 554.531,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "575.586 (2020 est.)",
+    "parsed": {
+     "value": 575.586,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "37.4% (2022 est.)",
+    "parsed": {
+     "value": 37.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "electrification_urban_areas": {
+    "text": "61%",
+    "parsed": {
+     "value": 61,
+     "unit": "%"
+    }
+   },
+   "electrification_rural_areas": {
+    "text": "15.8%",
+    "parsed": {
+     "value": 15.8,
+     "unit": "%"
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "29.000 kW (2023 est.)",
+    "parsed": {
+     "value": 29000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "79,8 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 79800000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "6 millones de kWh (2023 est.)",
+    "parsed": {
+     "value": 6000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "96,5% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 96.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "3.5% de la capacidad total instalada (2023 est.)",
+    "parsed": {
+     "value": 3.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "imports": {
+    "text": "1 toneladas métricas (2023 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "refined_petroleum_consumption": {
+    "text": "2.000 bbl/day (2023 est.)",
+    "parsed": {
+     "value": 2000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "2.351 millones de Btu/person (2023 est.)",
+    "parsed": {
+     "value": 2351000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "0 (2022 est.)",
+    "parsed": {
+     "value": 0,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "(2022 est.) menos de 1"
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "2,76 millones (2023 est.)",
+    "parsed": {
+     "value": 2760000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "126 (2022 est.)",
+    "parsed": {
+     "value": 126,
+     "year": 2022
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "1 estación de televisión estatal, Televisao da Guine-Bissau (TGB) y una segunda estación, Radio e Televisao de Portugal (RTP) África, operada por la emisora pública portuguesa (RTP); 1 emisora de radio estatal, varias estaciones de radio privadas y algunas estaciones de radio comunitarias; están disponibles múltiples emisoras internacionales (2019)",
+   "parsed": {
+    "value": 1,
+    "unit": "state-owned TV station",
+    "year": 2019
+   }
+  },
+  "internet_country_code": {
+   "text": ".gw"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "33% (2023 est.)",
+    "parsed": {
+     "value": 33,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "7.000 (2023 est.)",
+    "parsed": {
+     "value": 7000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "(2023 est.) menos de 1"
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "J5"
+  },
+  "airports": {
+   "text": "7 (2025)",
+   "parsed": {
+    "value": 7,
+    "year": 2025
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "20 (2023)",
+    "parsed": {
+     "value": 20,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "transporte a granel 3, carga general 12, otros 5"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "2 (2024)",
+    "parsed": {
+     "value": 2,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "small": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "very_small": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "key_ports": {
+    "text": "Bissau, Río Cacheu"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Fuerza Armada Revolucionaria Popular (Forcas Armadas Revolucionarias do Povo o FARP): Ejército, Armada, Fuerza Aérea\n\nMinistry of Internal Administration: National Guard (a gendarmerie force), Public Order Police, Border Police, Rapid Intervention Police, Maritime Police (2025)",
+   "note": "nota: la Policía del Orden Público es responsable de mantener el orden público, mientras que la Policía Judicial, dependiente del Ministerio de Justicia, tiene la responsabilidad primordial de investigar el tráfico de drogas, el terrorismo y otros delitos transnacionales"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "1.2% del PIB (2024 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1.2% del PIB (2023 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1.4% del PIB (2022 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1.5% del PIB (2021 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "1.5% del PIB (2020 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "estimados 4.000 FARP activos (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "el FARP está equipado principalmente con armas y equipo de la era soviética (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18 a 25 años para el servicio militar obligatorio selectivo para hombres y mujeres (el servicio de la Fuerza Aérea es voluntario) (2025)",
+   "parsed": {
+    "value": 18,
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "las Fuerzas Armadas (FARP) se centran en la seguridad externa, pero también tienen algunos deberes de seguridad interna; el FARP y la Guardia Nacional paramilitar han influenciado en la política del país desde la independencia y han intentado varios golpes; desde los años 2000 el FARP ha sufrido diversos intentos de reforma del sector de la defensa y la seguridad bajo los auspicios de la Unión Africana, la UE, la Comunidad Económica de África Occidental (CEDEAO), y la ONU (2025)"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "54 (2024 est.)",
+    "parsed": {
+     "value": 54,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

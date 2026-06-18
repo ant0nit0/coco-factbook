@@ -1,0 +1,971 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Los australianos establecieron las Islas Marianas del Norte alrededor de 1500 a.C. Estas personas se convirtieron en los indígenas Chamorro y fueron influenciadas por las migraciones posteriores, incluyendo los Micronesias en el primer siglo A.D. e isla de Asia sudoriental alrededor de 900. El explorador español Ferdinand MAGELLAN navegaba por las Islas Marianas en 1521, y España las reclamaba en 1565. España colonizó formalmente las Islas Marianas en 1668 y administró el archipiélago de Guam. La brutal represión española del Chamorro, junto con nuevas enfermedades y guerras intermitentes, redujo a la población indígena en alrededor del 90% en el 1700. Con una dinámica similar en Guam, España obligó al Chamorro de las Islas Marianas del Norte a reasentarse allí. Para cuando regresaron, muchos otros Micronesias, entre ellos Chuukese y Yapese, ya se habían asentado en sus islas.\n\nEn 1898, España cedió a Guam a los Estados Unidos después de la Guerra Española-Americana, pero vendió las Islas Marianas del Norte a Alemania bajo el Tratado Alemán-Español de 1899. Alemania administró el territorio de Nueva Guinea alemana, pero adoptó un enfoque práctico para la vida cotidiana. Tras la Primera Guerra Mundial, el Japón administró las islas bajo un mandato de la Liga de las Naciones. Japón se centró en la producción de azúcar y trajo a miles de trabajadores japoneses, que rápidamente superó el Chamorro en las islas. Durante la Segunda Guerra Mundial, Japón invadió Guam desde las Islas Marianas del Norte y utilizó a Marianan Chamorro como traductores con Guamanian Chamorro, creando fricción entre las dos comunidades Chamorro que continúa hasta hoy. Estados Unidos captó las Islas Marianas del Norte en 1944 después de la Batalla de Saipan y posteriormente las administró como parte del Territorio en Fideicomiso de las Islas del Pacífico (TTPI).\n\nEn cuatro ocasiones en los años 50 y 1960, los votantes optaron por la integración con Guam, que Guam rechazó en 1969. En 1978, las Islas Marianas del Norte recibieron autogobierno separados del resto de la TTPI, y en 1986 se concedió la ciudadanía estadounidense a los isleños, con el territorio que estaba bajo soberanía estadounidense como la Comunidad de las Islas Marianas del Norte (CNMI). En 2009, el CNMI se convirtió en el último territorio de Estados Unidos para elegir un delegado novoting en el Congreso de los Estados Unidos."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Oceanía, islas en el Océano Pacífico Norte, cerca de tres cuartas partes del camino de Hawaii a Filipinas"
+  },
+  "geographic_coordinates": {
+   "text": "15 12 N, 145 45 E"
+  },
+  "map_references": {
+   "text": "Oceanía"
+  },
+  "area": {
+   "total": {
+    "text": "464 km2",
+    "parsed": {
+     "value": 464,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "464 km2",
+    "parsed": {
+     "value": 464,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "0 km2",
+    "parsed": {
+     "value": 0,
+     "unit": "sq km"
+    }
+   },
+   "note": "nota: consta de 14 islas incluyendo Saipan, Rota y Tinian"
+  },
+  "area_comparative": {
+   "text": "2.5 veces el tamaño de Washington, D.C.",
+   "parsed": {
+    "value": 2.5,
+    "unit": "times the size of Washington"
+   }
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "0 km",
+    "parsed": {
+     "value": 0,
+     "unit": "km"
+    }
+   }
+  },
+  "coastline": {
+   "text": "1,482 km",
+   "parsed": {
+    "value": 1482,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "marino tropical; moderado por vientos del noreste, poca variación de temperatura estacional; estación seca de diciembre a junio, estación lluviosa de julio a octubre"
+  },
+  "terrain": {
+   "text": "las islas del sur en este archipiélago de tendencia norte-sur son calizas, con arrecifes de coral fring; las islas del norte son volcánicas, con volcanes activos en varias islas"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Volcán Agrihan 965 m"
+   },
+   "lowest_point": {
+    "text": "Océano Pacífico 0 m"
+   }
+  },
+  "natural_resources": {
+   "text": "tierra cultivable, peces"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "1,2% (2023 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 0,2% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 0,2% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 0,8% (2023 est.)"
+   },
+   "forest": {
+    "text": "53% (2023 est.)",
+    "parsed": {
+     "value": 53,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "45.9% (2023 est.)",
+    "parsed": {
+     "value": 45.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "1 km2 (2012)",
+   "parsed": {
+    "value": 1,
+    "unit": "sq km",
+    "year": 2012
+   }
+  },
+  "population_distribution": {
+   "text": "aproximadamente el 90% de la población vive en la isla de Saipan"
+  },
+  "natural_hazards": {
+   "text": "volcanes activos en Pagan y Agrihan; tifones (especialmente agosto a noviembre)"
+  },
+  "geography_note": {
+   "text": "estratégica ubicación en el Océano Pacífico Norte"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "51.118 (2024 est.)",
+    "parsed": {
+     "value": 51118,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "27,044",
+    "parsed": {
+     "value": 27044
+    }
+   },
+   "female": {
+    "text": "24,074",
+    "parsed": {
+     "value": 24074
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "NA (ciudadanos estadounidenses)"
+   },
+   "adjective": {
+    "text": "NA"
+   }
+  },
+  "ethnic_groups": {
+   "text": "50% asiático (incluye el 35,3% filipino, el 6,8% chino, el 4,2% coreano y otro 3,7% asiático), hawaiano nativo u otros isleños del Pacífico 34,9% (incluye Chamorro 23,9%, Carolinian 4,6%, y otros isleños nativos hawaianos o del Pacífico 6,4%), otros 2,5%, dos o más etnias o razas 12,7% (2010 est.)"
+  },
+  "languages": {
+   "text": "Idiomas filipinos 32,8%, Chamorro (oficial) 24,1%, inglés (oficial) 17%, otros idiomas de las islas del Pacífico 10,1% (incluye Carolinian (oficial), chino 6,8%, otros idiomas asiáticos 7,3%, otros 1,9% (2010 est.)"
+  },
+  "religions": {
+   "text": "Cristiano (la mayoría católica romana, aunque las creencias tradicionales y tabúes todavía pueden ser encontrados)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "22.1% (hombre 6,066/femenino 5,231)",
+    "parsed": {
+     "value": 22.1,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "67,7% (hombre 18,206/hombre 16,377)",
+    "parsed": {
+     "value": 67.7,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "10,2% (2024 est.) (hombre 2,772/mujer 2,466)",
+    "parsed": {
+     "value": 10.2,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 47.8,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "32.7 (2024 est.)",
+    "parsed": {
+     "value": 32.7,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "(2024 est.)",
+    "parsed": {
+     "value": 15.1,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "6.6 (2024 est.)",
+    "parsed": {
+     "value": 6.6,
+     "year": 2024
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "32,6 años (2025 est.)",
+    "parsed": {
+     "value": 32.6,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "31,8 años",
+    "parsed": {
+     "value": 31.8,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "33.2 años",
+    "parsed": {
+     "value": 33.2,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "-0,33% (2025 est.)",
+   "parsed": {
+    "value": -0.33,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "15.8 nacimientos/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 15.8,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "5.91 muertes/1,000 habitantes (2025 est.)",
+   "parsed": {
+    "value": 5.91,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-13.21 migrant(s)/1,000 population (2025 est.)",
+   "parsed": {
+    "value": -13.21,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "aproximadamente el 90% de la población vive en la isla de Saipan"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "92.1% de la población total (2023)",
+    "parsed": {
+     "value": 92.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "tasa anual de cambio del 0,36% (2020-25 est.)",
+    "parsed": {
+     "value": 0.36,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "51,000 SAIPAN (capital) (2018)",
+   "parsed": {
+    "value": 51000,
+    "unit": "SAIPAN",
+    "year": 2018
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.17 hombres/mujeres",
+    "parsed": {
+     "value": 1.17,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.16 male(s)/female",
+    "parsed": {
+     "value": 1.16,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.11 hombres/mujer",
+    "parsed": {
+     "value": 1.11,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "1.12 hombres/mujeres",
+    "parsed": {
+     "value": 1.12,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.12 macho(s)/mujer (2024 est.)",
+    "parsed": {
+     "value": 1.12,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "11.6 muertes/1,000 nacidos vivos (2025 est.)",
+    "parsed": {
+     "value": 11.6,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "14.4 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 14.4,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "9 muertes/1,000 nacidos vivos",
+    "parsed": {
+     "value": 9,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "77,1 años (2024 est.)",
+    "parsed": {
+     "value": 77.1,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "75 años",
+    "parsed": {
+     "value": 75,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "79,5 años",
+    "parsed": {
+     "value": 79.5,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "2.53 niños nacidos/mujer (2025 est.)",
+   "parsed": {
+    "value": 2.53,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "(2025 est.)",
+   "parsed": {
+    "value": 1.17,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_total": {
+    "text": "total: 100% de población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la población (2022 est.)"
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_total": {
+    "text": "total: 99,4% de la población (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,6% de la población (2022 est.)"
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "38.2% (2020 est.)",
+   "parsed": {
+    "value": 38.2,
+    "unit": "%",
+    "year": 2020
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "contaminación de las aguas subterráneas en Saipan; limpieza de vertederos; protección de especies en peligro"
+  },
+  "climate": {
+   "text": "marino tropical; moderado por vientos del noreste, poca variación de temperatura estacional; estación seca de diciembre a junio, estación lluviosa de julio a octubre"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "1,2% (2023 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "tierra cultivable: 0,2% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultivos permanentes: 0,2% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pasto permanente: 0,8% (2023 est.)"
+   },
+   "forest": {
+    "text": "53% (2023 est.)",
+    "parsed": {
+     "value": 53,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "45.9% (2023 est.)",
+    "parsed": {
+     "value": 45.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "92.1% de la población total (2023)",
+    "parsed": {
+     "value": 92.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "tasa anual de cambio del 0,36% (2020-25 est.)",
+    "parsed": {
+     "value": 0.36,
+     "unit": "%"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "32,800 toneladas (2024 est.)",
+    "parsed": {
+     "value": 32800,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "36% (2016 est.)",
+    "parsed": {
+     "value": 36,
+     "unit": "%",
+     "year": 2016
+    }
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "Commonwealth de las Islas Marianas del Norte"
+   },
+   "conventional_short_form": {
+    "text": "Islas Marianas del Norte"
+   },
+   "former": {
+    "text": "Territorio en fideicomiso de las Islas del Pacífico, Distrito de las Islas Marianas"
+   },
+   "abbreviation": {
+    "text": "CNMI"
+   },
+   "etymology": {
+    "text": "España nombró las islas en 1667 en honor de la Reina Española, MARIANA de Austria"
+   }
+  },
+  "government_type": {
+   "text": "una Comunidad en unión política con y bajo la soberanía de Estados Unidos; forma republicana de gobierno con poderes ejecutivos, legislativos y judiciales separados"
+  },
+  "dependency_status": {
+   "text": "comunidad en unión política con y bajo la soberanía de los Estados Unidos; fondos federales administrados por el Departamento del Interior de los Estados Unidos, Oficina de Asuntos Insulares"
+  },
+  "capital": {
+   "name": {
+    "text": "Saipan"
+   },
+   "geographic_coordinates": {
+    "text": "15 12 N, 145 45 E"
+   },
+   "time_difference": {
+    "text": "UTC+10 (15 horas antes de Washington, DC, durante el tiempo estándar)"
+   },
+   "etymology": {
+    "text": "el origen del nombre no está claro; probablemente viene de una palabra local que significa \"desertado\" o \"deshabitado\", pero las historias varían sobre cómo vino ser utilizado"
+   }
+  },
+  "administrative_divisions": {
+   "text": "no hay divisiones administrativas de primer orden definidas por el gobierno de Estados Unidos, pero 4 municipios son considerados de segundo orden: Islas del Norte, Rota, Saipan, Tinian"
+  },
+  "legal_system": {
+   "text": "las leyes de los EE.UU. aplican, excepto las costumbres y algunos aspectos de la tributación"
+  },
+  "constitution": {
+   "history": {
+    "text": "9 de enero de 1978 (Constitución del Commonwealth de las Islas Marianas del Norte); plena eficacia 4 de noviembre de 1986 (Acuerdo de los Países Bajos)"
+   },
+   "amendment_process": {
+    "text": "propuesta por convención constitucional, por petición pública o por la Legislatura; la ratificación de las enmiendas propuestas requiere la aprobación de los votantes en las próximas elecciones generales o elecciones especiales; las enmiendas propuestas por convención constitucional o por petición se vuelven efectivas si son aprobadas por mayoría de votantes y por lo menos dos tercios mayoría de votantes en cada uno de los dos distritos senatoriales; las enmiendas propuestas por la Legislatura son efectivas si son aprobadas por voto mayoritario"
+   }
+  },
+  "citizenship": {
+   "text": "estados Unidos"
+  },
+  "suffrage": {
+   "text": "18 años; universal",
+   "note": "nota: los habitantes son ciudadanos estadounidenses pero no votan en las elecciones presidenciales estadounidenses",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Presidente Donald J. TRUMP (desde el 20 de enero de 2025)"
+   },
+   "head_of_government": {
+    "text": "Gobernador David M. APATANG (desde el 24 de julio de 2025)"
+   },
+   "cabinet": {
+    "text": "Jurado por el presidente de la CNMI Alexandro Castro el jueves 24 de julio de 2025"
+   },
+   "election_appointment_process": {
+    "text": "presidente y vicepresidente electo indirectamente en la misma votación por un Colegio Electoral de electores elegidos de cada estado; presidente y vicepresidente cumplen un mandato de 4 años (eligible para un segundo mandato); bajo la Constitución de Estados Unidos, los residentes de las Islas Marianas del Norte no votan en elecciones para presidente y vicepresidente de Estados Unidos; sin embargo, pueden votar en elecciones presidenciales democráticas y republicanas; gobernador elegido directamente por mayoría absoluta en 2 rondas, si es necesario"
+   },
+   "most_recent_election_date": {
+    "text": "8 de noviembre de 2022, con una fuga celebrada el 25 de noviembre de 2022"
+   },
+   "election_results": {
+    "text": "2022: Arnold PALACIOS eligió gobernador en segunda vuelta; por ciento de voto en primera vuelta - Ralph TORRES (Republicano) 38.8%; Arnold PALACIOS (independiente) 32,2%, Tina SABLAN (Demócrata) 28%; por ciento de voto en segunda vuelta - Arnold PALACIOS 54%, Ralph TORRES 46%; David APATANG (independiente)\n\n2018: Ralph TORRES elegido gobernador; por ciento de voto - Ralph TORRES (Republicano) 62,2%, Juan BABAUTA (independiente) 37,8%; Arnold PALACIOS eligió gobernador teniente",
+    "parsed": {
+     "value": 2022
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2026",
+    "parsed": {
+     "value": 2026
+    }
+   }
+  },
+  "legislative_branch": {
+   "note": "nota: el delegado de las Islas Marianas del Norte en la Cámara de Representantes de los Estados Unidos puede votar cuando sirve en un comité y cuando la Cámara se reúne como el \"Comité de la Casa entera\", pero no cuando se presenta legislación para un \"pago completo\" Votos en la Cámara de Representantes"
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Tribunal Supremo de la Commonwealth de las Islas Marianas del Norte (CNMI) (consistencia de la justicia principal y 2 jueces asociados); Tribunal Federal de Distrito (consistencias de 1 juez)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Magistrados del Tribunal Supremo del CNMI nombrados por el gobernador y confirmados por el Senado del CNMI; jueces nombrados por 8 años y otro mandato si son elegidos directamente en una elección popular; jueces del Tribunal Federal de Distrito de Estados Unidos nombrados por el presidente estadounidense y confirmados por el Senado de Estados Unidos; jueces nombrados para mandatos renovables de 10 años"
+   },
+   "subordinate_courts": {
+    "text": "Tribunal Superior"
+   },
+   "note": "nota: la jurisdicción del Tribunal Federal de Distrito de los Estados Unidos se limita a las leyes federales de los Estados Unidos; las apelaciones más allá del Tribunal Supremo del CNMI se remiten al Tribunal Supremo de los Estados Unidos"
+  },
+  "political_parties": {
+   "text": "Partido Democrático\nPartido Republicano"
+  },
+  "diplomatic_representation_from_the_us": {
+   "embassy": {
+    "text": "ninguno (commonwealth en unión política con EE.UU.)"
+   }
+  },
+  "international_organization_participation": {
+   "text": "PIF (observador), SPC, UPU"
+  },
+  "independence": {
+   "text": "ninguno (commonwealth en unión política con EE.UU.)"
+  },
+  "national_holiday": {
+   "text": "Commonwealth Day, 8 de enero (1978)"
+  },
+  "flag": {
+   "text": "descripción: azul con una estrella blanca de cinco puntos sobre una piedra de latte gris (una piedra de fundación tradicional) en el centro, rodeado de un mwáár o lei cabeza (muerte)\n\nsignifica: azules para el Océano Pacífico, la estrella para el Commonwealth, y la piedra latte y mwáár para la cultura de Marianas; el mwáár está hecho de cuatro tipos de flores: flores may (Plumeria), ylang-ylang o langilang (Cananga odorata), angagha o flor de pavo real (Caesalpinia pulcherrima), y teibwo o luci"
+  },
+  "national_symbol_s": {
+   "text": "piedra latte"
+  },
+  "national_color_s": {
+   "text": "azul, blanco"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"The Star-Spangled Banner\""
+   },
+   "lyrics_music": {
+    "text": "Francis Scott KEY/John Stafford SMITH"
+   },
+   "history": {
+    "text": "himno oficial, como una Comunidad de Estados Unidos"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "Economía de la isla del Pacífico; creciente destino turístico chino y coreano; golpeado duro por tifón 2018; dependiente de las importaciones de energía; exento de algunas leyes laborales e inmigración de Estados Unidos; producción de prendas de vestir de larga data"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2016": {
+    "text": "$1.242 mil millones (2016 est.)",
+    "parsed": {
+     "value": 1242000000,
+     "unit": "USD",
+     "year": 2016
+    }
+   },
+   "real_gdp_purchasing_power_parity_2015": {
+    "text": "$933 millones (2015 est.)",
+    "parsed": {
+     "value": 933000000,
+     "unit": "USD",
+     "year": 2015
+    }
+   },
+   "real_gdp_purchasing_power_parity_2014": {
+    "text": "$845 millones (2014 est.)",
+    "parsed": {
+     "value": 845000000,
+     "unit": "USD",
+     "year": 2014
+    }
+   },
+   "note": "nota: La estimación del PIB incluye la subvención estadounidense; los datos se encuentran en dólares de 2013"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2022": {
+    "text": "16.6% (2022 est.)",
+    "parsed": {
+     "value": 16.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "real_gdp_growth_rate_2021": {
+    "text": "5% (2021 est.)",
+    "parsed": {
+     "value": 5,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "real_gdp_growth_rate_2020": {
+    "text": "-29.1% (2020 est.)",
+    "parsed": {
+     "value": -29.1,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "1.096 millones de dólares (2022 est.)",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "parsed": {
+    "value": 1096000000,
+    "unit": "USD",
+    "year": 2022
+   }
+  },
+  "agricultural_products": {
+   "text": "verduras y melones, frutas y nueces; plantas ornamentales; ganado, aves de corral, huevos; pescado y productos acuícolas"
+  },
+  "industries": {
+   "text": "turismo, banca, construcción, pesca, artesanía, otros servicios"
+  },
+  "budget": {
+   "revenues": {
+    "text": "$389.6 millones (2016 est.)",
+    "parsed": {
+     "value": 389600000,
+     "unit": "USD",
+     "year": 2016
+    }
+   },
+   "expenditures": {
+    "text": "$344 millones (2015 est.)",
+    "parsed": {
+     "value": 344000000,
+     "unit": "USD",
+     "year": 2015
+    }
+   }
+  },
+  "exports": {
+   "exports_2022": {
+    "text": "$244 millones (2022 est.)",
+    "parsed": {
+     "value": 244000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "exports_2021": {
+    "text": "$55 millones (2021 est.)",
+    "parsed": {
+     "value": 55000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "exports_2020": {
+    "text": "$128 millones (2020 est.)",
+    "parsed": {
+     "value": 128000000,
+     "unit": "USD",
+     "year": 2020
+    }
+   },
+   "note": "nota: Base de gastos del PIB - exportaciones de bienes y servicios en dólares corrientes"
+  },
+  "exports_partners": {
+   "text": "Suecia 21%, Singapur 20%, Hong Kong 12%, Reino Unido 8%, India 7% (2023)",
+   "note": "nota: los cinco principales asociados exportadores basados en porcentajes de las exportaciones"
+  },
+  "exports_commodities": {
+   "text": "raspado de hierro, refinado de petróleo, cobre de chatarra, motores hidráulicos, circuitos integrados (2021)",
+   "note": "top five export goods based on value in dollars"
+  },
+  "imports": {
+   "imports_2022": {
+    "text": "$777 millones (2022 est.)",
+    "parsed": {
+     "value": 777000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "imports_2021": {
+    "text": "$666 millones (2021 est.)",
+    "parsed": {
+     "value": 666000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "imports_2020": {
+    "text": "$556 millones (2020 est.)",
+    "parsed": {
+     "value": 556000000,
+     "unit": "USD",
+     "year": 2020
+    }
+   },
+   "note": "nota: Base de gastos del PIB - importaciones de bienes y servicios en dólares corrientes"
+  },
+  "imports_partners": {
+   "text": "Singapur 63%, Japón 12%, Hong Kong 8%, Taiwán 4%, Filipinas 3% (2023)",
+   "note": "nota: los cinco principales socios de importación basados en porcentajes de las importaciones"
+  },
+  "imports_commodities": {
+   "text": "refinado petróleo, coches, joyas, troncos y casos, agua con sabor (2023)"
+  },
+  "exchange_rates": {
+   "text": "el dólar estadounidense se utiliza"
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100% (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "20.000 (2021 est.)",
+    "parsed": {
+     "value": 20000,
+     "year": 2021
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "42 (2022 est.)",
+    "parsed": {
+     "value": 42,
+     "year": 2022
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "20.474 (2004 est.)",
+    "parsed": {
+     "value": 20474,
+     "year": 2004
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "28 (2004)",
+    "parsed": {
+     "value": 28,
+     "year": 2004
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "1 estación de televisión en Saipan; servicios de televisión por cable multicanal están disponibles en Saipan; 9 estaciones de radio con licencia (2009)",
+   "parsed": {
+    "value": 1,
+    "unit": "TV station on Saipan",
+    "year": 2009
+   }
+  },
+  "internet_country_code": {
+   "text": ".mp"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "25.1% (2021 est.)",
+    "parsed": {
+     "value": 25.1,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  }
+ },
+ "transportation": {
+  "airports": {
+   "text": "4 (2025)",
+   "parsed": {
+    "value": 4,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "7 (2025)",
+   "parsed": {
+    "value": 7,
+    "year": 2025
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "3 (2024)",
+    "parsed": {
+     "value": 3,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "small": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "very_small": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "key_ports": {
+    "text": "Rota, Saipan, Tinian"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_note": {
+   "text": "la defensa es la responsabilidad de EE.UU"
+  }
+ },
+ "transnational_issues": {}
+}

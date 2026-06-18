@@ -1,0 +1,923 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Vers 800 avant J.-C., les premiers colons sont arrivés sur les îles de Wallis et Futuna, qui sont un milieu naturel entre Fidji et Samoa. Vers 1500, les Tongans envahirent Wallis, et un système de chefferies ressemblant à la hiérarchie officielle des Tonga s'est développé sur l'île. Les Tongans ont tenté de s'installer à Futuna mais ont été refoulés à plusieurs reprises. Les Samoans ont installé Futuna dans les années 1600, et un système de chefferies légèrement moins centralisé s'est formé. Les explorateurs hollandais furent les premiers Européens à voir les îles en 1616, suivis par d'autres Européens, dont l'explorateur britannique Samuel WALLIS en 1767. Les missionnaires catholiques français furent les premiers Européens à s'établir définitivement à Wallis et Futuna en 1837, et ils convertirent la majeure partie de la population des deux îles en 1846. Les missionnaires et le roi nouvellement converti LAVELUA d'Uvea sur Wallis ont demandé à la France un protectorat en 1842 suite à une rébellion locale. La France est d'accord, bien que le statut de protectorat ne soit ratifié qu'en 1887. En 1888, le roi MUSULAMU d'Alo et le roi TAMOLE de Sigave, tous deux à Futuna, signent un traité établissant un protectorat français; le protectorat de Wallis et Futuna est intégré au territoire de la Nouvelle-Calédonie la même année. La France renégocia les termes du protectorat avec les trois rois du territoire en 1910, élargissant l'autorité française.\n\nWallis et Futuna furent la seule colonie française à s'associer au régime de Vichy pendant la Seconde Guerre mondiale, jusqu'à l'arrivée des troupes françaises et américaines libres en 1942. En 1959, les habitants des îles votent pour se séparer de la Nouvelle-Calédonie, devenant un territoire français d'outre-mer en 1961. Malgré cette scission, une importante communauté wallienne et wallonne vit encore en Nouvelle-Calédonie. En 2003, Wallis et Futuna deviennent une collectivité française d'outre-mer. Les îles ont rejoint le Forum des îles du Pacifique en tant que membre associé en 2018, deux ans après que la France ait été membre à part entière de l'organisation."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Océanie, îles de l'océan Pacifique Sud, environ les deux tiers du chemin entre Hawaii et la Nouvelle-Zélande"
+  },
+  "geographic_coordinates": {
+   "text": "13 18 S, 176 12 W"
+  },
+  "map_references": {
+   "text": "Océanie"
+  },
+  "area": {
+   "total": {
+    "text": "142 km2",
+    "parsed": {
+     "value": 142,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "142 km2",
+    "parsed": {
+     "value": 142,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "0 km2",
+    "parsed": {
+     "value": 0,
+     "unit": "sq km"
+    }
+   },
+   "note": "note: comprend Ile Uvea (île Wallis), Ile Futuna (île Futuna), Ile Alofi et 20 îlots"
+  },
+  "area_comparative": {
+   "text": "1,5 fois la taille de Washington, D.C.",
+   "parsed": {
+    "value": 1.5,
+    "unit": "times the size of Washington"
+   }
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "0 km",
+    "parsed": {
+     "value": 0,
+     "unit": "km"
+    }
+   }
+  },
+  "coastline": {
+   "text": "129 km",
+   "parsed": {
+    "value": 129,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "tropicale; saison chaude et pluvieuse (de novembre à avril); saison froide et sèche (de mai à octobre); pluies de 250 à 300 cm par an (80 % d'humidité); température moyenne de 26,6 degrés Celsius"
+  },
+  "terrain": {
+   "text": "origine volcanique; collines basses"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Mont Singavi (sur Futuna) 522 m"
+   },
+   "lowest_point": {
+    "text": "Océan Pacifique"
+   }
+  },
+  "natural_resources": {
+   "text": "NEGL"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "42,3% (2023 est.)",
+    "parsed": {
+     "value": 42.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 7% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 35,2% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 0% (2022 est.)"
+   },
+   "forest": {
+    "text": "74,9 % (2023 est.)",
+    "parsed": {
+     "value": 74.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "0% (2023 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "0.6 km2 (2022)",
+   "parsed": {
+    "value": 0.6,
+    "unit": "sq km",
+    "year": 2022
+   }
+  },
+  "natural_hazards": {
+   "text": "cyclones; tsunamis"
+  },
+  "geography_note": {
+   "text": "les deux groupes d'îles ont des récifs de contrefaçon; Wallis contient plusieurs lacs de cratères importants"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "15 998 (2025 est.)",
+    "parsed": {
+     "value": 15998,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "8,217",
+    "parsed": {
+     "value": 8217
+    }
+   },
+   "female": {
+    "text": "7,781",
+    "parsed": {
+     "value": 7781
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Wallisiens, Futunans ou Wallis et Futuna Islanders"
+   },
+   "adjective": {
+    "text": "Wallisienne, Futunan ou Wallis et Futuna Islander"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Polynésiens"
+  },
+  "languages": {
+   "text": "Wallisien (langue polynésienne indigène) 58,9%, Futunien 30,1%, Français (officiel) 10,8%, autres 0,2% (estimation 2003)"
+  },
+  "religions": {
+   "text": "Catholique romain 99%, autres 1%"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "19,8 % (hommes 1 643 femmes 1 511)",
+    "parsed": {
+     "value": 19.8,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "67,5 % (hommes 5 535 femmes 5 247)",
+    "parsed": {
+     "value": 67.5,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "12,7% (2024 est.) (hommes 1 023/femmes 1 005)",
+    "parsed": {
+     "value": 12.7,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "48.7 (2025 est.)",
+    "parsed": {
+     "value": 48.7,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "29 (2025 est.)",
+    "parsed": {
+     "value": 29,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "19.7 (2025 est.)",
+    "parsed": {
+     "value": 19.7,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "5.1 (2025 est.)",
+    "parsed": {
+     "value": 5.1,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "36,9 ans (2025 est.)",
+    "parsed": {
+     "value": 36.9,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "35,5 ans",
+    "parsed": {
+     "value": 35.5,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "37,3 ans",
+    "parsed": {
+     "value": 37.3,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,19% (2025 est.)",
+   "parsed": {
+    "value": 0.19,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "11,63 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 11.63,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "6.13 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 6.13,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-3,56 migrants/1000 habitants (2025 est.)",
+   "parsed": {
+    "value": -3.56,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "0 % de la population totale (2023)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0% (2020-25 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "1 000 MATA-UTU (capital) (2018)",
+   "parsed": {
+    "value": 1000,
+    "unit": "MATA-UTU",
+    "year": 2018
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.09 hommes/femmes",
+    "parsed": {
+     "value": 1.09,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "1.02 hommes/femmes",
+    "parsed": {
+     "value": 1.02,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.06 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "3,8 décès pour 1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 3.8,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "3,8 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 3.8,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "3.9 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 3.9,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "81,1 ans (2024 est.)",
+    "parsed": {
+     "value": 81.1,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "78,2 ans",
+    "parsed": {
+     "value": 78.2,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "84,2 ans",
+    "parsed": {
+     "value": 84.2,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.71 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 1.71,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.84 (2025 est.)",
+   "parsed": {
+    "value": 0.84,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_rural": {
+    "text": "rural: 99,3 % de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 99,3 % de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: NA"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0,7 % de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,7 % de la population (2022 est.)"
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_rural": {
+    "text": "rural: 94,2% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 94,2% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 5,8 % de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 5,8 % de la population (2022 est.)"
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "57,2 % (estimation de 2018)",
+   "parsed": {
+    "value": 57.2,
+    "unit": "%",
+    "year": 2018
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "99,8 % (2023 est.)",
+    "parsed": {
+     "value": 99.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "male": {
+    "text": "99,9 % (2023 est.)",
+    "parsed": {
+     "value": 99.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "female": {
+    "text": "100% (2023 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "déforestation (il ne reste que de petites parties des forêts d'origine) en raison du bois comme principale source de combustible; érosion des sols; manque de ressources naturelles en eau douce; manque de fertilité des sols sur les îles d'Uvea et Futuna"
+  },
+  "climate": {
+   "text": "tropicale; saison chaude et pluvieuse (de novembre à avril); saison froide et sèche (de mai à octobre); pluies de 250 à 300 cm par an (80 % d'humidité); température moyenne de 26,6 degrés Celsius"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "42,3% (2023 est.)",
+    "parsed": {
+     "value": 42.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 7% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 35,2% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 0% (2022 est.)"
+   },
+   "forest": {
+    "text": "74,9 % (2023 est.)",
+    "parsed": {
+     "value": 74.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "0% (2023 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "0 % de la population totale (2023)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0% (2020-25 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%"
+    }
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "Territoire des îles Wallis et Futuna"
+   },
+   "conventional_short_form": {
+    "text": "Wallis et Futuna"
+   },
+   "local_long_form": {
+    "text": "Territoire des Iles Wallis et Futuna"
+   },
+   "local_short_form": {
+    "text": "Wallis et Futuna"
+   },
+   "former": {
+    "text": "Hoorn Islands est l'ancien nom des îles Futuna"
+   },
+   "etymology": {
+    "text": "Wallis Island est nommé d'après le capitaine britannique Samuel WALLIS, qui a visité en 1767; Futuna est un nom local, et la signification est peu claire"
+   }
+  },
+  "government_type": {
+   "text": "démocratie parlementaire (Assemblée territoriale); collectivité étrangère de la France"
+  },
+  "dependency_status": {
+   "text": "collectivité étrangère de la France"
+  },
+  "capital": {
+   "name": {
+    "text": "Mata-Utu (sur l'île Uvea)"
+   },
+   "geographic_coordinates": {
+    "text": "13 57 S, 171 56 W"
+   },
+   "time_difference": {
+    "text": "UTC+12 (17 heures avant Washington, DC, pendant l'heure normale)"
+   }
+  },
+  "administrative_divisions": {
+   "text": "3 bureaux administratifs (circonscriptions, singulier - circonscription) Alo, Sigave, Uvea",
+   "parsed": {
+    "value": 3,
+    "unit": "administrative precincts"
+   }
+  },
+  "legal_system": {
+   "text": "Droit civil français"
+  },
+  "constitution": {
+   "history": {
+    "text": "4 octobre 1958 (Constitution française)"
+   },
+   "amendment_process": {
+    "text": "Les procédures de modification de la Constitution française s'appliquent"
+   }
+  },
+  "citizenship": {
+   "text": "voir France"
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président Emmanuel MACRON (depuis le 14 mai 2017); représenté par l'Administrateur Supérieur Jean-François de MANHEULLE (depuis le 17 novembre 2025)"
+   },
+   "head_of_government": {
+    "text": "Président de l'Assemblée territoriale Munipoese MULI'AKA'AKA (depuis le 20 mars 2022)"
+   },
+   "cabinet": {
+    "text": "Conseil du territoire nommé par l ' administrateur supérieur sur avis de l ' Assemblée territoriale"
+   },
+   "election_appointment_process": {
+    "text": "Président français élu à la majorité absolue en 2 tours, si nécessaire, pour un mandat de 5 ans (éligible pour un second mandat); administrateur supérieur nommé par le président français sur avis du ministère français de l'Intérieur; présidents du gouvernement territorial et de l'Assemblée territoriale élus par les membres de l'Assemblée"
+   },
+   "note": "note: il y a 3 rois traditionnels avec des pouvoirs limités"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Assemblée territoriale"
+   },
+   "legislative_structure": {
+    "text": "unicaméral"
+   },
+   "number_of_seats": {
+    "text": "20 (élus directement)",
+    "parsed": {
+     "value": 20
+    }
+   },
+   "electoral_system": {
+    "text": "représentation proportionnelle"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "3/20/2022",
+    "parsed": {
+     "value": 3,
+     "unit": "/20/2022"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Oma mo'oni ki tou fenua (2); Mauli fetoconiaki (2); 1 siège chacun sur 16 autres listes"
+   },
+   "note": "note : 1 sénateur est élu indirectement au Sénat français par un collège électoral pour un mandat de 6 ans, et 1 député est élu directement à l'Assemblée nationale française pour un mandat de 5 ans"
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour des assises ou Cour d'assises (constituée d'un juge; le tribunal entend principalement des affaires pénales graves)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "N.A"
+   },
+   "subordinate_courts": {
+    "text": "tribunaux de première instance; tribunal du travail"
+   },
+   "note": "note 1 : Les appels au-delà de la Cour des assises sont entendus devant la Cour d'appel ou la Cour d'appel (à Noumea, Nouvelle-Calédonie)\n\nNote 2: La justice est généralement administrée en droit français par le haut administrateur, mais les 3 rois traditionnels administrent le droit coutumier"
+  },
+  "political_parties": {
+   "text": "Parti radical de gauche ou PRG (anciennement Parti socialiste radical ou PRS et Mouvement radical de gauche ou MRG)\nLua Kae Tahi (Giscardiens)\nRassemblement pour Wallis et Futuna-The Republicans (Rassemblement pour Wallis et Futuna) ou RPWF-LR\nParti socialiste ou PS\nTaumu'a Lelei\nUnion pour la démocratie française ou UDF"
+  },
+  "diplomatic_representation_in_the_us": {
+   "text": "aucun (territoire d'outre-mer de la France)"
+  },
+  "diplomatic_representation_from_the_us": {
+   "text": "aucune (collectivité d'outre-mer de la France)"
+  },
+  "international_organization_participation": {
+   "text": "PIF (observateur), SPC, UPU"
+  },
+  "independence": {
+   "text": "aucune (collectivité d'outre-mer de la France)"
+  },
+  "national_holiday": {
+   "text": "Fête de la Fédération, 14 juillet (1790)",
+   "note": "note: souvent appelé à tort le jour de la Bastille, la célébration commémore l'assaut de la prison de Bastille le 14 juillet 1789 et l'établissement d'une monarchie constitutionnelle; les autres noms pour la fête sont la Fête nationale et le Quatorze Juillet (14 juillet)"
+  },
+  "flag": {
+   "text": "description: Le drapeau local non officiel a un champ rouge avec quatre triangles isocèles blancs au milieu; les apexes des triangles sont orientés vers l'intérieur et à angle droit l'un de l'autre; un petit drapeau de France, tracé en blanc sur deux côtés, est dans le coin supérieur gauche\n\nsignification: les triangles représentent les trois rois indigènes des îles et l'administrateur français\n\nhistoire: le dessin est dérivé d'un drapeau rouge avec une croix blanche que les missionnaires français ont introduit au XIXe siècle",
+   "note": "note: le drapeau de France est utilisé pour les occasions officielles"
+  },
+  "national_symbol_s": {
+   "text": "salire rouge (croix de Saint Andrew) sur un carré blanc sur un champ rouge"
+  },
+  "national_color_s": {
+   "text": "rouge, blanc"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"La Marseillaise\" (La chanson de Marseille)"
+   },
+   "lyrics_music": {
+    "text": "Claude-Joseph ROUGET de Lisle"
+   },
+   "history": {
+    "text": "hymne officiel, comme territoire français"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "l'économie française à revenu intermédiaire et à dépendance agraire; fortement tributaire des subventions françaises; octroi de licences de pêche au Japon et à la Corée du Sud; envois de fonds importants de la Nouvelle-Calédonie; vieillissement de la main-d'œuvre; dépendance à l'importation; fragilité liée à la déforestation"
+  },
+  "agricultural_products": {
+   "text": "noix de coco, fruits à pain, ignames, taro, bananes; porcs, chèvres; poissons"
+  },
+  "industries": {
+   "text": "copra, artisanat, pêche, bois"
+  },
+  "budget": {
+   "revenues": {
+    "text": "32,54 millions de dollars (est. 2015)",
+    "parsed": {
+     "value": 32540000,
+     "unit": "USD",
+     "year": 2015
+    }
+   },
+   "expenditures": {
+    "text": "34,18 millions de dollars (est. 2015)",
+    "parsed": {
+     "value": 34180000,
+     "unit": "USD",
+     "year": 2015
+    }
+   }
+  },
+  "exports_partners": {
+   "text": "Danemark 35 %, Suède 14 %, Pays-Bas 14 %, Pakistan 9 %, Pologne 7 % (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "sièges (2023)",
+   "note": "note : produits d ' exportation les plus importants, en dollars de plus de 500 000 dollars"
+  },
+  "imports_partners": {
+   "text": "Fidji 35 %, France 32 %, NZ 11 %, Australie 6 %, Chine 4 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "pétrole raffiné, viande préparée, volaille, accessoires de tuyauterie en fer, aliments pour animaux (2023)"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Comptoirs français du Pacifique francs (XPF) par dollar US -"
+   },
+   "exchange_rates_2024": {
+    "text": "110.31 (2024 est.)",
+    "parsed": {
+     "value": 110.31,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "110.347 (2023 est.)",
+    "parsed": {
+     "value": 110.347,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "113.474 (2022 est.)",
+    "parsed": {
+     "value": 113.474,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "100.88 (2021 est.)",
+    "parsed": {
+     "value": 100.88,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "104.711 (2020 est.)",
+    "parsed": {
+     "value": 104.711,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "3 000 (2021 est.)",
+    "parsed": {
+     "value": 3000,
+     "year": 2021
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "26 (2021 est.)",
+    "parsed": {
+     "value": 26,
+     "year": 2021
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "12,200 (2023)",
+    "parsed": {
+     "value": 12200,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "107 (2023)",
+    "parsed": {
+     "value": 107,
+     "year": 2023
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "rFO, qui diffuse dans les départements, collectivités et territoires d'outre-mer français, est diffusé sur les stations de télévision et de radio de la RFO Wallis et Fortuna (2019)"
+  },
+  "internet_country_code": {
+   "text": ".wf"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "45,8 % (2021 est.)",
+    "parsed": {
+     "value": 45.8,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  }
+ },
+ "transportation": {
+  "airports": {
+   "text": "2 (2025)",
+   "parsed": {
+    "value": 2,
+    "year": 2025
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "1 (2023)",
+    "parsed": {
+     "value": 1,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "marchandises générales 1"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "1 (2024)",
+    "parsed": {
+     "value": 1,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "small": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "very_small": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "key_ports": {
+    "text": "Mata-Utu"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_note": {
+   "text": "la défense est de la responsabilité de la France"
+  }
+ },
+ "transnational_issues": {}
+}

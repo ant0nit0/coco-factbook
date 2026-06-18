@@ -1,0 +1,2188 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Deux siècles de raids vikings en Europe se sont effondrés après que le roi Olav TRYGGVASON ait adopté le christianisme en 994; la conversion du royaume norvégien a eu lieu au cours des prochaines décennies. En 1397, la Norvège fut intégrée dans une union avec le Danemark qui dura plus de quatre siècles. En 1814, les Norvégiens résistèrent à la cession de leur pays à la Suède et adoptèrent une nouvelle constitution. La Suède a ensuite envahi la Norvège mais a accepté de laisser la Norvège conserver sa constitution en échange de l'acceptation de l'union sous un roi suédois. La montée du nationalisme tout au long du XIXe siècle a conduit à un référendum de 1905 accordant l'indépendance à la Norvège. La Norvège est restée neutre pendant la Première Guerre mondiale et a proclamé sa neutralité au début de la Seconde Guerre mondiale, mais l'Allemagne nazie a occupé le pays pendant cinq ans (1940-45). En 1949, la Norvège abandonne la neutralité et devient membre de l'OTAN. À la fin des années 1960, la découverte du pétrole et du gaz dans les eaux adjacentes a stimulé la prospérité économique de la Norvège. Dans les référendums de 1972 et 1994, la Norvège a rejeté l'adhésion à l'UE. Parmi les principaux problèmes nationaux, mentionnons l'immigration et l'intégration des minorités ethniques, le maintien du vaste filet de sécurité sociale du pays avec une population vieillissante et la préservation de la compétitivité économique."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Europe du Nord, bordant la mer du Nord et l'océan Atlantique Nord, à l'ouest de la Suède"
+  },
+  "geographic_coordinates": {
+   "text": "62 00 N, 10 00 E"
+  },
+  "map_references": {
+   "text": "Europe"
+  },
+  "area": {
+   "total": {
+    "text": "323 802 km2",
+    "parsed": {
+     "value": 323802,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "304 282 km2",
+    "parsed": {
+     "value": 304282,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "19 520 km2",
+    "parsed": {
+     "value": 19520,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "légèrement plus grand que le double de la taille de la Géorgie; légèrement plus grand que le Nouveau Mexique"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "2 566 km",
+    "parsed": {
+     "value": 2566,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Finlande 709 km; Suède 1 666 km; Russie 191 km"
+   }
+  },
+  "coastline": {
+   "text": "25 148 km",
+   "note": "note: comprend le continent à 2 650 km, ainsi que de longs fjords, de nombreuses petites îles, et des indentations mineures à 22 498 km; la longueur des côtes insulaires est de 58 133 km",
+   "parsed": {
+    "value": 25148,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "10 nm",
+    "parsed": {
+     "value": 10,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "tempéré le long de la côte, modifié par le courant de l'Atlantique Nord; intérieur plus froid avec une augmentation des précipitations et des étés plus froids; pluvieux toute l'année sur la côte ouest"
+  },
+  "terrain": {
+   "text": "glaciée; plateau le plus haut et montagnes accidentées brisées par des vallées fertiles; petites plaines éparpillées; littoral profondément percé par des fjords; toundra arctique au nord"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Galdhopiggen 2,469 m"
+   },
+   "lowest_point": {
+    "text": "Mer de Norvège 0 m"
+   },
+   "mean_elevation": {
+    "text": "460 m",
+    "parsed": {
+     "value": 460,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "pétrole, gaz naturel, minerai de fer, cuivre, plomb, zinc, titane, pyrites, nickel, poisson, bois, hydroélectricité"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "2,7% (2023 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 2,2 % (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 0,5 % (2023 est.)"
+   },
+   "forest": {
+    "text": "33,3% (2023 est.)",
+    "parsed": {
+     "value": 33.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "64% (2023 est.)",
+    "parsed": {
+     "value": 64,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "337 km2 (2016)",
+   "parsed": {
+    "value": 337,
+    "unit": "sq km",
+    "year": 2016
+   }
+  },
+  "population_distribution": {
+   "text": "la plupart des habitants vivent dans le sud; on trouve des grappes de population le long de la côte de la mer du Nord dans le sud-ouest et Skaggerak dans le sud-est; les zones intérieures du nord demeurent peu peuplées"
+  },
+  "natural_hazards": {
+   "text": "les glissements de roches, les avalanches\n\nVolcanisme: Beerenberg (2 227 m) sur l'île Jan Mayen en mer de Norvège est le seul volcan actif du pays"
+  },
+  "geography_note": {
+   "text": "environ les deux tiers des montagnes; environ 50 000 îles au large de sa côte bien ancrée; emplacement stratégique adjacent aux voies maritimes et aux voies aériennes de l'Atlantique Nord; l'une des côtes les plus accidentées et les plus longues du monde"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "5 509 733 (2024 est.)",
+    "parsed": {
+     "value": 5509733,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "2,780,972",
+    "parsed": {
+     "value": 2780972
+    }
+   },
+   "female": {
+    "text": "2,728,761",
+    "parsed": {
+     "value": 2728761
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Norvégien(s)"
+   },
+   "adjective": {
+    "text": "Norvège"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Norvégien 81,5 % (comprend environ 60 000 Samis), autres Européens 8,9 %, autres 9,6 % (2021 est.)"
+  },
+  "languages": {
+   "languages": {
+    "text": "Bokmal Norvégien (officiel), Nynorsk Norvégien (officiel), petites minorités sami et finnoises"
+   },
+   "major_language_sample_s": {
+    "text": "Verdens Faktabok, den essensielle kilden pour grunnleggende informasjon. (Norwegian)\n\nLe World Factbook, source indispensable d'information de base."
+   },
+   "note": "note: Sami a trois dialectes (Lule, Sami du Nord et Sami du Sud) et est une langue officielle dans neuf municipalités des comtés les plus septentrionaux de Finnmark, Nordland et Troms"
+  },
+  "religions": {
+   "text": "Église de Norvège (Evangelical Lutheran - officiel) 67,5 %, Musulman 3,1 %, Catholique Romain 3,1 %, Autres Chrétiens 3,8 %, Autres 2,6 %, Non spécifié 19,9% (2021 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "16,3% (hommes 461 979/femmes 438 243)",
+    "parsed": {
+     "value": 16.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "64,5 % (hommes 1 820 692/femmes 1 734 818)",
+    "parsed": {
+     "value": 64.5,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "19,1 % (2024 est.) (hommes 498 301 femmes 555 700)",
+    "parsed": {
+     "value": 19.1,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "55 (2024 est.)",
+    "parsed": {
+     "value": 55,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "25.3 (2024 est.)",
+    "parsed": {
+     "value": 25.3,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "29,6 (2024 est.)",
+    "parsed": {
+     "value": 29.6,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "3.4 (2024 est.)",
+    "parsed": {
+     "value": 3.4,
+     "year": 2024
+    }
+   },
+   "note": "note: Les données comprennent les îles Svalbard et Jan Mayen"
+  },
+  "median_age": {
+   "total": {
+    "text": "41 ans (2025 est.)",
+    "parsed": {
+     "value": 41,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "40,1 ans",
+    "parsed": {
+     "value": 40.1,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "41,5 ans",
+    "parsed": {
+     "value": 41.5,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,57% (2025 est.)",
+   "parsed": {
+    "value": 0.57,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "10,35 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 10.35,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "8,6 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 8.6,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "3,98 migrants/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 3.98,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la plupart des habitants vivent dans le sud; on trouve des grappes de population le long de la côte de la mer du Nord dans le sud-ouest et Skaggerak dans le sud-est; les zones intérieures du nord demeurent peu peuplées"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "84% de la population totale (2023)",
+    "parsed": {
+     "value": 84,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,32 % (2020-25 est.)",
+    "parsed": {
+     "value": 1.32,
+     "unit": "%"
+    }
+   },
+   "note": "note: Les données comprennent les îles Svalbard et Jan Mayen"
+  },
+  "major_urban_areas_population": {
+   "text": "1,086 million OSLO (capital) (2023)",
+   "parsed": {
+    "value": 1086000,
+    "unit": "OSLO",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.9 hommes/femmes",
+    "parsed": {
+     "value": 0.9,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.02 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 1.02,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "29,8 ans (2020 est.)",
+   "note": "note: les données sont calculées en fonction de l ' âge réel à la première naissance",
+   "parsed": {
+    "value": 29.8,
+    "unit": "years",
+    "year": 2020
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "1 décès pour 100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 1,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "1,8 décès/1000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 1.8,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "2.1 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 2.1,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "1,5 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 1.5,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "82,9 ans (2024 est.)",
+    "parsed": {
+     "value": 82.9,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "81,3 ans",
+    "parsed": {
+     "value": 81.3,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "84,6 ans",
+    "parsed": {
+     "value": 84.6,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.58 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 1.58,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0,77 (2025 est.)",
+   "parsed": {
+    "value": 0.77,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 100% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "8,1 % du PIB (2022)",
+    "parsed": {
+     "value": 8.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "17,8% du budget national (2022 est.)",
+    "parsed": {
+     "value": 17.8,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "4,98 médecins pour 1 000 habitants (2023)",
+   "parsed": {
+    "value": 4.98,
+    "unit": "physicians/1",
+    "year": 2023
+   }
+  },
+  "hospital_bed_density": {
+   "text": "3,4 lits/1000 habitants (2020 est.)",
+   "parsed": {
+    "value": 3.4,
+    "unit": "beds/1",
+    "year": 2020
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbain: 100% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "23.1% (2016)",
+   "parsed": {
+    "value": 23.1,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "6.05 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 6.05,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "2.63 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 2.63,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "2.23 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 2.23,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "1 litre d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0.19 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.19,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "12% (2025 est.)",
+    "parsed": {
+     "value": 12,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "12,6% (2025 est.)",
+    "parsed": {
+     "value": 12.6,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "11,3 % (2025 est.)",
+    "parsed": {
+     "value": 11.3,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "57,4% (2021 est.)",
+   "parsed": {
+    "value": 57.4,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "child_marriage": {
+   "women_married_by_age_15": {
+    "text": "0% (2022)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "women_married_by_age_18": {
+    "text": "0% (2022)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "5,5 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "budget national de 14,5 % (2022 est.)",
+    "parsed": {
+     "value": 14.5,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "19 ans (2023 est.)",
+    "parsed": {
+     "value": 19,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "male": {
+    "text": "18 ans (2023 est.)",
+    "parsed": {
+     "value": 18,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "female": {
+    "text": "20 ans (2023 est.)",
+    "parsed": {
+     "value": 20,
+     "unit": "years",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "pollution de l'eau; pluies acides endommageant les forêts et affectant les lacs et les stocks de poissons; pollution atmosphérique due aux émissions des véhicules"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Pollution atmosphérique, Pollution atmosphérique - Métaux lourds, Protocole sur la pollution atmosphérique - Multi-effets, Pollution atmosphérique - Oxydes d'azote, Pollution atmosphérique - Pollution atmosphérique - Polluants organiques persistants, Pollution atmosphérique - sulfure 85, Pollution atmosphérique - sulfure 94, Pollution atmosphérique - Composés organiques volatils, Protection de l'environnement de l'Antarctique - Ressources biologiques marines de l'Antarctique, Phoques de l'Antarctique, Traité sur l'Antarctique, Biodiversité, Changement climatique - Protocole de Kyoto, Changement climatique - Accord de Paris, Interdiction complète des essais nucléaires, désertification, espèces menacées, Modification de l'environnement, Déchets dangereux, Droit de la mer, Dumping marin - Convention de Londres, Dumping marin - Protocole de Londres, Interdiction des essais nucléaires, Protection de la couche d'ozone, Pollution des navires, Bois tropicaux 2006, Zones humides, Whaleing"
+   },
+   "signed_but_not_ratified": {
+    "text": "aucun des accords sélectionnés"
+   }
+  },
+  "climate": {
+   "text": "tempéré le long de la côte, modifié par le courant de l'Atlantique Nord; intérieur plus froid avec une augmentation des précipitations et des étés plus froids; pluvieux toute l'année sur la côte ouest"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "2,7% (2023 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 2,2 % (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 0,5 % (2023 est.)"
+   },
+   "forest": {
+    "text": "33,3% (2023 est.)",
+    "parsed": {
+     "value": 33.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "64% (2023 est.)",
+    "parsed": {
+     "value": 64,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "84% de la population totale (2023)",
+    "parsed": {
+     "value": 84,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 1,32 % (2020-25 est.)",
+    "parsed": {
+     "value": 1.32,
+     "unit": "%"
+    }
+   },
+   "note": "note: Les données comprennent les îles Svalbard et Jan Mayen"
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "38.535 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 38535000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "2,929 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 2929000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "25,576 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 25576000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "10,029 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 10029000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "7 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 7,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "methane_emissions": {
+   "energy": {
+    "text": "31 kt (2022-2024 est.)",
+    "parsed": {
+     "value": 31,
+     "unit": "kt"
+    }
+   },
+   "agriculture": {
+    "text": "99,8 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 99.8,
+     "unit": "kt"
+    }
+   },
+   "waste": {
+    "text": "33 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 33,
+     "unit": "kt"
+    }
+   },
+   "other": {
+    "text": "6,2 kt (2019-2021 est.)",
+    "parsed": {
+     "value": 6.2,
+     "unit": "kt"
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "4.15 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 4150000.0000000005,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "35,3% (2022 est.)",
+    "parsed": {
+     "value": 35.3,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "773,41 millions de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 773410000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "1,071 milliard de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 1071000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "844,9 millions de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 844900000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "393 milliards de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 393000000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "5 (2025)",
+    "parsed": {
+     "value": 5,
+     "year": 2025
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Gea Norvegica; Côte Fjord; Magma; Sunnhordland; Trollfjell (2025)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "Royaume de Norvège"
+   },
+   "conventional_short_form": {
+    "text": "Norvège"
+   },
+   "local_long_form": {
+    "text": "Kongeriket Norge"
+   },
+   "local_short_form": {
+    "text": "Norge"
+   },
+   "etymology": {
+    "text": "dérive des mots Norre et Vegr de l'Ancien Norse, qui signifie \"voie nord\", et fait référence à la longue côte de la Norvège occidentale"
+   }
+  },
+  "government_type": {
+   "text": "monarchie constitutionnelle parlementaire"
+  },
+  "capital": {
+   "name": {
+    "text": "Oslo"
+   },
+   "geographic_coordinates": {
+    "text": "59 55 N, 10 45 E"
+   },
+   "time_difference": {
+    "text": "UTC+1 (6 heures d'avance sur Washington, DC, pendant l'heure normale)"
+   },
+   "daylight_saving_time": {
+    "text": "+1h, commence dimanche dernier en mars; se termine dimanche dernier en octobre"
+   },
+   "etymology": {
+    "text": "le nom peut dériver du vieux mot norvégien os, qui signifie \"estuaire\" et se référer à l'emplacement de la ville sur un fjord; alternativement, le nom peut venir de As, un dieu scandinave, et Lo, une rivière voisine"
+   }
+  },
+  "administrative_divisions": {
+   "text": "12 comtés (fylker, singulier - fylke); Agder, Innlandet, More og Romsdal, Nordland, Oslo, Rogaland, Romsdal, Troms og Finnmark, Trondelag, Vestfold og Telemark, Vestland, Viken (2024)",
+   "parsed": {
+    "value": 12,
+    "unit": "counties",
+    "year": 2024
+   }
+  },
+  "dependent_areas": {
+   "text": "Île Bouvet, Jan Mayen, Svalbard (3)"
+  },
+  "legal_system": {
+   "text": "système mixte de droit civil, commun et coutumier; la Cour suprême peut donner des conseils sur les actes législatifs"
+  },
+  "constitution": {
+   "history": {
+    "text": "rédigé au printemps 1814, adopté le 16 mai 1814, signé par l'Assemblée constituante le 17 mai 1814"
+   },
+   "amendment_process": {
+    "text": "les propositions soumises par les députés ou par le gouvernement au cours des trois premières années du mandat de quatre ans du Parlement; l'adoption nécessite un vote majoritaire des deux tiers du quorum dans le prochain Parlement élu"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "accepte la juridiction obligatoire de la CIJ avec réserves; accepte la juridiction de la CICT"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent doit être citoyen norvégien"
+   },
+   "dual_citizenship_recognized": {
+    "text": "oui"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "7 ans",
+    "parsed": {
+     "value": 7,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Roi HARALD V (depuis le 17 janvier 1991)"
+   },
+   "head_of_government": {
+    "text": "Premier ministre Jonas Gahr STORE (depuis le 14 octobre 2021)"
+   },
+   "cabinet": {
+    "text": "Conseil d'État nommé par le monarque, approuvé par le Parlement"
+   },
+   "election_appointment_process": {
+    "text": "la monarchie est héréditaire; après les élections législatives, le monarque nomme habituellement le chef du parti majoritaire ou de la coalition majoritaire comme premier ministre, avec l'approbation du Parlement"
+   }
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Parlement (Stortinget)"
+   },
+   "legislative_structure": {
+    "text": "unicaméral"
+   },
+   "number_of_seats": {
+    "text": "169 (tous élus au scrutin direct)",
+    "parsed": {
+     "value": 169
+    }
+   },
+   "electoral_system": {
+    "text": "représentation proportionnelle"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "4 ans",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "9/8/2025",
+    "parsed": {
+     "value": 9,
+     "unit": "/8/2025"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Parti travailliste (53); Parti du progrès (47); Parti conservateur (24); Parti socialiste de gauche (9); Parti central (9); Parti rouge (9); Autres (18)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "40.2%",
+    "parsed": {
+     "value": 40.2,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Septembre 2029"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour suprême ou Hoyesterett (composés du juge en chef et de 18 juges associés)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "les juges nommés par le monarque (roi en conseil) sur recommandation du Conseil des nominations judiciaires; les juges peuvent siéger jusqu'à la retraite obligatoire à l'âge de 70 ans"
+   },
+   "subordinate_courts": {
+    "text": "Cours d'appel ou tribunaux Lagmennsrett; tribunaux régionaux et de district; conseils de conciliation; tribunaux ordinaires et tribunaux spéciaux"
+   },
+   "note": "note: Outre les juges professionnels, les juges non professionnels élus siègent sur les bancs des juges professionnels des cours d ' appel et des tribunaux de district"
+  },
+  "political_parties": {
+   "text": "Partie du centre ou Sp\nParti démocrate chrétien ou KrF\nParti conservateur ou H\nParti vert ou OMD\nParti travailliste ou Ap\nParti libéral ou V\nPriorité au patient ou PF\nParti du progrès ou FrP\nParti rouge ou R\nParti socialiste de gauche ou SV"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Anniken Scharning HUITFELDT (depuis le 18 septembre 2024)"
+   },
+   "chancery": {
+    "text": "2720 34th Street NW, Washington, DC 20008"
+   },
+   "telephone": {
+    "text": "[1] (202) 333-6000"
+   },
+   "fax": {
+    "text": "[1] (202) 469-3990"
+   },
+   "email_address_and_website": {
+    "text": "embr.washington@mfa.no\n\nhttps://www.norway.no/en/usa/"
+   },
+   "consulate_s_general": {
+    "text": "New York, San Francisco"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur (vacant); Chargé d'affaires Eric MEYER (depuis août 2024)"
+   },
+   "embassy": {
+    "text": "Morgedalsvegen 36, 0378 Oslo"
+   },
+   "mailing_address": {
+    "text": "5460 Oslo Place, Washington DC 20521-5460",
+    "parsed": {
+     "value": 5460,
+     "unit": "Oslo Place"
+    }
+   },
+   "telephone": {
+    "text": "[47] 21-30-85-40"
+   },
+   "fax": {
+    "text": "[47] 22-56-27-51"
+   },
+   "email_address_and_website": {
+    "text": "OsloACS@state.gov\n\nhttps://no.usembassy.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ADB (membre non régional), AfDB (membre non régional), Conseil de l'Arctique, Groupe de l'Australie, BRI, CBS, CD, CE, CERN, EAPC, BERD, AELE, IITI (pays d'exécution), ESA, FAO, GAFI, IADB, AIEA, IBRD, OACI, CCI (comités nationaux), CICt, ICRM, IDA, IEA, FIDA, IFC, IFRCS, IGAD (partenaires), IHO, OIT, FMI, OMI, IMSO, Interpol, CIO, OIM, UIP, ISO, ITSO, UIT, CSI (ONG), MIGA, OTAN, NC, NEA, NIB, NSG, OEA (observateur), OCDE, OIAC, OSCE, Club de Paris, PCA, Convention de Schengen, ONU, CNUCED, UNESCO, HCR, ONUDI, UNITAR, MINUSS, UNOOSA, UNRWA, UNRWA, ONUST, OMT, UPU, Arrangement de Wassenaar, OMS, OMPI, OMM, OMC, ZC"
+  },
+  "independence": {
+   "text": "7 juin 1905 (union avec la Suède déclarée dissoute); 26 octobre 1905 (la Suède a accepté l'abrogation de l'union); dates antérieures notables: vers 872 (unification traditionnelle des royaumes norvégiens par HARALD Fairhair); 1397 (Union de Kalmar du Danemark, de la Norvège et de la Suède); 1524 (Danemark-Norvège); 17 mai 1814 (constitution norvégienne adoptée); 4 novembre 1814 (Union de Suède-Norvège confirmée)"
+  },
+  "national_holiday": {
+   "text": "Journée de la Constitution, 17 mai (1814)"
+  },
+  "flag": {
+   "text": "description: rouge avec une croix bleue tracée en blanc qui s'étend jusqu'aux bords du drapeau; la croix est déplacée du côté gauche dans le style du Dannebrog (drapeau danois)\n\nsignification: les couleurs représentent les anciens syndicats politiques norvégiens avec le Danemark (rouge et blanc) et la Suède (bleu)"
+  },
+  "national_symbol_s": {
+   "text": "lion"
+  },
+  "national_color_s": {
+   "text": "rouge, blanc, bleu"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Kongesangen\" (Chant du Roi)"
+   },
+   "lyrics_music": {
+    "text": "Gustav JENSEN"
+   },
+   "history": {
+    "text": "hymne royal; utilise l'hymne du Royaume-Uni"
+   },
+   "note": "note: depuis 2011, la chanson patriotique \"Mitt lille land\" a été appelé un nouvel hymne national et est parfois jouée lors d'événements patriotiques, mais il n'est pas utilisé aussi souvent que \"Ja, vi elsker dette landet\""
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "8 (7 culturels, 1 naturel)",
+    "parsed": {
+     "value": 8
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Bryggen (c); Urnes Stave Church (c); Røros Mining Town et la circonférence (c); Rock Art of Alta (c); Vegaøyan – L'archipel Vega (c); Struve Geodetic Arc (c); Fjords norvégiens de l'ouest – Geirangerfjord et Nærøyfjord (n); Site du patrimoine industriel Rjukan-Notodden (c)"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "une économie à revenu élevé, non communautaire avec des liens commerciaux via l'Espace économique européen (EEE); un rôle clé dans la sécurité énergétique européenne en tant que chef de file dans les exportations de pétrole, de gaz et d'électricité; les principales industries de la pêche, de la sylviculture et de l'extraction du pétrole(?); le fonds souverain pétrolier soutient un système de protection sociale généreux; un faible chômage; l'inflation se modérant mais reste au-dessus du niveau cible"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "507,68 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 507680000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "497,236 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 497236000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "496.877 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 496877000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "2,1% (2024 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "0,1% (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "3,2% (2022 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "91 100 $ (2024 est.)",
+    "parsed": {
+     "value": 91100,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "90 100 $ (2023 est.)",
+    "parsed": {
+     "value": 90100,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "91 100 $ (2022 est.)",
+    "parsed": {
+     "value": 91100,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "483,727 milliards de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 483727000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "3,1% (2024 est.)",
+    "parsed": {
+     "value": 3.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "5,5% (2023 est.)",
+    "parsed": {
+     "value": 5.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "5,8 % (2022 est.)",
+    "parsed": {
+     "value": 5.8,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "2% (2024 est.)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "37% (2024 est.)",
+    "parsed": {
+     "value": 37,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "51,8 % (2024 est.)",
+    "parsed": {
+     "value": 51.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "37,7% (2023 est.)",
+    "parsed": {
+     "value": 37.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "government_consumption": {
+    "text": "22% (2023 est.)",
+    "parsed": {
+     "value": 22,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "21,7% (2023 est.)",
+    "parsed": {
+     "value": 21.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_inventories": {
+    "text": "2,6% (2023 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "47,9 % (2023 est.)",
+    "parsed": {
+     "value": 47.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-32,5% (2023 est.)",
+    "parsed": {
+     "value": -32.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "lait, orge, pommes de terre, avoine, blé, porc, poulet, boeuf, oeufs, carottes/tourbeaux (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "pétrole et gaz, transport maritime, pêche, aquaculture, transformation des aliments, construction navale, pâtes et papiers, métaux, produits chimiques, bois, mines, textiles"
+  },
+  "industrial_production_growth_rate": {
+   "text": "2,4% (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": 2.4,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "3,042 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 3042000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "4% (2024 est.)",
+    "parsed": {
+     "value": 4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "3,6% (2023 est.)",
+    "parsed": {
+     "value": 3.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "3,3% (2022 est.)",
+    "parsed": {
+     "value": 3.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "11,6% (2024 est.)",
+    "parsed": {
+     "value": 11.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "12,3% (2024 est.)",
+    "parsed": {
+     "value": 12.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "10,8% (2024 est.)",
+    "parsed": {
+     "value": 10.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "12,2% (2021 est.)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 12.2,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
+    "text": "26.9 (2022 est.)",
+    "parsed": {
+     "value": 26.9,
+     "year": 2022
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "11,7 % des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 11.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "3,9% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 3.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "3,5 % (2022 est.)",
+    "parsed": {
+     "value": 3.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "highest_10": {
+    "text": "22 % (2022 est.)",
+    "parsed": {
+     "value": 22,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "0,1 % du PIB (2024 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "0,1% du PIB (2023 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0,1 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 0.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "261,945 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 261945000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "178.156 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 178156000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Recettes de l'administration centrale (à l'exclusion des subventions) et dépenses converties en dollars américains au taux de change officiel moyen pour l'année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2017": {
+    "text": "36,5 % du PIB (est. 2017)",
+    "parsed": {
+     "value": 36.5,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "note": "note: les données couvrent la dette publique et comprennent les titres de créance émis (ou détenus) par des entités publiques autres que le trésor; les données excluent la dette du trésor détenue par des entités étrangères; les données excluent la dette émise par des entités infranationales ainsi que la dette intragouvernementale; la dette intragouvernementale comprend les emprunts du trésor provenant des excédents des fonds sociaux, tels que la retraite, les soins médicaux et le chômage; les instruments de dette des fonds sociaux ne sont pas vendus aux enchères publiques"
+  },
+  "taxes_and_other_revenues": {
+   "text": "27,1% (du PIB) (2023 est.)",
+   "note": "note: Recettes fiscales de l'administration centrale en % du PIB",
+   "parsed": {
+    "value": 27.1,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "82,511 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 82511000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "current_account_balance_2023": {
+    "text": "84,104 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 84104000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "current_account_balance_2022": {
+    "text": "170 714 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 170714000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "229,205 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 229205000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "230,882 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 230882000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "323,875 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 323875000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "Allemagne 18%, Royaume-Uni 17%, Suède 9%, Danemark 7%, Pays-Bas 6% (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "gaz naturel, pétrole brut, poisson, pétrole raffiné, aluminium (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "162,467 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 162467000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "156,11 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 156110000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "160,649 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 160649000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Suède 11 %, Allemagne 11 %, Chine 11 %, États-Unis 7 %, Pays-Bas 5 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "automobiles, pétrole raffiné, navires, nickel, vêtements (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "81,242 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 81242000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "80,459 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 80459000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "72,077 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 72077000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Couronne norvégienne (NOK) par dollar des États-Unis -"
+   },
+   "exchange_rates_2024": {
+    "text": "10.746 (2024 est.)",
+    "parsed": {
+     "value": 10.746,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "10.563 (2023 est.)",
+    "parsed": {
+     "value": 10.563,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "9.614 (2022 est.)",
+    "parsed": {
+     "value": 9.614,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "8.59 (2021 est.)",
+    "parsed": {
+     "value": 8.59,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "9.416 (2020 est.)",
+    "parsed": {
+     "value": 9.416,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "41,1 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 41100000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "127,335 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 127335000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "30.978 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 30978000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "13.232 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 13232000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "7,025 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 7025000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "1,2% de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "0,2 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 0.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "9,2% de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 9.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "89,1% de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 89.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "0,2 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 0.2,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "120 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 120000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "1,096 million de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 1096000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "60 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 60000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "1,042 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 1042000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "2 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 2000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "2,02 millions de bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 2020000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "229 000 bbl/jour (2024 est.)",
+    "parsed": {
+     "value": 229000,
+     "unit": "bbl/day",
+     "year": 2024
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "8,122 milliards de barils (2021 est.)",
+    "parsed": {
+     "value": 8122000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "121,637 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 121637000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "5,082 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 5082000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "117,597 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 117597000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "104,744 millions de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 104744000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "1,544 billion de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 1544000000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "206,961 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 206961000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "145 000 (2022 est.)",
+    "parsed": {
+     "value": 145000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "3 (2022 est.)",
+    "parsed": {
+     "value": 3,
+     "year": 2022
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "6,09 millions (2022 est.)",
+    "parsed": {
+     "value": 6090000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "111 (2022 est.)",
+    "parsed": {
+     "value": 111,
+     "year": 2022
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "le radiodiffuseur public de radio et de télévision d'État exploite 3 stations de télévision nationales, 3 stations de radio nationales et 16 stations de radio régionales; environ une douzaine de stations de télévision privées diffusées au niveau national et 25 autres au niveau local; près de 75 % des ménages ont accès à la télévision par câble ou par satellite à canaux multiples; 2 stations de radio privées diffusées au niveau national, avec 240 autres stations locales; La Norvège a été le premier pays à éliminer progressivement la radio FM en faveur de la radiodiffusion audionumérique (DAB) (2019)"
+  },
+  "internet_country_code": {
+   "text": ".non"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "99 % (2023 est.)",
+    "parsed": {
+     "value": 99,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "2.49 millions (2022 est.)",
+    "parsed": {
+     "value": 2490000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "46 (2022 est.)",
+    "parsed": {
+     "value": 46,
+     "year": 2022
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "LN"
+  },
+  "airports": {
+   "text": "146 (2025)",
+   "parsed": {
+    "value": 146,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "113 (2025)",
+   "parsed": {
+    "value": 113,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "3 848 km (2020) 2 482 km électrifié",
+    "parsed": {
+     "value": 3848,
+     "unit": "km",
+     "year": 2020
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "1,720 (2022)",
+    "parsed": {
+     "value": 1720,
+     "year": 2022
+    }
+   },
+   "by_type": {
+    "text": "vraquier 109, navire-conteneur 1, cargaison générale 274, pétrolier 95, autres 1 241"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "141 (2024)",
+    "parsed": {
+     "value": 141,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "medium": {
+    "text": "10",
+    "parsed": {
+     "value": 10
+    }
+   },
+   "small": {
+    "text": "34",
+    "parsed": {
+     "value": 34
+    }
+   },
+   "very_small": {
+    "text": "90",
+    "parsed": {
+     "value": 90
+    }
+   },
+   "size_unknown": {
+    "text": "6",
+    "parsed": {
+     "value": 6
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "54",
+    "parsed": {
+     "value": 54
+    }
+   },
+   "key_ports": {
+    "text": "Bergen, Drammen, Hammerfest, Harstad, Horten, Karsto, Mongstad, Oslo, Stavanger, Tromso, Trondheim"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Forces armées norvégiennes (Forsvaret ou « la Défense ») : Armée norvégienne (Haeren), Marine royale norvégienne (Kongelige Norske Sjoeforsvaret; comprend les garde-côtes et garde-côtes (Kystvakt), Force aérienne royale norvégienne (Kongelige Norske Luftforsvaret), Garde intérieure (Heimevernet, HV) (2025)",
+   "note": "note: le Service de police norvégien relève du Ministère de la justice et de la sécurité publique"
+  },
+  "military_expenditures": {
+   "military_expenditures_2025": {
+    "text": "3,4% du PIB (2025 est.)",
+    "parsed": {
+     "value": 3.4,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "military_expenditures_2024": {
+    "text": "2,3% du PIB (2024 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1,8 % du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1,5 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1,7 % du PIB (2021 est.)",
+    "parsed": {
+     "value": 1.7,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 27 000 militaires en activité; environ 40 000 agents de la Garde intérieure (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "l'armée dispose d'un inventaire des armements modernes, produits et importés en Europe occidentale et aux États-Unis; L'industrie norvégienne de la défense participe au développement et à la production conjoints de systèmes d'armes avec d'autres pays européens (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "17 (hommes) ou 18 (femmes) pour le service militaire volontaire; tous les citoyens norvégiens de 19 à 44 ans sont soumis au service militaire obligatoire sélectif; 19 mois d'obligation de service pour les personnes sélectionnées (12 mois plus 4 à 5 périodes de recyclage) (2025)",
+   "note": "note 1: La Norvège a un service militaire obligatoire depuis 1907; les personnes recrutées chaque année sont sélectionnées dans une cohorte plus importante qui sont évaluées par des évaluations en ligne et des tests physiques\n\nNote 2: La Norvège a été le premier pays de l'OTAN à permettre aux femmes de servir dans toutes les branches d'armes de combat de l'armée (1985); elle dispose également d'une unité d'opérations spéciales entièrement féminine connue sous le nom de Jegertroppen (The Hunter Troop), qui a été créée en 2014",
+   "parsed": {
+    "value": 17,
+    "year": 2025
+   }
+  },
+  "military_deployments": {
+   "text": "environ 100 Lituanie (OTAN); la Norvège déploie également des moyens aériens et navals à l'appui d'autres opérations de l'OTAN (2025)"
+  },
+  "military_note": {
+   "text": "les Forces armées norvégiennes (Forsvaret) sont chargées de protéger la Norvège et ses alliés, y compris de surveiller l'espace aérien, les zones numériques, terrestres et maritimes de la Norvège, de maintenir les frontières et la souveraineté du pays, de contribuer aux missions de l'OTAN et de l'ONU, et d'apporter un soutien à la société civile, par exemple en aidant la police, les opérations de recherche et de sauvetage et les efforts de lutte contre le terrorisme maritime; les missions militaires de défense territoriale et de souveraineté sont compliquées par les vastes zones maritimes de la Norvège, de nombreuses îles, des fjords long et sinueux et des terrains difficiles et montagneux;\n\nLa Norvège est l'un des premiers membres de l'OTAN, et l'Alliance est un élément clé de la politique de défense de la Norvège; le Forsvaret participe aux exercices, missions et opérations de l'OTAN, y compris la police aérienne du territoire de l'OTAN, la mission de présence avancée renforcée de l'OTAN dans les États baltes et l'Europe de l'Est, et les missions navales permanentes, ainsi que les opérations dans des zones autres que l'OTAN, comme le Moyen-Orient.\n\nle Forsvaret coopère également étroitement avec les forces armées d'autres pays nordiques par le biais de la coopération nordique pour la défense (NORDEFCO; établie en 2009), qui comprend le Danemark, la Finlande, l'Islande, la Norvège et la Suède; la Norvège contribue à la Force expéditionnaire interarmées dirigée par le Royaume-Uni, un groupe de forces militaires de haut niveau de préparation de 10 pays baltes et scandinaves, qui vise à répondre à un large éventail de situations d'urgence dans les régions du Haut-Nord, de l'Atlantique Nord et de la mer Baltique; La Norvège entretient des liens militaires étroits avec les États-Unis, y compris des déploiements militaires par rotation et un accord permettant des activités de défense mutuelle et les forces militaires américaines d'accéder à certaines installations norvégiennes\n\nLes origines du Forsvaret remontent au leidangen, forces de défense établies le long du littoral au Xe siècle pour protéger la côte norvégienne (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "l'Agence spatiale norvégienne (NOSA, alias Norsk Romsenter; créée en 1987) (2025)"
+  },
+  "space_launch_site_s": {
+   "text": "Andøya Space Center (Andøya Island; note - premier port spatial opérationnel en Europe continentale) (2025)"
+  },
+  "space_program_overview": {
+   "text": "concevoir et construire conjointement des satellites avec des partenaires étrangers, y compris des communications, de la télédétection (RS), des satellites scientifiques et des satellites de navigation et de position; concevoir et lancer des fusées à sondage; étudier et produire toute une gamme d'autres technologies spatiales, notamment des satellites et des lanceurs spatiaux (SLV) et des composants de stations spatiales, des télescopes et de la robotique; effectuer des recherches sur l'énergie solaire et les télécommunications; membre de l'ESA; participer à des programmes internationaux tels que la Station spatiale internationale; accueillir des formations sur l'île de Svalbard pour des missions d'atterrissage sur Mars; coopérer avec diverses agences et industries spatiales étrangères, notamment celles du Canada, des États membres de l'ESA/UE, du Japon, de la Russie et des États-Unis; disposer d'une industrie spatiale privée active et avancée qui travaille avec des programmes spatiaux nationaux et étrangers (2025)"
+  },
+  "key_space_program_milestones": {
+   "text": "1962 - lancement de la première fusée de recherche\n\n1992 - a commencé à exploiter le premier satellite de communication (THOR-1)\n\n2010 - construction du premier satellite (AISSat-1) pour surveiller à partir de l'orbite polaire les signaux d'identification automatique des navires (lancés par l'Inde)\n\n2017 - lancé deux microsatellites (NorSat-1 et -2) pour suivre les navires de mer commerciaux\n\n2025 - Accords Artémis signés par les États-Unis pour l'exploration spatiale et lunaire",
+   "parsed": {
+    "value": 1962,
+    "unit": "- launched first research rocket"
+   }
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "129 894 (2024 est.)",
+    "parsed": {
+     "value": 129894,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "1 621 (2024 est.)",
+    "parsed": {
+     "value": 1621,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

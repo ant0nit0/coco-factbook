@@ -1,20 +1,20 @@
 {
- "Introducción": {
-  "Antecedentes": {
+ "introduction": {
+  "background": {
    "text": "Los genoveses construyeron una fortaleza en el lugar del actual Mónaco en 1215. La actual familia gobernante GRIMALDI tomó primero el control en 1297 pero no pudo asegurar permanentemente su tenencia hasta 1419. El desarrollo económico fue estimulado a finales del siglo XIX con un enlace ferroviario a Francia y la apertura de un casino. Desde entonces, el clima suave del principado, el paisaje mediterráneo costero y las instalaciones de juego han hecho de Mónaco mundialmente famoso como un centro turístico y recreativo."
   }
  },
- "Geografía": {
-  "Ubicación": {
+ "geography": {
+  "location": {
    "text": "Europa occidental, bordeando el mar Mediterráneo en la costa sur de Francia, cerca de la frontera con Italia"
   },
-  "Coordinaciones geográficas": {
+  "geographic_coordinates": {
    "text": "43 44 N, 7 24 E"
   },
-  "Referencias de mapa": {
+  "map_references": {
    "text": "Europa"
   },
-  "Zona": {
+  "area": {
    "total": {
     "text": "2 km2",
     "parsed": {
@@ -22,14 +22,14 @@
      "unit": "sq km"
     }
    },
-   "tierra": {
+   "land": {
     "text": "2 km2",
     "parsed": {
      "value": 2,
      "unit": "sq km"
     }
    },
-   "agua": {
+   "water": {
     "text": "0 km2",
     "parsed": {
      "value": 0,
@@ -37,10 +37,10 @@
     }
    }
   },
-  "Superficie - comparativa": {
+  "area_comparative": {
    "text": "aproximadamente tres veces el tamaño del centro comercial nacional en Washington, D.C."
   },
-  "Land boundaries": {
+  "land_boundaries": {
    "total": {
     "text": "6 km",
     "parsed": {
@@ -48,26 +48,26 @@
      "unit": "km"
     }
    },
-   "países fronterizos": {
+   "border_countries": {
     "text": "Francia 6 km"
    }
   },
-  "Coastline": {
+  "coastline": {
    "text": "4.1 km",
    "parsed": {
     "value": 4.1,
     "unit": "km"
    }
   },
-  "Reclamaciones marítimas": {
-   "mar territorial": {
+  "maritime_claims": {
+   "territorial_sea": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
      "unit": "nm"
     }
    },
-   "zona económica exclusiva": {
+   "exclusive_economic_zone": {
     "text": "12 nm",
     "parsed": {
      "value": 12,
@@ -75,25 +75,25 @@
     }
    }
   },
-  "Climate": {
+  "climate": {
    "text": "Mediterráneo con inviernos suaves y húmedos y veranos calientes y secos"
   },
-  "Terrain": {
+  "terrain": {
    "text": "montañoso, robusto, rocoso"
   },
-  "Elevación": {
-   "punto más alto": {
+  "elevation": {
+   "highest_point": {
     "text": "Chemin des Revoires en Mont Agel 162 m"
    },
-   "punto más bajo": {
+   "lowest_point": {
     "text": "Mar Mediterráneo 0 m"
    }
   },
-  "Recursos naturales": {
+  "natural_resources": {
    "text": "ninguno"
   },
-  "Uso de la tierra": {
-   "tierras agrícolas": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2022 est)",
     "parsed": {
      "value": 0,
@@ -101,16 +101,16 @@
      "year": 2022
     }
    },
-   "tierras agrícolas: tierras cultivables": {
+   "agricultural_land_arable_land": {
     "text": "tierra cultivable: 0% (2018 est.)"
    },
-   "tierras agrícolas: cultivos permanentes": {
+   "agricultural_land_permanent_crops": {
     "text": "cultivos permanentes: 1% (2018 est.)"
    },
-   "tierras agrícolas: pasto permanente": {
+   "agricultural_land_permanent_pasture": {
     "text": "pasto permanente: 0% (2018 est.)"
    },
-   "bosque": {
+   "forest": {
     "text": "0% (2022 est)",
     "parsed": {
      "value": 0,
@@ -118,7 +118,7 @@
      "year": 2022
     }
    },
-   "otros": {
+   "other": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -127,7 +127,7 @@
     }
    }
   },
-  "Tierras de riego": {
+  "irrigated_land": {
    "text": "0 km2 (2022)",
    "parsed": {
     "value": 0,
@@ -135,18 +135,18 @@
     "year": 2022
    }
   },
-  "Distribución de población": {
+  "population_distribution": {
    "text": "el segundo país más densamente poblado del mundo (después de Macao); toda su población vive a 2 km2 (0,8 metros cuadrados)"
   },
-  "Riesgos naturales": {
+  "natural_hazards": {
    "text": "ninguno"
   },
-  "Geografía - nota": {
+  "geography_note": {
    "text": "segundo estado independiente en el mundo (después de la Santa Sede); país más pequeño con costa; casi totalmente urbano"
   }
  },
- "People and Society": {
-  "Población": {
+ "people_and_society": {
+  "population": {
    "total": {
     "text": "32,047 (2025 est.)",
     "parsed": {
@@ -154,58 +154,58 @@
      "year": 2025
     }
    },
-   "hombre": {
+   "male": {
     "text": "15,467",
     "parsed": {
      "value": 15467
     }
    },
-   "hembra": {
+   "female": {
     "text": "16,580",
     "parsed": {
      "value": 16580
     }
    }
   },
-  "Nacionalidad": {
-   "sustantivo": {
+  "nationality": {
+   "noun": {
     "text": "Monegasque(s) o Monacan(s)"
    },
-   "adjetivo": {
+   "adjective": {
     "text": "Monegasco o Monacan"
    }
   },
-  "Grupos étnicos": {
+  "ethnic_groups": {
    "text": "Monegasco 32,1%, francés 19.9%, italiano 15.3%, británico 5%, belga 2,3%, suizo 2%, alemán 1,9%, ruso 1,8%, americano 1,1%, holandés 1,1%, marroquí 1%, otros 16,6% (2016 est.)",
-   "nota": "nota: los datos representan la población por país de nacimiento"
+   "note": "nota: los datos representan la población por país de nacimiento"
   },
-  "Idiomas": {
-   "Idiomas": {
+  "languages": {
+   "languages": {
     "text": "Francés (oficial), inglés, italiano, monegasco"
    },
-   "muestra(s) de idiomas principales": {
+   "major_language_sample_s": {
     "text": "El Cuaderno Mundial, una fuente indispensable de información de base. (francés)\n\nEl World Factbook, la fuente indispensable de información básica."
    }
   },
-  "Religiones": {
+  "religions": {
    "text": "Católico Romano 90% (oficial), otro 10%"
   },
-  "Estructura de edad": {
-   "0 a 14 años": {
+  "age_structure": {
+   "0_14_years": {
     "text": "9.1% (hombre 1,485/mujer 1,408)",
     "parsed": {
      "value": 9.1,
      "unit": "%"
     }
    },
-   "15 a 64 años": {
+   "15_64_years": {
     "text": "53.8% (hombre 8.620/mujer 8.490)",
     "parsed": {
      "value": 53.8,
      "unit": "%"
     }
    },
-   "65 años y más": {
+   "65_years_and_over": {
     "text": "37,1% (2024 est.) (hombre 5,261/mujer 6,549)",
     "parsed": {
      "value": 37.1,
@@ -214,29 +214,29 @@
     }
    }
   },
-  "Ratios de dependencia": {
-   "ratio total de dependencia": {
+  "dependency_ratios": {
+   "total_dependency_ratio": {
     "text": "88.7 (2025 est.)",
     "parsed": {
      "value": 88.7,
      "year": 2025
     }
    },
-   "tasa de dependencia de los jóvenes": {
+   "youth_dependency_ratio": {
     "text": "(2025 est.)",
     "parsed": {
      "value": 16.6,
      "year": 2025
     }
    },
-   "tasa de dependencia de los ancianos": {
+   "elderly_dependency_ratio": {
     "text": "(2025 est.)",
     "parsed": {
      "value": 72.1,
      "year": 2025
     }
    },
-   "relación potencial de apoyo": {
+   "potential_support_ratio": {
     "text": "1.4 (2025 est.)",
     "parsed": {
      "value": 1.4,
@@ -244,7 +244,7 @@
     }
    }
   },
-  "Edad mediana": {
+  "median_age": {
    "total": {
     "text": "57,5 años (2025 est.)",
     "parsed": {
@@ -253,14 +253,14 @@
      "year": 2025
     }
    },
-   "hombre": {
+   "male": {
     "text": "55 años",
     "parsed": {
      "value": 55,
      "unit": "years"
     }
    },
-   "hembra": {
+   "female": {
     "text": "58,4 años",
     "parsed": {
      "value": 58.4,
@@ -268,7 +268,7 @@
     }
    }
   },
-  "Tasa de crecimiento demográfico": {
+  "population_growth_rate": {
    "text": "0,76% (2025 est.)",
    "parsed": {
     "value": 0.76,
@@ -276,7 +276,7 @@
     "year": 2025
    }
   },
-  "Tasa de natalidad": {
+  "birth_rate": {
    "text": "6.46 nacimientos/1,000 habitantes (2025 est.)",
    "parsed": {
     "value": 6.46,
@@ -284,7 +284,7 @@
     "year": 2025
    }
   },
-  "Tasa de mortalidad": {
+  "death_rate": {
    "text": "11.36 muertes/1,000 habitantes (2025 est.)",
    "parsed": {
     "value": 11.36,
@@ -292,7 +292,7 @@
     "year": 2025
    }
   },
-  "Tasa neta de migración": {
+  "net_migration_rate": {
    "text": "12.48 migrantes(s)/1,000 habitantes (2025 est.)",
    "parsed": {
     "value": 12.48,
@@ -300,11 +300,11 @@
     "year": 2025
    }
   },
-  "Distribución de población": {
+  "population_distribution": {
    "text": "el segundo país más densamente poblado del mundo (después de Macao); toda su población vive a 2 km2 (0,8 metros cuadrados)"
   },
-  "Urbanización": {
-   "población urbana": {
+  "urbanization": {
+   "urban_population": {
     "text": "100% de población total (2023)",
     "parsed": {
      "value": 100,
@@ -312,7 +312,7 @@
      "year": 2023
     }
    },
-   "tasa de urbanización": {
+   "rate_of_urbanization": {
     "text": "tasa anual de cambio del 0,5% (2020-25 est.)",
     "parsed": {
      "value": 0.5,
@@ -320,7 +320,7 @@
     }
    }
   },
-  "Principales zonas urbanas - población": {
+  "major_urban_areas_population": {
    "text": "39.000 MONACO (capital) (2018)",
    "parsed": {
     "value": 39000,
@@ -328,36 +328,36 @@
     "year": 2018
    }
   },
-  "Sexo": {
-   "al nacer": {
+  "sex_ratio": {
+   "at_birth": {
     "text": "1.04 macho(s)/mujer",
     "parsed": {
      "value": 1.04,
      "unit": "male"
     }
    },
-   "0 a 14 años": {
+   "0_14_years": {
     "text": "1,05 macho(s)/mujer",
     "parsed": {
      "value": 1.05,
      "unit": "male"
     }
    },
-   "15 a 64 años": {
+   "15_64_years": {
     "text": "1,02 macho(s)/mujer",
     "parsed": {
      "value": 1.02,
      "unit": "male"
     }
    },
-   "65 años y más": {
+   "65_years_and_over": {
     "text": "0,8 hombres(s)/mujer",
     "parsed": {
      "value": 0.8,
      "unit": "male"
     }
    },
-   "población total": {
+   "total_population": {
     "text": "0.93 male(s)/female (2024 est.)",
     "parsed": {
      "value": 0.93,
@@ -366,7 +366,7 @@
     }
    }
   },
-  "Tasa de mortalidad materna": {
+  "maternal_mortality_ratio": {
    "text": "5 muertes/100.000 nacidos vivos (2023 est.)",
    "parsed": {
     "value": 5,
@@ -374,7 +374,7 @@
     "year": 2023
    }
   },
-  "Tasa de mortalidad infantil": {
+  "infant_mortality_rate": {
    "total": {
     "text": "1.7 muertes/1,000 nacidos vivos (2025 est.)",
     "parsed": {
@@ -383,14 +383,14 @@
      "year": 2025
     }
    },
-   "hombre": {
+   "male": {
     "text": "2 muertes/1,000 nacidos vivos",
     "parsed": {
      "value": 2,
      "unit": "deaths/1"
     }
    },
-   "hembra": {
+   "female": {
     "text": "1.4 muertes/1,000 nacidos vivos",
     "parsed": {
      "value": 1.4,
@@ -398,8 +398,8 @@
     }
    }
   },
-  "Esperanza de vida al nacer": {
-   "población total": {
+  "life_expectancy_at_birth": {
+   "total_population": {
     "text": "89,8 años (2024 est.)",
     "parsed": {
      "value": 89.8,
@@ -407,14 +407,14 @@
      "year": 2024
     }
    },
-   "hombre": {
+   "male": {
     "text": "86 años",
     "parsed": {
      "value": 86,
      "unit": "years"
     }
    },
-   "hembra": {
+   "female": {
     "text": "93,7 años",
     "parsed": {
      "value": 93.7,
@@ -422,7 +422,7 @@
     }
    }
   },
-  "Tasa total de fecundidad": {
+  "total_fertility_rate": {
    "text": "1.55 niños nacidos/mujer (2025 est.)",
    "parsed": {
     "value": 1.55,
@@ -430,29 +430,29 @@
     "year": 2025
    }
   },
-  "Tasa bruta de reproducción": {
+  "gross_reproduction_rate": {
    "text": "0,76 (2025 est.)",
    "parsed": {
     "value": 0.76,
     "year": 2025
    }
   },
-  "Fuente de agua potable": {
-   "mejorado: urbano": {
+  "drinking_water_source": {
+   "improved_urban": {
     "text": "urbana: 100% de la población (2022 est.)"
    },
-   "mejorado: total": {
+   "improved_total": {
     "text": "total: 100% de población (2022 est.)"
    },
-   "no mejorado: urbano": {
+   "unimproved_urban": {
     "text": "urbana: 0% de la población (2022 est.)"
    },
-   "no aprobado: total": {
+   "unimproved_total": {
     "text": "total: 0% de la población (2022 est.)"
    }
   },
-  "Gastos de salud": {
-   "Gastos de salud (en porcentaje del PIB)": {
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
     "text": "3.7% del PIB (2021)",
     "parsed": {
      "value": 3.7,
@@ -460,7 +460,7 @@
      "year": 2021
     }
    },
-   "Gastos de salud (en porcentaje del presupuesto nacional)": {
+   "health_expenditure_as_of_national_budget": {
     "text": "12% del presupuesto nacional (2022 est.)",
     "parsed": {
      "value": 12,
@@ -469,7 +469,7 @@
     }
    }
   },
-  "Densidad física": {
+  "physician_density": {
    "text": "8.61 médicos/1,000 habitantes (2020)",
    "parsed": {
     "value": 8.61,
@@ -477,22 +477,22 @@
     "year": 2020
    }
   },
-  "Acceso a instalaciones sanitarias": {
-   "mejorado: urbano": {
+  "sanitation_facility_access": {
+   "improved_urban": {
     "text": "urbana: 100% de la población (2022 est.)"
    },
-   "mejorado: total": {
+   "improved_total": {
     "text": "total: 100% de población (2022 est.)"
    },
-   "no mejorado: urbano": {
+   "unimproved_urban": {
     "text": "urbana: 0% de la población (2022 est.)"
    },
-   "no aprobado: total": {
+   "unimproved_total": {
     "text": "total: 0% de la población (2022 est.)"
    }
   },
-  "Gastos de educación": {
-   "Gastos de educación (porcentaje del PIB)": {
+  "education_expenditure": {
+   "education_expenditure_gdp": {
     "text": "1.7% del PIB (2023 est.)",
     "parsed": {
      "value": 1.7,
@@ -500,7 +500,7 @@
      "year": 2023
     }
    },
-   "Gastos de educación (porcentaje del presupuesto nacional)": {
+   "education_expenditure_national_budget": {
     "text": "7.7% del presupuesto nacional (2023 est.)",
     "parsed": {
      "value": 7.7,
@@ -509,7 +509,7 @@
     }
    }
   },
-  "Esperanza de vida escolar (educación primaria a terciaria)": {
+  "school_life_expectancy_primary_to_tertiary_education": {
    "total": {
     "text": "21 años (2024 est)",
     "parsed": {
@@ -518,7 +518,7 @@
      "year": 2024
     }
    },
-   "hombre": {
+   "male": {
     "text": "(2024 est.)",
     "parsed": {
      "value": 20,
@@ -526,7 +526,7 @@
      "year": 2024
     }
    },
-   "hembra": {
+   "female": {
     "text": "22 años (2024 est.)",
     "parsed": {
      "value": 22,
@@ -536,20 +536,20 @@
    }
   }
  },
- "Medio ambiente": {
-  "Acuerdos ambientales internacionales": {
-   "fiesta en": {
+ "environment": {
+  "international_environmental_agreements": {
+   "party_to": {
     "text": "Contaminación del aire, Metales Heavy, Contaminación del aire-Sulphur 94, Contaminación del aire-Volátiles Compuestos orgánicos, Protección del Medio Ambiente Antártico, Tratado Antártico, Biodiversidad, Cambio Climático, Protocolo sobre el Cambio Climático, Acuerdo sobre la Protección del Cambio Climático, Prohibición Completa de los Ensayos Nucleares, Desertificación, Contaminación Marina, Dumping"
    },
-   "firmado, pero no ratificado": {
+   "signed_but_not_ratified": {
     "text": "ninguno de los acuerdos seleccionados"
    }
   },
-  "Climate": {
+  "climate": {
    "text": "Mediterráneo con inviernos suaves y húmedos y veranos calientes y secos"
   },
-  "Uso de la tierra": {
-   "tierras agrícolas": {
+  "land_use": {
+   "agricultural_land": {
     "text": "0% (2022 est)",
     "parsed": {
      "value": 0,
@@ -557,16 +557,16 @@
      "year": 2022
     }
    },
-   "tierras agrícolas: tierras cultivables": {
+   "agricultural_land_arable_land": {
     "text": "tierra cultivable: 0% (2018 est.)"
    },
-   "tierras agrícolas: cultivos permanentes": {
+   "agricultural_land_permanent_crops": {
     "text": "cultivos permanentes: 1% (2018 est.)"
    },
-   "tierras agrícolas: pasto permanente": {
+   "agricultural_land_permanent_pasture": {
     "text": "pasto permanente: 0% (2018 est.)"
    },
-   "bosque": {
+   "forest": {
     "text": "0% (2022 est)",
     "parsed": {
      "value": 0,
@@ -574,7 +574,7 @@
      "year": 2022
     }
    },
-   "otros": {
+   "other": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -583,8 +583,8 @@
     }
    }
   },
-  "Urbanización": {
-   "población urbana": {
+  "urbanization": {
+   "urban_population": {
     "text": "100% de población total (2023)",
     "parsed": {
      "value": 100,
@@ -592,7 +592,7 @@
      "year": 2023
     }
    },
-   "tasa de urbanización": {
+   "rate_of_urbanization": {
     "text": "tasa anual de cambio del 0,5% (2020-25 est.)",
     "parsed": {
      "value": 0.5,
@@ -600,7 +600,7 @@
     }
    }
   },
-  "Emisiones de materias partículas": {
+  "particulate_matter_emissions": {
    "text": "9.2 microgramos por metro cúbico (2019 est.)",
    "parsed": {
     "value": 9.2,
@@ -608,8 +608,8 @@
     "year": 2019
    }
   },
-  "Reciclaje y desechos": {
-   "residuos sólidos municipales generados anualmente": {
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
     "text": "46.000 toneladas (2024 est.)",
     "parsed": {
      "value": 46000,
@@ -617,7 +617,7 @@
      "year": 2024
     }
    },
-   "por ciento de residuos sólidos municipales reciclados": {
+   "percent_of_municipal_solid_waste_recycled": {
     "text": "5.4% (2012 est.)",
     "parsed": {
      "value": 5.4,
@@ -626,7 +626,7 @@
     }
    }
   },
-  "Retiro total de agua": {
+  "total_water_withdrawal": {
    "municipal": {
     "text": "10 millones de metros cúbicos (2020 est.)",
     "parsed": {
@@ -635,7 +635,7 @@
      "year": 2020
     }
    },
-   "industriales": {
+   "industrial": {
     "text": "0 metros cúbicos (2017 est.)",
     "parsed": {
      "value": 0,
@@ -643,7 +643,7 @@
      "year": 2017
     }
    },
-   "agricultura": {
+   "agricultural": {
     "text": "0 metros cúbicos (2017 est.)",
     "parsed": {
      "value": 0,
@@ -653,73 +653,73 @@
    }
   }
  },
- "Gobierno": {
-  "Nombre del país": {
-   "forma convencional larga": {
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
     "text": "Principado de Mónaco"
    },
-   "forma corta convencional": {
+   "conventional_short_form": {
     "text": "Mónaco"
    },
-   "formulario largo local": {
+   "local_long_form": {
     "text": "Principauté de Monaco"
    },
-   "formulario corto local": {
+   "local_short_form": {
     "text": "Mónaco"
    },
    "etymology": {
     "text": "fundada como colonia griega en el siglo VI a.C., el origen del nombre no está claro; podría derivarse del término griego monoikos (solitario), la palabra litúrgica monegu (rock), o la palabra vasca muno (montaña)"
    }
   },
-  "Tipo de gobierno": {
+  "government_type": {
    "text": "monarquía constitucional"
   },
-  "Capital": {
-   "nombre": {
+  "capital": {
+   "name": {
     "text": "Mónaco"
    },
-   "coordenadas geográficas": {
+   "geographic_coordinates": {
     "text": "43 44 N, 7 25 E"
    },
-   "diferencia de tiempo": {
+   "time_difference": {
     "text": "UTC+1 (6 horas antes de Washington, DC, durante el tiempo estándar)"
    },
-   "horario de verano": {
+   "daylight_saving_time": {
     "text": "+1hr, comienza el domingo pasado en marzo; termina el domingo pasado en octubre"
    },
    "etymology": {
     "text": "fundada como colonia griega en el siglo VI a.C., el origen del nombre no está claro; podría derivarse del término griego monoikos (solitario), la palabra litúrgica monegu (rock), o la palabra vasca muno (montaña)"
    }
   },
-  "Divisiones administrativas": {
+  "administrative_divisions": {
    "text": "no hay divisiones administrativas de primer orden definidas por el gobierno de Estados Unidos, sino 4 trimestres (cuartos, singulares - quartier); Fontvieille, La Condamine, Monaco-Ville, Monte-Carlo",
-   "nota": "nota: Moneghetti, parte de La Condamine, a veces se llama el quinto trimestre de Mónaco"
+   "note": "nota: Moneghetti, parte de La Condamine, a veces se llama el quinto trimestre de Mónaco"
   },
-  "Sistema jurídico": {
+  "legal_system": {
    "text": "sistema de derecho civil influenciado por la tradición jurídica francesa"
   },
-  "Constitución": {
-   "historia": {
+  "constitution": {
+   "history": {
     "text": "anterior 1911 (suspended 1959); último adoptado 17 de diciembre de 1962"
    },
-   "proceso de enmienda": {
+   "amendment_process": {
     "text": "propuesta por acuerdo conjunto del jefe de Estado (el príncipe) y el Consejo Nacional; pasaje requiere dos tercios de voto mayoritario de los miembros del Consejo Nacional"
    }
   },
-  "Participación de la organización del derecho internacional": {
+  "international_law_organization_participation": {
    "text": "no ha presentado una declaración de jurisdicción de la CIJ; Estado no miembro de la Corte Penal Internacional"
   },
-  "Ciudadanía": {
-   "ciudadanía por nacimiento": {
+  "citizenship": {
+   "citizenship_by_birth": {
     "text": "no"
    },
-   "ciudadanía por ascendencia únicamente": {
+   "citizenship_by_descent_only": {
     "text": "el padre debe ser ciudadano de Mónaco; en el caso de un niño nacido fuera del matrimonio, la madre debe ser ciudadano y padre desconocido"
    },
-   "doble ciudadanía reconocida": {
+   "dual_citizenship_recognized": {
     "text": "no"
    },
-   "requisito de residencia para la naturalización": {
+   "residency_requirement_for_naturalization": {
     "text": "10 años",
     "parsed": {
      "value": 10,
@@ -727,153 +727,153 @@
     }
    }
   },
-  "Sufragio": {
+  "suffrage": {
    "text": "18 años; universal",
    "parsed": {
     "value": 18,
     "unit": "years of age"
    }
   },
-  "Executive branch": {
-   "jefe de estado": {
+  "executive_branch": {
+   "chief_of_state": {
     "text": "Príncipe ALBERT II (desde el 6 de abril de 2005)"
    },
-   "jefe de gobierno": {
+   "head_of_government": {
     "text": "Ministro de Estado Christophe MIRMAND (desde el 21 de julio de 2025)"
    },
-   "armario": {
+   "cabinet": {
     "text": "Consejo de Gobierno bajo la autoridad del monarca"
    },
-   "proceso de elección y nombramiento": {
+   "election_appointment_process": {
     "text": "la monarquía es hereditaria; ministro de Estado nombrado por el monarca de una lista de tres candidatos nacionales franceses presentados por el Gobierno francés"
    }
   },
-  "Legislativo": {
-   "nombre legislativo": {
+  "legislative_branch": {
+   "legislature_name": {
     "text": "National Council (Conseil national)"
    },
-   "estructura legislativa": {
+   "legislative_structure": {
     "text": "unicameral"
    },
-   "número de puestos": {
+   "number_of_seats": {
     "text": "24 (todos elegidos directamente)",
     "parsed": {
      "value": 24
     }
    },
-   "sistema electoral": {
+   "electoral_system": {
     "text": "representación proporcional"
    },
-   "alcance de las elecciones": {
+   "scope_of_elections": {
     "text": "plena renovación"
    },
-   "mandato en la oficina": {
+   "term_in_office": {
     "text": "5 años",
     "parsed": {
      "value": 5,
      "unit": "years"
     }
    },
-   "fecha electoral más reciente": {
+   "most_recent_election_date": {
     "text": "2/5/2023",
     "parsed": {
      "value": 2,
      "unit": "/5/2023"
     }
    },
-   "elegidos y escaños por partido": {
+   "parties_elected_and_seats_per_party": {
     "text": "Unión Nacional Monegasca - l’Union (24)"
    },
-   "porcentaje de mujeres en la sala": {
+   "percentage_of_women_in_chamber": {
     "text": "45.8%",
     "parsed": {
      "value": 45.8,
      "unit": "%"
     }
    },
-   "fecha prevista de la próxima elección": {
+   "expected_date_of_next_election": {
     "text": "Febrero 2028"
    }
   },
-  "Poder judicial": {
-   "máximos tribunales": {
+  "judicial_branch": {
+   "highest_court_s": {
     "text": "Tribunal Supremo (consistencia de 5 miembros permanentes y 2 sustitutos)"
    },
-   "selección de magistrados y mandato": {
+   "judge_selection_and_term_of_office": {
     "text": "Miembros del Tribunal Supremo nombrados por el monarca sobre las propuestas del Consejo Nacional, el Consejo de Estado, el Consejo de la Corona, el Tribunal de Apelación y el Tribunal de Primera Instancia"
    },
-   "tribunales subordinados": {
+   "subordinate_courts": {
     "text": "Tribunal de Apelación; Tribunal Civil de Primera Instancia"
    }
   },
-  "Partido político": {
+  "political_parties": {
    "text": "Unión Nacional Monegasca (incluye Horizon Mónaco, Primo!, Union Monegasque)\nHorizon Mónaco\nPriorite Monaco o Primo!\nUnion Monegasque"
   },
-  "Representación diplomática en Estados Unidos": {
-   "jefe de misión": {
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
     "text": "Embajador Maguy MACCARIO DOYLE (desde el 3 de diciembre de 2013)"
    },
-   "canciones": {
+   "chancery": {
     "text": "888 17th Street NW, Suite 500, Washington, DC 20006"
    },
-   "teléfono": {
+   "telephone": {
     "text": "[1] (202) 234-1530"
    },
-   "FAX": {
+   "fax": {
     "text": "[1] (202) 244-7656"
    },
-   "dirección de correo electrónico y sitio web": {
+   "email_address_and_website": {
     "text": "info@monacodc.org\n\nhttps://monacodc.org/index.html"
    },
-   "consulado(s) general": {
+   "consulate_s_general": {
     "text": "Nueva York"
    }
   },
-  "Representación diplomática de Estados Unidos": {
-   "embajada": {
+  "diplomatic_representation_from_the_us": {
+   "embassy": {
     "text": "EE.UU. no tiene una embajada en Mónaco; el Embajador de Estados Unidos en Francia está acreditado ante Mónaco; el Cónsul General de los Estados Unidos en Marsella (Francia), bajo la autoridad del Embajador de Estados Unidos en Francia, maneja asuntos diplomáticos y consulares relativos a Mónaco; +(33)(1) 43-12-22-22-22, entrar cero \"0\" después del saludo automatizado; Embajada de EE.UU. París, 2 Avenue Gabriel, 75008 París, Francia"
    }
   },
-  "Participación de organizaciones internacionales": {
+  "international_organization_participation": {
    "text": "CD, CE, FAO, OIEA, OACI (Comités Nacionales), ICRM, NIIF, OMI, OMI, OMI, OMI, Interpol, COI, UIT, UIT, OEA (observador), OIF, OPCW, OSCE, Convención de Schengen (miembro de facto), ONU, UNCTAD, ONUDI, Unión Latina, OMT, UPU, OMS, OMPI, OMM"
   },
-  "Independencia": {
+  "independence": {
    "text": "1419 (comienzo de la regla permanente por la Cámara de GRIMALDI)",
    "parsed": {
     "value": 1419
    }
   },
-  "Vacaciones nacionales": {
+  "national_holiday": {
    "text": "Día Nacional, 19 de noviembre (1857)"
   },
-  "Bandera": {
+  "flag": {
    "text": "descripción: dos bandas horizontales iguales de rojo (top) y blanco\n\nhistoria: utiliza los colores de la Casa dominante de Grimaldi; los colores han estado en uso desde 1339, convirtiéndolo en una de las banderas nacionales más antiguas del mundo",
-   "nota": "nota: similar a las banderas de Indonesia (peligro) y Polonia (colores invertidos)"
+   "note": "nota: similar a las banderas de Indonesia (peligro) y Polonia (colores invertidos)"
   },
-  "Símbolo(s) nacional": {
+  "national_symbol_s": {
    "text": "lozenges rojos y blancos (formas de diamantina)"
   },
-  "Colores nacionales": {
+  "national_color_s": {
    "text": "rojo, blanco"
   },
-  "Himnos nacionales": {
-   "título": {
+  "national_anthem_s": {
+   "title": {
     "text": "\"A Marcia de Muneghu\" (La Marcha de Mónaco)"
    },
-   "letras/música": {
+   "lyrics_music": {
     "text": "Louis NOTARI/Charles ALBRECHT"
    },
-   "historia": {
+   "history": {
     "text": "música adoptada 1867, letra adoptada 1931; sólo las letras monegascas son oficiales; la versión francesa se conoce como \"Hymne Monegasque\" (Anthem monegasco); las palabras son generalmente sólo cantadas en ocasiones oficiales"
    }
   }
  },
- "Economía": {
-  "Panorama económico": {
+ "economy": {
+  "economic_overview": {
    "text": "economía europea de altos ingresos; usuario no europeo del euro; considerado un paraíso fiscal; el turismo y la banca son sectores más grandes; afectados negativamente por COVID-19; importante museo oceanográfico; entre los bienes raíces más caros; las principales empresas estatales"
   },
-  "PIB real (compra la paridad de poder)": {
-   "PIB real (compra la paridad de poder) 2024": {
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
     "text": "$8.924 mil millones (2024 est.)",
     "parsed": {
      "value": 8924000000,
@@ -881,7 +881,7 @@
      "year": 2024
     }
    },
-   "PIB real (compra la paridad de poder) 2023": {
+   "real_gdp_purchasing_power_parity_2023": {
     "text": "$8.749 mil millones (2023 est.)",
     "parsed": {
      "value": 8749000000,
@@ -889,7 +889,7 @@
      "year": 2023
     }
    },
-   "PIB real (compra la paridad de poder) 2022": {
+   "real_gdp_purchasing_power_parity_2022": {
     "text": "$8.329 mil millones (2022 est.)",
     "parsed": {
      "value": 8329000000.000001,
@@ -897,10 +897,10 @@
      "year": 2022
     }
    },
-   "nota": "nota: datos en dólares 2015"
+   "note": "nota: datos en dólares 2015"
   },
-  "Tasa de crecimiento del PIB real": {
-   "Tasa de crecimiento real del PIB 2023": {
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
     "text": "5% (2023 est.)",
     "parsed": {
      "value": 5,
@@ -908,7 +908,7 @@
      "year": 2023
     }
    },
-   "Tasa de crecimiento del PIB real 2022": {
+   "real_gdp_growth_rate_2022": {
     "text": "11% (2022 est.)",
     "parsed": {
      "value": 11,
@@ -916,7 +916,7 @@
      "year": 2022
     }
    },
-   "Tasa de crecimiento real del PIB 2021": {
+   "real_gdp_growth_rate_2021": {
     "text": "22.2% (2021 est.)",
     "parsed": {
      "value": 22.2,
@@ -924,10 +924,10 @@
      "year": 2021
     }
    },
-   "nota": "nota: crecimiento anual del PIB % basado en moneda local constante"
+   "note": "nota: crecimiento anual del PIB % basado en moneda local constante"
   },
-  "PIB real per cápita": {
-   "PIB real per cápita 2024": {
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
     "text": "$270,100 (2024 est.)",
     "parsed": {
      "value": 270100,
@@ -935,7 +935,7 @@
      "year": 2024
     }
    },
-   "PIB real per cápita 2023": {
+   "real_gdp_per_capita_2023": {
     "text": "$256.600 (2023 est.)",
     "parsed": {
      "value": 256600,
@@ -943,7 +943,7 @@
      "year": 2023
     }
    },
-   "PIB real per cápita 2022": {
+   "real_gdp_per_capita_2022": {
     "text": "$226,100 (2022 est.)",
     "parsed": {
      "value": 226100,
@@ -951,19 +951,19 @@
      "year": 2022
     }
    },
-   "nota": "nota: datos en dólares 2015"
+   "note": "nota: datos en dólares 2015"
   },
-  "PIB (tipo de cambio oficial)": {
+  "gdp_official_exchange_rate": {
    "text": "10.434 millones (2024 est.)",
-   "nota": "nota: datos en dólares corrientes al tipo de cambio oficial",
+   "note": "nota: datos en dólares corrientes al tipo de cambio oficial",
    "parsed": {
     "value": 10434000000,
     "unit": "USD",
     "year": 2024
    }
   },
-  "Tasa de inflación (precios del consumidor)": {
-   "Tasa de inflación (precios de los consumidores) 2022": {
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
     "text": "5,9% (2022 est.)",
     "parsed": {
      "value": 5.9,
@@ -971,7 +971,7 @@
      "year": 2022
     }
    },
-   "Tasa de inflación (precios de los consumidores) 2021": {
+   "inflation_rate_consumer_prices_2021": {
     "text": "2,1% (2021 est.)",
     "parsed": {
      "value": 2.1,
@@ -979,7 +979,7 @@
      "year": 2021
     }
    },
-   "Tasa de inflación (precios del consumidor) 2020": {
+   "inflation_rate_consumer_prices_2020": {
     "text": "0,5% (2020 est.)",
     "parsed": {
      "value": 0.5,
@@ -987,10 +987,10 @@
      "year": 2020
     }
    },
-   "nota": "nota: cambio anual % basado en los precios del consumidor"
+   "note": "nota: cambio anual % basado en los precios del consumidor"
   },
-  "PIB - composición, por sector de origen": {
-   "industria": {
+  "gdp_composition_by_sector_of_origin": {
+   "industry": {
     "text": "11,5% (2023 est.)",
     "parsed": {
      "value": 11.5,
@@ -998,7 +998,7 @@
      "year": 2023
     }
    },
-   "servicios": {
+   "services": {
     "text": "88,5% (2023 est.)",
     "parsed": {
      "value": 88.5,
@@ -1006,72 +1006,72 @@
      "year": 2023
     }
    },
-   "nota": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
+   "note": "nota: las cifras pueden no ser totales 100% debido al consumo no alocado no capturado en los datos notificados por el sector"
   },
-  "Productos agrícolas": {
+  "agricultural_products": {
    "text": "ninguno"
   },
-  "Industrias": {
+  "industries": {
    "text": "bancos, seguros, turismo, construcción, productos industriales y consumidores a pequeña escala"
   },
-  "Exportaciones - socios": {
+  "exports_partners": {
    "text": "Italia, Suiza, Alemania, Bélgica, España\n\n(2021)"
   },
-  "Exportaciones - productos básicos": {
+  "exports_commodities": {
    "text": "joyería, perfumes, relojes, medicinas envasadas, coches (2021)",
-   "nota": "top five export goods based on value in dollars"
+   "note": "top five export goods based on value in dollars"
   },
-  "Importaciones - socios": {
+  "imports_partners": {
    "text": "Italia, Suiza, Reino Unido, Alemania, China (2021)"
   },
-  "Importaciones - productos básicos": {
+  "imports_commodities": {
    "text": "joyería, coches y piezas de vehículos, botes recreativos, productos plásticos, obras de arte (2021)"
   },
-  "Tipos de cambio": {
-   "Moneda": {
+  "exchange_rates": {
+   "currency": {
     "text": "euros (EUR) por dólar de los Estados Unidos -"
    },
-   "Tipos de cambio 2024": {
+   "exchange_rates_2024": {
     "text": "0,924 (2024 est.)",
     "parsed": {
      "value": 0.924,
      "year": 2024
     }
    },
-   "Tipos de cambio 2023": {
+   "exchange_rates_2023": {
     "text": "0,925 (2023 est.)",
     "parsed": {
      "value": 0.925,
      "year": 2023
     }
    },
-   "Tipos de cambio": {
+   "exchange_rates_2022": {
     "text": "0,95 (2022 est.)",
     "parsed": {
      "value": 0.95,
      "year": 2022
     }
    },
-   "Tipos de cambio 2021": {
+   "exchange_rates_2021": {
     "text": "0.845 (2021 est.)",
     "parsed": {
      "value": 0.845,
      "year": 2021
     }
    },
-   "Tipos de cambio 2020": {
+   "exchange_rates_2020": {
     "text": "0.876 (2020 est.)",
     "parsed": {
      "value": 0.876,
      "year": 2020
     }
    },
-   "nota": "nota: mientras que no un Estado miembro de la UE, Mónaco, debido a sus acuerdos monetarios y bancarios preexistentes con Francia, tiene un acuerdo monetario de 1998 con la UE para producir monedas limitadas de euro, pero no billetes, que comenzó a hacer cumplir en enero de 2002 y superó por un nuevo acuerdo de la UE en 2012"
+   "note": "nota: mientras que no un Estado miembro de la UE, Mónaco, debido a sus acuerdos monetarios y bancarios preexistentes con Francia, tiene un acuerdo monetario de 1998 con la UE para producir monedas limitadas de euro, pero no billetes, que comenzó a hacer cumplir en enero de 2002 y superó por un nuevo acuerdo de la UE en 2012"
   }
  },
- "Energy": {
-  "Acceso a la electricidad": {
-   "electrificación - población total": {
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
     "text": "100% (2022 est.)",
     "parsed": {
      "value": 100,
@@ -1081,16 +1081,16 @@
    }
   }
  },
- "Comunicaciones": {
-  "Teléfonos - líneas fijas": {
-   "suscripciones totales": {
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
     "text": "43.000 (2023 est.)",
     "parsed": {
      "value": 43000,
      "year": 2023
     }
    },
-   "suscripciones por cada 100 habitantes": {
+   "subscriptions_per_100_inhabitants": {
     "text": "111 (2023 est.)",
     "parsed": {
      "value": 111,
@@ -1098,15 +1098,15 @@
     }
    }
   },
-  "Teléfonos - celular móvil": {
-   "suscripciones totales": {
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
     "text": "41,500 (2024 est.)",
     "parsed": {
      "value": 41500,
      "year": 2024
     }
    },
-   "suscripciones por cada 100 habitantes": {
+   "subscriptions_per_100_inhabitants": {
     "text": "107 (2024 est.)",
     "parsed": {
      "value": 107,
@@ -1114,14 +1114,14 @@
     }
    }
   },
-  "Medios de difusión": {
+  "broadcast_media": {
    "text": "TV Monte-Carlo opera una red de televisión; televisión por cable disponible; Radio Monte-Carlo cuenta con extensas redes de radio en Francia e Italia, con emisiones de lengua francesa a Francia a partir de la década de 1960 y transmisiones de lengua italiana a Italia a partir de la década de 1970; otras emisoras de radio incluyen Riviera Radio y Radio Monaco"
   },
-  "Código del país de Internet": {
+  "internet_country_code": {
    "text": ".mc"
   },
-  "Usuarios de Internet": {
-   "porcentaje de población": {
+  "internet_users": {
+   "percent_of_population": {
     "text": "99% (2023 est.)",
     "parsed": {
      "value": 99,
@@ -1130,7 +1130,7 @@
     }
    }
   },
-  "Banda ancha - suscripciones fijas": {
+  "broadband_fixed_subscriptions": {
    "total": {
     "text": "22.000 (2023 est.)",
     "parsed": {
@@ -1138,7 +1138,7 @@
      "year": 2023
     }
    },
-   "suscripciones por cada 100 habitantes": {
+   "subscriptions_per_100_inhabitants": {
     "text": "56 (2023 est.)",
     "parsed": {
      "value": 56,
@@ -1147,25 +1147,25 @@
    }
   }
  },
- "Transporte": {
-  "Código del país de inscripción de aeronaves civiles": {
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
    "text": "3A",
    "parsed": {
     "value": 3,
     "unit": "A"
    }
   },
-  "Heliports": {
+  "heliports": {
    "text": "3 (2025)",
    "parsed": {
     "value": 3,
     "year": 2025
    }
   },
-  "Ferrocarriles": {
+  "railways": {
    "text": "nota: Mónaco tiene una única estación de tren pero no opera su propio servicio de tren; el operador francés SNCF opera servicios ferroviarios en Mónaco"
   },
-  "Merchant marine": {
+  "merchant_marine": {
    "total": {
     "text": "1",
     "parsed": {
@@ -1173,61 +1173,61 @@
     }
    }
   },
-  "Puertos": {
-   "puertos totales": {
+  "ports": {
+   "total_ports": {
     "text": "1 (2024)",
     "parsed": {
      "value": 1,
      "year": 2024
     }
    },
-   "grande": {
+   "large": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "mediano": {
+   "medium": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "pequeño": {
+   "small": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "muy pequeño": {
+   "very_small": {
     "text": "1",
     "parsed": {
      "value": 1
     }
    },
-   "puertos con terminales de aceite": {
+   "ports_with_oil_terminals": {
     "text": "0",
     "parsed": {
      "value": 0
     }
    },
-   "puertos clave": {
+   "key_ports": {
     "text": "Mónaco"
    }
   }
  },
- "Military and Security": {
-  "Fuerzas militares y de seguridad": {
+ "military_and_security": {
+  "military_and_security_forces": {
    "text": "no regular military forces; Prince’s Company of Carabiniers (Compagnie des Carabiniers du Prince, Police Department (Direction de la Sûreté Publique), Fire and Emergency Service (Corps des Sapeurs-pompiers de Monaco) (2025)",
-   "nota": "nota: la responsabilidad primordial del Compagnie des Carabiniers du Prince es la custodia del palacio; la Policía mantiene el orden público"
+   "note": "nota: la responsabilidad primordial del Compagnie des Carabiniers du Prince es la custodia del palacio; la Policía mantiene el orden público"
   },
-  "Military - note": {
+  "military_note": {
    "text": "francia es responsable de defender la independencia y soberanía de Mónaco"
   }
  },
- "Cuestiones transnacionales": {
-  "Refugiados y desplazados internos": {
-   "refugiados": {
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
     "text": "17 (2024 est.)",
     "parsed": {
      "value": 17,

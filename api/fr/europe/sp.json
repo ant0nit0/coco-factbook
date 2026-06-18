@@ -1,0 +1,2285 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Le puissant empire mondial de l'Espagne des 16e et 17e siècles a finalement cédé le commandement des mers à l'Angleterre. L'Espagne est restée neutre pendant les deux guerres mondiales mais a souffert d'une guerre civile dévastatrice (1936-1939) qui a abouti à une dictature. Une transition pacifique vers la démocratie après la mort du dictateur Francisco FRANCO en 1975 et une modernisation économique rapide après l'adhésion de l'Espagne à l'UE en 1986 ont donné à l'Espagne une économie dynamique et en croissance rapide. Après une grave récession à la suite de la crise financière mondiale de 2008, l'Espagne a enregistré des années de croissance solide du PIB supérieure à la moyenne de l'UE. Le chômage a diminué, mais reste élevé, surtout chez les jeunes. L'Espagne est la quatrième économie de la zone euro. Au cours des dernières années, le pays a connu des troubles internes croissants en raison du mouvement pour l'indépendance dans sa région de Catalogne."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Europe du Sud-Ouest, bordant la mer Méditerranée, l'océan Atlantique Nord, la baie de Gascogne et les Pyrénées; sud-ouest de la France"
+  },
+  "geographic_coordinates": {
+   "text": "40 00 N, 4 00 W"
+  },
+  "map_references": {
+   "text": "Europe"
+  },
+  "area": {
+   "total": {
+    "text": "505 370 km2",
+    "parsed": {
+     "value": 505370,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "498 980 km2",
+    "parsed": {
+     "value": 498980,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "6 390 km2",
+    "parsed": {
+     "value": 6390,
+     "unit": "sq km"
+    }
+   },
+   "note": "note: comprend deux villes autonomes (Ceuta et Melilla), 17 communautés autonomes (y compris les îles Baléares et les îles Canaries) et trois petites possessions espagnoles au large des côtes marocaines - Islas Chafarinas, Penon de Alhucemas et Penon de Velez de la Gomera"
+  },
+  "area_comparative": {
+   "text": "près de cinq fois la taille du Kentucky; un peu plus de deux fois la taille de l'Oregon"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "1 952,7 km",
+    "parsed": {
+     "value": 1952.7,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Andorre 63 km; France 646 km; Gibraltar 1,2 km; Portugal 1 224 km; Maroc (Ceuta) 8 km et Maroc (Melilla) 10,5 km"
+   },
+   "note": "note: il existe un segment frontalier supplémentaire de 75 mètres entre le Maroc et l'exclave espagnole du Penon de Velez de la Gomera"
+  },
+  "coastline": {
+   "text": "4 964 km",
+   "parsed": {
+    "value": 4964,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "24 nm",
+    "parsed": {
+     "value": 24,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm (ne concerne que l'océan Atlantique)",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "tempéré; étés clairs et chauds à l'intérieur, plus modérés et nuageux le long de la côte; hivers nuageux et froids à l'intérieur, partiellement nuageux et frais le long de la côte"
+  },
+  "terrain": {
+   "text": "grand plateau plat à disséqué entouré de collines accidentées; Pyrénées Montagnes au nord"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Pico de Teide (Tenerife) aux îles Canaries 3718 m"
+   },
+   "lowest_point": {
+    "text": "Océan Atlantique 0 m"
+   },
+   "mean_elevation": {
+    "text": "660 m",
+    "parsed": {
+     "value": 660,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "charbon, lignite, minerai de fer, cuivre, plomb, zinc, uranium, tungstène, mercure, pyrites, magnésite, fluorspar, gypse, sépiolite, kaolin, potasse, hydroélectricité, terres arables"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "49,6% (2023 est.)",
+    "parsed": {
+     "value": 49.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 23% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 10,2% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 19,8% (2023 est.)"
+   },
+   "forest": {
+    "text": "38,2 % (2023 est.)",
+    "parsed": {
+     "value": 38.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "12,3% (2023 est.)",
+    "parsed": {
+     "value": 12.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "38 012 km2 (2022)",
+   "parsed": {
+    "value": 38012,
+    "unit": "sq km",
+    "year": 2022
+   }
+  },
+  "major_rivers_by_length_in_km": {
+   "text": "Source du Tage (partagée avec le Portugal [m]) - 1 006 km\n\nnote: [s] après le nom du pays indique la source du fleuve; [m] après le nom du pays indique l'embouchure du fleuve"
+  },
+  "population_distribution": {
+   "text": "à l'exception notable de Madrid, Sevilla et Zaragoza, les plus grandes agglomérations urbaines se trouvent le long des côtes méditerranéennes et atlantiques; de nombreuses petites villes sont réparties à l'intérieur de l'île; un établissement très dense autour de la capitale de Madrid, ainsi que la ville portuaire de Barcelone"
+  },
+  "natural_hazards": {
+   "text": "sécheresses périodiques, inondations occasionnelles\n\nVolcanisme: activité volcanique dans les îles Canaries, située au large de la côte nord-ouest de l'Afrique; Teide (3 715 m) a été considéré comme un volcan de la décennie par l'Association internationale de volcanologie et de chimie de l'intérieur de la Terre, digne d'étude en raison de son histoire explosive et de sa proximité avec les populations humaines; La Palma (2 426 m) est le volcan le plus actif des îles Canaries; Lanzarote est le seul autre volcan historiquement actif"
+  },
+  "geography_note": {
+   "text": "emplacement stratégique le long des approches du détroit de Gibraltar; l'Espagne contrôle un certain nombre de territoires dans le nord du Maroc, y compris les enclaves de Ceuta et Melilla et les îles Penon de Velez de la Gomera, Penon de Alhucemas et Islas Chafarinas; les îles Canaries espagnoles sont l'un des quatre archipels de l'Atlantique Nord qui constituent la Macaronésie; les autres sont les Açores (Portugal), Madère (Portugal) et Cabo Verde"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "47 280 433 (2024 est.)",
+    "parsed": {
+     "value": 47280433,
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "23,069,327",
+    "parsed": {
+     "value": 23069327
+    }
+   },
+   "female": {
+    "text": "24,211,106",
+    "parsed": {
+     "value": 24211106
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Espagnol(s)"
+   },
+   "adjective": {
+    "text": "Espagnol"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Espagnol 84,8 %, marocain 1,7 %, roumain 1,2 %, autre 12,3% (2021 est.)",
+   "note": "note: les données représentent la population par pays de naissance"
+  },
+  "languages": {
+   "languages": {
+    "text": "Espagnol castillan (officiel) 74%, catalan (officiel en Catalogne, dans les îles Baléares et dans la Communauté valencienne) 17%, galicien (officiel en Galice) 7%, basque (officiel au Pays basque et en Navarre) 2%, aranais (officiel en partie de Catalogne) <5 000 locuteurs"
+   },
+   "major_language_sample_s": {
+    "text": "La Libreta Informativa del Mundo, la fuente indispensable de information básica. (espagnol)\n\nLe World Factbook, source indispensable d'information de base."
+   },
+   "note": "note: Aragonais, Aranèse Asturien, Calo et Valence sont également reconnus comme langues régionales"
+  },
+  "religions": {
+   "text": "Catholique romain 58,2%, athée 16,2%, agnostique 10,8%, autres 2,7%, non croyant 10,5%, non spécifié 1,7% (2021 est.)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "13 % (hommes 3,147,019/femmes 3,012,821)",
+    "parsed": {
+     "value": 13,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "66,1 % (hommes 15 662 492/femmes 15 585 138)",
+    "parsed": {
+     "value": 66.1,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "20,9 % (2024 est.) (hommes 4 259 816 femmes 5 613 147)",
+    "parsed": {
+     "value": 20.9,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "51,3 (2024 est.)",
+    "parsed": {
+     "value": 51.3,
+     "year": 2024
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "19.7 (2024 est.)",
+    "parsed": {
+     "value": 19.7,
+     "year": 2024
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "31.6 (2024 est.)",
+    "parsed": {
+     "value": 31.6,
+     "year": 2024
+    }
+   },
+   "potential_support_ratio": {
+    "text": "3.2 (2024 est.)",
+    "parsed": {
+     "value": 3.2,
+     "year": 2024
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "47,2 ans (2025 est.)",
+    "parsed": {
+     "value": 47.2,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "45,7 ans",
+    "parsed": {
+     "value": 45.7,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "47,8 ans",
+    "parsed": {
+     "value": 47.8,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,12 % (2025 est.)",
+   "parsed": {
+    "value": 0.12,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "7.16 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 7.16,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "9.98 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 9.98,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "3,98 migrants/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 3.98,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "à l'exception notable de Madrid, Sevilla et Zaragoza, les plus grandes agglomérations urbaines se trouvent le long des côtes méditerranéennes et atlantiques; de nombreuses petites villes sont réparties à l'intérieur de l'île; un établissement très dense autour de la capitale de Madrid, ainsi que la ville portuaire de Barcelone"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "81,6 % de la population totale (2023)",
+    "parsed": {
+     "value": 81.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "0,24% taux de variation annuel (2020-25 est.)",
+    "parsed": {
+     "value": 0.24,
+     "unit": "%"
+    }
+   },
+   "note": "note: Les données comprennent les îles Canaries, Ceuta et Melilla"
+  },
+  "major_urban_areas_population": {
+   "text": "6,751 millions de MADRID (capital), 5,687 millions de Barcelone, 838 000 Valence (2023)",
+   "parsed": {
+    "value": 6751000,
+    "unit": "MADRID",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.04 hommes/femmes",
+    "parsed": {
+     "value": 1.04,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1 homme(s)/femme",
+    "parsed": {
+     "value": 1,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.76 hommes/femmes",
+    "parsed": {
+     "value": 0.76,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.95 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 0.95,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "mother_s_mean_age_at_first_birth": {
+   "text": "31,2 ans (2020 est.)",
+   "parsed": {
+    "value": 31.2,
+    "unit": "years",
+    "year": 2020
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "3 décès pour 100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 3,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "2,4 décès pour 1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 2.4,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "2,7 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 2.7,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "2.1 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 2.1,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "83 ans (2024 est.)",
+    "parsed": {
+     "value": 83,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "80,3 ans",
+    "parsed": {
+     "value": 80.3,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "85,8 ans",
+    "parsed": {
+     "value": 85.8,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.32 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 1.32,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.65 (2025 est.)",
+   "parsed": {
+    "value": 0.65,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 99,9 % de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 99,9 % de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0,1% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0,1% de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "10,7 % du PIB (2021)",
+    "parsed": {
+     "value": 10.7,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "15,2% du budget national (2022 est.)",
+    "parsed": {
+     "value": 15.2,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "4,29 médecins pour 1 000 habitants (2022)",
+   "parsed": {
+    "value": 4.29,
+    "unit": "physicians/1",
+    "year": 2022
+   }
+  },
+  "hospital_bed_density": {
+   "text": "2,9 lits/1 000 habitants (2021 est.)",
+   "parsed": {
+    "value": 2.9,
+    "unit": "beds/1",
+    "year": 2021
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbain: 100% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "23.8% (2016)",
+   "parsed": {
+    "value": 23.8,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "10.72 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 10.72,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "4.67 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 4.67,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "3,52 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 3.52,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "2.34 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 2.34,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0.19 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 0.19,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "23,9 % (2025 est.)",
+    "parsed": {
+     "value": 23.9,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "25,8% (2025 est.)",
+    "parsed": {
+     "value": 25.8,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "22 % (2025 est.)",
+    "parsed": {
+     "value": 22,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "50,2% (2021 est.)",
+   "parsed": {
+    "value": 50.2,
+    "unit": "%",
+    "year": 2021
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "4,6 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 4.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "9,9 % du budget national (2022 est.)",
+    "parsed": {
+     "value": 9.9,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "99,7% (2021 est.)",
+    "parsed": {
+     "value": 99.7,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "male": {
+    "text": "99,8% (2021 est.)",
+    "parsed": {
+     "value": 99.8,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "female": {
+    "text": "99,6 % (2021 est.)",
+    "parsed": {
+     "value": 99.6,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "18 ans (2023 est.)",
+    "parsed": {
+     "value": 18,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "male": {
+    "text": "17 ans (2023 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "female": {
+    "text": "18 ans (2023 est.)",
+    "parsed": {
+     "value": 18,
+     "unit": "years",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "pollution de la mer Méditerranée par les eaux usées brutes et les effluents de la production pétrolière et gazière; sécheresse; pollution atmosphérique; déforestation; désertification"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Pollution atmosphérique, Pollution atmosphérique - Métaux lourds, Protocole sur la pollution atmosphérique - Multi-effets, Pollution atmosphérique - Oxydes d'azote, Pollution atmosphérique - Polluants organiques persistants, Pollution atmosphérique - sulfure 94, Pollution atmosphérique - Composés organiques volatils, Protection de l'environnement et de l'Antarctique - Ressources biologiques marines, Traité sur l'Antarctique, Biodiversité, Changement climatique - Protocole de Kyoto, Changement climatique - Accord de Paris, Interdiction complète des essais nucléaires, désertification, espèces menacées, Modification de l'environnement, Déchets dangereux, Droit de la mer, Dumping marin - Convention de Londres, Marine Dumping - Protocole de Londres, Conservation de la vie marine, Interdiction des essais nucléaires, Protection de la couche d'ozone, Pollution des navires, Bois tropicaux, 2006"
+   },
+   "signed_but_not_ratified": {
+    "text": "aucun des accords sélectionnés"
+   }
+  },
+  "climate": {
+   "text": "tempéré; étés clairs et chauds à l'intérieur, plus modérés et nuageux le long de la côte; hivers nuageux et froids à l'intérieur, partiellement nuageux et frais le long de la côte"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "49,6% (2023 est.)",
+    "parsed": {
+     "value": 49.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 23% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 10,2% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 19,8% (2023 est.)"
+   },
+   "forest": {
+    "text": "38,2 % (2023 est.)",
+    "parsed": {
+     "value": 38.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "12,3% (2023 est.)",
+    "parsed": {
+     "value": 12.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "81,6 % de la population totale (2023)",
+    "parsed": {
+     "value": 81.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "0,24% taux de variation annuel (2020-25 est.)",
+    "parsed": {
+     "value": 0.24,
+     "unit": "%"
+    }
+   },
+   "note": "note: Les données comprennent les îles Canaries, Ceuta et Melilla"
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "254,823 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 254823000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "13.39 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 13390000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "182.327 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 182327000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "59,105 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 59105000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "8,3 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 8.3,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "22.409 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 22409000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "27,7% (2022 est.)",
+    "parsed": {
+     "value": 27.7,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "4,56 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 4560000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "5,5 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 5500000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "18,96 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 18960000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "111,5 milliards de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 111500000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "18 (2025)",
+    "parsed": {
+     "value": 18,
+     "year": 2025
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Côte basque UNESCO; Cabo de Gata-Níjar; Cabo Ortegal; Volcans Calatrava. Ciudad Real; Catalogne centrale; Costa Quebrada; Courel Mountains; El Hierro; Grenade; Lanzarote et îles Chinijo; Las Loras; Maestrazgo; Molina-Alto; Origens; Sierra Norte de Sevilla; Sierras Subbéticas; Sobrarbe-Pirineos: Villiercas Ibores Jara (2025)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "Royaume d'Espagne"
+   },
+   "conventional_short_form": {
+    "text": "Espagne"
+   },
+   "local_long_form": {
+    "text": "Reino de España"
+   },
+   "local_short_form": {
+    "text": "Espagne"
+   },
+   "etymology": {
+    "text": "la dérivation du nom España est incertaine; les mots basques ezpain ou espan (\"edge\", comme dans une rive fluviale) sont des sources possibles, ou le mot punic, qui signifie \"rabbit;\" certains universitaires l'attachent au dieu Hesperus de la mythologie gréco-romaine"
+   }
+  },
+  "government_type": {
+   "text": "monarchie constitutionnelle parlementaire"
+  },
+  "capital": {
+   "name": {
+    "text": "Madrid"
+   },
+   "geographic_coordinates": {
+    "text": "40 24 N, 3 41 W"
+   },
+   "time_difference": {
+    "text": "UTC+1 (6 heures d'avance sur Washington, DC, pendant l'heure normale)"
+   },
+   "daylight_saving_time": {
+    "text": "+1h, commence dimanche dernier en mars; se termine dimanche dernier en octobre"
+   },
+   "time_zone_note": {
+    "text": "L'Espagne a deux fuseaux horaires, y compris les îles Canaries (UTC 0)"
+   },
+   "etymology": {
+    "text": "la signification et l'origine du nom n'est pas claire; la ville a grandi d'un petit fort mauresque qui a été appelé Majerit dans la première mention enregistrée en A.D. 932; certains tracent le nom moderne de l'époque romaine, avec le mot latin materia (matériaux) comme source possible"
+   }
+  },
+  "administrative_divisions": {
+   "text": "17 communautés autonomes (comunidades autonomas, singulier - comunidad autonoma) et 2 villes autonomes* (ciudades autonomas, singulier - ciudad autonoma); Andalucia; Aragon; Asturies; Canarias (îles Canaries); Cantabrie; Castilla-La Manche; Castilla-Leon; Cataluña (Castilian), Catalan (Catalan), Catalonha (Aranèse) [Catalonie]; Ceuta*; Comunidad Valenciana (Castilian), Comunitat Valenciana (Valencian) [Communauté de Valence]; Estrémadure; Galice; Illes Baleares (îles Baléares); La Rioja; Madrid; Melilla*; Murcia; Navarra (Castilian), Nafarroa (Basque); Pais Vasco (Castilian), Euskadi (Basque) [Pays Basque]",
+   "note": "note: L'Espagne administre les villes autonomes de Ceuta et Melilla et les trois petites îles d'Islas Chafarinas, Peñón de Alhucemas et Peñón de Velez de la Gomera, qui sont toutes situées le long de la côte du Maroc; elles sont collectivement appelées Lieux de Souveraineté (Plazas de Soberania)",
+   "parsed": {
+    "value": 17,
+    "unit": "autonomous communities"
+   }
+  },
+  "legal_system": {
+   "text": "système de droit civil avec des variations régionales"
+  },
+  "constitution": {
+   "history": {
+    "text": "plusieurs précédents; dernièrement approuvé par les tribunaux généraux le 31 octobre 1978, adopté par référendum le 6 décembre 1978, signé par le roi le 27 décembre 1978, à compter du 29 décembre 1978"
+   },
+   "amendment_process": {
+    "text": "proposition du gouvernement, des tribunaux généraux (le Congrès ou le Sénat), ou des communautés autonomes soumises par l'intermédiaire du gouvernement; l'adoption requiert un vote majoritaire des trois cinquièmes par les deux chambres et l'adoption par référendum si un dixième des membres de l'une ou l'autre chambre le demandent; les propositions désapprouvées par les deux chambres sont soumises à un comité mixte, qui soumet un texte convenu pour un autre vote; l'adoption exige un vote majoritaire des deux tiers par le Congrès et un vote à la majorité simple au Sénat"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "accepte la juridiction obligatoire de la CIJ avec réserves; accepte la juridiction de la CICT"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "aucun"
+   },
+   "citizenship_by_descent_only": {
+    "text": "au moins un parent doit être citoyen espagnol"
+   },
+   "dual_citizenship_recognized": {
+    "text": "seulement avec certains pays d'Amérique latine"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "10 ans pour les personnes sans lien avec l'Espagne",
+    "parsed": {
+     "value": 10,
+     "unit": "years for persons with no ties to Spain"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Roi FELIPE VI (depuis le 19 juin 2014)"
+   },
+   "head_of_government": {
+    "text": "Président du Gouvernement espagnol (premier ministre équivalent) Pedro SANCHEZ PEREZ-CASTEJON (depuis le 2 juin 2018)"
+   },
+   "cabinet": {
+    "text": "Conseil des ministres désigné par le président"
+   },
+   "election_appointment_process": {
+    "text": "la monarchie est héréditaire; à la suite des élections législatives, le monarque propose habituellement comme président le chef du parti majoritaire ou de la coalition, qui est alors indirectement élu par le Congrès des députés; vice-président et Conseil des ministres nommés par le président"
+   },
+   "most_recent_election_date": {
+    "text": "23 juillet 2023"
+   },
+   "election_results": {
+    "text": "Congrès des députés vote - 179 à 171 (16 novembre 2023)"
+   },
+   "expected_date_of_next_election": {
+    "text": "31 juillet 2027"
+   },
+   "note": "note: il y a aussi un Conseil d'État qui est l'organe consultatif suprême du gouvernement, mais ses recommandations sont non contraignantes"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Les Cortes (Les Cortes Generales)"
+   },
+   "legislative_structure": {
+    "text": "bicaméral"
+   }
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "Congrès des députés (Congreso de los Diputados)"
+   },
+   "number_of_seats": {
+    "text": "350 (tous élus au suffrage direct)",
+    "parsed": {
+     "value": 350
+    }
+   },
+   "electoral_system": {
+    "text": "représentation proportionnelle"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "4 ans",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "7/23/2023",
+    "parsed": {
+     "value": 7,
+     "unit": "/23/2023"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Parti populaire (PP) (136); Parti socialiste ouvrier espagnol (PSOE) (122); Vox (33); SUMAR (31); Autres (28)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "44.3%",
+    "parsed": {
+     "value": 44.3,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Juillet 2027"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Sénat (Senado)"
+   },
+   "number_of_seats": {
+    "text": "265 (208 élus au scrutin direct; 57 élus au scrutin indirect)",
+    "parsed": {
+     "value": 265
+    }
+   },
+   "electoral_system": {
+    "text": "système mixte"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "4 ans",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "7/23/2023",
+    "parsed": {
+     "value": 7,
+     "unit": "/23/2023"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Parti populaire (PP) (120); Parti socialiste des travailleurs espagnols (PSOE) (72); Autres (16)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "42.5%",
+    "parsed": {
+     "value": 42.5,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Juillet 2027"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour suprême ou Tribunal Supremo (constitué du président de la cour et organisé en salle civile, avec un président et 9 juges; la salle pénale, avec un président et 14 juges; la salle administrative, avec un président et 32 juges; la salle sociale, avec un président et 12 juges; et la salle militaire, avec un président et 7 juges); Cour constitutionnelle ou Tribunal constituant de Espana (constitué de 12 juges)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Les juges de la Cour suprême nommés par le monarque parmi les candidats proposés par le Conseil général du pouvoir judiciaire, un conseil d'administration de 20 membres présidé par le monarque; les juges peuvent siéger jusqu'à 70 ans; les juges de la Cour constitutionnelle nommés par l'Assemblée nationale, le pouvoir exécutif et le Conseil général du pouvoir judiciaire, et nommés par le monarque pour un mandat de 9 ans"
+   },
+   "subordinate_courts": {
+    "text": "Haute Cour nationale; Haute Cour de justice (dans chacune des communautés autonomes); tribunaux provinciaux; tribunaux de première instance"
+   }
+  },
+  "political_parties": {
+   "text": "Forum des Asturies ou AEC\nPays basque Unité (Euskal Herria Bildu) ou EH Bildu (coalition de 4 partis d'indépendance basque)\nParti nationaliste basque ou PNV ou EAJ\nCoalition canarienne ou CC (coalition de 5 parties)\nParti Ciudadanos (Parti des citoyens) ou Cs\nCompromis - Coalition pour le compromis\nUnion populaire de Navarre ou UPN\nEnsemble pour la Catalogne ou les Juntes\nParti populaire ou PP\nGauche républicaine de Catalogne ou ERC\nParti socialiste des travailleurs espagnols ou PSOE\nTeruel Existe ou TE\nUnidas (Unite) ou Sumar (coalition électorale formée en mars 2022) (anciennement Unidas Podemos ou UP)\nVox ou VOX"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Ángeles MORENO Bau (depuis le 27 février 2024)"
+   },
+   "chancery": {
+    "text": "2375 Pennsylvania Avenue NW, Washington, DC 20037",
+    "parsed": {
+     "value": 2375,
+     "unit": "Pennsylvania Avenue NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 452-0100"
+   },
+   "fax": {
+    "text": "[1] (202) 833-5670"
+   },
+   "email_address_and_website": {
+    "text": "emba.washington@maec.es\n\nhttps://www.exteriores.gob.es/Embajadas/washington/fr/Paginas/index.aspx"
+   },
+   "consulate_s_general": {
+    "text": "Boston, Chicago, Houston, Los Angeles, Miami, New York, San Francisco, San Juan (Puerto Rico)"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur (vacant); Chargé d'affaires Rian Harker HARRIS (depuis le 15 juillet 2024); note - également accréditée auprès de l'Andorre"
+   },
+   "embassy": {
+    "text": "Calle de Serrano, 75, 28006 Madrid"
+   },
+   "mailing_address": {
+    "text": "8500 Madrid Place, Washington DC 20521-8500",
+    "parsed": {
+     "value": 8500,
+     "unit": "Madrid Place"
+    }
+   },
+   "telephone": {
+    "text": "[34] (91) 587-2200"
+   },
+   "fax": {
+    "text": "[34] (91) 587-2303"
+   },
+   "email_address_and_website": {
+    "text": "demander àACS@state.gov\n\nhttps://es.usembassy.gov/"
+   },
+   "consulate_s_general": {
+    "text": "Barcelone"
+   }
+  },
+  "international_organization_participation": {
+   "text": "ADB (membre non régional), AfDB (membre non régional), Conseil de l'Arctique (observateur), Groupe de l'Australie, BCIE, BIS, CABEI, CAN (observateur), CBS (observateur), CD, CE, CERN, EAPC, BERD, BCE, BEI, ITI (pays d'application), UEM, ESA, UE, FAO, GAFI, IADB, AIEA, IBRD, OACI, CCI (comités nationaux), CICt, ICRM, IDA, IEA, FIDA, IFC, IFRCS, IHO, OIT, FMI, OMI, IMSO, Interpol, COI, OIM, UIP, ISO, ITSO, UIT, CSI (ONG), LAIA (observateur), MIGA, OTAN, NEA, NSG, OEA (observateur), OCDE, OIAC, OSCE, Alliance du Pacifique (observateur), Club de Paris, PCA, PIF (partenaire), Convention de Schengen, SELEC (observateur), SICA (observateur), ONU, CNUCED, UNESCO, ONUDI, Groupe de l'Union latino-américaine, OMPI, OMM, OMM"
+  },
+  "independence": {
+   "text": "1492",
+   "note": "note: la péninsule ibérique abritait une variété de royaumes indépendants avant l'occupation musulmane qui a commencé au début du 8ème siècle apr. J.-C. et a duré près de sept siècles; les petits doutes chrétiens du nord ont commencé la reconquête presque immédiatement, culminant par la saisie de Grenade en 1492; cela a complété l'unification de plusieurs royaumes et est traditionnellement considéré comme la forge de l'Espagne actuelle",
+   "parsed": {
+    "value": 1492
+   }
+  },
+  "national_holiday": {
+   "text": "Journée nationale (Journée hispanique), 12 octobre (1492)",
+   "note": "note: commémore l'arrivée de l'explorateur Christopher COLUMBUS dans les Amériques"
+  },
+  "flag": {
+   "text": "description: trois bandes horizontales de rouge (haut), jaune (double-largeur) et rouge, avec les armoiries nationales sur le côté gauche de la bande jaune; les armoiries montrent les emblèmes des anciens royaumes de la région (dans le sens horaire de la gauche supérieure: Castille, Léon, Navarre, et Aragon), qui ont aussi utilisé le rouge et le jaune comme leurs couleurs; la grenade stylisée au bas du bouclier représente Grenade; les deux colonnes représentent les Piliers d'Hercule, qui sont des promontoires (Gibraltar et Ceuta) sur le détroit de Gibraltar; un rouleau rouge porte la devise impériale de \"Plus Ultra\" (au-delà), se référant aux terres espagnoles en dehors de l'Europe"
+  },
+  "national_symbol_s": {
+   "text": "Piliers d'Hercule"
+  },
+  "national_color_s": {
+   "text": "rouge, jaune"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Himno Nacional Espanol\" (hymne national d'Espagne)"
+   },
+   "lyrics_music": {
+    "text": "pas de paroles/inconnues"
+   },
+   "history": {
+    "text": "adopté 1942; officiellement utilisé entre 1770 et 1931, restauré en 1939; l'hymne espagnol a été le premier à être officiellement adopté; il est apparu pour la première fois dans un livre d'appel militaire 1761 et a été remplacé par \"Himno de Riego\" dans les années entre 1931 et 1939; la version longue de l'hymne est utilisée pour le roi, et la version courte est utilisée pour le prince, le premier ministre, et des occasions telles que les événements sportifs"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "50 (44 culturels, 4 naturels, 2 mixtes)",
+    "parsed": {
+     "value": 50
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Cave de l'Altamira et de la grotte paléolithique du nord de l'Espagne (c); Travaux d'Antoni Gaudí (c); Santiago de Compostelle (ancienne ville) (c); Ville historique de Tolède (c); Ensemble archéologique de Mérida (c); Tour d'Hercule (c); Parc national Doñana (n); Pyrénées - Mont Perdu (m); Alhambra, Generalife, et Albayzín à Grenade (c); Vieille ville de Salamanque (c); Parc national Teide (n); Ville historique de Cuenca (c); Vieille ville de Ségovie et son aqueduc (c); Lieu historique de Cordoue (c); Lieu royal de Saint Lorenzo de El Escorial (c); Cathédrale, Alcázar et Archivo de Indias à Séville"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "économie de l'UE et de la zone euro à revenu élevé; forte croissance tirée par la consommation publique, le tourisme et d'autres exportations de services; resserrement du marché du travail malgré un chômage structurel élevé; efforts visant à réduire les déficits budgétaires persistants grâce à des mesures fiscales et de dépenses; chômage élevé mais en baisse soutenu par la croissance de l'emploi et l'immigration"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "2,361 billions de dollars (2024 est.)",
+    "parsed": {
+     "value": 2361000000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "2 289 billions de dollars (2023 est.)",
+    "parsed": {
+     "value": 2289000000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "2,229 billions de dollars (2022 est.)",
+    "parsed": {
+     "value": 2229000000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "3,2% (2024 est.)",
+    "parsed": {
+     "value": 3.2,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "2,7% (2023 est.)",
+    "parsed": {
+     "value": 2.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "6,2 % (2022 est.)",
+    "parsed": {
+     "value": 6.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "48 400 dollars (2024 est.)",
+    "parsed": {
+     "value": 48400,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "47 300 $ (2023 est.)",
+    "parsed": {
+     "value": 47300,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "46 600 $ (2022 est.)",
+    "parsed": {
+     "value": 46600,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "1 723 billions de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 1723000000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "2,8% (2024 est.)",
+    "parsed": {
+     "value": 2.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "3,5 % (2023 est.)",
+    "parsed": {
+     "value": 3.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "8,4% (2022 est.)",
+    "parsed": {
+     "value": 8.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "2,5 % (2024 est.)",
+    "parsed": {
+     "value": 2.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "19,5 % (2024 est.)",
+    "parsed": {
+     "value": 19.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "69,1% (2024 est.)",
+    "parsed": {
+     "value": 69.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "54,3 % (2023 est.)",
+    "parsed": {
+     "value": 54.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "government_consumption": {
+    "text": "19,5 % (2023 est.)",
+    "parsed": {
+     "value": 19.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "19,7% (2023 est.)",
+    "parsed": {
+     "value": 19.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_inventories": {
+    "text": "1,3% (2023 est.)",
+    "parsed": {
+     "value": 1.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "38,1% (2023 est.)",
+    "parsed": {
+     "value": 38.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-34,1% (2023 est.)",
+    "parsed": {
+     "value": -34.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "lait, olives, porc, raisins, blé, tomates, orge, betteraves sucrières, maïs, oranges (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "textiles et vêtements (y compris les chaussures), aliments et boissons, métaux et métaux manufacturés, produits chimiques, construction navale, automobiles, machines-outils, tourisme, argile et produits réfractaires, chaussures, produits pharmaceutiques, équipements médicaux"
+  },
+  "industrial_production_growth_rate": {
+   "text": "2,6% (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": 2.6,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "24.386 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 24386000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "11,4 % (2024 est.)",
+    "parsed": {
+     "value": 11.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "12,2% (2023 est.)",
+    "parsed": {
+     "value": 12.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "13 % (2022 est.)",
+    "parsed": {
+     "value": 13,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "27% (2024 est.)",
+    "parsed": {
+     "value": 27,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "26,4 % (2024 est.)",
+    "parsed": {
+     "value": 26.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "27,7% (2024 est.)",
+    "parsed": {
+     "value": 27.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "20,2% (2022 est.)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 20.2,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
+    "text": "33,6 (2022 est.)",
+    "parsed": {
+     "value": 33.6,
+     "year": 2022
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "12,9% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 12.9,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "4% des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 4,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,3% (2022 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "highest_10": {
+    "text": "24,8 % (2022 est.)",
+    "parsed": {
+     "value": 24.8,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "0,4 % du PIB (2024 est.)",
+    "parsed": {
+     "value": 0.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "0,3 % du PIB (2023 est.)",
+    "parsed": {
+     "value": 0.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0,3 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 0.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "512,57 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 512570000000.00006,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "549,772 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 549772000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Recettes de l'administration centrale (à l'exclusion des subventions) et dépenses converties en dollars américains au taux de change officiel moyen pour l'année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2023": {
+    "text": "107,3 % du PIB (2023 est.)",
+    "parsed": {
+     "value": 107.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: Dette publique centrale en % du PIB"
+  },
+  "taxes_and_other_revenues": {
+   "text": "15% (du PIB) (2023 est.)",
+   "note": "note: Recettes fiscales de l'administration centrale en % du PIB",
+   "parsed": {
+    "value": 15,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "52,182 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 52182000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "current_account_balance_2023": {
+    "text": "43,012 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 43012000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "current_account_balance_2022": {
+    "text": "4,482 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 4482000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "642,358 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 642358000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "616,648 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 616648000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "573,598 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 573598000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "France 15%, Allemagne 10%, Portugal 9%, Italie 9%, Royaume-Uni 6% (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "automobiles, médicaments emballés, pétrole raffiné, pièces/accessoires de véhicules, vêtements (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "568,502 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 568502000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "552,948 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 552948000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "561,448 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 561448000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Allemagne 11 %, Chine 10 %, France 10 %, Italie 7 %, États-Unis 7 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "pétrole brut, voitures, vêtements, pièces de véhicules/accessoires, gaz naturel (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "107.774 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 107774000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "103,089 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 103089000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "92,905 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 92905000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "(EUR) par dollar des États-Unis -"
+   },
+   "exchange_rates_2024": {
+    "text": "0.924 (2024 est.)",
+    "parsed": {
+     "value": 0.924,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "0.925 (2023 est.)",
+    "parsed": {
+     "value": 0.925,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "0.95 (2022 est.)",
+    "parsed": {
+     "value": 0.95,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "0.845 (2021 est.)",
+    "parsed": {
+     "value": 0.845,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "0.876 (2020 est.)",
+    "parsed": {
+     "value": 0.876,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "130,366 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 130366000.00000001,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "227,187 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 227187000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "25,279 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 25279000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "11,315 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 11315000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "24,532 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 24532000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "28 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 28,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "nuclear": {
+    "text": "20,4% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 20.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "17,3% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 17.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "23,6 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 23.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "8,5 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 8.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "2,2% de la puissance installée totale (2023 est.)",
+    "parsed": {
+     "value": 2.2,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "nuclear_energy": {
+   "number_of_operational_nuclear_reactors": {
+    "text": "7 (2025)",
+    "parsed": {
+     "value": 7,
+     "year": 2025
+    }
+   },
+   "net_capacity_of_operational_nuclear_reactors": {
+    "text": "7.12GW (2025 est.)",
+    "parsed": {
+     "value": 7.12,
+     "unit": "GW",
+     "year": 2025
+    }
+   },
+   "percent_of_total_electricity_production": {
+    "text": "20,3% (2023 est.)",
+    "parsed": {
+     "value": 20.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "number_of_nuclear_reactors_permanently_shut_down": {
+    "text": "3 (2025)",
+    "parsed": {
+     "value": 3,
+     "year": 2025
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "1.28 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 1280000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "7,388 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 7388000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "1.629 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 1629000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "9,798 millions de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 9798000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "1,187 milliard de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 1187000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "47 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 47000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "1,325 million de bbl/jour (2024 est.)",
+    "parsed": {
+     "value": 1325000,
+     "unit": "bbl/day",
+     "year": 2024
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "150 millions de barils (2021 est.)",
+    "parsed": {
+     "value": 150000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "34.124 millions de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 34124000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "29.041 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 29041000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "6,576 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 6576000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "35,252 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 35252000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "2,549 milliards de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 2549000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "101,12 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 101120000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "18.431 millions (2023 est.)",
+    "parsed": {
+     "value": 18431000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "38 (2023 est.)",
+    "parsed": {
+     "value": 38,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "61,2 millions (2023 est.)",
+    "parsed": {
+     "value": 61200000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "124 (2022 est.)",
+    "parsed": {
+     "value": 124,
+     "year": 2022
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "un mélange de stations de télévision et de radio publiques et privées; des centaines de chaînes de télévision disponibles, y compris les chaînes nationales, régionales, locales, publiques et internationales; la télévision par satellite et par câble; plusieurs réseaux nationaux de radio, un grand nombre de réseaux régionaux de radio et un plus grand nombre de stations de radio locales (2019)"
+  },
+  "internet_country_code": {
+   "text": ".es"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "95 % (2023 est.)",
+    "parsed": {
+     "value": 95,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "18,2 millions (2023 est.)",
+    "parsed": {
+     "value": 18200000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "38 (2023 est.)",
+    "parsed": {
+     "value": 38,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "CE"
+  },
+  "airports": {
+   "text": "365 (2025)",
+   "parsed": {
+    "value": 365,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "162 (2025)",
+   "parsed": {
+    "value": 162,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "15 489 km (2020) 9 953 km électrifié",
+    "parsed": {
+     "value": 15489,
+     "unit": "km",
+     "year": 2020
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "503 (2023)",
+    "parsed": {
+     "value": 503,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "vraquier 1, fret général 33, pétrolier 24, autre 445"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "52 (2024)",
+    "parsed": {
+     "value": 52,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "3",
+    "parsed": {
+     "value": 3
+    }
+   },
+   "medium": {
+    "text": "14",
+    "parsed": {
+     "value": 14
+    }
+   },
+   "small": {
+    "text": "9",
+    "parsed": {
+     "value": 9
+    }
+   },
+   "very_small": {
+    "text": "24",
+    "parsed": {
+     "value": 24
+    }
+   },
+   "size_unknown": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "13",
+    "parsed": {
+     "value": 13
+    }
+   },
+   "key_ports": {
+    "text": "Alicante, Barcelone, Cadix, Ceuta, Ferrol, Huelva, Las Palmas, Malaga, Palma de Majorque, Puerto de Bilbao, Puerto de Pasajes, Santa Cruz de Tenerife, Santander, Séville, Tarragone, Valence, Vigo"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Forces armées espagnoles (Fuerzas Armadas de España): Armée (Ejército de Tierra), Marine espagnole (Armada Espanola; comprend Marine Corps), Force aérienne et spatiale (Ejército del Aire y del Espacio), Unité d'intervention d'urgence (Uniidad Militar de Emergencias); Garde civile (Guardia Civil)\n\nMinistère de l ' intérieur : Police nationale espagnole (Cuerpo Nacional de Policía, CNP) (2025)",
+   "note": "note 1: La Garde civile est une force militaire ayant des fonctions de police (y compris la garde côtière) relevant à la fois du Ministère de la défense et du Ministère de l ' intérieur; elle répond également aux besoins du Ministère des finances; la CNP et la Garde civile maintiennent la sécurité intérieure ainsi que les migrations et l ' application des frontières relevant du Ministère de l ' intérieur; la police régionale relevant des gouvernements régionaux catalan et du Pays basque et la police municipale de tout le pays soutiennent également la sécurité intérieure\n\nNote 2: Le Groupe des interventions d ' urgence a été créé en 2006 en tant que service distinct chargé de faire face aux catastrophes naturelles et de fournir des secours en cas de catastrophe, tant sur le plan national qu ' à l ' étranger; il a du personnel de tous les autres services militaires.\n\nNote 3: La Garde royale est un régiment indépendant de service interarmées de l'armée dédié à la protection du Roi et des membres de la famille royale"
+  },
+  "military_expenditures": {
+   "military_expenditures_2025": {
+    "text": "2% du PIB (2025 est.)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "military_expenditures_2024": {
+    "text": "1,4% du PIB (2024 est.)",
+    "parsed": {
+     "value": 1.4,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1,2% du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.2,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1,1 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 1.1,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "1% du PIB (2021 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "%",
+     "year": 2021
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 120 000 militaires en service actif; environ 80 000 gardes civils (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "l'inventaire de l'armée est constitué d'armes et d'équipement qui ont été produites au pays, coproduites ou importées d'autres pays européens, ou acquises des États-Unis; les principaux fournisseurs d'armements majeurs comprennent l'Allemagne et les États-Unis; l'industrie de défense espagnole fabrique des systèmes d'armes terrestres, aériennes et maritimes et est intégrée dans le secteur de la défense européenne-industrie (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18 ans pour le service militaire volontaire pour les hommes et les femmes (l'âge limite supérieur dépend de la branche de service, des rôles, des spécialités, etc.); 24-36 mois obligation initiale; pas de conscription, mais le gouvernement espagnol conserve le droit de mobiliser les citoyens 19-25 ans dans une situation d'urgence nationale; 18-58 pour les réserves volontaires (2026)",
+   "note": "note 1: En 2024, les femmes représentaient environ 13 % du personnel militaire à temps plein; elles servent dans toutes les branches, y compris les armes de combat.\n\nNote 2: Les militaires recrutent des ressortissants étrangers résidant en Espagne dans des pays de leur ancien empire, notamment l ' Argentine, le Costa Rica, la Bolivie, la Colombie, le Chili, Cuba, El Salvador, l ' Équateur, le Guatemala, le Honduras, le Mexique, le Nicaragua, le Panama, le Paraguay, le Pérou, la République dominicaine, l ' Uruguay et le Venezuela",
+   "parsed": {
+    "value": 18,
+    "year": 2026
+   }
+  },
+  "military_deployments": {
+   "text": "L'Espagne compte jusqu'à 3000 militaires déployés sur 17 missions soutenant l'UE, l'OTAN et l'ONU sur quatre continents, ainsi que des missions navales en Méditerranée et dans les mers au large de la Corne de l'Afrique; ses déploiements les plus importants sont jusqu'à 700 soldats au Liban (FINUL) et environ 1 700 en Europe de l'Est soutenant des missions de l'OTAN en Lettonie, en Roumanie et en Slovaquie (2025)",
+   "note": ""
+  },
+  "military_note": {
+   "text": "l'armée espagnole a un large éventail de responsabilités, y compris la protection des intérêts nationaux, de la souveraineté et du territoire du pays, la fourniture d'un soutien lors de catastrophes naturelles, et l'accomplissement des responsabilités de l'Espagne à l'égard de la sécurité européenne et internationale; elle maintient des garnisons dans les îles Baléares, les îles Canaries, Ceuta et Melilla, mène des opérations dans le monde entier et participe à diverses missions dirigées par l'UE, l'OTAN et l'ONU; l'Espagne a adhéré à l'OTAN en 1982 et est pleinement intégrée à la structure de l'OTAN; elle effectue régulièrement des exercices avec des partenaires de l'OTAN (et de l'UE) et accueille l'un des deux centres d'opérations aériennes combinés de l'OTAN.\n\nl'histoire de l'armée espagnole remonte au XIIIe siècle; l'armée a un régiment d'infanterie, formé au XIIIe siècle, qui est considéré comme la plus ancienne unité militaire encore active du monde occidental; le Corps des Marines, qui remonte à 1537, est la plus ancienne force d'infanterie navale du monde; l'Espagne a créé une Légion espagnole pour les étrangers en 1920, mais au début de la Légion a été principalement remplie par des Espagnols indigènes en raison de difficultés à recruter des étrangers, et la plupart de ses membres étrangers étaient de la République de Cuba; elle a été modelée après la Légion étrangère française et son but était de fournir un corps de troupes professionnelles pour combattre dans les campagnes coloniales espagnoles en Afrique du Nord; ces dernières années, elle a été utilisée dans les déploiements de maintien de la paix de l'OTAN; aujourd'hui, la Légion comprend un mélange d'Espagnols indigènes et d'étrangers avec résidence espagnole (2025)"
+  }
+ },
+ "space": {
+  "space_agency_agencies": {
+   "text": "Agence spatiale espagnole (AEE); Centre pour le développement des technologies industrielles (CDTI) (2025)",
+   "note": "note 1: Le CDTI coordonne les activités du secteur spatial commercial\n\nNote 2: Avant la création de l'AEE, l'Institut National de Technologie Aérospatiale (Instituto Nacional de Técnica Aeroespacial ou INTA, créé en 1942), organisme public de recherche dépendant du Ministère de la Défense, a agi en tant qu'agence spatiale espagnole"
+  },
+  "space_launch_site_s": {
+   "text": "Centre d'essais d'El Arenosillo/Range (Andalousie) (2025)"
+  },
+  "space_program_overview": {
+   "text": "le programme spatial remonte aux années 1940; fabrique et exploite des satellites de communication, de télédétection et de technologie; a mis au point des fusées à sondage; mène des travaux de recherche et de développement dans un large éventail de capacités spatiales, y compris l'astrobiologie, l'astronomie, l'imagerie/RS, la météorologie, l'optique, la propulsion, la robotique, les satellites (en particulier les microsatellites et nanosatellites) et les lanceurs de satellites; le programme est intégré à l'ESA; participe également aux programmes spatiaux de l'UE; accueille le Centre européen d'astronomie spatiale (ESOC) et le Centre de données de surveillance et de suivi de l'espace de l'ESA; coopère avec des agences et industries spatiales étrangères, y compris les États-Unis; possède une industrie spatiale commerciale active (2025)"
+  },
+  "key_space_program_milestones": {
+   "text": "1960 - a commencé à travailler avec les États-Unis/NASA et l'Organisation européenne de recherche spatiale (ESRO), le précurseur de l'ESA; programme de fusées à sondage (terminé dans les années 90)\n\n1974 - premier satellite (IntaSat) lancé par les États-Unis\n\n1990 - Programme de développement des lanceurs de satellites (SLV) (annoncé en 2000)\n\n1992 - lancement du premier satellite de communication (Hispasat 1A) sur fusée européenne\n\n1998 - premier astronaute dans l'espace sur la navette spatiale américaine\n\n2018 - lancement par les États-Unis d'un premier satellite de télédétection/reconnaissance (Paz)\n\n2023 - Miuri-1 construit en Espagne devient la première fusée privée européenne à atteindre l'espace; a rejoint les accords d'Artemis sous conduite américaine pour l'exploration spatiale et lunaire\n\n2025 - satellite de communication (EspagneSat NG 1) avec technologie de sécurité avancée lancée par les États-Unis",
+   "parsed": {
+    "value": 1960
+   }
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "État islamique d ' Iraq et de Ash-Sham (ISIS); al-Qaida",
+   "note": "note : des détails sur l'histoire, les buts, le leadership, l'organisation, les zones d'opérations, les tactiques, les cibles, les armes, la taille et les sources de soutien des groupes apparaissent dans le guide de référence sur le terrorisme"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "693 298 (2024 est.)",
+    "parsed": {
+     "value": 693298,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "3 960 (2024 est.)",
+    "parsed": {
+     "value": 3960,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "10 164 (2024 est.)",
+    "parsed": {
+     "value": 10164,
+     "year": 2024
+    }
+   }
+  }
+ }
+}

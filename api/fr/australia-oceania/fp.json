@@ -1,0 +1,1412 @@
+{
+ "introduction": {
+  "background": {
+   "text": "La Polynésie française comprend cinq archipels : les îles Australes, les îles Gambier, les îles Marquises, les îles de la Société et l'archipel Tuamotu. Les Marquises ont d'abord été établies vers 200 avant JC et les îles de la Société vers 300 après JC. Raiatea dans les îles de la Société est devenu un centre pour la religion et la culture. L'exploration des autres îles émane de Raiatea et, vers 1000, il y a de petites colonies permanentes dans tous les groupes insulaires. Ferdinand MAGELLAN fut le premier Européen à voir les îles de Polynésie française en 1520. En 1767, l'explorateur britannique Samuel WALLIS fut le premier Européen à visiter Tahiti, suivi par le navigateur français Louis Antoine de BOUGAINVILLE en 1768 et l'explorateur britannique James COOK en 1769. Le roi POMARE I a uni Tahiti et les îles environnantes au royaume de Tahiti en 1788. Les missionnaires protestants arrivèrent en 1797, et le successeur de la POMARE se convertit dans les années 1810, avec la plupart des Tahitiens. Dans les années 1830, la reine POMARE IV a refusé d'autoriser les missionnaires catholiques français à opérer, conduisant la France à déclarer un protectorat sur Tahiti et à combattre la guerre franco-tahitienne des années 1840 dans une tentative d'annexion des îles.\n\nEn 1880, le roi POMARE V céda Tahiti et ses biens à la France, transformant son statut en colonie. La France a ensuite revendiqué les îles Gambier et l'archipel de Tuamotu et, en 1901, a incorporé les cinq groupes insulaires dans ses établissements en Océanie. Un mouvement nationaliste tahitien formé en 1940, a conduit la France à accorder la citoyenneté française aux insulaires en 1946 et à le transformer en territoire d'outre-mer. En 1957, le nom des îles a été changé en Polynésie française, et l'année suivante, 64 % des électeurs ont choisi de rester en France lorsqu'ils ont approuvé une nouvelle constitution. L'atoll inhabité de Mururoa a été créé en 1962 en tant que site d'essais nucléaires français, et des essais ont été effectués entre 1966 et 1992 (sous-sol à partir de 1975). La France a également effectué des essais à l'atoll de Fangataufa, y compris son dernier essai nucléaire en 1996.\n\nLa France a accordé une autonomie interne partielle en Polynésie française en 1977 et une autonomie élargie en 1984. La Polynésie française a été transformée en collectivité d'outre-mer en 2003 et rebaptisée territoire d'outre-mer en 2004. Les politiciens pro-indépendance ont remporté une majorité surprise aux élections locales la même année, mais lors des élections ultérieures, ils ont été relégués à une minorité vocale. En 2013, la Polynésie française a été réinscrite sur la Liste des territoires non autonomes des Nations Unies."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Océanie, cinq archipels (Archipel des Tuamotu, Iles Gambier, Iles Marquises, Iles Tubuai, Îles de la Société) dans l'océan Pacifique Sud à mi-chemin entre l'Amérique du Sud et l'Australie"
+  },
+  "geographic_coordinates": {
+   "text": "15 00 S, 140 00 W"
+  },
+  "map_references": {
+   "text": "Océanie"
+  },
+  "area": {
+   "total": {
+    "text": "4 167 km2 (118 îles et atolls; 67 sont habités)",
+    "parsed": {
+     "value": 4167,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "3 827 km2",
+    "parsed": {
+     "value": 3827,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "340 km2",
+    "parsed": {
+     "value": 340,
+     "unit": "sq km"
+    }
+   }
+  },
+  "area_comparative": {
+   "text": "un peu moins du tiers de la taille du Connecticut"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "0 km",
+    "parsed": {
+     "value": 0,
+     "unit": "km"
+    }
+   }
+  },
+  "coastline": {
+   "text": "2 525 km",
+   "parsed": {
+    "value": 2525,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "tropicale, mais modérée"
+  },
+  "terrain": {
+   "text": "mélange d'îles hautes et basses et de récifs"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Mont Orohena 2,241 m"
+   },
+   "lowest_point": {
+    "text": "Océan Pacifique"
+   }
+  },
+  "natural_resources": {
+   "text": "bois, poisson, cobalt, hydroélectricité"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "8,7 % (2023 est.)",
+    "parsed": {
+     "value": 8.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 0,7% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 7,5 % (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 0,5 % (2023 est.)"
+   },
+   "forest": {
+    "text": "43,1% (2023 est.)",
+    "parsed": {
+     "value": 43.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "48,3% (2023 est.)",
+    "parsed": {
+     "value": 48.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "10 km2 (2012)",
+   "parsed": {
+    "value": 10,
+    "unit": "sq km",
+    "year": 2012
+   }
+  },
+  "population_distribution": {
+   "text": "la majorité de la population vit dans les îles de la Société, l'un des cinq archipels qui comprend l'île la plus peuplée, Tahiti, avec environ 70% de la population du pays"
+  },
+  "natural_hazards": {
+   "text": "tempêtes cycloniques occasionnelles en janvier"
+  },
+  "geography_note": {
+   "text": "comprend cinq archipels : quatre volcans (Iles Gambier, Iles Marquises, Iles Tubuai, Îles de la Société) et un corail (Archipel des Tuamotu); l ' archipel des Tuamotu forme le plus grand groupe d ' atolls au monde - 78 au total, 48 habités; Makatea dans l ' archipel des Tuamotu est l ' une des trois grandes îles de la roche phosphatée de l ' océan Pacifique - les autres sont Banaba (île de l ' océan Océan) à Kiribati et Nauru"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "305 507 (2025 est.)",
+    "parsed": {
+     "value": 305507,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "156,084",
+    "parsed": {
+     "value": 156084
+    }
+   },
+   "female": {
+    "text": "149,423",
+    "parsed": {
+     "value": 149423
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Polynésiens français"
+   },
+   "adjective": {
+    "text": "Polynésie française"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Polynésiens 78%, Chinois 12%, Français locaux 6%, Français métropolitains 4%"
+  },
+  "languages": {
+   "languages": {
+    "text": "Français (officiel) 73,5 %, tahitien 20,1 %, marquisan 2,6 %, langues australes 1,2 %, paumotu 1 %, autres 1,6 % (est. 2017)"
+   },
+   "major_language_sample_s": {
+    "text": "Le World Factbook, une source indispensable d'informations de base. (français)\n\nLe World Factbook, source indispensable d'information de base."
+   }
+  },
+  "religions": {
+   "text": "Protestant 54%, Catholique Romain 30%, autres 10%, aucune religion 6%"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "20,3% (hommes 31 659/femmes 30 006)",
+    "parsed": {
+     "value": 20.3,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "68,7% (hommes 107 162/femmes 101 228)",
+    "parsed": {
+     "value": 68.7,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "11 % (2024 est.) (hommes 16 317/femmes 17 168)",
+    "parsed": {
+     "value": 11,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "46 (2025 est.)",
+    "parsed": {
+     "value": 46,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "29,3 (2025 est.)",
+    "parsed": {
+     "value": 29.3,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "16.8 (2025 est.)",
+    "parsed": {
+     "value": 16.8,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "6 (2025 est.)",
+    "parsed": {
+     "value": 6,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "35,8 ans (2025 est.)",
+    "parsed": {
+     "value": 35.8,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "35 ans",
+    "parsed": {
+     "value": 35,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "35,6 ans",
+    "parsed": {
+     "value": 35.6,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,63% (2025 est.)",
+   "parsed": {
+    "value": 0.63,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "12,7 naissances pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 12.7,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "5,84 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 5.84,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "-0,56 migrant(s)/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": -0.56,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "la majorité de la population vit dans les îles de la Société, l'un des cinq archipels qui comprend l'île la plus peuplée, Tahiti, avec environ 70% de la population du pays"
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "62,3 % de la population totale (2023)",
+    "parsed": {
+     "value": 62.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0,65% (2020-25 est.)",
+    "parsed": {
+     "value": 0.65,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "136 000 PAPEETE (capital) (2018)",
+   "parsed": {
+    "value": 136000,
+    "unit": "PAPEETE",
+    "year": 2018
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.05 hommes/femmes",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.06 hommes/femmes",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1.06 hommes/femmes",
+    "parsed": {
+     "value": 1.06,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.95 hommes/femmes",
+    "parsed": {
+     "value": 0.95,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "1.05 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 1.05,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "4.2 décès pour 1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 4.2,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "5,2 décès/1 000 naissances vivantes",
+    "parsed": {
+     "value": 5.2,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "3,4 décès pour 1 000 naissances vivantes",
+    "parsed": {
+     "value": 3.4,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "78,9 ans (2024 est.)",
+    "parsed": {
+     "value": 78.9,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "76,6 ans",
+    "parsed": {
+     "value": 76.6,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "81,3 ans",
+    "parsed": {
+     "value": 81.3,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1.78 enfants nés/femmes (2025 est.)",
+   "parsed": {
+    "value": 1.78,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0,87 (2025 est.)",
+   "parsed": {
+    "value": 0.87,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  },
+  "physician_density": {
+   "text": "0,02 médecins pour 1 000 habitants (2023)",
+   "parsed": {
+    "value": 0.02,
+    "unit": "physicians/1",
+    "year": 2023
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_total": {
+    "text": "total: 97% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 3% de la population (2022 est.)"
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "66,8 % (est. 2017)",
+   "parsed": {
+    "value": 66.8,
+    "unit": "%",
+    "year": 2017
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "élévation du niveau de la mer; cyclones, tempêtes et tsunamis entraînant des inondations, des glissements de terrain, de l'érosion et des dommages causés par les récifs; sécheresses; pénurie d'eau douce"
+  },
+  "climate": {
+   "text": "tropicale, mais modérée"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "8,7 % (2023 est.)",
+    "parsed": {
+     "value": 8.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 0,7% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 7,5 % (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 0,5 % (2023 est.)"
+   },
+   "forest": {
+    "text": "43,1% (2023 est.)",
+    "parsed": {
+     "value": 43.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "48,3% (2023 est.)",
+    "parsed": {
+     "value": 48.3,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "62,3 % de la population totale (2023)",
+    "parsed": {
+     "value": 62.3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0,65% (2020-25 est.)",
+    "parsed": {
+     "value": 0.65,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "1,01 million de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 1010000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "1,01 million de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 1010000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "147 000 tonnes (2024 est.)",
+    "parsed": {
+     "value": 147000,
+     "unit": "tons",
+     "year": 2024
+    }
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "Terres d'outre-mer de Polynésie française"
+   },
+   "conventional_short_form": {
+    "text": "Polynésie française"
+   },
+   "local_long_form": {
+    "text": "Pays d'outre-mer de la Polynésie française"
+   },
+   "local_short_form": {
+    "text": "Polynésie Française"
+   },
+   "former": {
+    "text": "Établissements en Océanie, français Établissements en Océanie"
+   },
+   "etymology": {
+    "text": "le terme \"Polynesia\" est une construction du XVIIIe siècle composée de deux mots grecs, poly (beaucoup) et nesoi (îles), et se réfère aux plus de 1000 îles dispersées au-dessus de l'océan Pacifique central et sud"
+   }
+  },
+  "government_type": {
+   "text": "démocratie parlementaire (Assemblée de Polynésie française); collectivité d'outre-mer de la France"
+  },
+  "dependency_status": {
+   "text": "pays d'outre-mer",
+   "note": "note: territoire d'outre-mer de la France de 1946-2003; collectivité d'outre-mer de la France depuis 2003, mais il est souvent désigné comme un pays d'outre-mer en raison de son degré d'autonomie"
+  },
+  "capital": {
+   "name": {
+    "text": "Papeete (situé sur Tahiti)"
+   },
+   "geographic_coordinates": {
+    "text": "17 32 S, 149 34 W"
+   },
+   "time_difference": {
+    "text": "UTC-10 (5 heures derrière Washington, DC, pendant l'heure normale)"
+   },
+   "etymology": {
+    "text": "le nom dérive des mots tahitien pape (eau) et ete (panier), se référant à un endroit où les gens sont venus pour obtenir de l'eau"
+   }
+  },
+  "administrative_divisions": {
+   "text": "5 subdivisions administratives (subdivisions administratives, singulières - subdivisions administratives): Iles Australes (Iles Australes), Iles du Vent (Iles du Vent), Iles Marquises (Iles Marquises), Iles Sous-le-Vent (Iles du Vent), Iles Tuamotu-Gambier",
+   "note": "note: les îles Leeward et les îles Windward forment ensemble les îles Society (Iles de la Société)",
+   "parsed": {
+    "value": 5,
+    "unit": "administrative subdivisions"
+   }
+  },
+  "legal_system": {
+   "text": "la législation française s'applique"
+  },
+  "constitution": {
+   "history": {
+    "text": "4 octobre 1958 (Constitution française)"
+   },
+   "amendment_process": {
+    "text": "Les procédures de modification de la Constitution française s'appliquent"
+   }
+  },
+  "citizenship": {
+   "text": "voir France"
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président Emmanuel MACRON (depuis le 14 mai 2017), représenté par le Haut Commissaire de la République Alexander ROCHATTE (depuis le 1er septembre 2025)"
+   },
+   "head_of_government": {
+    "text": "Président de Polynésie française Moetai BROTHERSON (depuis le 12 mai 2023)"
+   },
+   "cabinet": {
+    "text": "Conseil des ministres approuvé par l'Assemblée à partir d'une liste de ses membres présentée par le président"
+   },
+   "election_appointment_process": {
+    "text": "Président français directement élu par vote populaire à majorité absolue en 2 tours, si nécessaire, pour un mandat de 5 ans (éligible pour un second mandat); haut-commissaire nommé par le président français sur avis du ministère français de l'Intérieur; président de la Polynésie française indirectement élu par l'Assemblée de la Polynésie française pour un mandat de 5 ans (aucune limite de mandat)"
+   }
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Assemblée de la Polynésie française"
+   },
+   "legislative_structure": {
+    "text": "unicaméral"
+   },
+   "number_of_seats": {
+    "text": "57 (élus directement)",
+    "parsed": {
+     "value": 57
+    }
+   },
+   "electoral_system": {
+    "text": "représentation proportionnelle"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "4/30/2023",
+    "parsed": {
+     "value": 4,
+     "unit": "/30/2023"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Peuple Serviteur (38); Liste du Peuple (15); I Love Polynésia (3); Rassemblement du Peuple Mahoi (1)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "49.1%",
+    "parsed": {
+     "value": 49.1,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "2028",
+    "parsed": {
+     "value": 2028
+    }
+   },
+   "note": "note 1: Les élections se tiennent en deux tours; au deuxième tour, 38 membres sont élus directement dans les circonscriptions à sièges multiples par un vote proportionnel à la liste restreinte; le parti qui reçoit le plus de voix obtient 19 sièges supplémentaires.\n\nnote 2 : La Polynésie française élit indirectement 2 sénateurs au Sénat français pour des mandats de 6 ans avec la moitié des membres renouvelés tous les 3 ans et élit directement 3 députés à l'Assemblée nationale française pour des mandats de 5 ans"
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour d'appel ou Cour d'appel (composition NA)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "juges de France pour 3 ans"
+   },
+   "subordinate_courts": {
+    "text": "Tribunal de première instance ou Tribunal de première instance; Tribunal de droit administratif ou Tribunal administratif"
+   },
+   "note": "note: Les pourvois au-delà de la Cour d'appel de la Polynésie française sont entendus par la Cour de cassation (à Paris)"
+  },
+  "political_parties": {
+   "text": "J'aime la Polynésie\nListe des personnes (Tapura Huiraatira)\nParti des serviteurs du peuple (Tavini Huiraatira)\nRallye du peuple Maohi (Amutahira) (anciennement connu sous le nom de Rallye populaire (Tahoeraa Huiraatira))"
+  },
+  "diplomatic_representation_in_the_us": {
+   "text": "aucune (terres d'outre-mer de France)"
+  },
+  "diplomatic_representation_from_the_us": {
+   "embassy": {
+    "text": "aucune (terres d'outre-mer de France)"
+   }
+  },
+  "international_organization_participation": {
+   "text": "CSI (ONG), PIF, SPC, UPU, OMM"
+  },
+  "independence": {
+   "text": "aucune (terres d'outre-mer de France)"
+  },
+  "national_holiday": {
+   "text": "Fête de la Fédération, 14 juillet (1790)",
+   "note": "note 1 : le jour férié est le 29 juin (1880)\n\nnote 2 : souvent qualifiée à tort de Journée de la Bastille, la célébration nationale de la France commémore l'assaut de la prison de la Bastille le 14 juillet 1789 et l'établissement d'une monarchie constitutionnelle ; les autres noms pour la fête sont la Fête nationale et le Quatorze Juillet (14 juillet)"
+  },
+  "flag": {
+   "text": "description: deux bandes rouges horizontales bordent une large bande blanche dans un rapport 1:2:1; centrée sur la bande blanche est un disque avec un motif d'onde bleu et blanc représentant la mer sur la moitié inférieure et un motif de rayon or et blanc représentant le soleil sur la moitié supérieure; un canot polynésien rouge stylisé sur le disque a un équipage de cinq, représenté par cinq étoiles\n\nsignification: les étoiles symbolisent les cinq groupes insulaires; rouge et blanc sont des couleurs polynésiennes traditionnelles",
+   "note": "note 1: semblable au drapeau rouge-blanc-rouge de Tahiti, le plus grand et le plus peuplé des îles polynésiennes françaises, mais le drapeau tahitien n'a pas d'emblème sur la bande blanche\n\nNote 2: le drapeau de la France est utilisé pour les occasions officielles"
+  },
+  "national_symbol_s": {
+   "text": "canoë-outrigger, fleur de jardinia tahitienne (Gardenia taitensis)"
+  },
+  "national_color_s": {
+   "text": "rouge, blanc"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"La Marseillaise\" (La chanson de Marseille)"
+   },
+   "lyrics_music": {
+    "text": "Claude-Joseph ROUGET de Lisle"
+   },
+   "history": {
+    "text": "hymne officiel, comme territoire français"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "2 (1 culturelle, 1 mixte); note - extraite de l'entrée en France",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Taputapuātea (c); Te Henua Enata – Îles Marquises (m)"
+   }
+  },
+  "government_note": {
+   "text": "La Polynésie française a acquis l'autonomie de la France dans tous les domaines, à l'exception de ceux de la police, de la politique monétaire, de l'enseignement supérieur, de l'immigration, de la défense et des affaires étrangères"
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "une petite économie basée sur le tourisme territorial, un financement français important, une baisse des droits à l'importation dans l'UE, un membre du Forum des îles du Pacifique, une capacité de résistance relativement élevée de COVID-19, une infrastructure dépendante du pétrole"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "6 007 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 6007000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "5,935 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 5935000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "5,892 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 5892000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en dollars 2015"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2023": {
+    "text": "3% (2023 est.)",
+    "parsed": {
+     "value": 3,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "4,5 % (2022 est.)",
+    "parsed": {
+     "value": 4.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "real_gdp_growth_rate_2021": {
+    "text": "2,1 % (2021 est.)",
+    "parsed": {
+     "value": 2.1,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "23 300 $ (2024 est.)",
+    "parsed": {
+     "value": 23300,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "22 800 $ (2023 est.)",
+    "parsed": {
+     "value": 22800,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "20 700 $ (2022 est.)",
+    "parsed": {
+     "value": 20700,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en dollars 2015"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "6,563 milliards de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 6563000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2022": {
+    "text": "6,4% (2022 est.)",
+    "parsed": {
+     "value": 6.4,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "inflation_rate_consumer_prices_2021": {
+    "text": "0,5% (2021 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "inflation_rate_consumer_prices_2020": {
+    "text": "-0,1 % (2020 est.)",
+    "parsed": {
+     "value": -0.1,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "2,2% (2020 est.)",
+    "parsed": {
+     "value": 2.2,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "industry": {
+    "text": "10,6% (2020 est.)",
+    "parsed": {
+     "value": 10.6,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "services": {
+    "text": "75,9% (2020 est.)",
+    "parsed": {
+     "value": 75.9,
+     "unit": "%",
+     "year": 2020
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "70,4% (2023 est.)",
+    "parsed": {
+     "value": 70.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "government_consumption": {
+    "text": "30,5% (2023 est.)",
+    "parsed": {
+     "value": 30.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "21,7% (2023 est.)",
+    "parsed": {
+     "value": 21.7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "investment_in_inventories": {
+    "text": "0% (2023 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "23,1% (2023 est.)",
+    "parsed": {
+     "value": 23.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-45,6% (2023 est.)",
+    "parsed": {
+     "value": -45.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "noix de coco, fruits, manioc, canne à sucre, ananas, oeufs, fruits tropicaux, pastèques, tomates, porc (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "tourisme, perles, transformation agricole, artisanat, phosphates"
+  },
+  "labor_force": {
+   "text": "119 100 (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 119100,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "11,8 % (2024 est.)",
+    "parsed": {
+     "value": 11.8,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "11,8% (2023 est.)",
+    "parsed": {
+     "value": 11.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "11,9 % (2022 est.)",
+    "parsed": {
+     "value": 11.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "36,9 % (2024 est.)",
+    "parsed": {
+     "value": 36.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "33,5 % (2024 est.)",
+    "parsed": {
+     "value": 33.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "41,5 % (2024 est.)",
+    "parsed": {
+     "value": 41.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "remittances": {
+   "remittances_2023": {
+    "text": "9,1 % du PIB (2023 est.)",
+    "parsed": {
+     "value": 9.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "10% du PIB (2022 est.)",
+    "parsed": {
+     "value": 10,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "remittances_2021": {
+    "text": "9,5 % du PIB (2021 est.)",
+    "parsed": {
+     "value": 9.5,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "current_account_balance": {
+   "current_account_balance_2016": {
+    "text": "411,963 millions de dollars (est. 2016)",
+    "parsed": {
+     "value": 411963000,
+     "unit": "USD",
+     "year": 2016
+    }
+   },
+   "current_account_balance_2015": {
+    "text": "291,182 millions de dollars (est. 2015)",
+    "parsed": {
+     "value": 291182000,
+     "unit": "USD",
+     "year": 2015
+    }
+   },
+   "current_account_balance_2014": {
+    "text": "264,32 millions de dollars (estimation pour 2014)",
+    "parsed": {
+     "value": 264320000,
+     "unit": "USD",
+     "year": 2014
+    }
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2021": {
+    "text": "162 millions de dollars (2021 est.)",
+    "parsed": {
+     "value": 162000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "exports_2020": {
+    "text": "94,4 millions de dollars (2020 est.)",
+    "parsed": {
+     "value": 94400000,
+     "unit": "USD",
+     "year": 2020
+    }
+   },
+   "exports_2019": {
+    "text": "184 millions de dollars (est. 2019)",
+    "parsed": {
+     "value": 184000000,
+     "unit": "USD",
+     "year": 2019
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "Japon 44 %, États-Unis 15 %, France 12 %, Pays-Bas 9 %, Chine 5 % (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "perles, poissons, pièces d'avion, turbines à gaz, vanille (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2021": {
+    "text": "1,66 milliard de dollars (2021 est.)",
+    "parsed": {
+     "value": 1660000000,
+     "unit": "USD",
+     "year": 2021
+    }
+   },
+   "imports_2020": {
+    "text": "1,75 milliard de dollars (2020 est.)",
+    "parsed": {
+     "value": 1750000000,
+     "unit": "USD",
+     "year": 2020
+    }
+   },
+   "imports_2019": {
+    "text": "2,24 milliards de dollars (est. 2019)",
+    "parsed": {
+     "value": 2240000000,
+     "unit": "USD",
+     "year": 2019
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "France 26%, Chine 11%, Etats-Unis 10%, NZ 7%, Malaisie 4% (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "automobiles, médicaments emballés, pétrole raffiné, volaille, matériel de radiodiffusion (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Comptoirs français du Pacifique francs (XPF) par dollar US -"
+   },
+   "exchange_rates_2024": {
+    "text": "110.306 (2024 est.)",
+    "parsed": {
+     "value": 110.306,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "110.347 (2023 est.)",
+    "parsed": {
+     "value": 110.347,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "113.474 (2022 est.)",
+    "parsed": {
+     "value": 113.474,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "100.88 (2021 est.)",
+    "parsed": {
+     "value": 100.88,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "104.711 (2020 est.)",
+    "parsed": {
+     "value": 104.711,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "345 000 kW (2023 est.)",
+    "parsed": {
+     "value": 345000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "669,5 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 669500000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "42,663 millions de kWh (2023 est.)",
+    "parsed": {
+     "value": 42663000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "66% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 66,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "7% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 7,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "27 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 27,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "imports": {
+    "text": "1 tonne (2023 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "refined_petroleum_consumption": {
+    "text": "7 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 7000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "66 000 (2023 est.)",
+    "parsed": {
+     "value": 66000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "24 (2023 est.)",
+    "parsed": {
+     "value": 24,
+     "year": 2023
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "334 000 (2023 est.)",
+    "parsed": {
+     "value": 334000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "119 (2023 est.)",
+    "parsed": {
+     "value": 119,
+     "year": 2023
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "Le radiodiffuseur public français d'outre-mer Réseau Outre-Mer offre 2 chaînes de télévision et une station de radio; une station de télévision publique; un petit nombre de stations de radio privées (2019)"
+  },
+  "internet_country_code": {
+   "text": ".pf"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "73% (est. 2017)",
+    "parsed": {
+     "value": 73,
+     "unit": "%",
+     "year": 2017
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "78 000 (2022 est.)",
+    "parsed": {
+     "value": 78000,
+     "year": 2022
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "28 (2022 est.)",
+    "parsed": {
+     "value": 28,
+     "year": 2022
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "F-OH"
+  },
+  "airports": {
+   "text": "54 (2025)",
+   "parsed": {
+    "value": 54,
+    "year": 2025
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "24 (2023)",
+    "parsed": {
+     "value": 24,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "marchandises générales 14"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "6 (2024)",
+    "parsed": {
+     "value": 6,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "small": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "very_small": {
+    "text": "5",
+    "parsed": {
+     "value": 5
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "key_ports": {
+    "text": "Atuona, Baie Taiohae, Papeete, Port Rikitea, Uturoa, Vaittape"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "aucune force militaire régulière"
+  },
+  "military_note": {
+   "text": "la défense est la responsabilité de la France et elle maintient une garnison militaire en Polynésie française (Forces armées en Polynésie Française, FAPF)"
+  }
+ },
+ "transnational_issues": {}
+}

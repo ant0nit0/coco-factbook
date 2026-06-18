@@ -1,0 +1,2209 @@
+{
+ "introduction": {
+  "background": {
+   "text": "Des groupes autochtones ont habité le centre et le sud du Chili pendant plusieurs milliers d'années, vivant dans des communautés mixtes pastorales et établies. L'Inca a ensuite gouverné le nord du pays pendant près d'un siècle avant l'arrivée des Espagnols au 16ème siècle. En 1541, les Espagnols établissent le capitaine général du Chili, qui a duré jusqu'à ce que le Chili déclare son indépendance en 1810. La lutte qui suivit avec les Espagnols devint liée à d'autres conflits d'indépendance sud-américains, avec une victoire décisive qui ne fut obtenue qu'en 1818. Pendant la guerre du Pacifique (1879-1883), le Chili a vaincu le Pérou et la Bolivie pour gagner ses régions actuelles les plus septentrionales. Dans les années 1880, le gouvernement central chilien a cimenté son contrôle sur les régions centrales et méridionales habitées par les peuples autochtones Mapuche. Entre 1891 et 1973, une série de gouvernements élus se succèdent jusqu'à ce que le gouvernement marxiste de Salvador ALLENDE soit renversé en 1973 par un coup d'État militaire dirigé par le général Augusto PINOCHET, qui gouverne jusqu'à l'inauguration d'un président démocratiquement élu en 1990. Les réformes économiques qui se sont maintenues régulièrement depuis les années 80 ont contribué à une croissance soutenue, à une réduction de plus de la moitié des taux de pauvreté et à l'engagement du pays en faveur d'un gouvernement démocratique et représentatif. Le Chili assume de plus en plus des rôles de chef de file régionaux et internationaux qui correspondent à son statut de nation stable et démocratique."
+  }
+ },
+ "geography": {
+  "location": {
+   "text": "Amérique du Sud méridionale, bordant l'océan Pacifique Sud, entre l'Argentine et le Pérou"
+  },
+  "geographic_coordinates": {
+   "text": "30 00 S, 71 00 W"
+  },
+  "map_references": {
+   "text": "Amérique du Sud"
+  },
+  "area": {
+   "total": {
+    "text": "756 102 km2",
+    "parsed": {
+     "value": 756102,
+     "unit": "sq km"
+    }
+   },
+   "land": {
+    "text": "743 812 km2",
+    "parsed": {
+     "value": 743812,
+     "unit": "sq km"
+    }
+   },
+   "water": {
+    "text": "12 290 km2",
+    "parsed": {
+     "value": 12290,
+     "unit": "sq km"
+    }
+   },
+   "note": "note: comprend l'île de Pâques (Isla de Pascua) et Isla Sala y Gomez"
+  },
+  "area_comparative": {
+   "text": "légèrement plus petit que le double de la taille du Montana"
+  },
+  "land_boundaries": {
+   "total": {
+    "text": "7801 km",
+    "parsed": {
+     "value": 7801,
+     "unit": "km"
+    }
+   },
+   "border_countries": {
+    "text": "Argentine 6 691 km; Bolivie 942 km; Pérou 168 km"
+   }
+  },
+  "coastline": {
+   "text": "6 435 km",
+   "parsed": {
+    "value": 6435,
+    "unit": "km"
+   }
+  },
+  "maritime_claims": {
+   "territorial_sea": {
+    "text": "12 nm",
+    "parsed": {
+     "value": 12,
+     "unit": "nm"
+    }
+   },
+   "contiguous_zone": {
+    "text": "24 nm",
+    "parsed": {
+     "value": 24,
+     "unit": "nm"
+    }
+   },
+   "exclusive_economic_zone": {
+    "text": "200 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "nm"
+    }
+   },
+   "continental_shelf": {
+    "text": "200/350 nm",
+    "parsed": {
+     "value": 200,
+     "unit": "/350 nm"
+    }
+   }
+  },
+  "climate": {
+   "text": "tempéré; désert au nord; Méditerranée au centre; frais et humide au sud"
+  },
+  "terrain": {
+   "text": "basses montagnes côtières, vallée centrale fertile, Andes accidentées à l'est"
+  },
+  "elevation": {
+   "highest_point": {
+    "text": "Nevado Ojos del Salado 6,893 m (Volcan le plus haut du monde)"
+   },
+   "lowest_point": {
+    "text": "Océan Pacifique"
+   },
+   "mean_elevation": {
+    "text": "1,871 m",
+    "parsed": {
+     "value": 1871,
+     "unit": "m"
+    }
+   }
+  },
+  "natural_resources": {
+   "text": "cuivre, bois, minerai de fer, nitrates, métaux précieux, molybdène, hydroélectricité"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "14,4 % (2023 est.)",
+    "parsed": {
+     "value": 14.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 1,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0,7% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 11,8% (2023 est.)"
+   },
+   "forest": {
+    "text": "24,5 % (2023 est.)",
+    "parsed": {
+     "value": 24.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "61,1 % (2023 est.)",
+    "parsed": {
+     "value": 61.1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "irrigated_land": {
+   "text": "9 094 km2 (2022)",
+   "parsed": {
+    "value": 9094,
+    "unit": "sq km",
+    "year": 2022
+   }
+  },
+  "major_lakes_area_sq_km": {
+   "fresh_water_lake_s": {
+    "text": "Lago General Carrera (partagé avec l'Argentine) - 2 240 km2; Lago O'Higgins (partagé avec l'Argentine) - 1 010 km2; Lago Llanquihue - 800 km2; Lago Fagnano (partagé avec l'Argentine) - 590 km2"
+   }
+  },
+  "population_distribution": {
+   "text": "90% de la population est située dans le tiers médian du pays autour de la capitale de Santiago; l'extrême nord, y compris le désert d'Atacama, et l'extrême sud sont relativement sous-peuplés",
+   "parsed": {
+    "value": 90,
+    "unit": "%"
+   }
+  },
+  "natural_hazards": {
+   "text": "tremblements de terre graves; volcanisme actif; tsunamis\n\nVolcanisme: activité volcanique significative due à plus de trois dizaines de volcans actifs le long des Andes; Lascar (5 592 m), qui a éclaté pour la dernière fois en 2007, est le volcan le plus actif du nord des Andes chiliennes; Llaima (3 125 m) au centre du Chili, qui a éclaté pour la dernière fois en 2009, est un autre des plus actifs du pays; l'éruption de Chaiten en 2008 a forcé d'importantes évacuations; d'autres volcans historiques notables comprennent Cerro Hudson, Calbuco, Copahue, Guallatiri, Llullillaco, Nevados de Chillan, Puyehue, San Pedro et Villarrica; voir note 2 sous \"Géographie - note\""
+  },
+  "geography_note": {
+   "text": "note 1: Le Chili est le plus long pays nord-sud du monde, s'étendant sur 39 degrés de latitude\n\nNote 2: Le Chili est l'un des pays le long de l'anneau de feu, qui est une ceinture bordant l'océan Pacifique qui contient environ 75% des volcans du monde et jusqu'à 90% des tremblements de terre du monde\n\nNote 3: Le désert d'Atacama au nord du Chili est le désert le plus sec du monde; Ojos del Salado (6 893 m) dans le désert d'Atacama est le plus haut volcan actif au monde, la plus haute montagne du Chili, et le deuxième plus haut dans l'hémisphère occidental et l'hémisphère sud; le petit lac de cratère du volcan est le plus haut lac du monde à 6390 m"
+  }
+ },
+ "people_and_society": {
+  "population": {
+   "total": {
+    "text": "19 091 343 (2025 est.)",
+    "parsed": {
+     "value": 19091343,
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "9,379,883",
+    "parsed": {
+     "value": 9379883
+    }
+   },
+   "female": {
+    "text": "9,711,460",
+    "parsed": {
+     "value": 9711460
+    }
+   }
+  },
+  "nationality": {
+   "noun": {
+    "text": "Chili(s)"
+   },
+   "adjective": {
+    "text": "Chilien"
+   }
+  },
+  "ethnic_groups": {
+   "text": "Blancs et non autochtones 88,9 %, Mapuche 9,1 %, Aymara 0,7 %, autres groupes autochtones 1 % (incluant Rapa Nui, Likan Antai, Quechua, Colla, Diaguita, Kawesqar, Yagan ou Yamana), non spécifiés 0,3 % (estimation de 2012)"
+  },
+  "languages": {
+   "languages": {
+    "text": "Espagnol 99,5% (officiel), Anglais 10,2%, Indigène 1% (comprend Mapudungun, Aymara, Quechua, Rapa Nui), autres 2,3%, non spécifié 0,2% (2012 est.)"
+   },
+   "major_language_sample_s": {
+    "text": "La Libreta Informativa del Mundo, la fuente indispensable de information básica. (espagnol)\n\nLe World Factbook, source indispensable d'information de base."
+   },
+   "note": "note : les parts sont supérieures à 100 % parce que certains répondants ont répondu à plus d'une réponse au recensement"
+  },
+  "religions": {
+   "text": "Catholique 57%, aucun 25,7 %, évangélique ou protestant 16,2%, autres chrétiens et traditions liées au Christ 1,3%; moins de 1%: bouddhiste, orthodoxe catholique, Église de Jésus Christ des saints des derniers jours, Islam, judaïsme, autres religions, aucune religion (2024)"
+  },
+  "age_structure": {
+   "0_14_years": {
+    "text": "19,2 % (hommes 1 822 908/femmes 1 751 528)",
+    "parsed": {
+     "value": 19.2,
+     "unit": "%"
+    }
+   },
+   "15_64_years": {
+    "text": "67,3 % (hommes 6 274 620/femmes 6 278 467)",
+    "parsed": {
+     "value": 67.3,
+     "unit": "%"
+    }
+   },
+   "65_years_and_over": {
+    "text": "13,6% (2024 est.) (hommes 1 072 208/femmes 1 464 921)",
+    "parsed": {
+     "value": 13.6,
+     "unit": "%",
+     "year": 2024
+    }
+   }
+  },
+  "dependency_ratios": {
+   "total_dependency_ratio": {
+    "text": "45 (2025 est.)",
+    "parsed": {
+     "value": 45,
+     "year": 2025
+    }
+   },
+   "youth_dependency_ratio": {
+    "text": "24.1 (2025 est.)",
+    "parsed": {
+     "value": 24.1,
+     "year": 2025
+    }
+   },
+   "elderly_dependency_ratio": {
+    "text": "20.9 (2025 est.)",
+    "parsed": {
+     "value": 20.9,
+     "year": 2025
+    }
+   },
+   "potential_support_ratio": {
+    "text": "4.8 (2025 est.)",
+    "parsed": {
+     "value": 4.8,
+     "year": 2025
+    }
+   }
+  },
+  "median_age": {
+   "total": {
+    "text": "38,9 ans (2025 est.)",
+    "parsed": {
+     "value": 38.9,
+     "unit": "years",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "35,8 ans",
+    "parsed": {
+     "value": 35.8,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "38,2 ans",
+    "parsed": {
+     "value": 38.2,
+     "unit": "years"
+    }
+   }
+  },
+  "population_growth_rate": {
+   "text": "0,46% (2025 est.)",
+   "parsed": {
+    "value": 0.46,
+    "unit": "%",
+    "year": 2025
+   }
+  },
+  "birth_rate": {
+   "text": "8,81 naissances/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 8.81,
+    "unit": "births/1",
+    "year": 2025
+   }
+  },
+  "death_rate": {
+   "text": "6,79 décès pour 1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 6.79,
+    "unit": "deaths/1",
+    "year": 2025
+   }
+  },
+  "net_migration_rate": {
+   "text": "2.58 migrants/1 000 habitants (2025 est.)",
+   "parsed": {
+    "value": 2.58,
+    "unit": "migrant",
+    "year": 2025
+   }
+  },
+  "population_distribution": {
+   "text": "90% de la population est située dans le tiers médian du pays autour de la capitale de Santiago; l'extrême nord, y compris le désert d'Atacama, et l'extrême sud sont relativement sous-peuplés",
+   "parsed": {
+    "value": 90,
+    "unit": "%"
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "88% de la population totale (2023)",
+    "parsed": {
+     "value": 88,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0,78% (2020-25 est.)",
+    "parsed": {
+     "value": 0.78,
+     "unit": "%"
+    }
+   }
+  },
+  "major_urban_areas_population": {
+   "text": "6,903 millions de SANTIAGO (capital), 1,009 millions de Valparaiso, 912 000 Concepcion (2023)",
+   "parsed": {
+    "value": 6903000,
+    "unit": "SANTIAGO",
+    "year": 2023
+   }
+  },
+  "sex_ratio": {
+   "at_birth": {
+    "text": "1.04 hommes/femmes",
+    "parsed": {
+     "value": 1.04,
+     "unit": "male"
+    }
+   },
+   "0_14_years": {
+    "text": "1.04 hommes/femmes",
+    "parsed": {
+     "value": 1.04,
+     "unit": "male"
+    }
+   },
+   "15_64_years": {
+    "text": "1 homme(s)/femme",
+    "parsed": {
+     "value": 1,
+     "unit": "male"
+    }
+   },
+   "65_years_and_over": {
+    "text": "0.73 hommes/femmes",
+    "parsed": {
+     "value": 0.73,
+     "unit": "male"
+    }
+   },
+   "total_population": {
+    "text": "0.97 hommes/femmes (2024 est.)",
+    "parsed": {
+     "value": 0.97,
+     "unit": "male",
+     "year": 2024
+    }
+   }
+  },
+  "maternal_mortality_ratio": {
+   "text": "10 décès pour 100 000 naissances vivantes (2023 est.)",
+   "parsed": {
+    "value": 10,
+    "unit": "deaths/100",
+    "year": 2023
+   }
+  },
+  "infant_mortality_rate": {
+   "total": {
+    "text": "4,5 décès pour 1 000 naissances vivantes (2025 est.)",
+    "parsed": {
+     "value": 4.5,
+     "unit": "deaths/1",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "6,9 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 6.9,
+     "unit": "deaths/1"
+    }
+   },
+   "female": {
+    "text": "5,7 décès/1000 naissances vivantes",
+    "parsed": {
+     "value": 5.7,
+     "unit": "deaths/1"
+    }
+   }
+  },
+  "life_expectancy_at_birth": {
+   "total_population": {
+    "text": "80,3 ans (2024 est.)",
+    "parsed": {
+     "value": 80.3,
+     "unit": "years",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "77,3 ans",
+    "parsed": {
+     "value": 77.3,
+     "unit": "years"
+    }
+   },
+   "female": {
+    "text": "83,3 ans",
+    "parsed": {
+     "value": 83.3,
+     "unit": "years"
+    }
+   }
+  },
+  "total_fertility_rate": {
+   "text": "1,25 enfant né/femme (2025 est.)",
+   "parsed": {
+    "value": 1.25,
+    "unit": "children born/woman",
+    "year": 2025
+   }
+  },
+  "gross_reproduction_rate": {
+   "text": "0.61 (2025 est.)",
+   "parsed": {
+    "value": 0.61,
+    "year": 2025
+   }
+  },
+  "drinking_water_source": {
+   "improved_urban": {
+    "text": "urbain: 100% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  },
+  "health_expenditure": {
+   "health_expenditure_as_of_gdp": {
+    "text": "9% du PIB (2022)",
+    "parsed": {
+     "value": 9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "health_expenditure_as_of_national_budget": {
+    "text": "19% du budget national (2022 est.)",
+    "parsed": {
+     "value": 19,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "physician_density": {
+   "text": "3,33 médecins pour 1 000 habitants (2023)",
+   "parsed": {
+    "value": 3.33,
+    "unit": "physicians/1",
+    "year": 2023
+   }
+  },
+  "hospital_bed_density": {
+   "text": "2 lits/1 000 habitants (2021 est.)",
+   "parsed": {
+    "value": 2,
+    "unit": "beds/1",
+    "year": 2021
+   }
+  },
+  "sanitation_facility_access": {
+   "improved_urban": {
+    "text": "urbain: 100% de la population (2022 est.)"
+   },
+   "improved_rural": {
+    "text": "rural: 100% de la population (2022 est.)"
+   },
+   "improved_total": {
+    "text": "total: 100% de la population (2022 est.)"
+   },
+   "unimproved_urban": {
+    "text": "urbain: 0% de la population (2022 est.)"
+   },
+   "unimproved_rural": {
+    "text": "rural: 0% de la population (2022 est.)"
+   },
+   "unimproved_total": {
+    "text": "total: 0% de la population (2022 est.)"
+   }
+  },
+  "obesity_adult_prevalence_rate": {
+   "text": "28% (2016)",
+   "parsed": {
+    "value": 28,
+    "unit": "%",
+    "year": 2016
+   }
+  },
+  "alcohol_consumption_per_capita": {
+   "total": {
+    "text": "7.8 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 7.8,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "beer": {
+    "text": "2.76 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 2.76,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "wine": {
+    "text": "2.61 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 2.61,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "spirits": {
+    "text": "2.43 litres d'alcool pur (est. 2019)",
+    "parsed": {
+     "value": 2.43,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   },
+   "other_alcohols": {
+    "text": "0 litres d'alcool pur (2019 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "liters of pure alcohol",
+     "year": 2019
+    }
+   }
+  },
+  "tobacco_use": {
+   "total": {
+    "text": "26,2% (2025 est.)",
+    "parsed": {
+     "value": 26.2,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "male": {
+    "text": "28,4% (2025 est.)",
+    "parsed": {
+     "value": 28.4,
+     "unit": "%",
+     "year": 2025
+    }
+   },
+   "female": {
+    "text": "24,1% (2025 est.)",
+    "parsed": {
+     "value": 24.1,
+     "unit": "%",
+     "year": 2025
+    }
+   }
+  },
+  "currently_married_women_ages_15_49": {
+   "text": "48,5% (2022 est.)",
+   "parsed": {
+    "value": 48.5,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "education_expenditure": {
+   "education_expenditure_gdp": {
+    "text": "4,9 % du PIB (2022 est.)",
+    "parsed": {
+     "value": 4.9,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "education_expenditure_national_budget": {
+    "text": "18,4% budget national (2022 est.)",
+    "parsed": {
+     "value": 18.4,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "literacy": {
+   "total_population": {
+    "text": "96,4 % (est. 2017)",
+    "parsed": {
+     "value": 96.4,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "male": {
+    "text": "96,5 % (est. 2017)",
+    "parsed": {
+     "value": 96.5,
+     "unit": "%",
+     "year": 2017
+    }
+   },
+   "female": {
+    "text": "96,3% (est. 2017)",
+    "parsed": {
+     "value": 96.3,
+     "unit": "%",
+     "year": 2017
+    }
+   }
+  },
+  "school_life_expectancy_primary_to_tertiary_education": {
+   "total": {
+    "text": "17 ans (2023 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "male": {
+    "text": "17 ans (2023 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2023
+    }
+   },
+   "female": {
+    "text": "17 ans (2023 est.)",
+    "parsed": {
+     "value": 17,
+     "unit": "years",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "environment": {
+  "environmental_issues": {
+   "text": "pollution de l'air due aux émissions de l'industrie et des véhicules; pollution de l'eau par les eaux usées brutes; pollution par le bruit; élimination inadéquate des déchets; dégradation des sols; déforestation généralisée; pollution et dégradation des écosystèmes par les mines; conservation de la faune"
+  },
+  "international_environmental_agreements": {
+   "party_to": {
+    "text": "Antarctique-Protection de l'environnement, Antarctique-Marine Living Resources, Antarctique Seals, Traité sur l'Antarctique, Biodiversité, Changement climatique-Protocole de Kyoto, Changement climatique-Accord de Paris, Interdiction complète des essais nucléaires, désertification, espèces menacées d'extinction, Modification de l'environnement, Déchets dangereux, Droit de la mer, Convention de Londres sur l'immersion dans la mer, Protocole de Londres sur l'immersion dans la mer, Interdiction des essais nucléaires, Protection de la couche d'ozone, Pollution des navires, Zones humides, Whaleing"
+   },
+   "signed_but_not_ratified": {
+    "text": "aucun des accords sélectionnés"
+   }
+  },
+  "climate": {
+   "text": "tempéré; désert au nord; Méditerranée au centre; frais et humide au sud"
+  },
+  "land_use": {
+   "agricultural_land": {
+    "text": "14,4 % (2023 est.)",
+    "parsed": {
+     "value": 14.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "agricultural_land_arable_land": {
+    "text": "terres arables: 1,9% (2023 est.)"
+   },
+   "agricultural_land_permanent_crops": {
+    "text": "cultures permanentes: 0,7% (2023 est.)"
+   },
+   "agricultural_land_permanent_pasture": {
+    "text": "pâturage permanent: 11,8% (2023 est.)"
+   },
+   "forest": {
+    "text": "24,5 % (2023 est.)",
+    "parsed": {
+     "value": 24.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "other": {
+    "text": "61,1 % (2023 est.)",
+    "parsed": {
+     "value": 61.1,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "urbanization": {
+   "urban_population": {
+    "text": "88% de la population totale (2023)",
+    "parsed": {
+     "value": 88,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "rate_of_urbanization": {
+    "text": "taux de variation annuel de 0,78% (2020-25 est.)",
+    "parsed": {
+     "value": 0.78,
+     "unit": "%"
+    }
+   }
+  },
+  "carbon_dioxide_emissions": {
+   "total_emissions": {
+    "text": "83,058 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 83058000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_coal_and_metallurgical_coke": {
+    "text": "14,773 millions de tonnes de CO2 (2023 est.)",
+    "parsed": {
+     "value": 14773000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_petroleum_and_other_liquids": {
+    "text": "55.504 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 55504000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   },
+   "from_consumed_natural_gas": {
+    "text": "12,781 millions de tonnes métriques de CO2 (2023 est.)",
+    "parsed": {
+     "value": 12781000,
+     "unit": "metric tonnes of CO2",
+     "year": 2023
+    }
+   }
+  },
+  "particulate_matter_emissions": {
+   "text": "18,8 microgrammes par mètre cube (est. 2019)",
+   "parsed": {
+    "value": 18.8,
+    "unit": "micrograms per cubic meter",
+    "year": 2019
+   }
+  },
+  "waste_and_recycling": {
+   "municipal_solid_waste_generated_annually": {
+    "text": "6,517 millions de tonnes (2024 est.)",
+    "parsed": {
+     "value": 6517000,
+     "unit": "tons",
+     "year": 2024
+    }
+   },
+   "percent_of_municipal_solid_waste_recycled": {
+    "text": "1% (2022 est.)",
+    "parsed": {
+     "value": 1,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "total_water_withdrawal": {
+   "municipal": {
+    "text": "1,29 milliard de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 1290000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "industrial": {
+    "text": "1,66 milliard de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 1660000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   },
+   "agricultural": {
+    "text": "29.42 milliards de mètres cubes (2022 est.)",
+    "parsed": {
+     "value": 29420000000,
+     "unit": "cubic meters",
+     "year": 2022
+    }
+   }
+  },
+  "total_renewable_water_resources": {
+   "text": "923,06 milliards de mètres cubes (2022 est.)",
+   "parsed": {
+    "value": 923060000000,
+    "unit": "cubic meters",
+    "year": 2022
+   }
+  },
+  "geoparks": {
+   "total_global_geoparks_and_regional_networks": {
+    "text": "1",
+    "parsed": {
+     "value": 1
+    }
+   },
+   "global_geoparks_and_regional_networks": {
+    "text": "Kutralkura (2023)"
+   }
+  }
+ },
+ "government": {
+  "country_name": {
+   "conventional_long_form": {
+    "text": "République du Chili"
+   },
+   "conventional_short_form": {
+    "text": "Chili"
+   },
+   "local_long_form": {
+    "text": "República de Chile"
+   },
+   "local_short_form": {
+    "text": "Chili"
+   },
+   "etymology": {
+    "text": "la dérivation du nom n'est pas claire; elle peut provenir d'un mot local qui signifie « fin de la terre » ou « froid », ou d'un mot local qui a été confondu avec le mot espagnol mexicain chili, qui signifie un piment, en référence à la forme de la région"
+   }
+  },
+  "government_type": {
+   "text": "république présidentielle"
+  },
+  "capital": {
+   "name": {
+    "text": "Santiago; note - Valparaiso est le siège de la législature nationale"
+   },
+   "geographic_coordinates": {
+    "text": "33 27 S, 70 40 W"
+   },
+   "time_difference": {
+    "text": "UTC-3 (2 heures avant Washington, DC, pendant l'heure normale)"
+   },
+   "daylight_saving_time": {
+    "text": "+1h, commence le deuxième dimanche en août; se termine le deuxième dimanche en mai; note - Punta Arenas observe la DST tout au long de l'année"
+   },
+   "time_zone_note": {
+    "text": "Le Chili a trois fuseaux horaires : la partie continentale à UTC-3; les régions méridionales d'Aysén et de Magallanes, qui n'utilisent pas de temps d'heure et demeurent à UTC-3 toute l'année; et l'île de Pâques à UTC-5"
+   },
+   "etymology": {
+    "text": "Santiago est nommé d'après Saint Jacques, le saint patron d'Espagne (Santo Iago en espagnol); Valparaiso dérive des mots espagnols valle (valley) et paraíso (paradis)"
+   }
+  },
+  "administrative_divisions": {
+   "text": "16 régions (régions, singulier - région); Antofagasta, Araucanía, Arica y Parinacota, Atacama, Aysén, Biobío, Coquimbo, Libertador General Bernardo O'Higgins, Los Lagos, Los Ríos, Magallanes y de la Antártica Chilena (Magallanes et Antarctique chilien), Maule, Ñuble, Región Metropolitana (Santiago), Tarapacá, Valparaíso",
+   "note": "note: les États-Unis ne reconnaissent aucune revendication à l'Antarctique",
+   "parsed": {
+    "value": 16,
+    "unit": "regions"
+   }
+  },
+  "legal_system": {
+   "text": "système de droit civil influencé par plusieurs systèmes de droit civil d'Europe occidentale; le Tribunal constitutionnel examine les actes législatifs"
+  },
+  "constitution": {
+   "history": {
+    "text": "de nombreux précédents; dernier adopté le 11 septembre 1980, entré en vigueur le 11 mars 1981; en septembre 2022 et de nouveau en décembre 2023, les référendums présentés en vue d'une nouvelle constitution ont été défaits et la constitution de septembre 1980 reste en vigueur"
+   },
+   "amendment_process": {
+    "text": "proposition des membres de l'une ou l'autre des chambres du Congrès national ou du président de la république; l'adoption d'un vote à la majorité des quatre-septièmes des membres des deux chambres et l'approbation du président; l'adoption d'amendements aux articles constitutionnels, tels que la forme républicaine de gouvernement, les droits et libertés fondamentaux, le Tribunal constitutionnel, la justice électorale, le Conseil de sécurité nationale ou le processus d'amendement constitutionnel, nécessite l'adoption d'un vote à la majorité des quatre-septièmes des deux chambres du Congrès et l'approbation du président; le président peut choisir d'organiser un référendum lorsque le Congrès et le président ne sont pas d'accord sur un amendement"
+   }
+  },
+  "international_law_organization_participation": {
+   "text": "n'a pas présenté de déclaration de compétence de la CIJ; accepte la juridiction de la CICT"
+  },
+  "citizenship": {
+   "citizenship_by_birth": {
+    "text": "oui"
+   },
+   "citizenship_by_descent_only": {
+    "text": "oui"
+   },
+   "dual_citizenship_recognized": {
+    "text": "oui"
+   },
+   "residency_requirement_for_naturalization": {
+    "text": "5 ans",
+    "parsed": {
+     "value": 5,
+     "unit": "years"
+    }
+   }
+  },
+  "suffrage": {
+   "text": "18 ans; universel",
+   "parsed": {
+    "value": 18,
+    "unit": "years of age"
+   }
+  },
+  "executive_branch": {
+   "chief_of_state": {
+    "text": "Président Gabriel BORIC (depuis le 11 mars 2022)"
+   },
+   "head_of_government": {
+    "text": "Président Gabriel BORIC (depuis le 11 mars 2022)"
+   },
+   "cabinet": {
+    "text": "Cabinet désigné par le président"
+   },
+   "election_appointment_process": {
+    "text": "président directement élu à la majorité absolue en 2 tours, si nécessaire, pour un mandat unique de 4 ans"
+   },
+   "most_recent_election_date": {
+    "text": "16 novembre 2025, avec un second tour le 14 décembre 2025"
+   },
+   "election_results": {
+    "text": "2025: José Antonio KAST élu président au deuxième tour; pour cent des voix au premier tour - Jeannette Alejandra JARA Román (PCCh) 26,8%, José Antonio KAST (PLR) 23,9%, Franco Aldo PARISI Fernández (PDG) 19,7%, Johannes KAISER (PNL) 13,9%, Evelyn Rose MATTHEI Fornet (PL) 12,5%; autres 3,2 %; pour cent des voix au deuxième tour - José Antonio KAST 58,2%, Jeannette Alejandra JARA Román 41,8%; note - KAST prendra ses fonctions 11 mars 2026\n\n2021: Gabriel BORIC élu président au second tour; pour cent des voix au premier tour - José Antonio KAST (FSC) 27,9%; Gabriel BORIC (AD) 25,8%; Franco PARISI (PDG) 12,8%; Sebastian SICHEL (ChP+) 12,8%; Yasna PROVOSTE (Nouveau Pacte social) 11,6%; autres 9,1%; pour cent des voix au deuxième tour - Gabriel BORIC 55,9%; Jose Antonio KAST 44,1%\n\n2017: Sebastian PINERA Echenique élu président au second tour; pour cent des voix au premier tour - Sebastian PINERA Echenique (indépendant) 36,6%; Alejandro GUILLIER (indépendant) 22,7%; Beatriz SANCHEZ (indépendant) 20,3%; Jose Antonio KAST (indépendant) 7,9%; Carolina GOIC (PDC) 5,9%; Marco ENRIQUEZ-OMINAMI (PRO) 5,7%; autres 0,9%; pour cent des voix au deuxième tour - Sebastian PINERA Echenique 54,6%, Alejandro GUILLIER 45,4%",
+    "parsed": {
+     "value": 2025
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "18 novembre 2029 (un ruissellement, si nécessaire, aura lieu en décembre 2029)"
+   },
+   "note": "note: le président est à la fois chef d'état et chef du gouvernement"
+  },
+  "legislative_branch": {
+   "legislature_name": {
+    "text": "Congrès national (Congreso Nacional)"
+   },
+   "legislative_structure": {
+    "text": "bicaméral"
+   }
+  },
+  "legislative_branch_lower_chamber": {
+   "chamber_name": {
+    "text": "Chambre des députés (Cámara de Diputados)"
+   },
+   "number_of_seats": {
+    "text": "155 (tous élus au scrutin direct)",
+    "parsed": {
+     "value": 155
+    }
+   },
+   "electoral_system": {
+    "text": "représentation proportionnelle"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement complet"
+   },
+   "term_in_office": {
+    "text": "4 ans",
+    "parsed": {
+     "value": 4,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "11/21/2021",
+    "parsed": {
+     "value": 11,
+     "unit": "/21/2021"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Chili Podemos (Inspiration du Chili), CP +) (53); Nouveau Pacte social (NPS) (37); Approbation de la dignité (AD) (37); Front social chrétien (FSC) (15); Autre (13)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "33.5%",
+    "parsed": {
+     "value": 33.5,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Novembre 2025"
+   }
+  },
+  "legislative_branch_upper_chamber": {
+   "chamber_name": {
+    "text": "Sénat (Senado)"
+   },
+   "number_of_seats": {
+    "text": "50 (tous élus au scrutin direct)",
+    "parsed": {
+     "value": 50
+    }
+   },
+   "electoral_system": {
+    "text": "représentation proportionnelle"
+   },
+   "scope_of_elections": {
+    "text": "renouvellement partiel"
+   },
+   "term_in_office": {
+    "text": "8 ans",
+    "parsed": {
+     "value": 8,
+     "unit": "years"
+    }
+   },
+   "most_recent_election_date": {
+    "text": "11/21/2021",
+    "parsed": {
+     "value": 11,
+     "unit": "/21/2021"
+    }
+   },
+   "parties_elected_and_seats_per_party": {
+    "text": "Chili Podemos (Pouvoir Chili), CP +) (12); Nouveau Pacte social (NPS) (8); Approbation de la dignité (AD) (4); Indépendants (2); Autres (1)"
+   },
+   "percentage_of_women_in_chamber": {
+    "text": "32%",
+    "parsed": {
+     "value": 32,
+     "unit": "%"
+    }
+   },
+   "expected_date_of_next_election": {
+    "text": "Novembre 2025"
+   }
+  },
+  "judicial_branch": {
+   "highest_court_s": {
+    "text": "Cour suprême ou Corte Suprema (constituée d'un président de cour et de 20 membres); Cour constitutionnelle (constituée de 10 membres et indépendante du reste de la magistrature); Cour électorale qualifiée (constituée de 5 membres)"
+   },
+   "judge_selection_and_term_of_office": {
+    "text": "Président de la Cour suprême et juges (ministres) nommés par le Président de la République et ratifiés par le Sénat à partir des listes de candidats fournies par la Cour elle-même; juges nommés à vie avec retraite obligatoire à l'âge de 70 ans; membres de la Cour constitutionnelle nommés - 3 par la Cour suprême, 3 par le Président de la République, 2 par la Chambre des députés, et 2 par le Sénat; membres nommés pour 9 ans avec un remplacement partiel de membres tous les 3 ans (la Cour examine la constitutionnalité de la législation); Élections Membres qualifiés nommés par loterie - 1 par l'ancien président ou vice-président du Sénat et 1 par l'ancien président ou vice-président de la Chambre des députés, 2 par la Cour suprême et 1 par la Cour d'appel de Valparaiso; membres nommés pour un mandat de 4 ans"
+   },
+   "subordinate_courts": {
+    "text": "Cours d'appel; tribunaux pénaux oraux; tribunaux militaires; tribunaux de police locaux; tribunaux spécialisés et tribunaux dans des questions telles que la famille, le travail, les douanes, les impôts et les affaires électorales"
+   }
+  },
+  "political_parties": {
+   "text": "Approuver la coalition (Apruebo Dignidad) ou AD (y compris PC, FA et FREVS); note - dissoute 2023\nBroad Front Coalition (Frente Amplio) ou FA (y compris RD, CS et Comunes)\nChili Nous pouvons faire plus (Chili Podemos Más) ou ChP+ (coalition comprend EVOPOLI, PRI, RN, UDI)\nParti démocrate chrétien ou PDC\nParti du bon sens ou SC\nCommunes (Communautés)\nParti communiste du Chili ou PCCh\nRévolution démocratique ou RD\nDémocrates ou PD\nParti de l'égalité ou PI\nParti écologique vert ou VEP (dissout le 7 février 2022)\nAlliance Populaire Verte ou AVP\nParti d'action humaniste ou HAP\nParti humaniste ou PH\nUnion démocratique indépendante ou UDI\nParti libéral (Partido libéral de Chili) ou PL\nParti national libertaire ou PNL\nRenouvellement national ou NE\nNouveau Pacte social ou NPS (y compris PDC, PL, PPD, PRSD, PS)\nParti pour la démocratie ou PPD\nParti du peuple ou DGP\nÉvolution politique ou EVOPOLI\nParti populaire ou PP\nParti national progressiste ou PRO\nParti radical ou PR\nParti républicain ou PLR\nParti social chrétien ou CPS\nConvergence sociale ou CS\nFédération régionale sociale verte ou FREVS\nParti socialiste ou PS\nMouvement jaune pour le Chili ou AMAR"
+  },
+  "diplomatic_representation_in_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur Juan Gabriel VALDES Souublette (depuis le 7 juin 2022)"
+   },
+   "chancery": {
+    "text": "1732, avenue Massachusetts, NW, Washington, DC 20036",
+    "parsed": {
+     "value": 1732,
+     "unit": "Massachusetts Avenue NW"
+    }
+   },
+   "telephone": {
+    "text": "[1] (202) 785-1746"
+   },
+   "fax": {
+    "text": "[1] (202) 887-5579"
+   },
+   "email_address_and_website": {
+    "text": "echile.eeuu@minrel.gob.cl\n\nhttps://chile.gob.cl/estados-unidos/fr/"
+   },
+   "consulate_s_general": {
+    "text": "Chicago, Houston, Los Angeles, Miami, New York, San Francisco"
+   }
+  },
+  "diplomatic_representation_from_the_us": {
+   "chief_of_mission": {
+    "text": "Ambassadeur désigné Brandon JUDD (depuis novembre 2025)"
+   },
+   "embassy": {
+    "text": "Avenida Andres Bello 2800, Las Condes, Santiago"
+   },
+   "mailing_address": {
+    "text": "3460 Santiago Place, Washington DC 20521-3460",
+    "parsed": {
+     "value": 3460,
+     "unit": "Santiago Place"
+    }
+   },
+   "telephone": {
+    "text": "[56] (2) 2330-3000"
+   },
+   "fax": {
+    "text": "[56] (2) 2330-3710"
+   },
+   "email_address_and_website": {
+    "text": "SantiagoUSA@state.gov\n\nhttps://cl.usembassy.gov/"
+   }
+  },
+  "international_organization_participation": {
+   "text": "APEC, BIS, CAN (associé), CD, CELAC, FAO, G-15, G-77, IADB, AIEA, IBRD, OACI, CCI (comités nationaux), CICt, ICRM, IDA, FIDA, IFC, IFRCS, IHO, OIT, FMI, OMI, IMSO, Interpol, CIO, OIM, UIP, ISO, ITSO, UIT, CSI (ONG), LAES, LAIA, Mercosur (associé), MIGA, MINUSTAH, NAM, OEA, OCDE (engagement renforcé), OPANAL, OIAC, Alliance du Pacifique, PCA, PROSUR, SICA (observateur), ONU, UNASUR, CNUCED, UNESCO, UNFICYP, HCR, ONUDI, Union latine, UNMOGIP, UNOOSA, UNTSO, OMTU, UPU, WFTU (ONG), OMS, OMPI, OMM, OMC"
+  },
+  "independence": {
+   "text": "18 septembre 1810 (de l'Espagne)"
+  },
+  "national_holiday": {
+   "text": "Journée de l'indépendance, 18 septembre (1810)"
+  },
+  "flag": {
+   "text": "description: deux bandes horizontales égales de blanc (haut) et de rouge; un carré bleu est situé dans le coin supérieur gauche du drapeau, la même hauteur que la bande blanche; le carré a une étoile blanche à cinq points au centre\n\nsignification: l'étoile représente un guide pour le progrès et l'honneur; le bleu représente le ciel, le blanc pour les Andes et le rouge pour le sang versé pour atteindre l'indépendance",
+   "note": "note: conception influencée par le drapeau américain"
+  },
+  "national_symbol_s": {
+   "text": "huemul (chevreuil de montagne), condor andin"
+  },
+  "national_color_s": {
+   "text": "rouge, blanc, bleu"
+  },
+  "national_anthem_s": {
+   "title": {
+    "text": "\"Himno Nacional de Chile\" (hymne national du Chili)"
+   },
+   "lyrics_music": {
+    "text": "Eusebio LILLO Robles et Bernardo DE VERA y Pintado/Ramon CARNICER y Battle"
+   },
+   "history": {
+    "text": "musique adoptée en 1828, paroles originales adoptées en 1818, paroles adaptées adoptées en 1847; sous la règle militaire d'Augusto PINOCHET, un vers glorifiant l'armée a été ajouté; certains citoyens ont refusé de chanter ce vers comme une protestation, et il a été supprimé lorsque la démocratie a été rétablie en 1990"
+   }
+  },
+  "national_heritage": {
+   "total_world_heritage_sites": {
+    "text": "7 (tous culturels)",
+    "parsed": {
+     "value": 7
+    }
+   },
+   "selected_world_heritage_site_locales": {
+    "text": "Parc national Rapa Nui; Églises de Chiloe; Valparaiso historique; Humberstone et Santa Laura Saltpeter Works; Sewell Mining Town; Qhapaq Ñan/Andean Road System; Chinchorro sites archéologiques"
+   }
+  }
+ },
+ "economy": {
+  "economic_overview": {
+   "text": "l'économie axée sur l'exportation; le premier producteur de cuivre; bien que touché par le COVID-19, rebond relativement rapide de l'augmentation de la liquidité et du déploiement rapide des vaccins; diminution de la pauvreté, mais toujours inégalité persistante; augmentation de la dette publique, mais toujours gérable; la récente violence politique a eu des conséquences économiques négatives"
+  },
+  "real_gdp_purchasing_power_parity": {
+   "real_gdp_purchasing_power_parity_2024": {
+    "text": "596,556 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 596556000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_purchasing_power_parity_2023": {
+    "text": "581,187 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 581187000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_purchasing_power_parity_2022": {
+    "text": "578.173 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 578173000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "real_gdp_growth_rate": {
+   "real_gdp_growth_rate_2024": {
+    "text": "2,6% (2024 est.)",
+    "parsed": {
+     "value": 2.6,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "real_gdp_growth_rate_2023": {
+    "text": "0,5 % (2023 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "real_gdp_growth_rate_2022": {
+    "text": "2,2% (2022 est.)",
+    "parsed": {
+     "value": 2.2,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: Croissance annuelle du PIB en % sur la base de la monnaie locale constante"
+  },
+  "real_gdp_per_capita": {
+   "real_gdp_per_capita_2024": {
+    "text": "30 200 dollars (2024 est.)",
+    "parsed": {
+     "value": 30200,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "real_gdp_per_capita_2023": {
+    "text": "29 600 $ (2023 est.)",
+    "parsed": {
+     "value": 29600,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "real_gdp_per_capita_2022": {
+    "text": "29 600 $ (2022 est.)",
+    "parsed": {
+     "value": 29600,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : données en 2021 dollars"
+  },
+  "gdp_official_exchange_rate": {
+   "text": "330,267 milliards de dollars (2024 est.)",
+   "note": "note : données en dollars courants au taux de change officiel",
+   "parsed": {
+    "value": 330267000000,
+    "unit": "USD",
+    "year": 2024
+   }
+  },
+  "inflation_rate_consumer_prices": {
+   "inflation_rate_consumer_prices_2024": {
+    "text": "4,3 % (2024 est.)",
+    "parsed": {
+     "value": 4.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "inflation_rate_consumer_prices_2023": {
+    "text": "7,6 % (2023 est.)",
+    "parsed": {
+     "value": 7.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "inflation_rate_consumer_prices_2022": {
+    "text": "11,6 % (2022 est.)",
+    "parsed": {
+     "value": 11.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: variation annuelle en % sur la base des prix à la consommation"
+  },
+  "gdp_composition_by_sector_of_origin": {
+   "agriculture": {
+    "text": "3,9% (2024 est.)",
+    "parsed": {
+     "value": 3.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "industry": {
+    "text": "30,1% (2024 est.)",
+    "parsed": {
+     "value": 30.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "services": {
+    "text": "56,1% (2024 est.)",
+    "parsed": {
+     "value": 56.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne peuvent pas totaliser 100 % en raison de la consommation non allouée qui n'est pas consignée dans les données sectorielles"
+  },
+  "gdp_composition_by_end_use": {
+   "household_consumption": {
+    "text": "58,1% (2024 est.)",
+    "parsed": {
+     "value": 58.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "government_consumption": {
+    "text": "15,1% (2024 est.)",
+    "parsed": {
+     "value": 15.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_fixed_capital": {
+    "text": "23,5 % (2024 est.)",
+    "parsed": {
+     "value": 23.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "investment_in_inventories": {
+    "text": "-0,3 % (2024 est.)",
+    "parsed": {
+     "value": -0.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "exports_of_goods_and_services": {
+    "text": "33,7% (2024 est.)",
+    "parsed": {
+     "value": 33.7,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "imports_of_goods_and_services": {
+    "text": "-30,1% (2024 est.)",
+    "parsed": {
+     "value": -30.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: les chiffres ne sont peut-être pas totaux à 100 % en raison des chiffres arrondis ou des lacunes dans la collecte des données"
+  },
+  "agricultural_products": {
+   "text": "raisins, lait, pommes, blé, tomates, pommes de terre, poulet, maïs, betteraves sucrières, porc (2023)",
+   "note": "note: les dix principaux produits agricoles basés sur le tonnage"
+  },
+  "industries": {
+   "text": "cuivre, lithium, autres minéraux, denrées alimentaires, transformation du poisson, fer et acier, bois et produits du bois, matériel de transport, ciment, textiles"
+  },
+  "industrial_production_growth_rate": {
+   "text": "3,5 % (2024 est.)",
+   "note": "note: variation annuelle en % de la valeur ajoutée industrielle basée sur la monnaie locale constante",
+   "parsed": {
+    "value": 3.5,
+    "unit": "%",
+    "year": 2024
+   }
+  },
+  "labor_force": {
+   "text": "10,088 millions (2024 est.)",
+   "note": "note: nombre de personnes âgées de 15 ans ou plus qui travaillent ou cherchent un emploi",
+   "parsed": {
+    "value": 10088000,
+    "year": 2024
+   }
+  },
+  "unemployment_rate": {
+   "unemployment_rate_2024": {
+    "text": "9,1% (2024 est.)",
+    "parsed": {
+     "value": 9.1,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "unemployment_rate_2023": {
+    "text": "9,1 % (2023 est.)",
+    "parsed": {
+     "value": 9.1,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "unemployment_rate_2022": {
+    "text": "8,3 % (2022 est.)",
+    "parsed": {
+     "value": 8.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % de la population active à la recherche d'un emploi"
+  },
+  "youth_unemployment_rate_ages_15_24": {
+   "total": {
+    "text": "22,3% (2024 est.)",
+    "parsed": {
+     "value": 22.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "male": {
+    "text": "20,3% (2024 est.)",
+    "parsed": {
+     "value": 20.3,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "female": {
+    "text": "24,9% (2024 est.)",
+    "parsed": {
+     "value": 24.9,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "note": "note: % de la population active âgée de 15 à 24 ans cherchant un emploi"
+  },
+  "population_below_poverty_line": {
+   "text": "6,5% (2022 est.)",
+   "note": "note: % de la population dont le revenu est inférieur au seuil de pauvreté national",
+   "parsed": {
+    "value": 6.5,
+    "unit": "%",
+    "year": 2022
+   }
+  },
+  "gini_index_coefficient_distribution_of_family_income": {
+   "gini_index_coefficient_distribution_of_family_income_2022": {
+    "text": "43 (2022 est.)",
+    "parsed": {
+     "value": 43,
+     "year": 2022
+    }
+   },
+   "note": "note: indice (0-10) de la répartition des revenus; les valeurs plus élevées représentent une plus grande inégalité"
+  },
+  "average_household_expenditures": {
+   "on_food": {
+    "text": "19,4 % des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 19.4,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "on_alcohol_and_tobacco": {
+    "text": "3,5 % des dépenses des ménages (2023 est.)",
+    "parsed": {
+     "value": 3.5,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "household_income_or_consumption_by_percentage_share": {
+   "lowest_10": {
+    "text": "2,3% (2022 est.)",
+    "parsed": {
+     "value": 2.3,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "highest_10": {
+    "text": "34,5% (2022 est.)",
+    "parsed": {
+     "value": 34.5,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note: % du revenu ayant atteint le niveau le plus bas et le plus élevé 10% de la population"
+  },
+  "remittances": {
+   "remittances_2024": {
+    "text": "0% du PIB (2024 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "remittances_2023": {
+    "text": "0% du PIB (2023 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "remittances_2022": {
+    "text": "0% du PIB (2022 est.)",
+    "parsed": {
+     "value": 0,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "note": "note : transferts personnels et compensation entre particuliers/ménages/entités résidents et non résidents"
+  },
+  "budget": {
+   "revenues": {
+    "text": "77,03 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 77003000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "expenditures": {
+    "text": "85,024 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 85024000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "note": "note : Recettes de l'administration centrale (à l'exclusion des subventions) et dépenses converties en dollars américains au taux de change officiel moyen pour l'année indiquée"
+  },
+  "public_debt": {
+   "public_debt_2016": {
+    "text": "21 % du PIB (est. 2016)",
+    "parsed": {
+     "value": 21,
+     "unit": "%",
+     "year": 2016
+    }
+   }
+  },
+  "taxes_and_other_revenues": {
+   "text": "17,7% (du PIB) (2023 est.)",
+   "note": "note: Recettes fiscales de l'administration centrale en % du PIB",
+   "parsed": {
+    "value": 17.7,
+    "unit": "%",
+    "year": 2023
+   }
+  },
+  "current_account_balance": {
+   "current_account_balance_2024": {
+    "text": "-4.853 milliards de dollars (2024 est.)"
+   },
+   "current_account_balance_2023": {
+    "text": "-10,497 milliards de dollars (2023 est.)"
+   },
+   "current_account_balance_2022": {
+    "text": "-26.656 milliards de dollars (2022 est.)"
+   },
+   "note": "note : balance des paiements - commerce net et revenu primaire/secondaire en dollars courants"
+  },
+  "exports": {
+   "exports_2024": {
+    "text": "111,123 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 111123000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "exports_2023": {
+    "text": "103,256 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 103256000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "exports_2022": {
+    "text": "107,039 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 107039000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note : balance des paiements - exportations de biens et services en dollars courants"
+  },
+  "exports_partners": {
+   "text": "Chine 39 %, États-Unis 16 %, Japon 7 %, Corée du Sud 6 %, Brésil 4 % (2023)",
+   "note": "note: cinq principaux partenaires à l ' exportation, en pourcentage des exportations"
+  },
+  "exports_commodities": {
+   "text": "minerai de cuivre, cuivre raffiné, poisson, carbonates, fruits piqués (2023)",
+   "note": "note: cinq principaux produits d ' exportation basés sur la valeur en dollars"
+  },
+  "imports": {
+   "imports_2024": {
+    "text": "99,239 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 99239000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "imports_2023": {
+    "text": "100,082 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 100082000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "imports_2022": {
+    "text": "118,928 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 118928000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: balance des paiements - importations de biens et services en dollars courants"
+  },
+  "imports_partners": {
+   "text": "Chine 23 %, États-Unis 20 %, Brésil 10 %, Argentine 7 %, Allemagne 5 % (2023)",
+   "note": "note: cinq principaux partenaires d'importation basés sur la part en pourcentage des importations"
+  },
+  "imports_commodities": {
+   "text": "pétrole raffiné, pétrole brut, voitures, vêtements, camions (2023)",
+   "note": "note: les cinq principaux produits importés en dollars"
+  },
+  "reserves_of_foreign_exchange_and_gold": {
+   "reserves_of_foreign_exchange_and_gold_2024": {
+    "text": "44,403 milliards de dollars (2024 est.)",
+    "parsed": {
+     "value": 44403000000,
+     "unit": "USD",
+     "year": 2024
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2023": {
+    "text": "46,377 milliards de dollars (2023 est.)",
+    "parsed": {
+     "value": 46377000000,
+     "unit": "USD",
+     "year": 2023
+    }
+   },
+   "reserves_of_foreign_exchange_and_gold_2022": {
+    "text": "39,102 milliards de dollars (2022 est.)",
+    "parsed": {
+     "value": 39102000000,
+     "unit": "USD",
+     "year": 2022
+    }
+   },
+   "note": "note: avoirs en or (prix de fin d'année)/échange extérieur/droits de tirage spéciaux en dollars courants"
+  },
+  "exchange_rates": {
+   "currency": {
+    "text": "Pesos chiliens (CLP) par dollar US -"
+   },
+   "exchange_rates_2024": {
+    "text": "943.572 (2024 est.)",
+    "parsed": {
+     "value": 943.572,
+     "year": 2024
+    }
+   },
+   "exchange_rates_2023": {
+    "text": "840,067 (2023 est.)",
+    "parsed": {
+     "value": 840.067,
+     "year": 2023
+    }
+   },
+   "exchange_rates_2022": {
+    "text": "873.314 (2022 est.)",
+    "parsed": {
+     "value": 873.314,
+     "year": 2022
+    }
+   },
+   "exchange_rates_2021": {
+    "text": "758.955 (2021 est.)",
+    "parsed": {
+     "value": 758.955,
+     "year": 2021
+    }
+   },
+   "exchange_rates_2020": {
+    "text": "792.727 (2020 est.)",
+    "parsed": {
+     "value": 792.727,
+     "year": 2020
+    }
+   }
+  }
+ },
+ "energy": {
+  "electricity_access": {
+   "electrification_total_population": {
+    "text": "100 % (2022 est.)",
+    "parsed": {
+     "value": 100,
+     "unit": "%",
+     "year": 2022
+    }
+   }
+  },
+  "electricity": {
+   "installed_generating_capacity": {
+    "text": "39.238 millions de kW (2023 est.)",
+    "parsed": {
+     "value": 39238000,
+     "unit": "kW",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "83,295 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 83295000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   },
+   "transmission_distribution_losses": {
+    "text": "4,384 milliards de kWh (2023 est.)",
+    "parsed": {
+     "value": 4384000000,
+     "unit": "kWh",
+     "year": 2023
+    }
+   }
+  },
+  "electricity_generation_sources": {
+   "fossil_fuels": {
+    "text": "35,6% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 35.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "solar": {
+    "text": "20,6% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 20.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "wind": {
+    "text": "10,8% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 10.8,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "hydroelectricity": {
+    "text": "26,6% de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 26.6,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "geothermal": {
+    "text": "0,5 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 0.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "biomass_and_waste": {
+    "text": "5,9 % de la capacité installée totale (2023 est.)",
+    "parsed": {
+     "value": 5.9,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "coal": {
+   "production": {
+    "text": "474 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 474000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "8,087 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 8087000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "63 000 tonnes (2023 est.)",
+    "parsed": {
+     "value": 63000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "7,589 millions de tonnes (2023 est.)",
+    "parsed": {
+     "value": 7589000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "1,181 milliard de tonnes métriques (2023 est.)",
+    "parsed": {
+     "value": 1181000000,
+     "unit": "metric tons",
+     "year": 2023
+    }
+   }
+  },
+  "petroleum": {
+   "total_petroleum_production": {
+    "text": "11 000 bbl/jour (2023 est.)",
+    "parsed": {
+     "value": 11000,
+     "unit": "bbl/day",
+     "year": 2023
+    }
+   },
+   "refined_petroleum_consumption": {
+    "text": "404 000 bbl/jour (2024 est.)",
+    "parsed": {
+     "value": 404000,
+     "unit": "bbl/day",
+     "year": 2024
+    }
+   },
+   "crude_oil_estimated_reserves": {
+    "text": "150 millions de barils (2021 est.)",
+    "parsed": {
+     "value": 150000000,
+     "unit": "barrels",
+     "year": 2021
+    }
+   }
+  },
+  "natural_gas": {
+   "production": {
+    "text": "1,362 milliard de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 1362000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "consumption": {
+    "text": "6,5 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 6500000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "exports": {
+    "text": "39.09 millions de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 39009000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "imports": {
+    "text": "5,196 milliards de mètres cubes (2023 est.)",
+    "parsed": {
+     "value": 5196000000,
+     "unit": "cubic meters",
+     "year": 2023
+    }
+   },
+   "proven_reserves": {
+    "text": "97,976 milliards de mètres cubes (2021 est.)",
+    "parsed": {
+     "value": 97976000000,
+     "unit": "cubic meters",
+     "year": 2021
+    }
+   }
+  },
+  "energy_consumption_per_capita": {
+   "total_energy_consumption_per_capita_2023": {
+    "text": "71,42 millions de Btu/personne (2023 est.)",
+    "parsed": {
+     "value": 71420000,
+     "unit": "Btu/person",
+     "year": 2023
+    }
+   }
+  }
+ },
+ "communications": {
+  "telephones_fixed_lines": {
+   "total_subscriptions": {
+    "text": "1,74 million (2024 est.)",
+    "parsed": {
+     "value": 1740000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "8 (2024 est.)",
+    "parsed": {
+     "value": 8,
+     "year": 2024
+    }
+   }
+  },
+  "telephones_mobile_cellular": {
+   "total_subscriptions": {
+    "text": "26,2 millions (2024 est.)",
+    "parsed": {
+     "value": 26200000,
+     "year": 2024
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "133 (2024 est.)",
+    "parsed": {
+     "value": 133,
+     "year": 2024
+    }
+   }
+  },
+  "broadcast_media": {
+   "text": "chaînes de télévision terrestres nationales et locales, couplées à de vastes réseaux de télévision par câble; le réseau public de télévision nationale du Chili (TVN) est autofinancé par la publicité commerciale et n'est pas sous contrôle direct du gouvernement; un grand nombre de stations de télévision privées; environ 250 stations de radio"
+  },
+  "internet_country_code": {
+   "text": ".cl"
+  },
+  "internet_users": {
+   "percent_of_population": {
+    "text": "95 % (2023 est.)",
+    "parsed": {
+     "value": 95,
+     "unit": "%",
+     "year": 2023
+    }
+   }
+  },
+  "broadband_fixed_subscriptions": {
+   "total": {
+    "text": "4,52 millions (2023 est.)",
+    "parsed": {
+     "value": 4520000,
+     "year": 2023
+    }
+   },
+   "subscriptions_per_100_inhabitants": {
+    "text": "23 (2023 est.)",
+    "parsed": {
+     "value": 23,
+     "year": 2023
+    }
+   }
+  }
+ },
+ "transportation": {
+  "civil_aircraft_registration_country_code_prefix": {
+   "text": "CC"
+  },
+  "airports": {
+   "text": "379 (2025)",
+   "parsed": {
+    "value": 379,
+    "year": 2025
+   }
+  },
+  "heliports": {
+   "text": "115 (2025)",
+   "parsed": {
+    "value": 115,
+    "year": 2025
+   }
+  },
+  "railways": {
+   "total": {
+    "text": "7 281,5 km (2014)",
+    "parsed": {
+     "value": 7281.5,
+     "unit": "km",
+     "year": 2014
+    }
+   },
+   "narrow_gauge": {
+    "text": "3 853,5 km (2014) 1 000 m de jauge",
+    "parsed": {
+     "value": 3853.5,
+     "unit": "km",
+     "year": 2014
+    }
+   },
+   "broad_gauge": {
+    "text": "3 428 km (2014) écartement de 1,676 m (1 691 km électrifié)",
+    "parsed": {
+     "value": 3428,
+     "unit": "km",
+     "year": 2014
+    }
+   }
+  },
+  "merchant_marine": {
+   "total": {
+    "text": "249 (2023)",
+    "parsed": {
+     "value": 249,
+     "year": 2023
+    }
+   },
+   "by_type": {
+    "text": "vraquier 3, bateau conteneur 5, fret général 66, pétrolier 14, autre 161"
+   }
+  },
+  "ports": {
+   "total_ports": {
+    "text": "39 (2024)",
+    "parsed": {
+     "value": 39,
+     "year": 2024
+    }
+   },
+   "large": {
+    "text": "0",
+    "parsed": {
+     "value": 0
+    }
+   },
+   "medium": {
+    "text": "2",
+    "parsed": {
+     "value": 2
+    }
+   },
+   "small": {
+    "text": "10",
+    "parsed": {
+     "value": 10
+    }
+   },
+   "very_small": {
+    "text": "27",
+    "parsed": {
+     "value": 27
+    }
+   },
+   "ports_with_oil_terminals": {
+    "text": "25",
+    "parsed": {
+     "value": 25
+    }
+   },
+   "key_ports": {
+    "text": "Antofagasta, Bahia de Valdivia, Bahia de Valparaiso, Coronel, Iquique, Mejillones, Puerto Montt, Puerto San Antonio, Rada de Arica, Rada Punta Arenas, Talcahuano, Tocopilla"
+   }
+  }
+ },
+ "military_and_security": {
+  "military_and_security_forces": {
+   "text": "Forces armées chiliennes (Fuerzas Armadas de Chile) : Armée chilienne (Ejército de Chile), Marine chilienne (Armada de Chile, comprend Corps maritime et Territoire maritime et Direction maritime marchande ou Directemar), Force aérienne chilienne (Fuerza Aerea de Chile, FACh) (2025)",
+   "note": "note 1: Le Directemar est la garde côtière du pays\n\nNote 2: La Police nationale (Carabineros de Chile) est responsable devant le Ministère de la défense et le Ministère de l ' intérieur et de la sécurité publique"
+  },
+  "military_expenditures": {
+   "military_expenditures_2024": {
+    "text": "1,5% du PIB (2024 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2024
+    }
+   },
+   "military_expenditures_2023": {
+    "text": "1,5% du PIB (2023 est.)",
+    "parsed": {
+     "value": 1.5,
+     "unit": "%",
+     "year": 2023
+    }
+   },
+   "military_expenditures_2022": {
+    "text": "1,6% du PIB (2022 est.)",
+    "parsed": {
+     "value": 1.6,
+     "unit": "%",
+     "year": 2022
+    }
+   },
+   "military_expenditures_2021": {
+    "text": "2% du PIB (2021 est.)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2021
+    }
+   },
+   "military_expenditures_2020": {
+    "text": "2% du PIB (2020 est.)",
+    "parsed": {
+     "value": 2,
+     "unit": "%",
+     "year": 2020
+    }
+   }
+  },
+  "military_and_security_service_personnel_strengths": {
+   "text": "environ 70 000 membres actifs des forces armées (40 000 membres de l ' armée; 20 000 membres de la marine; 10 000 membres de la Force aérienne); environ 50 000 carabiniers (2025)"
+  },
+  "military_equipment_inventories_and_acquisitions": {
+   "text": "l'inventaire de l'armée chilienne se compose d'un mélange d'armements fournis à l'étranger et de certains systèmes d'armes produits au pays; d'importants fournisseurs étrangers ont inclus l'Australie, le Brésil, le Canada, la France, l'Allemagne, Israël, les Pays-Bas, l'Espagne, le Royaume-Uni et les États-Unis; l'industrie de la défense chilienne est active dans la production d'aéronefs, de navires et de véhicules militaires (2025)"
+  },
+  "military_service_age_and_obligation": {
+   "text": "18-24 pour le service militaire volontaire pour les hommes et les femmes (17 pour les hommes avec autorisation parentale); service obligatoire sélectif pour les hommes 18-24 (il y a généralement suffisamment de volontaires pour rendre le service obligatoire inutile); obligation de service est d'un maximum de 24 mois (2025)",
+   "note": "note : en 2024, les femmes représentaient environ 21 % des forces armées",
+   "parsed": {
+    "value": 18,
+    "year": 2025
+   }
+  },
+  "military_note": {
+   "text": "les responsabilités de l'armée chilienne sont la défense territoriale, la garantie de la souveraineté du pays, l'assistance en cas de catastrophe et les secours humanitaires, et la fourniture de certaines tâches de sécurité intérieure, telles que la sécurité aux frontières ou le maintien de l'ordre public, si nécessaire; l'une des principales priorités de ces dernières années a été d'aider à sécuriser la zone frontalière avec la Bolivie et le Pérou; elle s'entraîne régulièrement et participe à des exercices de formation bilatéraux et multinationaux, ainsi qu'à des opérations internationales de maintien de la paix.\n\nLe Chili et l'Argentine ont une force conjointe de maintien de la paix connue sous le nom de Force mixte de maintien de la paix de la Croix-Sud (FPC), conçue pour être mise à la disposition de l'ONU; la FPC est composée de composantes aériennes, terrestres et navales, ainsi que d'une unité de soutien logistique combinée.\n\nl'Armée chilienne a été fondée en 1810, mais elle remonte à l'Armée du Royaume du Chili, créée par la Couronne espagnole au début des années 1600; L'aviation militaire chilienne a été inaugurée en 1913 avec la création d'une école d'aviation militaire; la marine remonte à 1817; elle a été dirigée d'abord par un officier britannique et les premiers navires ont été en grande partie en équipage par des marins américains, britanniques et irlandais; dans les années 1880, la marine chilienne était l'un des plus puissants des Amériques et comprenait le premier croiseur protégé du monde (un navire avec un pont blindé pour protéger les espaces vitaux des machines) (2025)"
+  }
+ },
+ "terrorism": {
+  "terrorist_group_s": {
+   "text": "Tren de Aragua (TdA)",
+   "note": "note : des détails sur l'histoire, les buts, le leadership, l'organisation, les zones d'opérations, les tactiques, les cibles, les armes, la taille et les sources de soutien des groupes apparaissent dans le guide de référence sur le terrorisme"
+  }
+ },
+ "transnational_issues": {
+  "refugees_and_internally_displaced_persons": {
+   "refugees": {
+    "text": "15 788 (2024 est.)",
+    "parsed": {
+     "value": 15788,
+     "year": 2024
+    }
+   },
+   "idps": {
+    "text": "8,323 (2024 est.)",
+    "parsed": {
+     "value": 8323,
+     "year": 2024
+    }
+   },
+   "stateless_persons": {
+    "text": "1 688 (2024 est.)",
+    "parsed": {
+     "value": 1688,
+     "year": 2024
+    }
+   }
+  }
+ }
+}
